@@ -1,0 +1,54 @@
+- id: scroll_of_protection_from_elementals
+  item_type: magic
+  name: Scroll of Protection from Elementals
+  page: RB p221
+  category: scrolls
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 221.
+- id: scroll_of_protection_from_lycanthropes
+  item_type: magic
+  name: Scroll of Protection from Lycanthropes
+  page: RB p221
+  category: scrolls
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 221.
+- id: scroll_of_protection_from_magic
+  item_type: magic
+  name: Scroll of Protection from Magic
+  page: RB p221
+  category: scrolls
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 221.
+- id: scroll_of_protection_from_undead
+  item_type: magic
+  name: Scroll of Protection from Undead
+  page: RB p221
+  category: scrolls
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 221.
+- id: cursed_scroll
+  item_type: magic
+  name: Cursed Scroll
+  page: RB p220
+  category: scrolls
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 220.
+- id: treasure_map
+  item_type: magic
+  name: Treasure Map
+  page: RB p223
+  category: scrolls
+  cost_gp: 0
+  magic: false
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 223.

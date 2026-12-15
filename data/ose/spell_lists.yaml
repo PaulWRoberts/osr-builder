@@ -1,0 +1,28 @@
+- id: magic_user
+  name: Magic-User
+  page: PB p60
+  caster_type: arcane
+  description: See Old-School Essentials Player's Book (2026 edition), p. 60.
+- id: druid
+  name: Druid
+  page: PB p52
+  caster_type: divine
+  source: ose_core
+  description: See Old-School Essentials Player's Book (2026 edition), p. 52.
+- id: cleric
+  name: Cleric
+  page: PB p50
+  caster_type: divine
+  description: See Old-School Essentials Player's Book (2026 edition), p. 50.
+- id: illusionist
+  name: Illusionist
+  page: PB p56
+  caster_type: arcane
+  source: ose_core
+  description: See Old-School Essentials Player's Book (2026 edition), p. 56.
+- id: kineticist
+  page: CC1 p14
+  name: Mental Powers
+  caster_type: mental
+  source: carcass_crawler_1
+  description: See Carcass Crawler Issue 1, p. 14.

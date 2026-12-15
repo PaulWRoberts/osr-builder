@@ -1,0 +1,2139 @@
+- id: alchemists_beaker
+  source: ose_core
+  item_type: magic
+  name: Alchemist's Beaker
+  page: RB p164
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 164.
+- id: amulet_of_protection_against_possession
+  source: ose_core
+  item_type: magic
+  name: Amulet of Protection Against Possession
+  page: RB p164
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 164.
+- id: amulet_of_protection_against_scrying
+  item_type: magic
+  name: Amulet of Protection Against Scrying
+  page: RB p164
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 164.
+- id: apparatus_of_the_crab
+  source: ose_core
+  item_type: magic
+  name: Apparatus of the Crab
+  page: RB p164
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 164.
+- id: arrow_of_location
+  source: ose_core
+  item_type: magic
+  name: Arrow of Location
+  page: RB p165
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 165.
+- id: bag_of_devouring
+  item_type: magic
+  name: Bag of Devouring
+  page: RB p165
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 165.
+- id: bag_of_transformation
+  source: ose_core
+  item_type: magic
+  name: Bag of Transformation
+  page: RB p165
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 165.
+- id: book_of_foul_corruption
+  source: ose_core
+  item_type: magic
+  name: Book of Foul Corruption
+  page: RB p165
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 165.
+- id: book_of_infinite_spells
+  source: ose_core
+  item_type: magic
+  name: Book of Sorcerous Prowess
+  page: RB p166
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 166.
+- id: book_of_sublime_holiness
+  source: ose_core
+  item_type: magic
+  name: Book of Sublime Holiness
+  page: RB p166
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 166.
+- id: boots_of_dancing
+  source: ose_core
+  item_type: magic
+  name: Boots of Revelry
+  page: RB p167
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 167.
+- id: boots_of_levitation
+  item_type: magic
+  name: Boots of Levitation
+  page: RB p166
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 166.
+- id: boots_of_speed
+  item_type: magic
+  name: Boots of Speed
+  page: RB p167
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 167.
+- id: boots_of_travelling_and_leaping
+  item_type: magic
+  name: Boots of Travelling and Leaping
+  page: RB p167
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 167.
+- id: bracers_of_armour
+  source: ose_core
+  item_type: magic
+  name: Bracers of Armour
+  page: RB p167
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  rolled_modifiers:
+  - target: ac
+    op: set
+    dice: 1d4+3
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 167.
+- id: bracers_of_defencelessness
+  source: ose_core
+  item_type: magic
+  name: Bracers of Vulnerability
+  page: RB p167
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  modifiers:
+  - target: ac
+    op: set
+    value: 9
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 167.
+- id: brooch_of_shielding
+  source: ose_core
+  item_type: magic
+  name: Brooch of Shielding
+  page: RB p167
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 167.
+- id: broom_of_flying
+  item_type: magic
+  name: Broom of Flying
+  page: RB p167
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 167.
+- id: candle_of_invocation
+  source: ose_core
+  item_type: magic
+  name: Candle of Invocation
+  page: RB p168
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 168.
+- id: chime_of_opening
+  source: ose_core
+  item_type: magic
+  name: Chime of Opening
+  page: RB p168
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 4d20
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 168.
+- id: chime_of_ravening
+  source: ose_core
+  item_type: magic
+  name: Chime of Ravening
+  page: RB p168
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 168.
+- id: cloak_of_defence
+  source: ose_core
+  item_type: magic
+  name: Cloak of Defence
+  page: RB p168
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  modifiers:
+  - target: ac
+    op: add
+    value: 1
+  - target: save:all
+    op: add
+    value: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 168.
+- id: cloak_of_flight
+  source: ose_core
+  item_type: magic
+  name: Cloak of Flight
+  page: RB p169
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 169.
+- id: cloak_of_poison
+  source: ose_core
+  item_type: magic
+  name: Cloak of Poison
+  page: RB p169
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 169.
+- id: cloak_of_the_manta_ray
+  source: ose_core
+  item_type: magic
+  name: Cloak of the Manta Ray
+  page: RB p169
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 169.
+- id: crystal_ball
+  item_type: magic
+  name: Crystal Ball
+  page: RB p170
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 170.
+- id: crystal_ball_with_clairaudience
+  item_type: magic
+  name: Crystal Ball with Clairaudience
+  page: RB p170
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 170.
+- id: crystal_ball_with_esp
+  item_type: magic
+  name: Crystal Ball with ESP
+  page: RB p170
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 170.
+- id: crystal_hypnosis_ball
+  source: ose_core
+  item_type: magic
+  name: Crystal Ball of Malign Influence
+  page: RB p170
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 170.
+- id: cube_of_force
+  source: ose_core
+  item_type: magic
+  name: Cube of Force
+  page: RB p171
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 171.
+- id: cube_of_frost_resistance
+  source: ose_core
+  item_type: magic
+  name: Cube of Resistance to Cold
+  page: RB p171
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 171.
+- id: decanter_of_endless_water
+  source: ose_core
+  item_type: magic
+  name: Decanter of Endless Water
+  page: RB p171
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 171.
+- id: deck_of_many_things
+  source: ose_core
+  item_type: magic
+  name: Deck of Many Things
+  page: RB p172
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 172.
+- id: displacer_cloak
+  item_type: magic
+  name: Displacer Cloak
+  page: RB p174
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 174.
+- id: drums_of_panic
+  item_type: magic
+  name: Drums of Panic
+  page: RB p174
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 174.
+- id: drums_of_thunder
+  source: ose_core
+  item_type: magic
+  name: Drums of Thunder
+  page: RB p174
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 174.
+- id: dust_of_appearance
+  source: ose_core
+  item_type: magic
+  name: Dust of Appearance
+  page: RB p174
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 174.
+- id: dust_of_disappearance
+  source: ose_core
+  item_type: magic
+  name: Dust of Disappearance
+  page: RB p174
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 174.
+- id: dust_of_sneezing_and_choking
+  source: ose_core
+  item_type: magic
+  name: Dust of Sneezing and Choking
+  page: RB p175
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 175.
+- id: efreeti_bottle
+  item_type: magic
+  name: Efreeti Bottle
+  page: RB p175
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 175.
+- id: elemental_summoning_device_air
+  item_type: magic
+  name: Elemental Summoning Device (Air)
+  page: RB p175
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 175.
+- id: elemental_summoning_device_earth
+  item_type: magic
+  name: Elemental Summoning Device (Earth)
+  page: RB p175
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 175.
+- id: elemental_summoning_device_fire
+  item_type: magic
+  name: Elemental Summoning Device (Fire)
+  page: RB p175
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 175.
+- id: elemental_summoning_device_water
+  item_type: magic
+  name: Elemental Summoning Device (Water)
+  page: RB p175
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 175.
+- id: elven_cloak_and_boots
+  item_type: magic
+  name: Elven Cloak and Boots
+  page: RB p175
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 175.
+- id: eyes_of_charming
+  source: ose_core
+  item_type: magic
+  name: Eyes of Charming
+  page: RB p176
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 176.
+- id: eyes_of_minuscule_sight
+  source: ose_core
+  item_type: magic
+  name: Eyes of Minuscule Sight
+  page: RB p176
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 176.
+- id: eyes_of_petrification
+  source: ose_core
+  item_type: magic
+  name: Eyes of Petrification
+  page: RB p176
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 176.
+- id: eyes_of_the_eagle
+  source: ose_core
+  item_type: magic
+  name: Eyes of the Eagle
+  page: RB p176
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 176.
+- id: feather_token
+  source: ose_core
+  item_type: magic
+  name: Feather Token
+  page: RB p177
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 177.
+- id: figurine_of_wondrous_power
+  source: ose_core
+  item_type: magic
+  name: Figurine of Wondrous Power
+  page: RB p178
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 178.
+- id: flying_carpet
+  item_type: magic
+  name: Flying Carpet
+  page: RB p180
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 180.
+- id: folding_boat
+  source: ose_core
+  item_type: magic
+  name: Folding Boat
+  page: RB p180
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 180.
+- id: gauntlets_of_ogre_power
+  item_type: magic
+  name: Gauntlets of Ogre Power
+  page: RB p180
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  modifiers:
+  - target: ability:STR
+    op: set
+    value: 18
+  - target: carry_capacity
+    op: add
+    value: 1000
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 180.
+- id: gem_of_brightness
+  source: ose_core
+  item_type: magic
+  name: Gem of Brightness
+  page: RB p180
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: false
+  max_charges: 50
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 180.
+- id: gem_of_monster_attraction
+  source: ose_core
+  item_type: magic
+  name: Gem of Monster Attraction
+  page: RB p181
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 181.
+- id: gem_of_pristine_faceting
+  source: ose_core
+  item_type: magic
+  name: Gem of Pristine Faceting
+  page: RB p181
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 181.
+- id: gem_of_seeing
+  source: ose_core
+  item_type: magic
+  name: Gem of Seeing
+  page: RB p181
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 181.
+- id: girdle_of_giant_strength
+  item_type: magic
+  name: Girdle of Giant Strength
+  page: RB p181
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  modifiers:
+  - target: thac0
+    op: set_max
+    value: 12
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 181.
+- id: gloves_of_dexterity
+  source: ose_core
+  item_type: magic
+  name: Gloves of Dexterity
+  page: RB p182
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 182.
+- id: gloves_of_swimming_and_climbing
+  source: ose_core
+  item_type: magic
+  name: Gloves of Swimming and Climbing
+  page: RB p182
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 182.
+- id: helm_of_alignment_changing
+  item_type: magic
+  name: Helm of Alignment Changing
+  page: RB p182
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 182.
+- id: helm_of_read_languages_and_magic
+  item_type: magic
+  name: Helm of Reading Languages and Magic
+  page: RB p182
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 182.
+- id: helm_of_telepathy
+  item_type: magic
+  name: Helm of Telepathy
+  page: RB p182
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 182.
+- id: helm_of_teleportation
+  item_type: magic
+  name: Helm of Teleportation
+  page: RB p183
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 183.
+- id: horn_of_blasting
+  item_type: magic
+  name: Horn of Blasting
+  page: RB p183
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 183.
+- id: horn_of_cave_ins
+  source: ose_core
+  item_type: magic
+  name: Horn of Cave-Ins
+  page: RB p183
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 183.
+- id: horn_of_frothing
+  source: ose_core
+  item_type: magic
+  name: Horn of Frothing
+  page: RB p183
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 183.
+- id: horn_of_the_tritons
+  source: ose_core
+  item_type: magic
+  name: Horn of the Tritons
+  page: RB p184
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 184.
+- id: horn_of_valhalla
+  source: ose_core
+  item_type: magic
+  name: Horn of Valhalla
+  page: RB p184
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 184.
+- id: horseshoes_of_a_zephyr
+  source: ose_core
+  item_type: magic
+  name: Horseshoes of a Zephyr
+  page: RB p185
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 185.
+- id: horseshoes_of_speed
+  source: ose_core
+  item_type: magic
+  name: Horseshoes of Speed
+  page: RB p185
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 185.
+- id: incense_of_meditation
+  source: ose_core
+  item_type: magic
+  name: Incense of Heightened Casting
+  page: RB p185
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 185.
+- id: incense_of_obsession
+  source: ose_core
+  item_type: magic
+  name: Incense of Reckless Casting
+  page: RB p185
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 185.
+- id: instant_fortress
+  source: ose_core
+  item_type: magic
+  name: Instant Fortress
+  page: RB p186
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 186.
+- id: ioun_stones
+  source: ose_core
+  item_type: magic
+  name: Ioun Stones
+  page: RB p186
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 186.
+- id: iron_flask
+  source: ose_core
+  item_type: magic
+  name: Iron Flask
+  page: RB p186
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 186.
+- id: jug_of_endless_liquids
+  source: ose_core
+  item_type: magic
+  name: Jug of Endless Liquids
+  page: RB p187
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+- id: libram_of_arcane_power
+  source: ose_core
+  item_type: magic
+  name: Libram of Arcane Power
+  page: RB p188
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 188.
+- id: loadstone
+  source: ose_core
+  item_type: magic
+  name: Loadstone
+  page: RB p188
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 188.
+- id: luckstone
+  source: ose_core
+  item_type: magic
+  name: Luckstone
+  page: RB p188
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  modifiers:
+  - target: save:all
+    op: add
+    value: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 188.
+- id: lyre_of_building
+  source: ose_core
+  item_type: magic
+  name: Lute of Construction
+  page: RB p188
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 188.
+- id: marvellous_pigments
+  source: ose_core
+  item_type: magic
+  name: Marvellous Pigments
+  page: RB p189
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 189.
+- id: medallion_of_esp_30
+  item_type: magic
+  name: Medallion of ESP 30'
+  page: RB p189
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 189.
+- id: medallion_of_esp_90
+  item_type: magic
+  name: Medallion of ESP 90'
+  page: RB p189
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 189.
+- id: medallion_of_thought_projection
+  source: ose_core
+  item_type: magic
+  name: Medallion of Mental Projection
+  page: RB p189
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 189.
+- id: mirror_of_life_trapping
+  item_type: magic
+  name: Mirror of Life Trapping
+  page: RB p190
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 190.
+- id: mirror_of_mental_prowess
+  source: ose_core
+  item_type: magic
+  name: Mirror of Scrying
+  page: RB p190
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 190.
+- id: mirror_of_opposition
+  source: ose_core
+  item_type: magic
+  name: Mirror of Replication
+  page: RB p190
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 190.
+- id: necklace_of_adaptation
+  source: ose_core
+  item_type: magic
+  name: Necklace of Adaptation
+  page: RB p191
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 191.
+- id: necklace_of_fireballs
+  source: ose_core
+  item_type: magic
+  name: Necklace of Fireballs
+  page: RB p191
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 191.
+- id: necklace_of_strangulation
+  source: ose_core
+  item_type: magic
+  name: Necklace of Strangulation
+  page: RB p192
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 192.
+- id: net_of_aquatic_snaring
+  source: ose_core
+  item_type: magic
+  name: Net of Aquatic Snaring
+  page: RB p192
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 192.
+- id: net_of_snaring
+  source: ose_core
+  item_type: magic
+  name: Net of Snaring
+  page: RB p192
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 192.
+- id: oil_of_insubstantiality
+  source: ose_core
+  item_type: magic
+  name: Oil of Insubstantiality
+  page: RB p192
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 192.
+- id: oil_of_slipperiness
+  source: ose_core
+  item_type: magic
+  name: Oil of Slipperiness
+  page: RB p192
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 192.
+- id: pearl_of_power
+  source: ose_core
+  item_type: magic
+  name: Pearl of Power
+  page: RB p192
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 192.
+- id: pearl_of_wisdom
+  source: ose_core
+  item_type: magic
+  name: Pearl of Wisdom
+  page: RB p193
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 193.
+- id: periapt_of_proof_against_poison
+  source: ose_core
+  item_type: magic
+  name: Periapt of Proof Against Poison
+  page: RB p193
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 193.
+- id: periapt_of_foul_rotting
+  source: ose_core
+  item_type: magic
+  name: Periapt of Decay
+  page: RB p193
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 193.
+- id: periapt_of_health
+  source: ose_core
+  item_type: magic
+  name: Periapt of Health
+  page: RB p193
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 193.
+- id: periapt_of_wound_closure
+  source: ose_core
+  item_type: magic
+  name: Periapt of Wound Closure
+  page: RB p193
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 193.
+- id: phylactery_of_betrayal
+  source: ose_core
+  item_type: magic
+  name: Phylactery of Betrayal
+  page: RB p194
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 194.
+- id: phylactery_of_faithfulness
+  source: ose_core
+  item_type: magic
+  name: Phylactery of Devotion
+  page: RB p194
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 194.
+- id: phylactery_of_longevity
+  source: ose_core
+  item_type: magic
+  name: Phylactery of Longevity
+  page: RB p194
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 194.
+- id: pipes_of_the_sewers
+  source: ose_core
+  item_type: magic
+  name: Pipes of the Sewers
+  page: RB p194
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 194.
+- id: portable_hole
+  source: ose_core
+  item_type: magic
+  name: Portable Hole
+  page: RB p195
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 195.
+- id: purse_of_plentiful_coin
+  source: ose_core
+  item_type: magic
+  name: Purse of Plentiful Coin
+  page: RB p195
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 195.
+- id: restorative_ointment
+  source: ose_core
+  item_type: magic
+  name: Restorative Ointment
+  page: RB p195
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 195.
+- id: robe_of_blending
+  source: ose_core
+  item_type: magic
+  name: Robe of Camouflage
+  page: RB p196
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 196.
+- id: robe_of_eyes
+  source: ose_core
+  item_type: magic
+  name: Robe of Eyes
+  page: RB p196
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 196.
+- id: robe_of_powerlessness
+  source: ose_core
+  item_type: magic
+  name: Robe of Feebleness
+  page: RB p196
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 196.
+- id: robe_of_scintillating_colours
+  source: ose_core
+  item_type: magic
+  name: Robe of Scintillating Colours
+  page: RB p196
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 196.
+- id: robe_of_the_archmagi
+  source: ose_core
+  item_type: magic
+  name: Robe of the Archmagi
+  page: RB p197
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 197.
+- id: robe_of_useful_items
+  source: ose_core
+  item_type: magic
+  name: Robe of Useful Items
+  page: RB p197
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 197.
+- id: rope_of_climbing
+  item_type: magic
+  name: Rope of Climbing
+  page: RB p198
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 198.
+- id: rope_of_entanglement
+  source: ose_core
+  item_type: magic
+  name: Rope of Entanglement
+  page: RB p198
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 198.
+- id: rope_of_strangulation
+  source: ose_core
+  item_type: magic
+  name: Rope of Strangulation
+  page: RB p198
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 198.
+- id: rug_of_suffocation
+  source: ose_core
+  item_type: magic
+  name: Rug of Suffocation
+  page: RB p198
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 198.
+- id: saw_of_felling
+  source: ose_core
+  item_type: magic
+  name: Saw of Felling
+  page: RB p199
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 199.
+- id: scarab_of_chaos
+  source: ose_core
+  item_type: magic
+  name: Scarab of Chaos
+  page: RB p199
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  charge_dice: 1d8+8
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 199.
+- id: scarab_of_death
+  source: ose_core
+  item_type: magic
+  name: Scarab of Doom
+  page: RB p199
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 199.
+- id: scarab_of_protection
+  item_type: magic
+  name: Scarab of Protection
+  page: RB p199
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  charge_dice: 2d6
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 199.
+- id: scarab_of_rage
+  source: ose_core
+  item_type: magic
+  name: Scarab of Rage
+  page: RB p200
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  charge_dice: 1d6+18
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 200.
+- id: spade_of_mighty_digging
+  source: ose_core
+  item_type: magic
+  name: Spade of Mighty Digging
+  page: RB p200
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 200.
+- id: sphere_of_annihilation
+  source: ose_core
+  item_type: magic
+  name: Sphere of Annihilation
+  page: RB p200
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 200.
+- id: sweet_water
+  source: ose_core
+  item_type: magic
+  name: Water of Purification
+  page: RB p201
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 201.
+- id: talisman_of_the_sphere
+  source: ose_core
+  item_type: magic
+  name: Talisman of the Sphere
+  page: RB p201
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 201.
+- id: vacuous_grimoire
+  source: ose_core
+  item_type: magic
+  name: Void Tome
+  page: RB p201
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 201.
+- id: well_of_many_worlds
+  source: ose_core
+  item_type: magic
+  name: Well of Many Worlds
+  page: RB p201
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 201.
+- id: ring_control_animals
+  item_type: magic
+  name: Ring of Controlling Animals
+  page: RB p206
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 206.
+- id: ring_control_humans
+  item_type: magic
+  name: Ring of Controlling Humans
+  page: RB p206
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 206.
+- id: ring_control_plants
+  item_type: magic
+  name: Ring of Controlling Plants
+  page: RB p207
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 207.
+- id: ring_delusion
+  item_type: magic
+  name: Ring of Delusion
+  page: RB p207
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 207.
+- id: ring_djinni_summoning
+  item_type: magic
+  name: Ring of Djinni Summoning
+  page: RB p207
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 207.
+- id: ring_fire_resistance
+  item_type: magic
+  name: Ring of Fire Resistance
+  page: RB p207
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 207.
+- id: ring_invisibility
+  item_type: magic
+  name: Ring of Invisibility
+  page: RB p208
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 208.
+- id: ring_protection_plus_1
+  item_type: magic
+  name: Ring of Protection +1
+  page: RB p208
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  modifiers:
+  - target: ac
+    op: add
+    value: 1
+  - target: save:all
+    op: add
+    value: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 208.
+- id: ring_protection_plus_1_5ft
+  item_type: magic
+  name: Ring of Protection +1, 5' Radius
+  page: RB p208
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  modifiers:
+  - target: ac
+    op: add
+    value: 1
+  - target: save:all
+    op: add
+    value: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 208.
+- id: ring_regeneration
+  item_type: magic
+  name: Ring of Regeneration
+  page: RB p208
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 208.
+- id: ring_spell_storing
+  item_type: magic
+  name: Ring of Spell Storing
+  page: RB p208
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  charge_dice: 1d6
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 208.
+- id: ring_spell_turning
+  item_type: magic
+  name: Ring of Spell Turning
+  page: RB p208
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  charge_dice: 2d6
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 208.
+- id: ring_telekinesis
+  item_type: magic
+  name: Ring of Telekinesis
+  page: RB p208
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 208.
+- id: ring_water_walking
+  item_type: magic
+  name: Ring of Water Walking
+  page: RB p209
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 209.
+- id: ring_weakness
+  item_type: magic
+  name: Ring of Weakness
+  page: RB p209
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  modifiers:
+  - target: ability:STR
+    op: set
+    value: 3
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 209.
+- id: ring_wishes_1_2
+  item_type: magic
+  name: Ring of Wishes (1–2)
+  page: RB p209
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  charge_dice: 1d2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 209.
+- id: ring_wishes_1_3
+  item_type: magic
+  name: Ring of Wishes (1–3)
+  page: RB p209
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  charge_dice: 1d3
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 209.
+- id: ring_wishes_2_4
+  item_type: magic
+  name: Ring of Wishes (2–4)
+  page: RB p209
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  charge_dice: 1d3+1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 209.
+- id: ring_xray_vision
+  item_type: magic
+  name: Ring of X-Ray Vision
+  page: RB p209
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 209.
+- id: rod_immovable
+  source: ose_core
+  item_type: magic
+  name: Immovable Rod
+  page: RB p211
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 211.
+- id: rod_absorption
+  source: ose_core
+  item_type: magic
+  name: Rod of Absorption
+  page: RB p211
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  max_charges: 50
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 211.
+- id: rod_cancellation
+  item_type: magic
+  name: Rod of Cancellation
+  page: RB p211
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  max_charges: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 211.
+- id: rod_captivation
+  source: ose_core
+  item_type: magic
+  name: Rod of Captivation
+  page: RB p211
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 1d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 211.
+- id: rod_lordly_might
+  source: ose_core
+  item_type: magic
+  name: Rod of Lordly Might
+  page: RB p212
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 1d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 212.
+- id: rod_parrying
+  source: ose_core
+  item_type: magic
+  name: Rod of Parrying
+  page: RB p212
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 212.
+- id: rod_resurrection
+  source: ose_core
+  item_type: magic
+  name: Rod of Resurrection
+  page: RB p213
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 1d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 213.
+- id: rod_striking
+  source: ose_core
+  item_type: magic
+  name: Rod of Striking
+  page: RB p213
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 1d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 213.
+- id: staff_commanding
+  item_type: magic
+  name: Staff of Commanding
+  page: RB p214
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  slots: 2
+  magic: true
+  equippable: false
+  charge_dice: 3d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 214.
+- id: staff_dispelling
+  source: ose_core
+  item_type: magic
+  name: Staff of Dispelling
+  page: RB p214
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  slots: 2
+  magic: true
+  equippable: false
+  charge_dice: 3d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 214.
+- id: staff_healing
+  item_type: magic
+  name: Staff of Healing
+  page: RB p215
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  slots: 2
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 215.
+- id: staff_power
+  item_type: magic
+  name: Staff of Power
+  page: RB p215
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  slots: 2
+  magic: true
+  equippable: false
+  charge_dice: 3d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 215.
+- id: staff_snakes
+  item_type: magic
+  name: Staff of Snakes
+  page: RB p215
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  slots: 2
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 215.
+- id: staff_striking
+  item_type: magic
+  name: Staff of Striking
+  page: RB p215
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  slots: 2
+  magic: true
+  equippable: false
+  charge_dice: 3d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 215.
+- id: staff_swarming_insects
+  source: ose_core
+  item_type: magic
+  name: Staff of Swarming Insects
+  page: RB p216
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  slots: 2
+  magic: true
+  equippable: false
+  charge_dice: 3d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 216.
+- id: staff_of_the_healer
+  source: ose_core
+  item_type: magic
+  name: Staff of the Healer
+  page: RB p216
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  slots: 2
+  magic: true
+  equippable: false
+  charge_dice: 3d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 216.
+- id: staff_withering
+  item_type: magic
+  name: Staff of Withering
+  page: RB p216
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  slots: 2
+  magic: true
+  equippable: false
+  charge_dice: 3d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 216.
+- id: staff_wizardry
+  item_type: magic
+  name: Staff of Wizardry
+  page: RB p216
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  slots: 2
+  magic: true
+  equippable: false
+  charge_dice: 3d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 216.
+- id: staff_of_the_woodlands
+  source: ose_core
+  item_type: magic
+  name: Staff of the Woodlands
+  page: RB p217
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  slots: 2
+  magic: true
+  equippable: false
+  charge_dice: 3d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 217.
+- id: wand_cold
+  item_type: magic
+  name: Wand of Cold
+  page: RB p217
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 217.
+- id: wand_enemy_detection
+  item_type: magic
+  name: Wand of Enemy Detection
+  page: RB p217
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 217.
+- id: wand_fear
+  item_type: magic
+  name: Wand of Fear
+  page: RB p217
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 217.
+- id: wand_fire_balls
+  item_type: magic
+  name: Wand of Fire Balls
+  page: RB p218
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 218.
+- id: wand_illusion
+  item_type: magic
+  name: Wand of Illusion
+  page: RB p218
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 218.
+- id: wand_lightning_bolts
+  item_type: magic
+  name: Wand of Lightning Bolts
+  page: RB p218
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 218.
+- id: wand_magic_detection
+  item_type: magic
+  name: Wand of Magic Detection
+  page: RB p218
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 218.
+- id: wand_magic_missiles
+  source: ose_core
+  item_type: magic
+  name: Wand of Magic Missiles
+  page: RB p218
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 218.
+- id: wand_metal_detection
+  item_type: magic
+  name: Wand of Metal Detection
+  page: RB p218
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 218.
+- id: wand_negation
+  item_type: magic
+  name: Wand of Negation
+  page: RB p218
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 218.
+- id: wand_paralysation
+  item_type: magic
+  name: Wand of Paralysation
+  page: RB p219
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 219.
+- id: wand_polymorph
+  item_type: magic
+  name: Wand of Polymorph
+  page: RB p219
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 219.
+- id: wand_radiance
+  source: ose_core
+  item_type: magic
+  name: Wand of Radiance
+  page: RB p219
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 219.
+- id: wand_secret_door_detection
+  item_type: magic
+  name: Wand of Secret Door Detection
+  page: RB p219
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 219.
+- id: wand_summoning
+  source: ose_core
+  item_type: magic
+  name: Wand of Summoning
+  page: RB p219
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 219.
+- id: wand_trap_detection
+  item_type: magic
+  name: Wand of Trap Detection
+  page: RB p219
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 219.
+- id: potion_clairaudience
+  item_type: magic
+  name: Potion of Clairaudience
+  page: RB p202
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 202.
+- id: potion_clairvoyance
+  item_type: magic
+  name: Potion of Clairvoyance
+  page: RB p202
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 202.
+- id: potion_control_animal
+  item_type: magic
+  name: Potion of Control Animal
+  page: RB p203
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 203.
+- id: potion_control_dragon
+  item_type: magic
+  name: Potion of Control Dragon
+  page: RB p203
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 203.
+- id: potion_control_giant
+  item_type: magic
+  name: Potion of Control Giant
+  page: RB p203
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 203.
+- id: potion_control_human
+  item_type: magic
+  name: Potion of Control Human
+  page: RB p203
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 203.
+- id: potion_control_plant
+  item_type: magic
+  name: Potion of Control Plant
+  page: RB p203
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 203.
+- id: potion_control_undead
+  item_type: magic
+  name: Potion of Control Undead
+  page: RB p203
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 203.
+- id: potion_delusion
+  item_type: magic
+  name: Potion of Delusion
+  page: RB p203
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 203.
+- id: potion_diminution
+  item_type: magic
+  name: Potion of Diminution
+  page: RB p203
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 203.
+- id: potion_esp
+  item_type: magic
+  name: Potion of ESP
+  page: RB p203
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 203.
+- id: potion_fire_resistance
+  item_type: magic
+  name: Potion of Fire Resistance
+  page: RB p204
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 204.
+- id: potion_flying
+  item_type: magic
+  name: Potion of Flying
+  page: RB p204
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 204.
+- id: potion_gaseous_form
+  item_type: magic
+  name: Potion of Gaseous Form
+  page: RB p204
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 204.
+- id: potion_giant_strength
+  item_type: magic
+  name: Potion of Giant Strength
+  page: RB p204
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 204.
+- id: potion_growth
+  item_type: magic
+  name: Potion of Growth
+  page: RB p204
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 204.
+- id: potion_healing
+  item_type: magic
+  name: Potion of Healing
+  page: RB p204
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 204.
+- id: potion_heroism
+  item_type: magic
+  name: Potion of Heroism
+  page: RB p204
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 204.
+- id: potion_invisibility
+  item_type: magic
+  name: Potion of Invisibility
+  page: RB p205
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 205.
+- id: potion_invulnerability
+  item_type: magic
+  name: Potion of Invulnerability
+  page: RB p205
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 205.
+- id: potion_levitation
+  item_type: magic
+  name: Potion of Levitation
+  page: RB p205
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 205.
+- id: potion_longevity
+  item_type: magic
+  name: Potion of Longevity
+  page: RB p205
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 205.
+- id: potion_poison
+  item_type: magic
+  name: Potion of Poison
+  page: RB p205
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 205.
+- id: potion_polymorph_self
+  item_type: magic
+  name: Potion of Polymorph Self
+  page: RB p205
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 205.
+- id: potion_speed
+  item_type: magic
+  name: Potion of Speed
+  page: RB p205
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 205.
+- id: potion_treasure_finding
+  item_type: magic
+  name: Potion of Treasure Finding
+  page: RB p205
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 205.
+- id: bag_of_holding
+  name: Bag of Holding
+  page: RB p165
+  category: miscellaneous_magic_items
+  item_type: container
+  cost_gp: 0
+  weight_cn: 0
+  magic: true
+  capacity_cn: 10000
+  weight_multiplier: 0.06
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 165.

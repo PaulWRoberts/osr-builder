@@ -1,0 +1,186 @@
+- item_type: animal
+  id: camel
+  name: Camel
+  page: PB p106
+  category: animals
+  cost_gp: 100
+  hd: '2'
+  save_as_hd: 1
+  hp: 9
+  ac: 7
+  attacks:
+  - name: bite
+    damage: '1'
+  - name: hoof
+    damage: 1d4
+  morale: 7
+  alignment: neutral
+  xp: 20
+  movement: 150' (50')
+  miles_per_day: 30
+  max_load_unencumbered_cn: 3000
+  max_load_encumbered_cn: 6000
+  movement_encumbered: 75' (25')
+  miles_per_day_encumbered: 15
+  description: See Old-School Essentials Player's Book (2026 edition), p. 106.
+  traits:
+  - See Old-School Essentials Player's Book (2026 edition), p. 106.
+  - See Old-School Essentials Player's Book (2026 edition), p. 106.
+  - See Old-School Essentials Player's Book (2026 edition), p. 106.
+- item_type: animal
+  id: draft_horse
+  name: Draft horse
+  page: PB p106
+  category: animals
+  cost_gp: 40
+  hd: '3'
+  save_as_hd: 2
+  hp: 13
+  ac: 7
+  attacks: []
+  morale: 6
+  alignment: neutral
+  xp: 35
+  movement: 90' (30')
+  miles_per_day: 18
+  max_load_unencumbered_cn: 4500
+  max_load_encumbered_cn: 9000
+  movement_encumbered: 45' (15')
+  miles_per_day_encumbered: 9
+  draft_units: 2
+  armor_fits:
+  - horse_barding
+  description: See Old-School Essentials Player's Book (2026 edition), p. 106.
+  traits:
+  - See Old-School Essentials Player's Book (2026 edition), p. 106.
+- item_type: animal
+  id: riding_horse
+  name: Riding horse
+  page: PB p106
+  category: animals
+  cost_gp: 75
+  hd: '2'
+  save_as_hd: 1
+  hp: 9
+  ac: 7
+  attacks:
+  - name: hoof
+    count: 2
+    damage: 1d4
+  morale: 7
+  alignment: neutral
+  xp: 20
+  movement: 240' (80')
+  miles_per_day: 48
+  max_load_unencumbered_cn: 3000
+  max_load_encumbered_cn: 6000
+  movement_encumbered: 120' (40')
+  miles_per_day_encumbered: 24
+  armor_fits:
+  - horse_barding
+  description: See Old-School Essentials Player's Book (2026 edition), p. 106.
+- item_type: animal
+  id: war_horse
+  name: War horse
+  page: PB p106
+  category: animals
+  cost_gp: 250
+  hd: '3'
+  save_as_hd: 2
+  hp: 13
+  ac: 7
+  attacks:
+  - name: hoof
+    count: 2
+    damage: 1d6
+  morale: 9
+  alignment: neutral
+  xp: 35
+  movement: 120' (40')
+  miles_per_day: 24
+  max_load_unencumbered_cn: 4000
+  max_load_encumbered_cn: 8000
+  movement_encumbered: 60' (20')
+  miles_per_day_encumbered: 12
+  armor_fits:
+  - horse_barding
+  description: See Old-School Essentials Player's Book (2026 edition), p. 106.
+  traits:
+  - See Old-School Essentials Player's Book (2026 edition), p. 106.
+  - See Old-School Essentials Player's Book (2026 edition), p. 106.
+- item_type: animal
+  id: mule
+  name: Mule
+  page: PB p106
+  category: animals
+  cost_gp: 30
+  hd: '2'
+  save_as_hd: NH
+  hp: 9
+  ac: 7
+  attacks:
+  - name: kick
+    damage: 1d4
+  - name: bite
+    damage: 1d3
+    note: or
+  morale: 8
+  alignment: neutral
+  xp: 20
+  movement: 120' (40')
+  miles_per_day: 24
+  max_load_unencumbered_cn: 2000
+  max_load_encumbered_cn: 4000
+  movement_encumbered: 60' (20')
+  miles_per_day_encumbered: 12
+  draft_units: 1
+  description: See Old-School Essentials Player's Book (2026 edition), p. 106.
+  traits:
+  - See Old-School Essentials Player's Book (2026 edition), p. 106.
+  - See Old-School Essentials Player's Book (2026 edition), p. 106.
+- item_type: animal
+  id: hunting_dog
+  name: Hunting dog
+  page: PB p106
+  category: animals
+  cost_gp: 17
+  hd: 1+2
+  save_as_hd: 1
+  hp: 6
+  ac: 7
+  attacks:
+  - name: bite
+    damage: 1d6
+  morale: 10
+  alignment: neutral
+  xp: 15
+  movement: 180' (60')
+  miles_per_day: 36
+  description: See Old-School Essentials Player's Book (2026 edition), p. 106.
+  traits:
+  - See Old-School Essentials Player's Book (2026 edition), p. 106.
+  - See Old-School Essentials Player's Book (2026 edition), p. 106.
+- item_type: animal
+  id: war_dog
+  name: War dog
+  page: PB p106
+  category: animals
+  cost_gp: 25
+  hd: 2+2
+  save_as_hd: 1
+  hp: 11
+  ac: 8
+  attacks:
+  - name: bite
+    damage: 2d4
+  morale: 11
+  alignment: neutral
+  xp: 25
+  movement: 120' (40')
+  miles_per_day: 24
+  armor_fits:
+  - dog_armour
+  description: See Old-School Essentials Player's Book (2026 edition), p. 106.
+  traits:
+  - See Old-School Essentials Player's Book (2026 edition), p. 106.
+  - See Old-School Essentials Player's Book (2026 edition), p. 106.

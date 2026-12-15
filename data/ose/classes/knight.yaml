@@ -1,0 +1,222 @@
+id: knight
+name: Knight
+page: PB p58
+source: ose_core
+prime_requisites:
+- STR
+ability_requirements:
+  CON: 9
+  DEX: 9
+max_level: 14
+hit_die: 1d8
+advanced_hit_die: 1d10
+name_level: 9
+hp_after_name_level: 2
+high_level:
+  xp_per_level: 130000
+  hp_per_level: 2
+weapons_allowed:
+- melee weapons
+missile_weapons: false
+armor_allowed:
+- chainmail
+- plate mail
+shields_allowed: true
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 14
+      breath: 15
+      spells: 16
+  2:
+    xp_required: 2500
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 14
+      breath: 15
+      spells: 16
+  3:
+    xp_required: 5000
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 14
+      breath: 15
+      spells: 16
+  4:
+    xp_required: 10000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+  5:
+    xp_required: 18500
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+  6:
+    xp_required: 37000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+  7:
+    xp_required: 85000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 10
+      spells: 12
+  8:
+    xp_required: 140000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 10
+      spells: 12
+  9:
+    xp_required: 270000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 10
+      spells: 12
+  10:
+    xp_required: 400000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+  11:
+    xp_required: 530000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+  12:
+    xp_required: 660000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+  13:
+    xp_required: 790000
+    thac0: 10
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 5
+      spells: 8
+  14:
+    xp_required: 920000
+    thac0: 10
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 5
+      spells: 8
+features:
+- id: knighthood
+  name: Knighthood
+  text: See Old-School Essentials Player's Book (2026 edition), p. 58.
+  gained_at_level: 3
+- id: alignment
+  name: Alignment
+  text: See Old-School Essentials Player's Book (2026 edition), p. 58.
+  gained_at_level: 1
+- id: combat
+  name: Weapons and Armour
+  text: See Old-School Essentials Player's Book (2026 edition), p. 58.
+  gained_at_level: 1
+- id: chivalric_code
+  name: Chivalric Code
+  text: See Old-School Essentials Player's Book (2026 edition), p. 58.
+  gained_at_level: 1
+- id: dishonourable_deeds
+  name: Dishonourable Deeds
+  text: See Old-School Essentials Player's Book (2026 edition), p. 58.
+  gained_at_level: 1
+- id: flying_mounts
+  name: Flying Mounts
+  text: See Old-School Essentials Player's Book (2026 edition), p. 58.
+  gained_at_level: 5
+- id: horsemanship
+  name: Horsemanship
+  text: See Old-School Essentials Player's Book (2026 edition), p. 58.
+  gained_at_level: 1
+- id: hospitality
+  name: Hospitality
+  text: See Old-School Essentials Player's Book (2026 edition), p. 58.
+  gained_at_level: 3
+- id: leadership
+  name: Leadership
+  text: See Old-School Essentials Player's Book (2026 edition), p. 58.
+  gained_at_level: 3
+- id: mounted_combat
+  name: Mounted Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 58.
+  gained_at_level: 1
+  state:
+    id: mounted
+    name: Mounted
+  granted_modifiers:
+  - target: attack
+    op: add
+    value: 1
+- id: strength_of_will
+  name: Strength of Will
+  text: See Old-School Essentials Player's Book (2026 edition), p. 58.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: save:vs:charm
+    op: add
+    value: 4
+  - target: save:vs:hold
+    op: add
+    value: 4
+  - target: save:vs:illusion
+    op: add
+    value: 2
+- id: stronghold
+  name: Stronghold
+  text: See Old-School Essentials Player's Book (2026 edition), p. 58.
+  gained_at_level: 3
+  stronghold: {}
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Old-School Essentials Player's Book (2026 edition), p. 58.
+  gained_at_level: 9

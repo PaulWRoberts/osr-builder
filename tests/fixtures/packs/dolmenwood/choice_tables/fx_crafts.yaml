@@ -1,0 +1,12 @@
+id: fx_crafts
+name: Fixture Crafts
+page: FX p2
+options:
+- id: fx_weaving
+  name: Weaving
+  text: A fixture craft with later tiers (not Dolmenwood text).
+  tiers:
+  - {id: fx_weaving_thread, name: Weave a Thread, text: A fixture tier., gained_at_level: 1}
+  - {id: fx_weaving_rope, name: Weave a Rope, text: A fixture tier with uses., gained_at_level: 3,
+     daily_uses: {per_day: 1}}
+- {id: fx_baking, name: Baking, text: A fixture craft.}

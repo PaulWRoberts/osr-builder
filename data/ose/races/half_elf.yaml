@@ -1,0 +1,59 @@
+id: half_elf
+name: Half-Elf
+page: PB p36
+source: ose_core
+ability_requirements:
+  CHA: 9
+  CON: 9
+infravision: 60
+languages:
+- common
+- elvish
+allowed_classes:
+- acrobat
+- assassin
+- bard
+- chaos_knight
+- cleric
+- cultist
+- demon_hunter
+- druid
+- fighter
+- knight
+- magic_user
+- paladin
+- ranger
+- thief
+class_level_caps:
+  acrobat: 12
+  assassin: 11
+  bard: 12
+  chaos_knight: 10
+  cleric: 5
+  cultist: 9
+  demon_hunter: 10
+  druid: 12
+  fighter: 8
+  knight: 12
+  magic_user: 8
+  paladin: 12
+  ranger: 8
+  thief: 12
+features:
+- id: detect_secret_doors
+  name: Detect Secret Doors
+  text: See Old-School Essentials Player's Book (2026 edition), p. 36.
+  mechanical:
+    chance_in_6: 2
+    condition: actively_searching
+  granted_modifiers:
+  - target: skill:find_secret_doors
+    op: set_max
+    value: 5
+age_lifespan:
+  starting:
+    base: 15
+    dice: 1d6
+  lifespan:
+    base: 125
+    dice: 3d20

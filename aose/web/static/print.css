@@ -1,0 +1,90 @@
+/* print.css — embedded in the standalone read-only render (print/PDF, public
+   shares, the campaign view). The sheaf language without the live sheet's
+   furniture: on screen the sheets lie one below another on the desk, no tabs,
+   no script; in print each sheet is one landscape Letter page, ink only.
+   Lists run in full (a long sheet continues onto the next page). */
+
+@font-face { font-family:'Uncial Antiqua'; font-display:swap; src:url('/static/fonts/uncial-antiqua-400.woff2') format('woff2'); }
+@font-face { font-family:'IM Fell English'; font-display:swap; src:url('/static/fonts/im-fell-english-400.woff2') format('woff2'); }
+@font-face { font-family:'IM Fell English'; font-style:italic; font-display:swap; src:url('/static/fonts/im-fell-english-400italic.woff2') format('woff2'); }
+@font-face { font-family:'IM Fell English'; font-display:swap; src:url('/static/fonts/alegreya-variable.woff2') format('woff2'); unicode-range:U+0030-0039,U+2032,U+2212; }
+@font-face { font-family:'Alegreya'; font-weight:400 900; font-display:swap; src:url('/static/fonts/alegreya-variable.woff2') format('woff2'); }
+@font-face { font-family:'Alegreya Sans SC'; font-weight:700; font-display:swap; src:url('/static/fonts/alegreya-sans-sc-700.woff2') format('woff2'); }
+
+@page { size: letter landscape; margin: 11mm 13mm; }
+
+* { box-sizing: border-box; }
+:root { --ink:#1b1009; --mute:#5e4428; --rule:#2a1a0e; --rubric:#a3160d; --paper:#ecdcb2; --paper-hi:#f6ebcc; }
+
+body {
+    margin: 0; padding: 18px 12px 30px;
+    font-family: 'IM Fell English', Georgia, serif; font-size: 15px; line-height: 1.32; color: var(--ink);
+    background: radial-gradient(ellipse at 50% 30%, #5a3418, #2b170b 70%) fixed, #2b170b;
+}
+
+.shared-note { max-width: 1100px; margin: 0 auto 12px; padding: 6px 12px; text-align: center; font-style: italic;
+    color: #ead2a0; border: 1px solid rgba(234,210,160,.5); }
+
+/* the identity heading, lettered on the desk above the sheets */
+.sheet-header { max-width: 1100px; margin: 0 auto 12px; color: #ead2a0; text-shadow: 0 2px 4px #000; }
+.sheet-header h1 { font-family: 'Uncial Antiqua', serif; font-weight: 400; font-size: 34px; margin: 0; }
+.subtitle { font-style: italic; margin: 2px 0 0; font-size: 17px; }
+
+/* one parchment sheet */
+.pg {
+    max-width: 1100px; margin: 0 auto 26px; padding: 26px 34px 28px;
+    background: radial-gradient(ellipse at 45% 40%, var(--paper-hi), var(--paper) 70%);
+    box-shadow: inset 0 0 36px rgba(120,72,20,.35), 0 8px 14px rgba(0,0,0,.55);
+}
+.pg:nth-of-type(odd) { rotate: -.25deg; } .pg:nth-of-type(even) { rotate: .2deg; }
+.pg-title { font-family: 'Uncial Antiqua', serif; font-weight: 400; font-size: 26px; margin: 0 0 12px;
+    border-bottom: 3px double var(--ink); padding-bottom: 4px; }
+.pg-title span { font-family: 'Alegreya Sans SC', sans-serif; font-weight: 700; font-size: 13px; color: var(--rubric); margin-right: 8px; vertical-align: middle; }
+.pg-cols { columns: 2 300px; column-gap: 34px; }
+
+.section { break-inside: avoid; margin: 0 0 14px; }
+.section h2 {
+    display: inline-block; font-family: 'Uncial Antiqua', serif; font-weight: 400; font-size: 17px; color: #f7e7c4;
+    background: var(--rubric); padding: 1px 16px 2px; margin: 0 0 6px -6px;
+    clip-path: polygon(0 0, 100% 0, 96% 50%, 100% 100%, 0 100%, 4% 50%);
+}
+.section h3 { font-family: 'Alegreya Sans SC', sans-serif; font-size: 13px; margin: 8px 0 3px; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 2px 4px; border-bottom: 1.2px solid var(--rule); vertical-align: top; }
+th { font-family: 'Alegreya Sans SC', sans-serif; font-weight: 700; font-size: 12px; border-bottom-width: 2px; }
+td.num, th.num { text-align: right; font-family: 'Alegreya', serif; font-weight: 700; }
+
+.stat-row { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.2px solid var(--rule); padding: 2px 2px; }
+.stat-big { font-family: 'Alegreya', serif; font-weight: 800; font-size: 19px; }
+/* the attack matrix row (AC 9 .. -3): thirteen narrow cells */
+.attack-matrix { margin: 4px 0 2px; }
+.attack-matrix caption { text-align: left; font-family: 'Alegreya Sans SC', sans-serif; font-weight: 700; font-size: 12px; padding: 2px 2px 1px; }
+.attack-matrix th, .attack-matrix td { padding: 1px 2px; font-size: 12px; }
+.attack-matrix th.num, .attack-matrix td.num { text-align: center; }
+.muted { color: var(--mute); }
+.small { font-size: 12px; }
+.feature { margin: 0 0 5px; }
+.feature-name { font-weight: 700; }
+.feature-text { font-size: 13.5px; }
+ul { margin: 2px 0 4px; padding-left: 16px; }
+li { font-size: 14px; }
+p[style] { font-size: 14px !important; }
+.spell-lvl { margin: 6px 0 2px; }
+.spell-list { columns: 2; }
+
+.sheet-footer { max-width: 1100px; margin: 0 auto; color: #ead2a0; font-size: 13px; font-style: italic; }
+.sheet-footer h2 { display: inline; font-family: 'Uncial Antiqua', serif; font-weight: 400; font-style: normal; font-size: 14px; margin-right: 8px; }
+
+/* ── print: ink only, one sheet per landscape page ───────── */
+@media print {
+    body { background: #fff; padding: 0; font-size: 10.5pt; }
+    .shared-note { display: none; }
+    .sheet-header { color: #000; text-shadow: none; margin: 0 0 6pt; }
+    .sheet-header h1 { font-size: 20pt; }
+    .pg { max-width: none; margin: 0; padding: 0; background: none; box-shadow: none; rotate: none; break-after: page; }
+    .pg:last-of-type { break-after: auto; }
+    .section h2 { background: none; color: #000; border: 1.2pt solid #000; clip-path: none; padding: 0 10pt; }
+    .sheet-footer { color: #000; }
+    .pg-cols { columns: 2; }
+}

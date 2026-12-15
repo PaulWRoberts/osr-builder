@@ -1,0 +1,298 @@
+- id: avaraz
+  name: Avaraz
+  epithet: the Ice Queen
+  source: ose_demonic_grimoire
+  page: DG p16, p20
+  deity_alignment: chaos
+  alignments:
+  - chaos
+  description: See Old-School Essentials Demonic Grimoire, p. 16, p20.
+  depiction: See Old-School Essentials Demonic Grimoire, p. 16, p20.
+  domain: See Old-School Essentials Demonic Grimoire, p. 16, p20.
+  holy_symbol: See Old-School Essentials Demonic Grimoire, p. 16, p20.
+  worshippers: See Old-School Essentials Demonic Grimoire, p. 16, p20.
+  holy_garb: See Old-School Essentials Demonic Grimoire, p. 16, p20.
+  prayer: See Old-School Essentials Demonic Grimoire, p. 16, p20.
+  strictures: See Old-School Essentials Demonic Grimoire, p. 16, p20.
+  cleric_weapons:
+  - dagger
+  - javelin
+  - spear
+  - staff
+  alternative_spells:
+  - spell: avaraz_frozen_heart
+    replaces: purify_food_and_water
+  - spell: avaraz_freezing_breath
+    replaces: cleric_speak_with_animals
+  - spell: avaraz_cold_embrace
+    replaces: growth_of_animal
+  - spell: avaraz_ice_storm
+    replaces: cleric_speak_with_plants
+  marks:
+    1: See Old-School Essentials Demonic Grimoire, p. 16, p20.
+    2: See Old-School Essentials Demonic Grimoire, p. 16, p20.
+    3: See Old-School Essentials Demonic Grimoire, p. 16, p20.
+    4: See Old-School Essentials Demonic Grimoire, p. 16, p20.
+    5: See Old-School Essentials Demonic Grimoire, p. 16, p20.
+- id: bethgor
+  name: Bethgor
+  epithet: Father of Chains
+  source: ose_demonic_grimoire
+  page: DG p22, p26
+  deity_alignment: chaos
+  alignments:
+  - chaos
+  description: See Old-School Essentials Demonic Grimoire, p. 22, p26.
+  depiction: See Old-School Essentials Demonic Grimoire, p. 22, p26.
+  domain: See Old-School Essentials Demonic Grimoire, p. 22, p26.
+  holy_symbol: See Old-School Essentials Demonic Grimoire, p. 22, p26.
+  worshippers: See Old-School Essentials Demonic Grimoire, p. 22, p26.
+  holy_garb: See Old-School Essentials Demonic Grimoire, p. 22, p26.
+  prayer: See Old-School Essentials Demonic Grimoire, p. 22, p26.
+  strictures: See Old-School Essentials Demonic Grimoire, p. 22, p26.
+  cleric_weapons:
+  - chain
+  - dagger
+  - mace
+  - spear
+  - whip
+  alternative_spells:
+  - spell: bethgor_masochism
+    replaces: purify_food_and_water
+  - spell: bethgor_pain_link
+    replaces: growth_of_animal
+  - spell: bethgor_mark_of_torment
+    replaces: cleric_speak_with_plants
+  - spell: bethgor_shackles_of_agony
+    replaces: create_food
+  marks:
+    1: See Old-School Essentials Demonic Grimoire, p. 22, p26.
+    2: See Old-School Essentials Demonic Grimoire, p. 22, p26.
+    3: See Old-School Essentials Demonic Grimoire, p. 22, p26.
+    4: See Old-School Essentials Demonic Grimoire, p. 22, p26.
+    5: See Old-School Essentials Demonic Grimoire, p. 22, p26.
+- id: drazoggoth
+  name: Drazoggoth
+  epithet: Prince of Slaughter
+  source: ose_demonic_grimoire
+  page: DG p28, p32
+  deity_alignment: chaos
+  alignments:
+  - chaos
+  description: See Old-School Essentials Demonic Grimoire, p. 28, p32.
+  depiction: See Old-School Essentials Demonic Grimoire, p. 28, p32.
+  domain: See Old-School Essentials Demonic Grimoire, p. 28, p32.
+  holy_symbol: See Old-School Essentials Demonic Grimoire, p. 28, p32.
+  worshippers: See Old-School Essentials Demonic Grimoire, p. 28, p32.
+  holy_garb: See Old-School Essentials Demonic Grimoire, p. 28, p32.
+  prayer: See Old-School Essentials Demonic Grimoire, p. 28, p32.
+  strictures: See Old-School Essentials Demonic Grimoire, p. 28, p32.
+  cleric_weapons:
+  - battle_axe
+  - dagger
+  - mace
+  - polearm
+  - war_hammer
+  alternative_spells:
+  - spell: drazoggoth_burning_blood
+    replaces: purify_food_and_water
+  - spell: drazoggoth_battle_frenzy
+    replaces: cleric_speak_with_animals
+  - spell: drazoggoth_blood_axe
+    replaces: growth_of_animal
+  - spell: drazoggoth_compelled_duel
+    replaces: cleric_speak_with_plants
+  marks:
+    1: See Old-School Essentials Demonic Grimoire, p. 28, p32.
+    2: See Old-School Essentials Demonic Grimoire, p. 28, p32.
+    3: See Old-School Essentials Demonic Grimoire, p. 28, p32.
+    4: See Old-School Essentials Demonic Grimoire, p. 28, p32.
+    5: See Old-School Essentials Demonic Grimoire, p. 28, p32.
+- id: ghursag
+  name: Ghursag
+  epithet: Lord of Beasts
+  source: ose_demonic_grimoire
+  page: DG p34, p38
+  deity_alignment: chaos
+  alignments:
+  - chaos
+  description: See Old-School Essentials Demonic Grimoire, p. 34, p38.
+  depiction: See Old-School Essentials Demonic Grimoire, p. 34, p38.
+  domain: See Old-School Essentials Demonic Grimoire, p. 34, p38.
+  holy_symbol: See Old-School Essentials Demonic Grimoire, p. 34, p38.
+  worshippers: See Old-School Essentials Demonic Grimoire, p. 34, p38.
+  holy_garb: See Old-School Essentials Demonic Grimoire, p. 34, p38.
+  prayer: See Old-School Essentials Demonic Grimoire, p. 34, p38.
+  strictures: See Old-School Essentials Demonic Grimoire, p. 34, p38.
+  cleric_weapons:
+  - club
+  - hand_axe
+  - long_bow
+  - short_bow
+  - spear
+  alternative_spells:
+  - spell: ghursag_animal_hatred
+    replaces: purify_food_and_water
+  - spell: ghursag_mark_of_the_beast
+    replaces: bless
+  - spell: ghursag_bestial_possession
+    replaces: locate_object
+  - spell: ghursag_curse_of_lycanthropy
+    replaces: create_food
+  marks:
+    1: See Old-School Essentials Demonic Grimoire, p. 34, p38.
+    2: See Old-School Essentials Demonic Grimoire, p. 34, p38.
+    3: See Old-School Essentials Demonic Grimoire, p. 34, p38.
+    4: See Old-School Essentials Demonic Grimoire, p. 34, p38.
+    5: See Old-School Essentials Demonic Grimoire, p. 34, p38.
+- id: infernus
+  name: Infernus
+  epithet: Lord of Hellfire
+  source: ose_demonic_grimoire
+  page: DG p40, p44
+  deity_alignment: chaos
+  alignments:
+  - chaos
+  description: See Old-School Essentials Demonic Grimoire, p. 40, p44.
+  depiction: See Old-School Essentials Demonic Grimoire, p. 40, p44.
+  domain: See Old-School Essentials Demonic Grimoire, p. 40, p44.
+  holy_symbol: See Old-School Essentials Demonic Grimoire, p. 40, p44.
+  worshippers: See Old-School Essentials Demonic Grimoire, p. 40, p44.
+  holy_garb: See Old-School Essentials Demonic Grimoire, p. 40, p44.
+  prayer: See Old-School Essentials Demonic Grimoire, p. 40, p44.
+  strictures: See Old-School Essentials Demonic Grimoire, p. 40, p44.
+  cleric_weapons:
+  - chain
+  - dagger
+  - javelin
+  - mace
+  - war_hammer
+  - whip
+  alternative_spells:
+  - spell: infernus_command
+    replaces: purify_food_and_water
+  - spell: infernus_immolate
+    replaces: cleric_speak_with_animals
+  - spell: infernus_conflagration
+    replaces: growth_of_animal
+  - spell: infernus_infernal_contract
+    replaces: quest
+  marks:
+    1: See Old-School Essentials Demonic Grimoire, p. 40, p44.
+    2: See Old-School Essentials Demonic Grimoire, p. 40, p44.
+    3: See Old-School Essentials Demonic Grimoire, p. 40, p44.
+    4: See Old-School Essentials Demonic Grimoire, p. 40, p44.
+    5: See Old-School Essentials Demonic Grimoire, p. 40, p44.
+- id: ooyxblix
+  name: Ooyxblix
+  epithet: the Faceless One
+  source: ose_demonic_grimoire
+  page: DG p46, p50
+  deity_alignment: chaos
+  alignments:
+  - chaos
+  description: See Old-School Essentials Demonic Grimoire, p. 46, p50.
+  depiction: See Old-School Essentials Demonic Grimoire, p. 46, p50.
+  domain: See Old-School Essentials Demonic Grimoire, p. 46, p50.
+  holy_symbol: See Old-School Essentials Demonic Grimoire, p. 46, p50.
+  worshippers: See Old-School Essentials Demonic Grimoire, p. 46, p50.
+  holy_garb: See Old-School Essentials Demonic Grimoire, p. 46, p50.
+  prayer: See Old-School Essentials Demonic Grimoire, p. 46, p50.
+  strictures: See Old-School Essentials Demonic Grimoire, p. 46, p50.
+  cleric_weapons:
+  - club
+  - dagger
+  - mace
+  - sling
+  - staff
+  - war_hammer
+  alternative_spells:
+  - spell: ooyxblix_speak_with_oozes
+    replaces: purify_food_and_water
+  - spell: ooyxblix_gelatinous_transformation
+    replaces: growth_of_animal
+  - spell: ooyxblix_command_oozes
+    replaces: sticks_to_snakes
+  - spell: ooyxblix_slime_vomit
+    replaces: create_food
+  marks:
+    1: See Old-School Essentials Demonic Grimoire, p. 46, p50.
+    2: See Old-School Essentials Demonic Grimoire, p. 46, p50.
+    3: See Old-School Essentials Demonic Grimoire, p. 46, p50.
+    4: See Old-School Essentials Demonic Grimoire, p. 46, p50.
+    5: See Old-School Essentials Demonic Grimoire, p. 46, p50.
+- id: phranax
+  name: Phranax
+  epithet: the Plaguemother
+  source: ose_demonic_grimoire
+  page: DG p52, p56
+  deity_alignment: chaos
+  alignments:
+  - chaos
+  description: See Old-School Essentials Demonic Grimoire, p. 52, p56.
+  depiction: See Old-School Essentials Demonic Grimoire, p. 52, p56.
+  domain: See Old-School Essentials Demonic Grimoire, p. 52, p56.
+  holy_symbol: See Old-School Essentials Demonic Grimoire, p. 52, p56.
+  worshippers: See Old-School Essentials Demonic Grimoire, p. 52, p56.
+  holy_garb: See Old-School Essentials Demonic Grimoire, p. 52, p56.
+  prayer: See Old-School Essentials Demonic Grimoire, p. 52, p56.
+  strictures: See Old-School Essentials Demonic Grimoire, p. 52, p56.
+  cleric_weapons:
+  - club
+  - dagger
+  - mace
+  - sling
+  - staff
+  - war_hammer
+  alternative_spells:
+  - spell: phranax_spore_cloud
+    replaces: purify_food_and_water
+  - spell: phranax_wither_limbs
+    replaces: cleric_speak_with_animals
+  - spell: phranax_infestation
+    replaces: locate_object
+  - spell: phranax_virulent_plague
+    replaces: create_food
+  marks:
+    1: See Old-School Essentials Demonic Grimoire, p. 52, p56.
+    2: See Old-School Essentials Demonic Grimoire, p. 52, p56.
+    3: See Old-School Essentials Demonic Grimoire, p. 52, p56.
+    4: See Old-School Essentials Demonic Grimoire, p. 52, p56.
+    5: See Old-School Essentials Demonic Grimoire, p. 52, p56.
+- id: sillith
+  name: Sillith
+  epithet: the Spider Queen
+  source: ose_demonic_grimoire
+  page: DG p58, p62
+  deity_alignment: chaos
+  alignments:
+  - chaos
+  description: See Old-School Essentials Demonic Grimoire, p. 58, p62.
+  depiction: See Old-School Essentials Demonic Grimoire, p. 58, p62.
+  domain: See Old-School Essentials Demonic Grimoire, p. 58, p62.
+  holy_symbol: See Old-School Essentials Demonic Grimoire, p. 58, p62.
+  worshippers: See Old-School Essentials Demonic Grimoire, p. 58, p62.
+  holy_garb: See Old-School Essentials Demonic Grimoire, p. 58, p62.
+  prayer: See Old-School Essentials Demonic Grimoire, p. 58, p62.
+  strictures: See Old-School Essentials Demonic Grimoire, p. 58, p62.
+  cleric_weapons:
+  - dagger
+  - garotte
+  - short_bow
+  - spear
+  - staff
+  alternative_spells:
+  - spell: sillith_spider_climb
+    replaces: purify_food_and_water
+  - spell: sillith_spider_silk
+    replaces: snake_charm
+  - spell: sillith_creeping_shadow
+    replaces: locate_object
+  - spell: sillith_envenom
+    replaces: cleric_speak_with_plants
+  marks:
+    1: See Old-School Essentials Demonic Grimoire, p. 58, p62.
+    2: See Old-School Essentials Demonic Grimoire, p. 58, p62.
+    3: See Old-School Essentials Demonic Grimoire, p. 58, p62.
+    4: See Old-School Essentials Demonic Grimoire, p. 58, p62.
+    5: See Old-School Essentials Demonic Grimoire, p. 58, p62.

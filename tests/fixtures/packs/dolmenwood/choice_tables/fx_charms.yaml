@@ -1,0 +1,26 @@
+id: fx_charms
+name: Fixture Charms
+page: FX p1
+# per_day is what an option without its own daily_uses inherits; the Level
+# bands override it: once per Level, then once per week from Level 3.
+option_uses:
+  per_day: 2
+  period_by_level:
+    1: {uses: 1, per: level}
+    3: {uses: 1, per: week}
+options:
+- {id: fx_glow, name: Glow, text: A fixture charm (not Dolmenwood text).}
+- {id: fx_wisp, name: Wisp, text: A fixture charm with its own uses., daily_uses: {per_day: 1}}
+- {id: fx_ember, name: Ember, text: A fixture charm that may be chosen twice., repeatable: true}
+- id: fx_chime
+  name: Chime
+  text: A fixture charm.
+  tiers:
+  - id: fx_chime_peal
+    name: Peal
+    text: A fixture tier usable once ever.
+    gained_at_level: 2
+    daily_uses:
+      period_by_level:
+        1: {uses: 1, per: ever}
+- {id: fx_hum, name: Hum, text: A fixture charm.}

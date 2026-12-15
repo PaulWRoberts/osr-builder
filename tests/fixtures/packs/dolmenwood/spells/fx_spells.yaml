@@ -1,0 +1,36 @@
+# Invented test spells on fx_arcane: four at level 1, one at level 2.
+- id: fx_spark
+  name: Fixture Spark
+  level: 1
+  spell_lists: [fx_arcane]
+  range: 30′
+  duration: Instant
+  description: A test spell.
+- id: fx_ward
+  name: Fixture Ward
+  level: 1
+  spell_lists: [fx_arcane]
+  range: Self
+  duration: 1 Turn
+  description: A test spell.
+- id: fx_glimmer
+  name: Fixture Glimmer
+  level: 1
+  spell_lists: [fx_arcane]
+  range: 10′
+  duration: 6 Turns
+  description: A test spell.
+- id: fx_hush
+  name: Fixture Hush
+  level: 1
+  spell_lists: [fx_arcane]
+  range: 20′
+  duration: 1 Turn
+  description: A test spell.
+- id: fx_bolt
+  name: Fixture Bolt
+  level: 2
+  spell_lists: [fx_arcane]
+  range: 60′
+  duration: Instant
+  description: A test spell.

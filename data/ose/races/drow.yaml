@@ -1,0 +1,114 @@
+id: drow
+name: Drow
+page: PB p31
+source: ose_core
+ability_requirements:
+  INT: 9
+ability_modifiers:
+  CON: -1
+  DEX: 1
+infravision: 90
+languages:
+- common
+- deepcommon
+- elvish
+- gnomish
+allowed_classes:
+- acrobat
+- assassin
+- chaos_knight
+- cleric
+- cultist
+- demon_hunter
+- fighter
+- knight
+- magic_user
+- ranger
+- thief
+class_level_caps:
+  acrobat: 10
+  assassin: 10
+  chaos_knight: 9
+  cleric: 11
+  cultist: 11
+  demon_hunter: 9
+  fighter: 7
+  knight: 9
+  magic_user: 9
+  ranger: 9
+  thief: 11
+features:
+- id: ability_modifiers
+  name: Ability Modifiers
+  text: See Old-School Essentials Player's Book (2026 edition), p. 31.
+- id: npc_only_classes_referee_option
+  name: NPC-Only Classes (Referee Option)
+  text: See Old-School Essentials Player's Book (2026 edition), p. 31.
+  mechanical:
+    referee_option: true
+    npc_only_classes:
+    - cleric
+- id: detect_secret_doors
+  name: Detect Secret Doors
+  text: See Old-School Essentials Player's Book (2026 edition), p. 31.
+  mechanical:
+    chance_in_6: 2
+    condition: actively_searching
+  granted_modifiers:
+  - target: skill:find_secret_doors
+    op: set_max
+    value: 5
+- id: immunity_to_ghoul_paralysis
+  name: Immunity to Ghoul Paralysis
+  text: See Old-School Essentials Player's Book (2026 edition), p. 31.
+  mechanical:
+    immunities:
+    - ghoul_paralysis
+- id: innate_magic
+  name: Innate Magic
+  text: See Old-School Essentials Player's Book (2026 edition), p. 31.
+  mechanical:
+    spells:
+    - spell: darkness
+      level_available: 2
+      frequency: once_per_day
+      notes: reverse_of_light
+    - spell: detect_magic
+      level_available: 4
+      frequency: once_per_day
+- id: light_sensitivity
+  name: Light Sensitivity
+  text: See Old-School Essentials Player's Book (2026 edition), p. 31.
+  mechanical:
+    conditions:
+    - bright_light
+    - daylight
+    - continual_light
+    attack_roll_modifier: -2
+    armour_class_modifier: -1
+  state:
+    id: bright_light
+    name: In bright light
+  granted_modifiers:
+  - target: ac
+    op: add
+    value: -1
+  - target: attack
+    op: add
+    value: -2
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Old-School Essentials Player's Book (2026 edition), p. 31.
+  mechanical:
+    chance_in_6: 2
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+age_lifespan:
+  starting:
+    base: 100
+    dice: 5d6
+  lifespan:
+    base: 450
+    dice: 4d100

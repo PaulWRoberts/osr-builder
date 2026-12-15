@@ -1,0 +1,766 @@
+id: tiefling_demonic_grimoire
+name: Tiefling
+page: DG p124
+source: ose_demonic_grimoire
+prime_requisites:
+- CHA
+- DEX
+ability_requirements:
+  INT: 9
+max_level: 10
+hit_die: 1d6
+name_level: 9
+hp_after_name_level: 2
+weapons_allowed: all
+armor_allowed:
+- leather
+- chainmail
+shields_allowed: true
+allowed_alignments: []
+spell_lists: []
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 14
+  2:
+    xp_required: 2500
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 14
+  3:
+    xp_required: 5000
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 14
+  4:
+    xp_required: 10000
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 14
+  5:
+    xp_required: 20000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 12
+  6:
+    xp_required: 30000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 12
+  7:
+    xp_required: 60000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 12
+  8:
+    xp_required: 120000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 12
+  9:
+    xp_required: 240000
+    thac0: 14
+    saves:
+      death: 7
+      wands: 8
+      paralysis: 8
+      breath: 11
+      spells: 10
+  10:
+    xp_required: 360000
+    thac0: 14
+    saves:
+      death: 7
+      wands: 8
+      paralysis: 8
+      breath: 11
+      spells: 10
+skill_table:
+  name: Tiefling Skills
+  skills:
+  - id: beguile
+    name: Beguile
+    short: BE
+    roll: percent
+  - id: hear_noise
+    name: Hear noise
+    short: HN
+    roll: in_six
+  - id: hide_in_shadows
+    name: Hide in shadows
+    short: HS
+    roll: percent
+  - id: move_silently
+    name: Move silently
+    short: MS
+    roll: percent
+  levels:
+    1:
+      beguile: 30
+      hear_noise: 2
+      hide_in_shadows: 10
+      move_silently: 20
+    2:
+      beguile: 35
+      hear_noise: 2
+      hide_in_shadows: 15
+      move_silently: 25
+    3:
+      beguile: 40
+      hear_noise: 3
+      hide_in_shadows: 20
+      move_silently: 30
+    4:
+      beguile: 45
+      hear_noise: 3
+      hide_in_shadows: 25
+      move_silently: 35
+    5:
+      beguile: 50
+      hear_noise: 3
+      hide_in_shadows: 30
+      move_silently: 40
+    6:
+      beguile: 53
+      hear_noise: 3
+      hide_in_shadows: 36
+      move_silently: 45
+    7:
+      beguile: 56
+      hear_noise: 4
+      hide_in_shadows: 45
+      move_silently: 55
+    8:
+      beguile: 60
+      hear_noise: 4
+      hide_in_shadows: 55
+      move_silently: 65
+    9:
+      beguile: 65
+      hear_noise: 4
+      hide_in_shadows: 65
+      move_silently: 75
+    10:
+      beguile: 70
+      hear_noise: 4
+      hide_in_shadows: 75
+      move_silently: 85
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Old-School Essentials Demonic Grimoire, p. 124.
+  gained_at_level: 1
+- id: demonic_heritage
+  name: Demonic Heritage
+  text: See Old-School Essentials Demonic Grimoire, p. 124.
+  gained_at_level: 1
+- id: holy_water_vulnerability
+  name: Holy Water Vulnerability
+  text: See Old-School Essentials Demonic Grimoire, p. 124.
+  gained_at_level: 1
+- id: infravision
+  name: Infravision
+  text: See Old-School Essentials Demonic Grimoire, p. 124.
+  gained_at_level: 1
+  mechanical:
+    infravision_feet: 60
+- id: tiefling_skills
+  name: Tiefling Skills
+  text: See Old-School Essentials Demonic Grimoire, p. 124.
+  gained_at_level: 1
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Old-School Essentials Demonic Grimoire, p. 124.
+  gained_at_level: 9
+  stronghold: {}
+- id: tiefling_skills_chance_of_success
+  name: Tiefling Skills Chance of Success
+  text: See Old-School Essentials Demonic Grimoire, p. 124.
+  gained_at_level: 1
+- id: rolling_skill_checks
+  name: Rolling Skill Checks
+  text: See Old-School Essentials Demonic Grimoire, p. 124.
+  gained_at_level: 1
+- id: languages
+  name: Languages
+  text: See Old-School Essentials Demonic Grimoire, p. 124.
+  gained_at_level: 1
+  mechanical:
+    languages:
+    - demonic
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - CHA: 13
+  - DEX: 13
+- bonus_pct: 10
+  any_of:
+  - CHA: 13
+    DEX: 13
+race_locked: tiefling_demonic_grimoire
+feature_choices:
+- id: demonic_appearance
+  name: Demonic Appearance
+  text: See Old-School Essentials Demonic Grimoire, p. 124.
+  pick: 2
+  roll_dice: d100
+  cosmetic: true
+  options:
+  - id: dg_demonic_appearance_1
+    name: Bony arm protrusions
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_3
+    name: One oversized arm
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_5
+    name: Red eyes, no whites/pupils
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_7
+    name: Black eyes, no whites/pupils
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_9
+    name: Hourglass-shaped pupils
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_11
+    name: Yellow cat eyes
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_13
+    name: Third eye in forehead
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 1
+  - id: dg_demonic_appearance_14
+    name: Goat-like hooves
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_16
+    name: Bird-like feet
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_18
+    name: Large, reptilian feet
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_20
+    name: 3 digits on each hand
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_22
+    name: 6 digits on each hand
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_24
+    name: Finger joints reversed
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_26
+    name: Cat claws
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_28
+    name: Small horns on forehead
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_30
+    name: Small horns on temples
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_32
+    name: Reptilian facial fins
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_34
+    name: Curling goat horns
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_36
+    name: Fleshy, bird-like beak
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 1
+  - id: dg_demonic_appearance_37
+    name: Deer-like antlers
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_39
+    name: Black spectral flame above head
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 1
+  - id: dg_demonic_appearance_40
+    name: Bald, skull-like head
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_42
+    name: Black jewel in forehead
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 1
+  - id: dg_demonic_appearance_43
+    name: Animated hair (not prehensile)
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_45
+    name: Knee joints reversed
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_47
+    name: Long, vaguely snake-like neck
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_49
+    name: Reptilian neck frills
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_51
+    name: Feathered skin
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_53
+    name: Scaly skin
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_55
+    name: Skin tinted red
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_57
+    name: Furry skin
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_59
+    name: Ridged skin
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_61
+    name: Skin tinted green
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_63
+    name: Skin tinted blue
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_65
+    name: Slimy skin
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_67
+    name: Skin tinted purple
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_69
+    name: Long, thin tail
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_71
+    name: Crocodile tail
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 1
+  - id: dg_demonic_appearance_72
+    name: Rattlesnake tail
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_74
+    name: Needle-like teeth
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_76
+    name: Fangs
+    text: Fangs.
+    roll_weight: 2
+  - id: dg_demonic_appearance_78
+    name: Two rows of shark-like teeth
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 1
+  - id: dg_demonic_appearance_79
+    name: Unhinging, snake-like jaw
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_81
+    name: Segmented, crab-like jaw
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_83
+    name: Forked tongue
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_85
+    name: Long, black tongue
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_87
+    name: Bony spinal protrusions
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_89
+    name: Stubby, vestigial wings
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_91
+    name: Skeletal, non-functioning wings
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 1
+  - id: dg_demonic_appearance_92
+    name: One feathered wing
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_94
+    name: One scaly wing
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_96
+    name: Demonic symbol birthmarks
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_98
+    name: No navel
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_appearance_100
+    name: Distorted face on torso
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 1
+- id: demonic_gifts
+  name: Demonic Gifts
+  text: See Old-School Essentials Demonic Grimoire, p. 124.
+  pick: 2
+  roll_dice: d100
+  cosmetic: false
+  options:
+  - id: dg_demonic_gifts_1
+    name: Conjure 2d20 coins for 1 hour
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_3
+    name: Conjure 3′ diameter pool of oil
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_5
+    name: Conjure a puff of smoke
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_7
+    name: Conjure candle-sized flame
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_9
+    name: Summon normal bat (obeys)
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 1
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_10
+    name: Summon normal rat (obeys)
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 1
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_11
+    name: Speak telepathically out to 30′
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 1
+  - id: dg_demonic_gifts_12
+    name: Speak with bats
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_14
+    name: Speak with serpents
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_16
+    name: Speak with spiders
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_18
+    name: Acid resistance (half damage)
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_20
+    name: Cold resistance (half damage)
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_22
+    name: Fire resistance (half damage)
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_24
+    name: +2 bonus to saves versus charms
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    granted_modifiers:
+    - target: save:vs:charm
+      op: add
+      value: 2
+  - id: dg_demonic_gifts_26
+    name: +2 bonus to saves versus poison
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    granted_modifiers:
+    - target: save:vs:poison
+      op: add
+      value: 2
+  - id: dg_demonic_gifts_28
+    name: +2 bonus to saves vs illusions
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    granted_modifiers:
+    - target: save:vs:illusion
+      op: add
+      value: 2
+  - id: dg_demonic_gifts_30
+    name: +2 bonus to saves vs paralysis
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    granted_modifiers:
+    - target: save:vs:paralysis
+      op: add
+      value: 2
+  - id: dg_demonic_gifts_32
+    name: 2-in-6 to detect magic by taste
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    granted_modifiers:
+    - target: skill:detect_magic_by_taste
+      op: set_max
+      value: 5
+  - id: dg_demonic_gifts_34
+    name: See normally in magical darkness
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_36
+    name: Smell demons within 30′
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_38
+    name: Wreathe self in light (10′ radius)
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_40
+    name: Cast burning blood
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_42
+    name: Cast charm person
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 1
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_charm_person
+  - id: dg_demonic_gifts_43
+    name: Cast command
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_45
+    name: Cast darkness
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_47
+    name: Cast detect invisible
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_detect_invisible
+  - id: dg_demonic_gifts_49
+    name: Cast detect magic
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_detect_magic
+  - id: dg_demonic_gifts_51
+    name: Cast immolate
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_53
+    name: Cast invisibility
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_invisibility
+  - id: dg_demonic_gifts_55
+    name: Cast know alignment
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+    spell_id: know_alignment
+  - id: dg_demonic_gifts_57
+    name: Cast levitate
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_levitate
+  - id: dg_demonic_gifts_59
+    name: Cast magic missile
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_magic_missile
+  - id: dg_demonic_gifts_61
+    name: Cast mirror image
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_mirror_image
+  - id: dg_demonic_gifts_63
+    name: Cast phantasmal force
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_phantasmal_force
+  - id: dg_demonic_gifts_65
+    name: Cast snake charm
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+    spell_id: snake_charm
+  - id: dg_demonic_gifts_67
+    name: Cast spider climb
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_69
+    name: Cast ventriloquism
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_ventriloquism
+  - id: dg_demonic_gifts_71
+    name: Cast wither limbs
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_73
+    name: Change skin colour
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_75
+    name: Destroy holy symbol by touch
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_77
+    name: Hold breath for up to 1 turn
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_79
+    name: Ignite flammable obj. w/in 30′
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 1
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_80
+    name: Leave no tracks
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_82
+    name: Open/close door within 30′
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 1
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_83
+    name: Snuff a small flame within 30′
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_85
+    name: Spit acid 20′ for 2d4 damage
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_87
+    name: Spoil food by touch
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_89
+    name: Teleport to visible site w/in 120′
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_91
+    name: Can move shadow independently
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+  - id: dg_demonic_gifts_93
+    name: Contort through 3″ gap
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_95
+    name: View known site within 120′
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_97
+    name: Stretch arm up to 5′
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2
+    daily_uses:
+      per_day: 1
+  - id: dg_demonic_gifts_99
+    name: Tongue can extend up to 5′
+    text: See Old-School Essentials Demonic Grimoire, p. 124.
+    roll_weight: 2

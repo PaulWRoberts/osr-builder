@@ -1,0 +1,278 @@
+- id: alchemist
+  name: Alchemist
+  page: 120
+  wage:
+    gp: 1000
+    per: month
+  summary: See Old-School Essentials, p. 120.
+  text:
+  - text: See Old-School Essentials, p. 120.
+  crafting:
+    speed_factor: 2
+    cost_factor: 0.5
+    research_time_factor: 2
+    research_cost_factor: 2
+    page: 134
+- id: animal_trainer
+  name: Animal trainer
+  page: 120
+  wage:
+    gp: 500
+    per: month
+  summary: See Old-School Essentials, p. 120.
+  text:
+  - text: See Old-School Essentials, p. 120.
+  speciality:
+    kind: animal
+    prompt: See Old-School Essentials, p. 120.
+  capacity:
+    label: animals at a time
+    count: 6
+- id: armourer
+  name: Armourer
+  page: 120
+  wage:
+    gp: 100
+    per: month
+  summary: See Old-School Essentials, p. 120.
+  text:
+  - text: See Old-School Essentials, p. 120.
+  - title: Assistants
+    text: See Old-School Essentials, p. 120.
+  output:
+    one_of:
+    - label: weapon
+      count: 5
+    - label: shield
+      count: 3
+    - label: suit of armour
+      plural: suits of armour
+      count: 1
+    troops_maintained: 50
+    boosts:
+    - needs:
+        assistant_armourer: 2
+        blacksmith: 1
+      factor: 2
+    - needs:
+        assistant_armourer: 4
+        blacksmith: 2
+      factor: 4
+    max_factor: 4
+- id: assistant_armourer
+  name: Assistant armourer
+  page: 120
+  wage:
+    gp: 15
+    per: month
+  summary: See Old-School Essentials, p. 120.
+  text:
+  - text: See Old-School Essentials, p. 120.
+- id: blacksmith
+  name: Blacksmith
+  page: 120
+  wage:
+    gp: 25
+    per: month
+  summary: See Old-School Essentials, p. 120.
+  text:
+  - text: See Old-School Essentials, p. 120.
+- id: engineer
+  name: Engineer
+  page: 120
+  wage:
+    gp: 750
+    per: month
+  summary: See Old-School Essentials, p. 120.
+  text:
+  - text: See Old-School Essentials, p. 120.
+  speciality:
+    kind: race
+    prompt: Specialism (optional)
+    required: false
+  construction:
+    gp_per_specialist: 100000
+- id: navigator
+  name: Navigator
+  page: 120
+  wage:
+    gp: 150
+    per: month
+  summary: See Old-School Essentials, p. 120.
+  text:
+  - text: See Old-School Essentials, p. 120.
+  crew:
+    role: navigator
+- id: rower
+  name: Rower
+  page: 120
+  wage:
+    gp: 2
+    per: month
+  summary: See Old-School Essentials, p. 120.
+  text:
+  - text: See Old-School Essentials, p. 120.
+  crew:
+    role: rower
+- id: sage
+  name: Sage
+  page: 120
+  wage:
+    gp: 2000
+    per: month
+  summary: See Old-School Essentials, p. 120.
+  text:
+  - text: See Old-School Essentials, p. 120.
+- id: sailor
+  name: Sailor
+  page: 120
+  wage:
+    gp: 10
+    per: month
+  summary: See Old-School Essentials, p. 120.
+  text:
+  - text: See Old-School Essentials, p. 120.
+  crew:
+    role: sailor
+    combatant: true
+- id: ship_captain
+  name: Ship's captain
+  page: 120
+  wage:
+    gp: 250
+    per: month
+  summary: See Old-School Essentials, p. 120.
+  text:
+  - text: See Old-School Essentials, p. 120.
+  crew:
+    role: captain
+- id: spell_caster
+  name: Spell caster
+  page: 120
+  wage:
+    per: service
+  summary: See Old-School Essentials, p. 120.
+  text:
+  - text: See Old-School Essentials, p. 120.
+  service_prices:
+  - label: 1st level spell
+    gp: 100
+  - label: 2nd level spell
+    gp: 250
+  - label: 3rd level spell
+    gp: 500
+  - label: 4th level spell
+    gp: 1000
+  - label: 5th level spell
+    gp: 2500
+  - label: 6th level spell
+    gp: 5000
+- id: spy
+  name: Spy
+  page: 120
+  wage:
+    gp: 500
+    per: mission
+    minimum: true
+  summary: See Old-School Essentials, p. 120.
+  text:
+  - text: See Old-School Essentials, p. 120.
+- id: gunsmith
+  name: Gunsmith
+  page: 25
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  wage:
+    gp: 100
+    per: month
+  summary: See Carcass Crawler Issue 1, p. 25.
+  text:
+  - text: See Carcass Crawler Issue 1, p. 25.
+  - title: Assistants
+    text: See Carcass Crawler Issue 1, p. 25.
+  output:
+    one_of:
+    - label: matchlock firearm
+      count: 5
+    - label: wheellock firearm
+      count: 1
+    - label: flintlock firearm
+      count: 2
+    troops_maintained: 50
+    boosts:
+    - needs:
+        assistant_gunsmith: 2
+        blacksmith: 1
+      factor: 2
+    - needs:
+        assistant_gunsmith: 4
+        blacksmith: 2
+      factor: 4
+    max_factor: 4
+- id: assistant_gunsmith
+  name: Assistant gunsmith
+  page: 25
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  wage:
+    gp: 15
+    per: month
+  summary: See Carcass Crawler Issue 1, p. 25.
+  text:
+  - text: See Carcass Crawler Issue 1, p. 25.
+- id: energy_weapon_technician
+  name: Energy weapon technician
+  page: 27
+  source: carcass_crawler_2
+  rule: energy_weapons
+  available_when:
+    energy_weapon_availability:
+    - commonplace
+    - exceptional
+  wage:
+    gp: 150
+    per: month
+  summary: See Carcass Crawler Issue 2, p. 27.
+  text:
+  - text: See Carcass Crawler Issue 2, p. 27.
+  - title: Assistants
+    text: See Carcass Crawler Issue 2, p. 27.
+  output:
+    one_of:
+    - label: ion blade
+      count: 4
+    - label: plasma blade
+      count: 2
+    - label: laser blade
+      count: 1
+    - label: ion gun
+      count: 2
+    - label: plasma gun
+      count: 1
+    - label: laser gun
+      count: 1
+      months: 2
+    troops_maintained: 50
+    boosts:
+    - needs:
+        energy_weapon_assistant_technician: 2
+      factor: 2
+    - needs:
+        energy_weapon_assistant_technician: 4
+      factor: 4
+    max_factor: 4
+- id: energy_weapon_assistant_technician
+  name: Energy weapon assistant technician
+  page: 27
+  source: carcass_crawler_2
+  rule: energy_weapons
+  available_when:
+    energy_weapon_availability:
+    - commonplace
+    - exceptional
+  wage:
+    gp: 35
+    per: month
+  summary: See Carcass Crawler Issue 2, p. 27.
+  text:
+  - text: See Carcass Crawler Issue 2, p. 27.

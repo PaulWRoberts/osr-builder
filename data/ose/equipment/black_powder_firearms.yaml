@@ -1,0 +1,500 @@
+- id: matchlock_pistol
+  page: CC1 p26
+  item_type: weapon
+  name: Matchlock Pistol
+  category: weapons
+  cost_gp: 20
+  weight_cn: 20
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  no_variants: true
+  damage:
+    variable: 1d8
+  qualities:
+  - clubbing: 1d4
+  - loud
+  - misfire:
+    - 3
+    - 6
+  - missile:
+    - 25
+    - 50
+    - 90
+  - point_blank
+  - reload
+  accepts_ammo:
+  - black_powder
+  min_combat_category: non_martial
+  class_list: false
+  doctrine_rule: firearms_for_clerics
+  type_name: Pistol
+  breakage:
+    track: break
+    destroyable: false
+    repair_by: gunsmith
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 1, p. 26.
+  rule_text:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  rule_notes:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  description: See Carcass Crawler Issue 1, p. 26.
+- id: wheellock_pistol
+  page: CC1 p26
+  item_type: weapon
+  name: Wheellock Pistol
+  category: weapons
+  cost_gp: 170
+  weight_cn: 20
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  no_variants: true
+  damage:
+    variable: 1d8
+  qualities:
+  - clubbing: 1d4
+  - loud
+  - misfire:
+    - 1
+    - 2
+  - missile:
+    - 25
+    - 50
+    - 90
+  - point_blank
+  - reload
+  accepts_ammo:
+  - black_powder
+  min_combat_category: non_martial
+  class_list: false
+  doctrine_rule: firearms_for_clerics
+  type_name: Pistol
+  base_weapon: matchlock_pistol
+  breakage:
+    track: break
+    destroyable: false
+    repair_by: gunsmith
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 1, p. 26.
+  rule_text:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  rule_notes:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  description: See Carcass Crawler Issue 1, p. 26.
+- id: flintlock_pistol
+  page: CC1 p26
+  item_type: weapon
+  name: Flintlock Pistol
+  category: weapons
+  cost_gp: 80
+  weight_cn: 20
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  no_variants: true
+  damage:
+    variable: 1d8
+  qualities:
+  - clubbing: 1d4
+  - loud
+  - misfire:
+    - 2
+    - 4
+  - missile:
+    - 25
+    - 50
+    - 90
+  - point_blank
+  - reload
+  accepts_ammo:
+  - black_powder
+  min_combat_category: non_martial
+  class_list: false
+  doctrine_rule: firearms_for_clerics
+  type_name: Pistol
+  base_weapon: matchlock_pistol
+  breakage:
+    track: break
+    destroyable: false
+    repair_by: gunsmith
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 1, p. 26.
+  rule_text:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  rule_notes:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  description: See Carcass Crawler Issue 1, p. 26.
+- id: matchlock_blunderbuss
+  page: CC1 p26
+  item_type: weapon
+  name: Matchlock Blunderbuss
+  category: weapons
+  cost_gp: 25
+  weight_cn: 45
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  no_variants: true
+  qualities:
+  - clubbing: 1d4
+  - loud
+  - misfire:
+    - 3
+    - 6
+  - missile:
+    - 10
+    - 25
+    - 40
+  - point_blank
+  - reload
+  - spread
+  - two_handed
+  accepts_ammo:
+  - black_powder
+  min_combat_category: semi_martial
+  class_list: false
+  doctrine_rule: firearms_for_clerics
+  type_name: Blunderbuss
+  breakage:
+    track: break
+    destroyable: false
+    repair_by: gunsmith
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 1, p. 26.
+  rule_text:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  rule_notes:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  description: See Carcass Crawler Issue 1, p. 26.
+- id: wheellock_blunderbuss
+  page: CC1 p26
+  item_type: weapon
+  name: Wheellock Blunderbuss
+  category: weapons
+  cost_gp: 200
+  weight_cn: 45
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  no_variants: true
+  qualities:
+  - clubbing: 1d4
+  - loud
+  - misfire:
+    - 1
+    - 2
+  - missile:
+    - 10
+    - 25
+    - 40
+  - point_blank
+  - reload
+  - spread
+  - two_handed
+  accepts_ammo:
+  - black_powder
+  min_combat_category: semi_martial
+  class_list: false
+  doctrine_rule: firearms_for_clerics
+  type_name: Blunderbuss
+  base_weapon: matchlock_blunderbuss
+  breakage:
+    track: break
+    destroyable: false
+    repair_by: gunsmith
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 1, p. 26.
+  rule_text:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  rule_notes:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  description: See Carcass Crawler Issue 1, p. 26.
+- id: flintlock_blunderbuss
+  page: CC1 p26
+  item_type: weapon
+  name: Flintlock Blunderbuss
+  category: weapons
+  cost_gp: 100
+  weight_cn: 45
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  no_variants: true
+  qualities:
+  - clubbing: 1d4
+  - loud
+  - misfire:
+    - 2
+    - 4
+  - missile:
+    - 10
+    - 25
+    - 40
+  - point_blank
+  - reload
+  - spread
+  - two_handed
+  accepts_ammo:
+  - black_powder
+  min_combat_category: semi_martial
+  class_list: false
+  doctrine_rule: firearms_for_clerics
+  type_name: Blunderbuss
+  base_weapon: matchlock_blunderbuss
+  breakage:
+    track: break
+    destroyable: false
+    repair_by: gunsmith
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 1, p. 26.
+  rule_text:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  rule_notes:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  description: See Carcass Crawler Issue 1, p. 26.
+- id: matchlock_musket
+  page: CC1 p26
+  item_type: weapon
+  name: Matchlock Musket
+  category: weapons
+  cost_gp: 30
+  weight_cn: 75
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  no_variants: true
+  damage:
+    variable: 1d10
+  qualities:
+  - clubbing: 1d6
+  - loud
+  - misfire:
+    - 3
+    - 6
+  - missile:
+    - 50
+    - 100
+    - 140
+  - reload
+  - slow
+  - two_handed
+  accepts_ammo:
+  - black_powder
+  min_combat_category: semi_martial
+  class_list: false
+  doctrine_rule: firearms_for_clerics
+  type_name: Musket
+  breakage:
+    track: break
+    destroyable: false
+    repair_by: gunsmith
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 1, p. 26.
+  rule_text:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  rule_notes:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  description: See Carcass Crawler Issue 1, p. 26.
+- id: wheellock_musket
+  page: CC1 p26
+  item_type: weapon
+  name: Wheellock Musket
+  category: weapons
+  cost_gp: 250
+  weight_cn: 75
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  no_variants: true
+  damage:
+    variable: 1d10
+  qualities:
+  - clubbing: 1d6
+  - loud
+  - misfire:
+    - 1
+    - 2
+  - missile:
+    - 50
+    - 100
+    - 140
+  - reload
+  - slow
+  - two_handed
+  accepts_ammo:
+  - black_powder
+  min_combat_category: semi_martial
+  class_list: false
+  doctrine_rule: firearms_for_clerics
+  type_name: Musket
+  base_weapon: matchlock_musket
+  breakage:
+    track: break
+    destroyable: false
+    repair_by: gunsmith
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 1, p. 26.
+  rule_text:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  rule_notes:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  description: See Carcass Crawler Issue 1, p. 26.
+- id: flintlock_musket
+  page: CC1 p26
+  item_type: weapon
+  name: Flintlock Musket
+  category: weapons
+  cost_gp: 120
+  weight_cn: 75
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  no_variants: true
+  damage:
+    variable: 1d10
+  qualities:
+  - clubbing: 1d6
+  - loud
+  - misfire:
+    - 2
+    - 4
+  - missile:
+    - 50
+    - 100
+    - 140
+  - reload
+  - slow
+  - two_handed
+  accepts_ammo:
+  - black_powder
+  min_combat_category: semi_martial
+  class_list: false
+  doctrine_rule: firearms_for_clerics
+  type_name: Musket
+  base_weapon: matchlock_musket
+  breakage:
+    track: break
+    destroyable: false
+    repair_by: gunsmith
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 1, p. 26.
+  rule_text:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  rule_notes:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  description: See Carcass Crawler Issue 1, p. 26.
+- id: matchlock_heavy_musket
+  page: CC1 p26
+  item_type: weapon
+  name: Matchlock Heavy Musket
+  category: weapons
+  cost_gp: 35
+  weight_cn: 150
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  no_variants: true
+  damage:
+    variable: 1d10
+  qualities:
+  - loud
+  - misfire:
+    - 3
+    - 6
+  - missile:
+    - 70
+    - 140
+    - 210
+  - reload
+  - slow
+  - two_handed
+  accepts_ammo:
+  - black_powder
+  min_combat_category: martial
+  class_list: false
+  doctrine_rule: firearms_for_clerics
+  type_name: Heavy musket
+  rule_text:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  rule_notes:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  description: See Carcass Crawler Issue 1, p. 26.
+- id: wheellock_heavy_musket
+  page: CC1 p26
+  item_type: weapon
+  name: Wheellock Heavy Musket
+  category: weapons
+  cost_gp: 300
+  weight_cn: 150
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  no_variants: true
+  damage:
+    variable: 1d10
+  qualities:
+  - loud
+  - misfire:
+    - 1
+    - 2
+  - missile:
+    - 70
+    - 140
+    - 210
+  - reload
+  - slow
+  - two_handed
+  accepts_ammo:
+  - black_powder
+  min_combat_category: martial
+  class_list: false
+  doctrine_rule: firearms_for_clerics
+  type_name: Heavy musket
+  base_weapon: matchlock_heavy_musket
+  rule_text:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  rule_notes:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  description: See Carcass Crawler Issue 1, p. 26.
+- id: flintlock_heavy_musket
+  page: CC1 p26
+  item_type: weapon
+  name: Flintlock Heavy Musket
+  category: weapons
+  cost_gp: 140
+  weight_cn: 150
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  no_variants: true
+  damage:
+    variable: 1d10
+  qualities:
+  - loud
+  - misfire:
+    - 2
+    - 4
+  - missile:
+    - 70
+    - 140
+    - 210
+  - reload
+  - slow
+  - two_handed
+  accepts_ammo:
+  - black_powder
+  min_combat_category: martial
+  class_list: false
+  doctrine_rule: firearms_for_clerics
+  type_name: Heavy musket
+  base_weapon: matchlock_heavy_musket
+  rule_text:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  rule_notes:
+    firearm_armour_penetration: See Carcass Crawler Issue 1, p. 26.
+  description: See Carcass Crawler Issue 1, p. 26.
+- id: ammunition_pouch
+  page: CC1 p26
+  item_type: ammunition
+  name: Ammunition Pouch (20 shots)
+  category: ammunition
+  cost_gp: 5
+  weight_cn: 0
+  source: carcass_crawler_1
+  rule: black_powder_firearms
+  no_variants: true
+  bundle_count: 20
+  groups:
+  - black_powder
+  unit_name: Shot
+  description: See Carcass Crawler Issue 1, p. 26.

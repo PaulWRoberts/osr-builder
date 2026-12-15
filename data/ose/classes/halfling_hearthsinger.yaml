@@ -1,0 +1,196 @@
+id: halfling_hearthsinger
+page: CC4 p2
+name: Halfling Hearthsinger
+source: carcass_crawler_4
+prime_requisites:
+- CHA
+- CON
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - CHA: 13
+  - CON: 13
+- bonus_pct: 10
+  any_of:
+  - CHA: 13
+    CON: 13
+ability_requirements:
+  CHA: 9
+  CON: 9
+  DEX: 9
+max_level: 8
+hit_die: 1d6
+name_level: 8
+hp_after_name_level: 1
+weapons_allowed:
+- any appropriate to size
+weapons_barred:
+- long_bow
+- two_handed_sword
+armor_allowed:
+- leather
+shields_allowed: true
+race_locked: halfling
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  2:
+    xp_required: 2000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  3:
+    xp_required: 4000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  4:
+    xp_required: 8000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  5:
+    xp_required: 16000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  6:
+    xp_required: 32000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  7:
+    xp_required: 64000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+  8:
+    xp_required: 120000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+skill_table:
+  name: Halfling Hearthsinger Skills
+  feature: hearthsinger_skills
+  skills:
+  - id: foster_friendship
+    name: Foster friendship
+    short: FF
+    roll: percent
+  - id: lore
+    name: Lore
+    short: L
+    roll: percent
+  - id: read_languages
+    name: Read languages
+    short: RL
+    roll: percent
+  levels:
+    1:
+      foster_friendship: 20
+      lore: 30
+      read_languages: 35
+    2:
+      foster_friendship: 27
+      lore: 35
+      read_languages: 40
+    3:
+      foster_friendship: 35
+      lore: 40
+      read_languages: 45
+    4:
+      foster_friendship: 43
+      lore: 45
+      read_languages: 55
+    5:
+      foster_friendship: 50
+      lore: 55
+      read_languages: 65
+    6:
+      foster_friendship: 58
+      lore: 65
+      read_languages: 75
+    7:
+      foster_friendship: 65
+      lore: 75
+      read_languages: 85
+    8:
+      foster_friendship: 75
+      lore: 85
+      read_languages: 95
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Carcass Crawler Issue 4, p. 2.
+  gained_at_level: 1
+- id: combat
+  name: Armour and Weapons
+  text: See Carcass Crawler Issue 4, p. 2.
+  gained_at_level: 1
+  mechanical:
+    armour_requires_tailoring: true
+    weapon_size_restriction: appropriate_to_stature_referee_determined
+- id: defensive_bonus
+  name: Defensive Bonus
+  text: See Carcass Crawler Issue 4, p. 2.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: ac
+    op: add
+    value: 2
+    condition: large_attacker
+- id: hearthsinger_skills
+  name: Halfling Hearthsinger Skills
+  text: See Carcass Crawler Issue 4, p. 2.
+  gained_at_level: 1
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Carcass Crawler Issue 4, p. 2.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+- id: rumour_monger
+  name: Rumour Monger
+  text: See Carcass Crawler Issue 4, p. 2.
+  gained_at_level: 1
+- id: tavern
+  name: Tavern
+  text: See Carcass Crawler Issue 4, p. 2.
+  gained_at_level: 1

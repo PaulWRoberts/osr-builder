@@ -1,0 +1,189 @@
+structures:
+- id: barbican
+  name: Barbican
+  cost_gp: 37000
+  material: stone
+  description: See Old-School Essentials, p. 126.
+  page: 126
+- id: bastion
+  name: Bastion
+  cost_gp: 9000
+  material: stone
+  dimensions: 30' base, 30' high, walls 5' thick
+  description: See Old-School Essentials, p. 126.
+  page: 126
+- id: civilian_stone
+  name: Civilian building, stone
+  cost_gp: 3000
+  material: stone
+  dimensions: Outer wall 120' long (e.g. 30' × 30'), walls 1–2' thick
+  description: See Old-School Essentials, p. 126.
+  page: 126
+- id: civilian_wood
+  name: Civilian building, wood
+  cost_gp: 1500
+  material: wood
+  dimensions: Outer wall 120' long (e.g. 30' × 30')
+  description: See Old-School Essentials, p. 126.
+  page: 126
+- id: drawbridge
+  name: Drawbridge
+  cost_gp: 500
+  material: wood
+  dimensions: 10' long
+  description: See Old-School Essentials, p. 126.
+  page: 126
+- id: gatehouse
+  name: Gatehouse
+  cost_gp: 6500
+  material: stone
+  dimensions: 30' × 30' base, 20' high, walls 5' thick
+  description: See Old-School Essentials, p. 126.
+  page: 126
+- id: keep
+  name: Keep
+  cost_gp: 75000
+  material: stone
+  dimensions: 60' × 60', 80' high, walls 10' thick
+  description: See Old-School Essentials, p. 126.
+  page: 126
+- id: moat
+  name: Moat
+  cost_gp: 400
+  per: 100ft
+  material: stone
+  dimensions: 100' long, 20' wide, 10' deep
+  description: See Old-School Essentials, p. 126.
+  page: 126
+- id: subterranean_delving
+  name: Subterranean delving
+  cost_gp: 500
+  per: section
+  material: stone
+  dimensions: 10' × 10' × 10'
+  description: See Old-School Essentials, p. 126.
+  page: 126
+- id: tower_large
+  name: Tower, large
+  cost_gp: 30000
+  material: stone
+  dimensions: 30' base, 40' high, walls 5' thick
+  description: See Old-School Essentials, p. 126.
+  page: 126
+- id: tower_small
+  name: Tower, small
+  cost_gp: 15000
+  material: stone
+  dimensions: 20' base, 30' high, walls 5' thick
+  description: See Old-School Essentials, p. 126.
+  page: 126
+- id: wall_castle
+  name: Wall, castle
+  cost_gp: 5000
+  per: 100ft
+  material: stone
+  dimensions: 100' long, 20' high, 10' thick
+  description: See Old-School Essentials, p. 126.
+  page: 126
+interior_features:
+- id: arrow_slit
+  name: Arrow slit
+  cost_gp: 10
+- id: door_iron
+  name: Door, iron
+  dimensions: 3' wide, 7' tall
+  cost_gp: 50
+  can_be_secret: true
+- id: door_reinforced_wood
+  name: Door, reinforced wood
+  dimensions: 3' wide, 7' tall
+  cost_gp: 20
+  can_be_secret: true
+- id: door_stone
+  name: Door, stone
+  dimensions: 3' wide, 7' tall
+  cost_gp: 50
+  can_be_secret: true
+- id: door_wood
+  name: Door, wood
+  dimensions: 3' wide, 7' tall
+  cost_gp: 10
+  can_be_secret: true
+- id: floor_flagstones
+  name: Floor, flagstones or tiles
+  dimensions: 10' × 10' section
+  cost_gp: 100
+- id: floor_wood
+  name: Floor, wood
+  dimensions: 10' × 10' section
+  cost_gp: 40
+- id: roof_tiled
+  name: Roof, tiled
+  dimensions: 10' × 10' section
+  cost_gp: 100
+- id: roof_wood
+  name: Roof, wood
+  dimensions: 10' × 10' section
+  cost_gp: 40
+- id: shifting_wall
+  name: Shifting wall
+  dimensions: 10' × 10' section
+  cost_gp: 1000
+- id: stairs_stone
+  name: Stairs, stone
+  dimensions: 3' wide, 10' long section
+  cost_gp: 60
+- id: stairs_wooden
+  name: Stairs, wooden
+  dimensions: 3' wide, 10' long section
+  cost_gp: 20
+- id: trapdoor_iron
+  name: Trapdoor, iron
+  dimensions: 4' × 3'
+  cost_gp: 120
+  can_be_secret: true
+- id: trapdoor_reinforced_wood
+  name: Trapdoor, reinforced wood
+  dimensions: 4' × 3'
+  cost_gp: 40
+  can_be_secret: true
+- id: trapdoor_stone
+  name: Trapdoor, stone
+  dimensions: 4' × 3'
+  cost_gp: 120
+  can_be_secret: true
+- id: trapdoor_wood
+  name: Trapdoor, wood
+  dimensions: 4' × 3'
+  cost_gp: 20
+  can_be_secret: true
+- id: window
+  name: Window
+  cost_gp: 10
+- id: window_bars
+  name: Window bars
+  cost_gp: 10
+- id: window_shutters
+  name: Window shutters
+  cost_gp: 5
+constants:
+  interior_simple_rate: 0.25
+  town_discount:
+    stone: 0.6
+    wood: 0.8
+  gp_per_day: 500
+  gp_per_engineer: 100000
+  engineer_wage_gp: 750
+  days_per_month: 30
+  tower:
+    low_gp: 200
+    high_gp: 400
+    max_height_factor: 2
+    bastion_factor: 0.5
+  wall:
+    base_height_ft: 20
+    base_gp: 5000
+    step_height_ft: 30
+    step_gp: 7500
+    extra_per_10ft_gp: 5000
+    max_height_ft: 60

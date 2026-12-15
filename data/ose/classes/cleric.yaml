@@ -1,0 +1,361 @@
+id: cleric
+name: Cleric
+page: PB p50
+prime_requisites:
+- WIS
+max_level: 14
+hit_die: 1d6
+advanced_hit_die: 1d8
+name_level: 9
+hp_after_name_level: 1
+high_level:
+  xp_per_level: 100000
+  hp_per_level: 1
+weapons_allowed: []
+weapon_qualities_allowed:
+- blunt
+cult_weapon_restrictions: true
+armor_allowed: all
+shields_allowed: true
+spell_lists:
+- cleric
+research:
+  page: PB p50
+turning:
+  page: PB p50-51
+  feature: turning_the_undead
+  affected: 2d6
+  columns:
+  - id: '1'
+    label: '1'
+  - id: '2'
+    label: '2'
+  - id: 2s
+    label: 2*
+    note: See Old-School Essentials Player's Book (2026 edition), p. 50-51.
+  - id: '3'
+    label: '3'
+  - id: '4'
+    label: '4'
+  - id: '5'
+    label: '5'
+  - id: '6'
+    label: '6'
+  - id: '7_9'
+    label: 7-9
+  levels:
+    1:
+    - 7
+    - 9
+    - 11
+    - –
+    - –
+    - –
+    - –
+    - –
+    2:
+    - T
+    - 7
+    - 9
+    - 11
+    - –
+    - –
+    - –
+    - –
+    3:
+    - T
+    - T
+    - 7
+    - 9
+    - 11
+    - –
+    - –
+    - –
+    4:
+    - D
+    - T
+    - T
+    - 7
+    - 9
+    - 11
+    - –
+    - –
+    5:
+    - D
+    - D
+    - T
+    - T
+    - 7
+    - 9
+    - 11
+    - –
+    6:
+    - D
+    - D
+    - D
+    - T
+    - T
+    - 7
+    - 9
+    - 11
+    7:
+    - D
+    - D
+    - D
+    - D
+    - T
+    - T
+    - 7
+    - 9
+    8:
+    - D
+    - D
+    - D
+    - D
+    - D
+    - T
+    - T
+    - 7
+    9:
+    - D
+    - D
+    - D
+    - D
+    - D
+    - D
+    - T
+    - T
+    10:
+    - D
+    - D
+    - D
+    - D
+    - D
+    - D
+    - D
+    - T
+    11:
+    - D
+    - D
+    - D
+    - D
+    - D
+    - D
+    - D
+    - D
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 14
+      breath: 16
+      spells: 15
+  2:
+    xp_required: 1500
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 14
+      breath: 16
+      spells: 15
+    spell_slots:
+      1: 1
+  3:
+    xp_required: 3000
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 14
+      breath: 16
+      spells: 15
+    spell_slots:
+      1: 2
+  4:
+    xp_required: 6000
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 14
+      breath: 16
+      spells: 15
+    spell_slots:
+      1: 2
+      2: 1
+  5:
+    xp_required: 12000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 12
+      breath: 14
+      spells: 12
+    spell_slots:
+      1: 2
+      2: 2
+  6:
+    xp_required: 25000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 12
+      breath: 14
+      spells: 12
+    spell_slots:
+      1: 2
+      2: 2
+      3: 1
+      4: 1
+  7:
+    xp_required: 50000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 12
+      breath: 14
+      spells: 12
+    spell_slots:
+      1: 2
+      2: 2
+      3: 2
+      4: 1
+      5: 1
+  8:
+    xp_required: 100000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 12
+      breath: 14
+      spells: 12
+    spell_slots:
+      1: 3
+      2: 3
+      3: 2
+      4: 2
+      5: 1
+  9:
+    xp_required: 200000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 9
+      breath: 11
+      spells: 9
+    spell_slots:
+      1: 3
+      2: 3
+      3: 3
+      4: 2
+      5: 2
+  10:
+    xp_required: 300000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 9
+      breath: 11
+      spells: 9
+    spell_slots:
+      1: 4
+      2: 4
+      3: 3
+      4: 3
+      5: 2
+  11:
+    xp_required: 400000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 9
+      breath: 11
+      spells: 9
+    spell_slots:
+      1: 4
+      2: 4
+      3: 4
+      4: 3
+      5: 3
+  12:
+    xp_required: 500000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 9
+      breath: 11
+      spells: 9
+    spell_slots:
+      1: 5
+      2: 5
+      3: 4
+      4: 4
+      5: 3
+  13:
+    xp_required: 600000
+    thac0: 12
+    saves:
+      death: 3
+      wands: 5
+      paralysis: 7
+      breath: 8
+      spells: 7
+    spell_slots:
+      1: 5
+      2: 5
+      3: 5
+      4: 4
+      5: 4
+  14:
+    xp_required: 700000
+    thac0: 12
+    saves:
+      death: 3
+      wands: 5
+      paralysis: 7
+      breath: 8
+      spells: 7
+    spell_slots:
+      1: 6
+      2: 5
+      3: 5
+      4: 5
+      5: 4
+features:
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 50.
+  gained_at_level: 1
+- id: divine_magic
+  name: Divine Magic
+  text: See Old-School Essentials Player's Book (2026 edition), p. 50.
+  gained_at_level: 1
+- id: turning_the_undead
+  name: Turning the Undead
+  text: See Old-School Essentials Player's Book (2026 edition), p. 50.
+  rule_text:
+    limits_on_turning_undead: See Old-School Essentials Player's Book (2026 edition), p. 50.
+  gained_at_level: 1
+- id: turning_table_results
+  name: Turning Table Results
+  text: See Old-School Essentials Player's Book (2026 edition), p. 50.
+  gained_at_level: 1
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Old-School Essentials Player's Book (2026 edition), p. 50.
+  gained_at_level: 9
+  stronghold:
+    price_factor: 0.5
+    price_condition: in favour with their god

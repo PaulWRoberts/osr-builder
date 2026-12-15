@@ -1,0 +1,533 @@
+- id: cave_grub
+  name: Cave Grub
+  source: carcass_crawler_6
+  page: CC6 p26
+  description: See Carcass Crawler Issue 6, p. 26.
+  ac: 9
+  hd: 4+1
+  hp: 19
+  thac0: 15
+  attacks_text: 1 × bite (1d3)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 1d3
+  movement: 75′ (25′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 6
+  alignment: Neutral
+  xp: 125
+  number_appearing: 2d4 (3d6)
+  treasure_type: None
+  abilities:
+  - name: Delicious
+    text: See Carcass Crawler Issue 6, p. 26.
+  - name: Short life cycle
+    text: See Carcass Crawler Issue 6, p. 26.
+- id: cave_fly_mature_cave_grub
+  name: Cave Fly (Mature Cave Grub)
+  source: carcass_crawler_6
+  page: CC6 p26
+  description: See Carcass Crawler Issue 6, p. 26.
+  ac: 5
+  hd: '6'
+  hp: 27
+  thac0: 14
+  attacks_text: 1 × bite (1d8) or digestive vomit
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 1d8
+  - - name: digestive vomit
+      count: 1
+  movement: 90′ (30′) / 120′ (40′) flying
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '3'
+  morale: 9
+  alignment: Chaotic
+  xp: 500
+  number_appearing: 1d2 (1d2)
+  treasure_type: None
+  abilities:
+  - name: Digestive vomit
+    text: See Carcass Crawler Issue 6, p. 26.
+- id: goliath_ant
+  name: Goliath Ant
+  source: carcass_crawler_6
+  page: CC6 p27
+  description: See Carcass Crawler Issue 6, p. 27.
+  ac: 3
+  hd: 4+2*
+  hp: 20
+  thac0: 16
+  attacks_text: 1 × bite (3d4)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 3d4
+  movement: 180′ (60′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 7
+  alignment: Neutral
+  xp: 200
+  number_appearing: 2d4 (4d6)
+  treasure_type: None
+  abilities:
+  - name: Wall crawlers
+    text: See Carcass Crawler Issue 6, p. 27.
+  - name: Hydrophobic
+    text: See Carcass Crawler Issue 6, p. 27.
+  - name: Pheromone driven
+    text: See Carcass Crawler Issue 6, p. 27.
+  - name: Pack mentality
+    text: See Carcass Crawler Issue 6, p. 27.
+- id: grizzly_bat
+  name: Grizzly Bat
+  source: carcass_crawler_6
+  page: CC6 p27
+  description: See Carcass Crawler Issue 6, p. 27.
+  ac: 6
+  hd: 3+1
+  hp: 14
+  thac0: 16
+  attacks_text: 1 × bite (1d6)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 1d6
+  movement: 30′ (10′) / 180′ (60′) flying
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 8
+  alignment: Neutral
+  xp: 50
+  number_appearing: 1d10 (1d10)
+  treasure_type: None
+  abilities:
+  - name: Echolocation
+    text: See Carcass Crawler Issue 6, p. 27.
+  - name: Flying mounts
+    text: See Carcass Crawler Issue 6, p. 27.
+  - name: Roost
+    text: See Carcass Crawler Issue 6, p. 27.
+  - name: Big eaters
+    text: See Carcass Crawler Issue 6, p. 27.
+- id: crystallisk
+  name: Crystallisk
+  source: carcass_crawler_6
+  page: CC6 p28
+  description: See Carcass Crawler Issue 6, p. 28.
+  ac: 0
+  hd_text: 6+6*
+  hd: 6+6*
+  hp: 33
+  thac0: 13
+  attacks_text: 2 × appendage (1d6), 1 × tail (2d6) or crystal missile (2d8)
+  attacks:
+  - - name: appendage
+      count: 2
+      damage: 1d6
+    - name: tail
+      count: 1
+      damage: 2d6
+  - - name: crystal missile
+      count: 1
+      damage: 2d8
+  movement: 90′ (30′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '3'
+  morale: 10
+  alignment: Neutral
+  xp: 650
+  number_appearing: 1d6 (1d6)
+  treasure_type: L × 3
+  abilities:
+  - name: Damage reduction
+    text: See Carcass Crawler Issue 6, p. 28.
+  - name: Crystal missile
+    text: See Carcass Crawler Issue 6, p. 28.
+  - name: Disguise
+    text: See Carcass Crawler Issue 6, p. 28.
+- id: fire_slug
+  name: Fire Slug
+  source: carcass_crawler_6
+  page: CC6 p28
+  description: See Carcass Crawler Issue 6, p. 28.
+  ac: 5
+  hd: 5*
+  hp: 22
+  thac0: 14
+  attacks_text: 1 × bite (1d8)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 1d8
+  movement: 90′ (30′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 10
+  alignment: Neutral
+  xp: 300
+  number_appearing: 0 (1d4)
+  treasure_type: None
+  abilities:
+  - name: Fire blood
+    text: See Carcass Crawler Issue 6, p. 28.
+  - name: Fire immunity
+    text: See Carcass Crawler Issue 6, p. 28.
+  - name: Vulnerable to cold
+    text: See Carcass Crawler Issue 6, p. 28.
+- id: ice_elemental
+  name: Ice Elemental
+  source: carcass_crawler_6
+  page: CC6 p29
+  description: See Carcass Crawler Issue 6, p. 29.
+  ac: 2
+  ac_text: 2 [17] / 0 [19] / -2 [21]
+  hd: 8*
+  hp: 36
+  hd_text: 8/12/16* (36/54/72hp)
+  variants:
+  - hd: 8*
+    hp: 36
+    xp: 1200
+    thac0: 12
+    ac: 2
+    attacks:
+    - - name: blow
+        count: 1
+        damage: 1d8
+  - hd: 12*
+    hp: 54
+    xp: 1900
+    thac0: 10
+    ac: 0
+    attacks:
+    - - name: blow
+        count: 1
+        damage: 2d8
+  - hd: 16*
+    hp: 72
+    xp: 2300
+    thac0: 8
+    ac: -2
+    attacks:
+    - - name: blow
+        count: 1
+        damage: 3d8
+  attacks_text: 1 × blow (1d8/2d8/3d8)
+  attacks:
+  - - name: blow
+      count: 1
+      effect: 1d8/2d8/3d8
+  movement: 120′ (40′)
+  saves_text: By Hit Dice (8/12/16)
+  morale: 10
+  alignment: Neutral
+  xp: 1200
+  xp_text: 1,200/1,900/2,300
+  number_appearing: 1 (1)
+  treasure_type: None
+  abilities:
+  - name: Size
+    text: See Carcass Crawler Issue 6, p. 29.
+  - name: Mundane damage immunity
+    text: See Carcass Crawler Issue 6, p. 29.
+  - name: Freezing touch
+    text: See Carcass Crawler Issue 6, p. 29.
+  - name: Regeneration
+    text: See Carcass Crawler Issue 6, p. 29.
+  - name: Cold resistance
+    text: See Carcass Crawler Issue 6, p. 29.
+  - name: Vulnerable to fire
+    text: See Carcass Crawler Issue 6, p. 29.
+- id: magma_worm
+  name: Magma Worm
+  source: carcass_crawler_6
+  page: CC6 p29
+  description: See Carcass Crawler Issue 6, p. 29.
+  ac: 2
+  hd: 3*
+  hp: 13
+  thac0: 17
+  attacks_text: 1 × bite (2d6) or magma squirt (3d6)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 2d6
+  - - name: magma squirt
+      count: 1
+      damage: 3d6
+  movement: 120′ (40′), 120′ (40′) burrowing
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 9
+  alignment: Neutral
+  xp: 50
+  number_appearing: 1 (1d2)
+  treasure_type: L × 2
+  abilities:
+  - name: Fire immunity
+    text: See Carcass Crawler Issue 6, p. 29.
+  - name: Burrowing attack
+    text: See Carcass Crawler Issue 6, p. 29.
+  - name: Magma squirt
+    text: See Carcass Crawler Issue 6, p. 29.
+  - name: Vulnerable to cold
+    text: See Carcass Crawler Issue 6, p. 29.
+- id: mud_elemental
+  name: Mud Elemental
+  source: carcass_crawler_6
+  page: CC6 p30
+  description: See Carcass Crawler Issue 6, p. 30.
+  ac: 2
+  ac_text: 2 [17] / 0 [19] / -2 [21]
+  hd: 8*
+  hp: 36
+  hd_text: 8/12/16* (36/54/72hp)
+  variants:
+  - hd: 8*
+    hp: 36
+    xp: 1200
+    thac0: 12
+    ac: 2
+    attacks:
+    - - name: blow
+        count: 1
+        damage: 1d8
+        effect: grab
+  - hd: 12*
+    hp: 54
+    xp: 1900
+    thac0: 10
+    ac: 0
+    attacks:
+    - - name: blow
+        count: 1
+        damage: 2d8
+        effect: grab
+  - hd: 16*
+    hp: 72
+    xp: 2300
+    thac0: 8
+    ac: -2
+    attacks:
+    - - name: blow
+        count: 1
+        damage: 3d8
+        effect: grab
+  attacks_text: 1 × blow (1d8/2d8/3d8 + grab)
+  attacks:
+  - - name: blow
+      count: 1
+      effect: 1d8/2d8/3d8 + grab
+  movement: 90′ (30′) / 90′ (30′) swimming
+  saves_text: By Hit Dice (8/12/16)
+  morale: 10
+  alignment: Neutral
+  xp: 1200
+  xp_text: 1,200/1,900/2,300
+  number_appearing: 1 (1)
+  treasure_type: None
+  abilities:
+  - name: Size
+    text: See Carcass Crawler Issue 6, p. 30.
+  - name: Mundane damage immunity
+    text: See Carcass Crawler Issue 6, p. 30.
+  - name: Grab
+    text: See Carcass Crawler Issue 6, p. 30.
+  - name: Seep
+    text: See Carcass Crawler Issue 6, p. 30.
+- id: smoke_elemental
+  name: Smoke Elemental
+  source: carcass_crawler_6
+  page: CC6 p30
+  description: See Carcass Crawler Issue 6, p. 30.
+  ac: 2
+  ac_text: 2 [17] / 0 [19] / -2 [21]
+  hd: 8*
+  hp: 36
+  hd_text: 8/12/16* (36/54/72hp)
+  variants:
+  - hd: 8*
+    hp: 36
+    xp: 1200
+    thac0: 12
+    ac: 2
+    attacks:
+    - - name: blow
+        count: 1
+        damage: 1d8
+  - hd: 12*
+    hp: 54
+    xp: 1900
+    thac0: 10
+    ac: 0
+    attacks:
+    - - name: blow
+        count: 1
+        damage: 2d8
+  - hd: 16*
+    hp: 72
+    xp: 2300
+    thac0: 8
+    ac: -2
+    attacks:
+    - - name: blow
+        count: 1
+        damage: 3d8
+  attacks_text: 1 × blow (1d8/2d8/3d8)
+  attacks:
+  - - name: blow
+      count: 1
+      effect: 1d8/2d8/3d8
+  movement: 120′ (40′)
+  saves_text: By Hit Dice S(8/12/16)
+  morale: 10
+  alignment: Neutral
+  xp: 1200
+  xp_text: 1,200/1,900/2,300
+  number_appearing: 1 (1)
+  treasure_type: None
+  abilities:
+  - name: Size
+    text: See Carcass Crawler Issue 6, p. 30.
+  - name: Mundane damage immunity
+    text: See Carcass Crawler Issue 6, p. 30.
+  - name: Blinding aura
+    text: See Carcass Crawler Issue 6, p. 30.
+  - name: Harm plant-based creatures
+    text: See Carcass Crawler Issue 6, p. 30.
+- id: spark_wisp
+  name: Spark Wisp
+  source: carcass_crawler_6
+  page: CC6 p31
+  description: See Carcass Crawler Issue 6, p. 31.
+  ac: 2
+  hd: 1*
+  hp: 4
+  thac0: 19
+  attacks_text: 1 × bounce (1d4)
+  attacks:
+  - - name: bounce
+      count: 1
+      damage: 1d4
+  movement: 180′ (60′) flying
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 10
+  alignment: Neutral
+  xp: 13
+  number_appearing: 2d6 (3d6)
+  treasure_type: None
+  abilities:
+  - name: Mundane damage immunity
+    text: See Carcass Crawler Issue 6, p. 31.
+  - name: Electrical immunity
+    text: See Carcass Crawler Issue 6, p. 31.
+  - name: Bounce
+    text: See Carcass Crawler Issue 6, p. 31.
+  - name: Harm metal-wearing creatures
+    text: See Carcass Crawler Issue 6, p. 31.
+- id: steam_elemental
+  name: Steam Elemental
+  source: carcass_crawler_6
+  page: CC6 p31
+  description: See Carcass Crawler Issue 6, p. 31.
+  ac: 2
+  ac_text: 2 [17] / 0 [19] / -2 [21]
+  hd: 8*
+  hp: 36
+  hd_text: 8/12/16* (36/54/72hp)
+  variants:
+  - hd: 8*
+    hp: 36
+    xp: 1200
+    thac0: 12
+    ac: 2
+    attacks:
+    - - name: blow
+        count: 1
+        damage: 1d8
+  - hd: 12*
+    hp: 54
+    xp: 1900
+    thac0: 10
+    ac: 0
+    attacks:
+    - - name: blow
+        count: 1
+        damage: 2d8
+  - hd: 16*
+    hp: 72
+    xp: 2300
+    thac0: 8
+    ac: -2
+    attacks:
+    - - name: blow
+        count: 1
+        damage: 3d8
+  attacks_text: 1 × blow (1d8/2d8/3d8)
+  attacks:
+  - - name: blow
+      count: 1
+      effect: 1d8/2d8/3d8
+  movement: 180′ (60′) flying
+  saves_text: See main entry (8/12/16)
+  morale: 10
+  alignment: Neutral
+  xp: 1200
+  xp_text: 1,200/1,900/2,300
+  number_appearing: 1 (1)
+  treasure_type: None
+  abilities:
+  - name: Size
+    text: See Carcass Crawler Issue 6, p. 31.
+  - name: Mundane damage immunity
+    text: See Carcass Crawler Issue 6, p. 31.
+  - name: Heat aura
+    text: See Carcass Crawler Issue 6, p. 31.
+  - name: Kill normal plants and insects
+    text: See Carcass Crawler Issue 6, p. 31.

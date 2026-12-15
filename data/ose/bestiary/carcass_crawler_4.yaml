@@ -1,0 +1,287 @@
+- id: grue
+  name: Grue
+  source: carcass_crawler_4
+  page: CC4 p28
+  description: See Carcass Crawler Issue 4, p. 28.
+  ac: 5
+  hd: 6*
+  hp: 27
+  thac0: 14
+  attacks_text: 1 × bite (3d4)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 3d4
+  movement: 60′ (20′)
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '6'
+  morale: 9
+  alignment: Chaotic
+  xp: 500
+  number_appearing: 1 (1)
+  treasure_type: C
+  abilities:
+  - name: Surprise
+    text: See Carcass Crawler Issue 4, p. 28.
+  - name: Mundane damage immunity
+    text: See Carcass Crawler Issue 4, p. 28.
+  - name: Spell immunity
+    text: See Carcass Crawler Issue 4, p. 28.
+  - name: Darkness
+    text: See Carcass Crawler Issue 4, p. 28.
+  - name: Light vulnerability
+    text: See Carcass Crawler Issue 4, p. 28.
+- id: infrachameleon
+  name: Infrachameleon
+  source: carcass_crawler_4
+  page: CC4 p28
+  description: See Carcass Crawler Issue 4, p. 28.
+  ac: 4
+  hd: 3*
+  hp: 22
+  thac0: 17
+  attacks_text: 1 × tongue / bite (1d4) or 1 × spit (acid)
+  attacks:
+  - - name: tongue / bite
+      count: 1
+      damage: 1d4
+  - - name: spit
+      count: 1
+      effect: acid
+  movement: 90′ (30′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 7
+  alignment: Neutral
+  xp: 50
+  number_appearing: 1d3 (1d6)
+  treasure_type: None
+  abilities:
+  - name: Surprise
+    text: See Carcass Crawler Issue 4, p. 28.
+  - name: Sticky tongue
+    text: See Carcass Crawler Issue 4, p. 28.
+  - name: Spit
+    text: See Carcass Crawler Issue 4, p. 28.
+  - name: Cling
+    text: See Carcass Crawler Issue 4, p. 28.
+- id: lantern_moths
+  name: Lantern Moths
+  source: carcass_crawler_4
+  page: CC4 p29
+  description: See Carcass Crawler Issue 4, p. 29.
+  ac: 7
+  hd: '1'
+  hp: 4
+  thac0: 19
+  attacks_text: 1 × bash (knock down) or 1 × bite (1d3)
+  attacks:
+  - - name: bash
+      count: 1
+      effect: knock down
+  - - name: bite
+      count: 1
+      damage: 1d3
+  movement: 90′ (30′) flying
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 6
+  alignment: Neutral
+  xp: 10
+  number_appearing: 1d4 (2d6)
+  treasure_type: U
+  abilities:
+  - name: Light attraction
+    text: See Carcass Crawler Issue 4, p. 29.
+  - name: Knock down
+    text: See Carcass Crawler Issue 4, p. 29.
+  - name: Flammable
+    text: See Carcass Crawler Issue 4, p. 29.
+- id: oil_mites
+  name: Oil-Mites
+  source: carcass_crawler_4
+  page: CC4 p29
+  description: See Carcass Crawler Issue 4, p. 29.
+  ac: 9
+  hd_text: 1hp*
+  hd: <1*
+  hp: 1
+  thac0: 20
+  attacks_text: None
+  attacks: []
+  movement: 30′ (10′)
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 7
+  alignment: Neutral
+  xp: 6
+  number_appearing: 3d8 (0)
+  treasure_type: None
+  abilities:
+  - name: Surprise
+    text: See Carcass Crawler Issue 4, p. 29.
+  - name: Drop
+    text: See Carcass Crawler Issue 4, p. 29.
+  - name: Consume oil
+    text: See Carcass Crawler Issue 4, p. 29.
+  - name: Explosive
+    text: See Carcass Crawler Issue 4, p. 29.
+  hp_roll: '1'
+- id: pyrolator
+  name: Pyrolator
+  source: carcass_crawler_4
+  page: CC4 p30
+  description: See Carcass Crawler Issue 4, p. 30.
+  ac: 5
+  hd: 4+1*
+  hp: 19
+  thac0: 15
+  attacks_text: 1 × bite (1d8+1)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 1d8+1
+  movement: 60′ (20′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 9
+  alignment: Neutral
+  xp: 200
+  number_appearing: 1d4 (2d4)
+  treasure_type: C
+  abilities:
+  - name: Fire immunity
+    text: See Carcass Crawler Issue 4, p. 30.
+  - name: Conflagration
+    text: See Carcass Crawler Issue 4, p. 30.
+  - name: Dazzling
+    text: See Carcass Crawler Issue 4, p. 30.
+  - name: Fire damage increase
+    text: See Carcass Crawler Issue 4, p. 30.
+- id: strober
+  name: Strober
+  source: carcass_crawler_4
+  page: CC4 p30
+  description: See Carcass Crawler Issue 4, p. 30.
+  ac: 6
+  hd: 4*
+  hp: 18
+  thac0: 16
+  attacks_text: 1 × tusk (2d4)
+  attacks:
+  - - name: tusk
+      count: 1
+      damage: 2d4
+  movement: 120′ (40′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 7
+  alignment: Neutral
+  xp: 125
+  number_appearing: 1d6 (0)
+  treasure_type: None
+  abilities:
+  - name: Infravision blindness
+    text: See Carcass Crawler Issue 4, p. 30.
+  - name: In melee
+    text: See Carcass Crawler Issue 4, p. 30.
+- id: stygian_sphere
+  name: Stygian Sphere
+  source: carcass_crawler_4
+  page: CC4 p31
+  description: See Carcass Crawler Issue 4, p. 31.
+  ac: 3
+  hd: 5**
+  hp: 22
+  thac0: 15
+  attacks_text: 3 × scintillating ray (1d8, range 20′) or 1 × flash (blindness)
+  attacks:
+  - - name: scintillating ray
+      count: 3
+      damage: 1d8
+      effect: range 20′
+  - - name: flash
+      count: 1
+      effect: blindness
+  movement: 60′ (20′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '3'
+  morale: 10
+  alignment: Neutral
+  xp: 425
+  number_appearing: 1d6 (0)
+  treasure_type: None
+  abilities:
+  - name: Absorb magical light
+    text: See Carcass Crawler Issue 4, p. 31.
+  - name: Flash
+    text: See Carcass Crawler Issue 4, p. 31.
+- id: torch_bearers_ghost
+  name: Torch-Bearer’s Ghost
+  source: carcass_crawler_4
+  page: CC4 p31
+  description: See Carcass Crawler Issue 4, p. 31.
+  ac: 9
+  hd: 1*
+  hp: 4
+  thac0: 19
+  attacks_text: 1 × gust of wind (extinguish)
+  attacks:
+  - - name: gust of wind
+      count: 1
+      effect: extinguish
+  movement: 60′ (20′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 10
+  alignment: Chaotic
+  xp: 13
+  number_appearing: 1d4 (0)
+  treasure_type: None
+  abilities:
+  - name: Undead
+    text: See Carcass Crawler Issue 4, p. 31.
+  - name: Mundane damage immunity
+    text: See Carcass Crawler Issue 4, p. 31.
+  - name: Extinguish
+    text: See Carcass Crawler Issue 4, p. 31.

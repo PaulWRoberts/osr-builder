@@ -1,0 +1,20 @@
+# Offers two rules; game.yaml pins every other one.
+groups:
+  - id: fx_armour_class
+    name: Armour Class and Attack Rolls
+    kind: choose_one
+    setting: ac_system
+    options:
+      - {id: ascending, name: Ascending AC and attack bonus}
+      - {id: descending_matrix, name: Descending AC with the attack matrix}
+      - {id: descending_thac0, name: Descending AC with THAC0}
+  - id: fx_combat
+    name: Combat
+    kind: pick_any
+    rules:
+      - id: fx_variable_weapon_damage
+        name: Variable weapon damage
+        setting: variable_weapon_damage
+presets:
+  - {id: fx_standard, name: Fixture standard, rules: [fx_variable_weapon_damage], content: all,
+     choices: {ac_system: ascending}}

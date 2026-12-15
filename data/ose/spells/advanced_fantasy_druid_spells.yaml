@@ -1,0 +1,387 @@
+- id: animal_friendship
+  name: Animal Friendship
+  page: PB p154
+  level: 1
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 10'
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 154.
+- id: detect_danger
+  name: Detect Danger
+  page: PB p154
+  level: 1
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 5' per level
+  duration: 6 turns (outdoors), otherwise 3 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 154.
+- id: entangle
+  name: Entangle
+  page: PB p154
+  level: 1
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 80'
+  duration: 1 turn
+  description: See Old-School Essentials Player's Book (2026 edition), p. 154.
+- id: faerie_fire
+  name: Faerie Fire
+  page: PB p155
+  level: 1
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 60'
+  duration: 1 turn
+  description: See Old-School Essentials Player's Book (2026 edition), p. 155.
+- id: invisibility_to_animals
+  name: Invisibility to Animals
+  page: PB p155
+  level: 1
+  spell_lists:
+  - druid
+  source: ose_core
+  range: The caster or a creature touched
+  duration: 1 turn
+  description: See Old-School Essentials Player's Book (2026 edition), p. 155.
+- id: locate_plant_or_animal
+  name: Locate Plant or Animal
+  page: PB p155
+  level: 1
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 120'
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 155.
+- id: predict_weather
+  name: Predict Weather
+  page: PB p155
+  level: 1
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 1 mile diameter per level
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 155.
+- id: druid_speak_with_animals
+  name: Speak with Animals
+  page: PB p155
+  level: 1
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 30'
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 155.
+- id: barkskin
+  name: Barkskin
+  page: PB p156
+  level: 2
+  spell_lists:
+  - druid
+  source: ose_core
+  range: The caster or a creature touched
+  duration: 1 turn per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 156.
+  effects:
+  - modifiers:
+    - target: ac
+      op: add
+      value: 1
+    - target: save:all
+      op: add
+      value: 1
+      condition: non_magical
+      note: except against magical effects
+- id: druid_create_water
+  name: Create Water
+  page: PB p156
+  level: 2
+  spell_lists:
+  - druid
+  source: ose_core
+  range: Touch
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 156.
+- id: druid_cure_light_wounds
+  name: Cure Light Wounds
+  page: PB p156
+  level: 2
+  spell_lists:
+  - druid
+  source: ose_core
+  range: The caster or a creature touched
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 156.
+  reversible: true
+  reverse_name: Cause Light Wounds
+  rolls:
+  - label: Healing
+    kind: healing
+    dice: 1d6+1
+  - label: Cause Light Wounds
+    kind: damage
+    dice: 1d6+1
+    reversed: true
+    note: See Old-School Essentials Player's Book (2026 edition), p. 156.
+- id: heat_metal
+  name: Heat Metal
+  page: PB p156
+  level: 2
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 30'
+  duration: 7 rounds
+  description: See Old-School Essentials Player's Book (2026 edition), p. 156.
+- id: obscuring_mist
+  name: Obscuring Mist
+  page: PB p157
+  level: 2
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 10' per level around the caster
+  duration: 1 turn per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 157.
+- id: produce_flame
+  name: Produce Flame
+  page: PB p157
+  level: 2
+  spell_lists:
+  - druid
+  source: ose_core
+  range: The caster
+  duration: 2 turns per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 157.
+- id: slow_poison
+  name: Slow Poison
+  page: PB p157
+  level: 2
+  spell_lists:
+  - druid
+  source: ose_core
+  range: The caster or a creature touched
+  duration: 1 hour per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 157.
+- id: warp_wood
+  name: Warp Wood
+  page: PB p157
+  level: 2
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 240'
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 157.
+- id: call_lightning
+  name: Call Lightning
+  page: PB p158
+  level: 3
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 360'
+  duration: 1 turn per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 158.
+  rolls:
+  - label: Damage
+    kind: damage
+    dice: 8d6
+    note: save versus spells for half
+- id: growth_of_nature
+  name: Growth of Nature
+  page: PB p158
+  level: 3
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 120'
+  duration: 12 turns (animals) or permanent (plants)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 158.
+- id: hold_animal
+  name: Hold Animal
+  page: PB p158
+  level: 3
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 180'
+  duration: 1 turn per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 158.
+- id: protection_from_poison
+  name: Protection from Poison
+  page: PB p159
+  level: 3
+  spell_lists:
+  - druid
+  source: ose_core
+  range: The caster or a creature touched
+  duration: 1 turn per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 159.
+  effects:
+  - modifiers:
+    - target: save:vs:poisonous_breath
+      op: add
+      value: 4
+    note: See Old-School Essentials Player's Book (2026 edition), p. 159.
+- id: tree_shape
+  name: Tree Shape
+  page: PB p159
+  level: 3
+  spell_lists:
+  - druid
+  source: ose_core
+  range: The caster
+  duration: 6 turns +1 per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 159.
+- id: water_breathing
+  name: Water Breathing
+  page: PB p159
+  level: 3
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 30'
+  duration: 1 day
+  description: See Old-School Essentials Player's Book (2026 edition), p. 159.
+  reversible: true
+  reverse_name: Air Breathing
+- id: druid_cure_serious_wounds
+  name: Cure Serious Wounds
+  page: PB p160
+  level: 4
+  spell_lists:
+  - druid
+  source: ose_core
+  range: The caster or a creature touched
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 160.
+  reversible: true
+  reverse_name: Cause Serious Wounds
+  rolls:
+  - label: Healing
+    kind: healing
+    dice: 2d6+2
+  - label: Cause Serious Wounds
+    kind: damage
+    dice: 2d6+2
+    reversed: true
+    note: See Old-School Essentials Player's Book (2026 edition), p. 160.
+- id: druid_dispel_magic
+  name: Dispel Magic
+  page: PB p160
+  level: 4
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 120'
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 160.
+- id: protection_from_fire_and_lightning
+  name: Protection from Fire and Lightning
+  page: PB p160
+  level: 4
+  spell_lists:
+  - druid
+  source: ose_core
+  range: The caster or a creature touched
+  duration: 1 turn per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 160.
+- id: druid_speak_with_plants
+  name: Speak with Plants
+  page: PB p160
+  level: 4
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 30'
+  duration: 3 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 160.
+- id: summon_animals
+  name: Summon Animals
+  page: PB p161
+  level: 4
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 360'
+  duration: 3 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 161.
+- id: temperature_control
+  name: Temperature Control
+  page: PB p161
+  level: 4
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 10' around the caster
+  duration: 1 turn per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 161.
+- id: commune_with_nature
+  name: Commune with Nature
+  page: PB p162
+  level: 5
+  spell_lists:
+  - druid
+  source: ose_core
+  range: Half a mile per level
+  duration: 1 turn
+  description: See Old-School Essentials Player's Book (2026 edition), p. 162.
+- id: control_weather
+  name: Control Weather
+  page: PB p162
+  level: 5
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 240 yards around the caster
+  duration: concentration
+  description: See Old-School Essentials Player's Book (2026 edition), p. 162.
+- id: pass_plant
+  name: Pass Plant
+  page: PB p162
+  level: 5
+  spell_lists:
+  - druid
+  source: ose_core
+  range: The caster
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 162.
+- id: protection_from_plants_and_animals
+  name: Protection from Plants and Animals
+  page: PB p163
+  level: 5
+  spell_lists:
+  - druid
+  source: ose_core
+  range: The caster
+  duration: 1 turn per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 163.
+- id: transmute_rock_to_mud
+  name: Transmute Rock to Mud
+  page: PB p163
+  level: 5
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 120'
+  duration: 3d6 days / Permanent (transmute mud to rock)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 163.
+  reversible: true
+  reverse_name: Transmute Mud to Rock
+- id: wall_of_thorns
+  name: Wall of Thorns
+  page: PB p163
+  level: 5
+  spell_lists:
+  - druid
+  source: ose_core
+  range: 80'
+  duration: 1 turn per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 163.

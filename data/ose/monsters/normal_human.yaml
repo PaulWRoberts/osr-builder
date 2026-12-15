@@ -1,0 +1,36 @@
+id: normal_human
+name: Normal Human
+page: RB p97
+source: ose_core
+description: See Old-School Essentials Referee's Book (2026 edition), p. 97.
+ac: 9
+hd: ½
+attack_as_hd: NH
+save_as_hd: NH
+hp: 2
+attacks:
+- name: weapon
+  damage: 1d6
+  note: or by weapon damage die
+movement: 120' (40')
+morale: 6
+alignment: Any, usually Lawful
+xp: 5
+number_appearing: 1d4 (1d20)
+treasure_type: U
+abilities:
+- id: gaining_xp
+  name: Gaining XP
+  text: See Old-School Essentials Referee's Book (2026 edition), p. 97.
+  mechanical:
+    class_on_xp: true
+- id: hit_points
+  name: Hit points
+  text: See Old-School Essentials Referee's Book (2026 edition), p. 97.
+race_id: human
+retainer: true
+hp_con_bonus: true
+ac_dex_bonus: true
+weapons_allowed: all
+armor_allowed: all
+shields_allowed: true

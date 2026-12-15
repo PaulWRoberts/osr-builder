@@ -1,0 +1,16 @@
+# Paste into the Caddyfile that already serves Foundry VTT, then:
+#     sudo caddy validate --config /etc/caddy/Caddyfile
+#     sudo systemctl reload caddy
+# Caddy obtains and renews each certificate automatically once the DNS record
+# for that name points at the instance and ports 80/443 are reachable.
+# Every host here must also be in AOSE_SITES in docker-compose.yml.
+
+builder.dungeoncrawl.quest, ose.dungeoncrawl.quest, dolmenwood.dungeoncrawl.quest {
+	reverse_proxy 127.0.0.1:8000
+}
+
+# The retired name, optional: redirect it so old links still work. It is not
+# in AOSE_SITES, so the deploy's smoke check doesn't fetch it.
+ose-builder.dungeoncrawl.quest {
+	redir https://builder.dungeoncrawl.quest{uri} permanent
+}

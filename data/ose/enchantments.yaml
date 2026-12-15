@@ -1,0 +1,1154 @@
+- id: generic_plus_1
+  page: RB p236
+  name_template: '{base} +1'
+  kind: weapon
+  applies_to:
+    include:
+    - any_weapon
+    exclude:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: sword_plus_1
+  page: RB p224
+  name_template: '{base} +1'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+- id: sword_plus_1_vs_undead
+  page: RB p224
+  name_template: '{base} +1, +3 vs Undead'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  conditional_bonus:
+    vs: undead
+    bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+- id: short_sword_of_quickness
+  page: RB p225
+  source: ose_core
+  name_template: '{base} +2, Quickness'
+  kind: weapon
+  applies_to:
+    include:
+    - short_sword
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 225.
+- id: luck_blade
+  page: RB p227
+  source: ose_core
+  name_template: '{base} +1, Luck Blade'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  modifiers:
+  - target: save:all
+    op: add
+    value: 1
+  charge_dice: 1d4
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 227.
+- id: trident_fish_command
+  page: RB p239
+  source: ose_core
+  name_template: '{base} +1, Fish Command'
+  kind: weapon
+  applies_to:
+    include:
+    - trident
+  magic_bonus: 1
+  charge_dice: 1d4+16
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 239.
+- id: armour_plus_1
+  page: RB p160
+  name_template: '{base} +1'
+  kind: armor
+  applies_to:
+    include:
+    - any_armour
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 160.
+- id: shield_plus_1
+  page: RB p160
+  name_template: '{base} +1'
+  kind: shield
+  applies_to:
+    include:
+    - any_shield
+  magic_bonus: 1
+- id: arrows_plus_1
+  page: RB p236
+  name_template: '{base} +1'
+  kind: ammunition
+  applies_to:
+    include:
+    - arrow
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: arrows_plus_2
+  page: RB p236
+  name_template: '{base} +2'
+  kind: ammunition
+  applies_to:
+    include:
+    - arrow
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: arrow_slaying
+  page: RB p237
+  source: ose_core
+  name_template: '{base} of Slaying'
+  kind: ammunition
+  applies_to:
+    include:
+    - arrow
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 237.
+- id: crossbow_bolts_plus_1
+  page: RB p236
+  name_template: '{base} +1'
+  kind: ammunition
+  applies_to:
+    include:
+    - crossbow_bolt
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: crossbow_bolts_plus_2
+  page: RB p236
+  name_template: '{base} +2'
+  kind: ammunition
+  applies_to:
+    include:
+    - crossbow_bolt
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: sling_bullet_impact
+  page: RB p236
+  source: ose_core
+  name_template: '{base} +1, Impact'
+  kind: ammunition
+  applies_to:
+    include:
+    - sling_stone
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: armour_plus_2
+  page: RB p160
+  name_template: '{base} +2'
+  kind: armor
+  applies_to:
+    include:
+    - any_armour
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 160.
+- id: armour_plus_3
+  page: RB p160
+  name_template: '{base} +3'
+  kind: armor
+  applies_to:
+    include:
+    - any_armour
+  magic_bonus: 3
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 160.
+- id: cursed_armour_minus_1
+  page: RB p161
+  name_template: '{base} -1'
+  kind: armor
+  applies_to:
+    include:
+    - any_armour
+  magic_bonus: -1
+  cursed: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 161.
+- id: cursed_armour_minus_2
+  page: RB p161
+  name_template: '{base} -2'
+  kind: armor
+  applies_to:
+    include:
+    - any_armour
+  magic_bonus: -2
+  cursed: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 161.
+- id: cursed_armour_ac_9
+  page: RB p160
+  name_template: '{base} (Cursed, AC 9)'
+  kind: armor
+  applies_to:
+    include:
+    - any_armour
+  magic_bonus: 0
+  cursed: true
+  modifiers:
+  - target: ac
+    op: set
+    value: 9
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 160.
+- id: shield_plus_2
+  page: RB p160
+  name_template: '{base} +2'
+  kind: shield
+  applies_to:
+    include:
+    - any_shield
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 160.
+- id: shield_plus_3
+  page: RB p160
+  name_template: '{base} +3'
+  kind: shield
+  applies_to:
+    include:
+    - any_shield
+  magic_bonus: 3
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 160.
+- id: cursed_shield_minus_2
+  page: RB p161
+  name_template: '{base} -2'
+  kind: shield
+  applies_to:
+    include:
+    - any_shield
+  magic_bonus: -2
+  cursed: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 161.
+- id: cursed_shield_ac_9
+  page: RB p160
+  name_template: '{base} (Cursed, AC 9)'
+  kind: shield
+  applies_to:
+    include:
+    - any_shield
+  magic_bonus: 0
+  cursed: true
+  modifiers:
+  - target: ac
+    op: set
+    value: 9
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 160.
+- id: sword_minus_1_berserker
+  page: RB p225
+  source: ose_core
+  name_template: '{base} -1, Berserker'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: -1
+  cursed: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 225.
+- id: sword_minus_1_cursed
+  page: RB p224
+  name_template: '{base} -1, Cursed'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: -1
+  cursed: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+- id: sword_minus_2_cursed
+  page: RB p224
+  name_template: '{base} -2, Cursed'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: -2
+  cursed: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+- id: sword_plus_1_vs_lycanthropes
+  page: RB p224
+  name_template: '{base} +1, +2 vs Lycanthropes'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  conditional_bonus:
+    vs: lycanthropes
+    bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+- id: sword_plus_1_vs_spell_users
+  page: RB p224
+  name_template: '{base} +1, +2 vs Spell Users'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  conditional_bonus:
+    vs: spell users
+    bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+- id: sword_plus_1_vs_dragons
+  page: RB p224
+  name_template: '{base} +1, +3 vs Dragons'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  conditional_bonus:
+    vs: dragons
+    bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+- id: sword_plus_1_vs_enchanted
+  page: RB p224
+  name_template: '{base} +1, +3 vs Enchanted Creatures'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  conditional_bonus:
+    vs: enchanted creatures
+    bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+- id: sword_plus_1_vs_regenerating
+  page: RB p224
+  name_template: '{base} +1, +3 vs Regenerating Creatures'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  conditional_bonus:
+    vs: regenerating creatures
+    bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+- id: sword_plus_1_vs_reptiles
+  page: RB p224
+  source: ose_core
+  name_template: '{base} +1, +3 vs Reptiles'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  conditional_bonus:
+    vs: reptiles
+    bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+- id: sword_plus_1_vs_shapechangers
+  page: RB p224
+  source: ose_core
+  name_template: '{base} +1, +3 vs Shape Changers'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  conditional_bonus:
+    vs: shape changers
+    bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+- id: sword_dragon_slayer
+  page: RB p225
+  source: ose_core
+  name_template: '{base} +1, Dragon Slayer'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 225.
+- id: sword_energy_drain
+  page: RB p225
+  name_template: '{base} +1, Energy Drain'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  charge_dice: 1d4+4
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 225.
+- id: sword_flaming
+  page: RB p226
+  name_template: '{base} +1, Flaming'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 226.
+- id: sword_frost_brand
+  page: RB p226
+  source: ose_core
+  name_template: '{base} +1, Frost Brand'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 226.
+- id: sword_giant_slayer
+  page: RB p227
+  source: ose_core
+  name_template: '{base} +1, Giant Slayer'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 227.
+- id: sword_light
+  page: RB p227
+  name_template: '{base} +1, Light'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 227.
+- id: sword_locate_objects
+  page: RB p227
+  name_template: '{base} +1, Locate Objects'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 227.
+- id: sword_sharpness
+  page: RB p227
+  source: ose_core
+  name_template: '{base} +1, Sharpness'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 227.
+- id: sword_sun_blade
+  page: RB p227
+  source: ose_core
+  name_template: '{base} +1, Sun Blade'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 227.
+- id: sword_wishes
+  page: RB p228
+  name_template: '{base} +1, Wishes'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  charge_dice: 1d4
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 228.
+- id: sword_wounding
+  page: RB p228
+  source: ose_core
+  name_template: '{base} +1, Wounding'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 228.
+- id: sword_plus_2
+  page: RB p224
+  name_template: '{base} +2'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+- id: sword_charm_person
+  page: RB p228
+  name_template: '{base} +2, Charm Person'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 228.
+- id: sword_dancing
+  page: RB p228
+  source: ose_core
+  name_template: '{base} +2, Dancing'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 228.
+- id: sword_nine_lives_stealer
+  page: RB p229
+  source: ose_core
+  name_template: '{base} +2, Nine Lives Stealer'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 2
+  max_charges: 9
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 229.
+- id: sword_venger
+  page: RB p229
+  source: ose_core
+  name_template: '{base} +2, Venger'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 229.
+- id: sword_vorpal
+  page: RB p229
+  source: ose_core
+  name_template: '{base} +2, Vorpal'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 229.
+- id: sword_plus_3
+  page: RB p224
+  name_template: '{base} +3'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 3
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+- id: sword_defender
+  page: RB p229
+  source: ose_core
+  name_template: '{base} +3, Defender'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 3
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 229.
+- id: sword_holy_avenger
+  page: RB p229
+  source: ose_core
+  name_template: '{base} +3, Holy Avenger'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 3
+  modifiers:
+  - target: save:spells
+    op: add
+    value: 4
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 229.
+- id: axe_plus_1
+  page: RB p236
+  name_template: '{base} +1'
+  kind: weapon
+  applies_to:
+    include:
+    - axe
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: axe_plus_2
+  page: RB p236
+  name_template: '{base} +2'
+  kind: weapon
+  applies_to:
+    include:
+    - axe
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: bow_plus_1
+  page: RB p236
+  name_template: '{base} +1'
+  kind: weapon
+  applies_to:
+    include:
+    - bow
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: crossbow_distance
+  page: RB p237
+  source: ose_core
+  name_template: '{base} +1, Distance'
+  kind: weapon
+  applies_to:
+    include:
+    - crossbow
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 237.
+- id: crossbow_speed
+  page: RB p237
+  source: ose_core
+  name_template: '{base} +1, Speed'
+  kind: weapon
+  applies_to:
+    include:
+    - crossbow
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 237.
+- id: crossbow_accuracy
+  page: RB p237
+  source: ose_core
+  name_template: '{base} +2, Accuracy'
+  kind: weapon
+  applies_to:
+    include:
+    - crossbow
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 237.
+- id: dagger_plus_1
+  page: RB p236
+  name_template: '{base} +1'
+  kind: weapon
+  applies_to:
+    include:
+    - dagger
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: dagger_buckle
+  page: RB p237
+  source: ose_core
+  name_template: '{base} +1, Buckle'
+  kind: weapon
+  applies_to:
+    include:
+    - dagger
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 237.
+- id: dagger_throwing
+  page: RB p237
+  source: ose_core
+  name_template: '{base} +1, Throwing'
+  kind: weapon
+  applies_to:
+    include:
+    - dagger
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 237.
+- id: dagger_venomous
+  page: RB p237
+  source: ose_core
+  name_template: '{base} +1, Venomous'
+  kind: weapon
+  applies_to:
+    include:
+    - dagger
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 237.
+- id: dagger_plus_2_vs_goblinoids
+  page: RB p236
+  name_template: '{base} +2, +3 vs Goblinoids'
+  kind: weapon
+  applies_to:
+    include:
+    - dagger
+  magic_bonus: 2
+  conditional_bonus:
+    vs: orcs, goblins, and kobolds
+    bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: dagger_biter
+  page: RB p237
+  source: ose_core
+  name_template: '{base} +2, Biter'
+  kind: weapon
+  applies_to:
+    include:
+    - dagger
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 237.
+- id: javelin_of_lightning
+  page: RB p238
+  source: ose_core
+  name_template: '{base} of Lightning'
+  kind: weapon
+  applies_to:
+    include:
+    - javelin
+  magic_bonus: 0
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 238.
+- id: javelin_of_seeking
+  page: RB p238
+  source: ose_core
+  name_template: '{base} of Seeking'
+  kind: weapon
+  applies_to:
+    include:
+    - javelin
+  magic_bonus: 0
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 238.
+- id: mace_plus_1
+  page: RB p236
+  name_template: '{base} +1'
+  kind: weapon
+  applies_to:
+    include:
+    - mace
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: mace_disrupting
+  page: RB p238
+  source: ose_core
+  name_template: '{base} +1, Disrupting'
+  kind: weapon
+  applies_to:
+    include:
+    - mace
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 238.
+- id: mace_plus_2
+  page: RB p236
+  name_template: '{base} +2'
+  kind: weapon
+  applies_to:
+    include:
+    - mace
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: mace_plus_3
+  page: RB p236
+  name_template: '{base} +3'
+  kind: weapon
+  applies_to:
+    include:
+    - mace
+  magic_bonus: 3
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: sling_plus_1
+  page: RB p236
+  name_template: '{base} +1'
+  kind: weapon
+  applies_to:
+    include:
+    - sling
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: spear_backbiter
+  page: RB p238
+  source: ose_core
+  name_template: '{base} -1, Treacherous'
+  kind: weapon
+  applies_to:
+    include:
+    - spear
+  magic_bonus: -1
+  cursed: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 238.
+- id: spear_plus_1
+  page: RB p236
+  name_template: '{base} +1'
+  kind: weapon
+  applies_to:
+    include:
+    - spear
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: spear_plus_2
+  page: RB p236
+  name_template: '{base} +2'
+  kind: weapon
+  applies_to:
+    include:
+    - spear
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: spear_plus_3
+  page: RB p236
+  name_template: '{base} +3'
+  kind: weapon
+  applies_to:
+    include:
+    - spear
+  magic_bonus: 3
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: staff_growing
+  page: RB p238
+  source: ose_core
+  name_template: '{base} +1, Growing'
+  kind: weapon
+  applies_to:
+    include:
+    - staff
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 238.
+- id: trident_yearning
+  page: RB p238
+  source: ose_core
+  name_template: '{base} -2, Drowning'
+  kind: weapon
+  applies_to:
+    include:
+    - trident
+  magic_bonus: -2
+  cursed: true
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 238.
+- id: trident_submission
+  page: RB p239
+  source: ose_core
+  name_template: '{base} +1, Surrender'
+  kind: weapon
+  applies_to:
+    include:
+    - trident
+  magic_bonus: 1
+  charge_dice: 1d4+16
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 239.
+- id: trident_warning
+  page: RB p239
+  source: ose_core
+  name_template: '{base} +2, Predator Detection'
+  kind: weapon
+  applies_to:
+    include:
+    - trident
+  magic_bonus: 2
+  charge_dice: 1d6+18
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 239.
+- id: war_hammer_plus_1
+  page: RB p236
+  name_template: '{base} +1'
+  kind: weapon
+  applies_to:
+    include:
+    - war_hammer
+  magic_bonus: 1
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: war_hammer_plus_2
+  page: RB p236
+  name_template: '{base} +2'
+  kind: weapon
+  applies_to:
+    include:
+    - war_hammer
+  magic_bonus: 2
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+- id: war_hammer_dwarven_thrower
+  page: RB p239
+  name_template: '{base} +3, Dwarven Thrower'
+  kind: weapon
+  applies_to:
+    include:
+    - war_hammer
+  magic_bonus: 3
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 239.
+- id: war_hammer_thunderbolts
+  page: RB p239
+  source: ose_core
+  name_template: '{base} +3, Thunderbolts'
+  kind: weapon
+  applies_to:
+    include:
+    - war_hammer
+  magic_bonus: 3
+  description: See Old-School Essentials Referee's Book (2026 edition), p. 239.
+- id: chainmail_man_trap
+  page: DG p148
+  source: ose_demonic_grimoire
+  name_template: '{base} +1, Man-Trap'
+  kind: armor
+  applies_to:
+    include:
+    - chain_mail
+  magic_bonus: 1
+  max_charges: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 148.
+- id: armour_bleeding
+  page: DG p148
+  source: ose_demonic_grimoire
+  name_template: '{base} -1, Bleeding (Cursed)'
+  kind: armor
+  applies_to:
+    include:
+    - any_armour
+  magic_bonus: -1
+  cursed: true
+  description: See Old-School Essentials Demonic Grimoire, p. 148.
+- id: leather_hell_wolf
+  page: DG p148
+  source: ose_demonic_grimoire
+  name_template: '{base} +1, Hell-Wolf'
+  kind: armor
+  applies_to:
+    include:
+    - leather_armor
+  magic_bonus: 1
+  max_charges: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 148.
+- id: leather_shardblast
+  page: DG p149
+  source: ose_demonic_grimoire
+  name_template: '{base} +2, Shardblast'
+  kind: armor
+  applies_to:
+    include:
+    - leather_armor
+  magic_bonus: 2
+  description: See Old-School Essentials Demonic Grimoire, p. 149.
+- id: plate_demon_skin
+  page: DG p149
+  source: ose_demonic_grimoire
+  name_template: '{base} +2, Demon Skin (Cursed)'
+  kind: armor
+  applies_to:
+    include:
+    - plate_mail
+  magic_bonus: 2
+  cursed: true
+  modifiers:
+  - target: save:vs:fire
+    op: add
+    value: 2
+    source: Demon Skin
+  description: See Old-School Essentials Demonic Grimoire, p. 149.
+- id: plate_martyr
+  page: DG p149
+  source: ose_demonic_grimoire
+  name_template: '{base} +2, Martyr'
+  kind: armor
+  applies_to:
+    include:
+    - plate_mail
+  magic_bonus: 2
+  description: See Old-School Essentials Demonic Grimoire, p. 149.
+- id: shield_chaos
+  page: DG p149
+  source: ose_demonic_grimoire
+  name_template: '{base} +1, Chaos'
+  kind: shield
+  applies_to:
+    include:
+    - shield
+  magic_bonus: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 149.
+- id: shield_hungering
+  page: DG p149
+  source: ose_demonic_grimoire
+  name_template: '{base} +2, Hungering'
+  kind: shield
+  applies_to:
+    include:
+    - shield
+  magic_bonus: 2
+  description: See Old-School Essentials Demonic Grimoire, p. 149.
+- id: sword_brimstone
+  page: DG p162
+  source: ose_demonic_grimoire
+  name_template: '{base} +1, Brimstone'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  max_charges: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 162.
+- id: sword_cinereal
+  page: DG p162
+  source: ose_demonic_grimoire
+  name_template: '{base} +1, Cinereal'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 162.
+- id: sword_emboldening
+  page: DG p162
+  source: ose_demonic_grimoire
+  name_template: '{base} +1, Emboldening'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 162.
+- id: sword_festering
+  page: DG p162
+  source: ose_demonic_grimoire
+  name_template: '{base} +1, Festering'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 162.
+- id: sword_gnashing
+  page: DG p163
+  source: ose_demonic_grimoire
+  name_template: '{base} +1, Gnashing'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 163.
+- id: sword_soul_taker
+  page: DG p163
+  source: ose_demonic_grimoire
+  name_template: '{base} +2, Soul Taker (Cursed)'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 2
+  cursed: true
+  description: See Old-School Essentials Demonic Grimoire, p. 163.
+- id: sword_torturer
+  page: DG p163
+  source: ose_demonic_grimoire
+  name_template: '{base} +2, Torturer'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 2
+  description: See Old-School Essentials Demonic Grimoire, p. 163.
+- id: sword_unholy_reaver
+  page: DG p163
+  source: ose_demonic_grimoire
+  name_template: '{base} +3, Unholy Reaver'
+  kind: weapon
+  applies_to:
+    include:
+    - sword
+  magic_bonus: 1
+  modifiers:
+  - target: attack
+    op: add
+    value: 2
+    condition: chaotic_clerical_caster_wielding_this_sword
+    source: Unholy Reaver
+  - target: damage
+    op: add
+    value: 2
+    condition: chaotic_clerical_caster_wielding_this_sword
+    source: Unholy Reaver
+  - target: save:all
+    op: add
+    value: 4
+    condition: chaotic_clerical_caster_against_magic
+    source: Unholy Reaver
+  description: See Old-School Essentials Demonic Grimoire, p. 163.
+- id: sword_imp_blade
+  page: DG p163
+  source: ose_demonic_grimoire
+  name_template: '{base} +2, Imp-Blade'
+  kind: weapon
+  applies_to:
+    include:
+    - two_handed_sword
+  magic_bonus: 2
+  max_charges: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 163.
+- id: arrow_infernal
+  page: DG p164
+  source: ose_demonic_grimoire
+  name_template: Arrow +1, Infernal
+  kind: ammunition
+  applies_to:
+    include:
+    - arrow
+  magic_bonus: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 164.
+- id: arrow_heart_seeking
+  page: DG p164
+  source: ose_demonic_grimoire
+  name_template: Arrow of Heart-Seeking
+  kind: ammunition
+  applies_to:
+    include:
+    - arrow
+  magic_bonus: 0
+  description: See Old-School Essentials Demonic Grimoire, p. 164.
+- id: axe_hells_midwife
+  page: DG p164
+  source: ose_demonic_grimoire
+  name_template: Battle Axe +2, Hell’s Midwife
+  kind: weapon
+  applies_to:
+    include:
+    - battle_axe
+  magic_bonus: 2
+  description: See Old-School Essentials Demonic Grimoire, p. 164.
+- id: chain_infernal
+  page: DG p164
+  source: ose_demonic_grimoire
+  name_template: Chain +1, Infernal
+  kind: weapon
+  applies_to:
+    include:
+    - chain
+  magic_bonus: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 164.
+- id: dagger_berserker
+  page: DG p165
+  source: ose_demonic_grimoire
+  name_template: Dagger +1, Berserker
+  kind: weapon
+  applies_to:
+    include:
+    - dagger
+  magic_bonus: 1
+  max_charges: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 165.
+- id: dagger_bloody_eye
+  page: DG p165
+  source: ose_demonic_grimoire
+  name_template: Dagger +1, Bloody Eye
+  kind: weapon
+  applies_to:
+    include:
+    - dagger
+  magic_bonus: 1
+  max_charges: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 165.
+- id: dagger_inquisitor
+  page: DG p165
+  source: ose_demonic_grimoire
+  name_template: Dagger +1, Inquisitor
+  kind: weapon
+  applies_to:
+    include:
+    - dagger
+  magic_bonus: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 165.
+- id: mace_crushing
+  page: DG p165
+  source: ose_demonic_grimoire
+  name_template: Mace +1, Crushing
+  kind: weapon
+  applies_to:
+    include:
+    - mace
+  magic_bonus: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 165.
+- id: spear_demon_barb
+  page: DG p165
+  source: ose_demonic_grimoire
+  name_template: Spear +1, Demon Barb
+  kind: weapon
+  applies_to:
+    include:
+    - spear
+  magic_bonus: 1
+  max_charges: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 165.
+- id: whip_serpentine
+  page: DG p165
+  source: ose_demonic_grimoire
+  name_template: Whip +1, Serpentine
+  kind: weapon
+  applies_to:
+    include:
+    - whip
+  magic_bonus: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 165.

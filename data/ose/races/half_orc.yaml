@@ -1,0 +1,48 @@
+id: half_orc
+name: Half-Orc
+page: PB p38
+source: ose_core
+ability_modifiers:
+  CHA: -2
+  CON: 1
+  STR: 1
+infravision: 60
+languages:
+- common
+- orcish
+allowed_classes:
+- acrobat
+- assassin
+- chaos_knight
+- cleric
+- cultist
+- demon_hunter
+- fighter
+- thief
+class_level_caps:
+  acrobat: 8
+  assassin: 8
+  chaos_knight: 10
+  cleric: 4
+  cultist: 6
+  demon_hunter: 8
+  fighter: 10
+  thief: 8
+features:
+- id: ability_modifiers
+  name: Ability Modifiers
+  text: See Old-School Essentials Player's Book (2026 edition), p. 38.
+- id: half_orc_distrust
+  name: Distrust
+  text: See Old-School Essentials Player's Book (2026 edition), p. 38.
+  mechanical:
+    retainer_loyalty_modifier:
+      value: -1
+      except_same_race: true
+age_lifespan:
+  starting:
+    base: 15
+    dice: 1d4
+  lifespan:
+    base: 70
+    dice: 2d20

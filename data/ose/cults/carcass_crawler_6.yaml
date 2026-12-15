@@ -1,0 +1,99 @@
+- id: assedh
+  name: Assedh
+  epithet: the Rich God
+  source: carcass_crawler_6
+  page: CC6 p10
+  deity_alignment: neutral
+  deity_alignment_note: See Carcass Crawler Issue 6, p. 10.
+  alignments:
+  - law
+  - neutral
+  - chaos
+  description: See Carcass Crawler Issue 6, p. 10.
+  depiction: See Carcass Crawler Issue 6, p. 10.
+  domain: See Carcass Crawler Issue 6, p. 10.
+  holy_symbol: See Carcass Crawler Issue 6, p. 10.
+  worshippers: See Carcass Crawler Issue 6, p. 10.
+  holy_garb: See Carcass Crawler Issue 6, p. 10.
+  prayer: See Carcass Crawler Issue 6, p. 10.
+  strictures: See Carcass Crawler Issue 6, p. 10.
+  alternative_spells:
+  - spell: assedh_bless_pick
+    replaces: resist_cold
+  - spell: assedh_vaultpockets
+    replaces: snake_charm
+  - spell: assedh_locate_precious_metals
+    replaces: growth_of_animal
+  - spell: assedh_secret_chest
+    replaces: insect_plague
+  marks:
+    1: See Carcass Crawler Issue 6, p. 10.
+    2: See Carcass Crawler Issue 6, p. 10.
+    3: See Carcass Crawler Issue 6, p. 10.
+    4: See Carcass Crawler Issue 6, p. 10.
+    5: See Carcass Crawler Issue 6, p. 10.
+- id: barg
+  name: Barg
+  epithet: Lord of Crushing Earth
+  source: carcass_crawler_6
+  page: CC6 p12
+  deity_alignment: chaos
+  alignments:
+  - neutral
+  - chaos
+  description: See Carcass Crawler Issue 6, p. 12.
+  depiction: See Carcass Crawler Issue 6, p. 12.
+  domain: See Carcass Crawler Issue 6, p. 12.
+  holy_symbol: See Carcass Crawler Issue 6, p. 12.
+  worshippers: See Carcass Crawler Issue 6, p. 12.
+  holy_garb: See Carcass Crawler Issue 6, p. 12.
+  prayer: See Carcass Crawler Issue 6, p. 12.
+  strictures: See Carcass Crawler Issue 6, p. 12.
+  alternative_spells:
+  - spell: barg_bury
+    replaces: purify_food_and_water
+  - spell: barg_earthen_grasp
+    replaces: hold_person
+  - spell: barg_tremorsense
+    replaces: growth_of_animal
+  - spell: barg_rockfall
+    replaces: insect_plague
+  marks:
+    1: See Carcass Crawler Issue 6, p. 12.
+    2: See Carcass Crawler Issue 6, p. 12.
+    3: See Carcass Crawler Issue 6, p. 12.
+    4: See Carcass Crawler Issue 6, p. 12.
+    5: See Carcass Crawler Issue 6, p. 12.
+- id: ghredga
+  name: Ghredga
+  epithet: Lady of Sanctuary
+  source: carcass_crawler_6
+  page: CC6 p14
+  deity_alignment: law
+  alignments:
+  - law
+  - neutral
+  - chaos
+  description: See Carcass Crawler Issue 6, p. 14.
+  depiction: See Carcass Crawler Issue 6, p. 14.
+  domain: See Carcass Crawler Issue 6, p. 14.
+  holy_symbol: See Carcass Crawler Issue 6, p. 14.
+  worshippers: See Carcass Crawler Issue 6, p. 14.
+  holy_garb: See Carcass Crawler Issue 6, p. 14.
+  prayer: See Carcass Crawler Issue 6, p. 14.
+  strictures: See Carcass Crawler Issue 6, p. 14.
+  alternative_spells:
+  - spell: ghredga_shield_of_sanctuary
+    replaces: purify_food_and_water
+  - spell: ghredga_mirror_shield
+    replaces: growth_of_animal
+  - spell: ghredga_dome_of_protection
+    replaces: cleric_speak_with_plants
+  - spell: ghredga_wall_of_stone
+    replaces: insect_plague
+  marks:
+    1: See Carcass Crawler Issue 6, p. 14.
+    2: See Carcass Crawler Issue 6, p. 14.
+    3: See Carcass Crawler Issue 6, p. 14.
+    4: See Carcass Crawler Issue 6, p. 14.
+    5: See Carcass Crawler Issue 6, p. 14.

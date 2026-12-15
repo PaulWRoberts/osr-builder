@@ -1,0 +1,156 @@
+- id: cantrip_book_leaf
+  page: CC5 p10
+  name: Book Leaf
+  level: 0
+  spell_lists:
+  - magic_user
+  - illusionist
+  source: carcass_crawler_5
+  rule: cantrips
+  range: 10'
+  duration: Concentration
+  description: See Carcass Crawler Issue 5, p. 10.
+- id: cantrip_cleaning_brush
+  page: CC5 p10
+  name: Cleaning Brush
+  level: 0
+  spell_lists:
+  - magic_user
+  - illusionist
+  source: carcass_crawler_5
+  rule: cantrips
+  range: Touch
+  duration: 1 turn
+  description: See Carcass Crawler Issue 5, p. 10.
+- id: cantrip_coloured_flame
+  page: CC5 p10
+  name: Coloured Flame
+  level: 0
+  spell_lists:
+  - magic_user
+  - illusionist
+  source: carcass_crawler_5
+  rule: cantrips
+  range: 20'
+  duration: 1 turn
+  description: See Carcass Crawler Issue 5, p. 10.
+- id: cantrip_floating_trinket
+  page: CC5 p10
+  name: Floating Trinket
+  level: 0
+  spell_lists:
+  - magic_user
+  - illusionist
+  source: carcass_crawler_5
+  rule: cantrips
+  range: 10'
+  duration: Concentration
+  description: See Carcass Crawler Issue 5, p. 10.
+- id: cantrip_magic_quill
+  page: CC5 p11
+  name: Magic Quill
+  level: 0
+  spell_lists:
+  - magic_user
+  - illusionist
+  source: carcass_crawler_5
+  rule: cantrips
+  range: 10'
+  duration: Concentration
+  description: See Carcass Crawler Issue 5, p. 11.
+- id: cantrip_open_close_portal
+  page: CC5 p11
+  name: Open / Close Portal
+  level: 0
+  spell_lists:
+  - magic_user
+  - illusionist
+  source: carcass_crawler_5
+  rule: cantrips
+  range: 20'
+  duration: Instant
+  description: See Carcass Crawler Issue 5, p. 11.
+- id: cantrip_rune
+  page: CC5 p11
+  name: Rune
+  level: 0
+  spell_lists:
+  - magic_user
+  - illusionist
+  source: carcass_crawler_5
+  rule: cantrips
+  range: Touch
+  duration: 1 turn
+  description: See Carcass Crawler Issue 5, p. 11.
+- id: cantrip_sense_magic
+  page: CC5 p11
+  name: Sense Magic
+  level: 0
+  spell_lists:
+  - magic_user
+  - illusionist
+  source: carcass_crawler_5
+  rule: cantrips
+  range: Touch
+  duration: Concentration
+  description: See Carcass Crawler Issue 5, p. 11.
+- id: cantrip_smoke_rings
+  page: CC5 p11
+  name: Smoke Rings
+  level: 0
+  spell_lists:
+  - magic_user
+  - illusionist
+  source: carcass_crawler_5
+  rule: cantrips
+  range: The caster
+  duration: Concentration
+  description: See Carcass Crawler Issue 5, p. 11.
+- id: cantrip_spark
+  page: CC5 p11
+  name: Spark
+  level: 0
+  spell_lists:
+  - magic_user
+  - illusionist
+  source: carcass_crawler_5
+  rule: cantrips
+  range: Touch
+  duration: Instant
+  description: See Carcass Crawler Issue 5, p. 11.
+- id: cantrip_vanish
+  page: CC5 p11
+  name: Vanish
+  level: 0
+  spell_lists:
+  - magic_user
+  - illusionist
+  source: carcass_crawler_5
+  rule: cantrips
+  range: Touch
+  duration: 1 round
+  description: See Carcass Crawler Issue 5, p. 11.
+- id: cantrip_wizard_flame
+  page: CC5 p11
+  name: Wizard Flame
+  level: 0
+  spell_lists:
+  - magic_user
+  - illusionist
+  source: carcass_crawler_5
+  rule: cantrips
+  range: Touch
+  duration: Concentration
+  description: See Carcass Crawler Issue 5, p. 11.
+- id: read_magic_cantrip
+  page: CC5 p11
+  name: Read Magic
+  level: 0
+  spell_lists:
+  - magic_user
+  - illusionist
+  source: carcass_crawler_5
+  rule: read_magic_cantrip
+  range: The caster
+  duration: 1 turn
+  description: See Carcass Crawler Issue 5, p. 11.

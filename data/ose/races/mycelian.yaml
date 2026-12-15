@@ -1,0 +1,60 @@
+id: mycelian
+page: CC3 p12
+name: Mycelian
+source: carcass_crawler_3
+ability_requirements:
+  CON: 9
+ability_modifiers:
+  DEX: -1
+  WIS: 1
+infravision: 60
+languages:
+- common
+- deepcommon
+allowed_classes:
+- assassin
+- cleric
+- druid
+- fighter
+- illusionist
+- thief
+class_level_caps:
+  assassin: 4
+  cleric: 5
+  druid: 5
+  fighter: 6
+  illusionist: 4
+  thief: 4
+features:
+- id: ability_modifiers
+  name: Ability Modifiers
+  text: See Carcass Crawler Issue 3, p. 12.
+- id: fungal_spores
+  name: Fungal Spores
+  text: See Carcass Crawler Issue 3, p. 12.
+  daily_uses:
+    per_day: 1
+- id: infravision
+  name: Infravision
+  text: See Carcass Crawler Issue 3, p. 12.
+  mechanical:
+    infravision_feet: 60
+- id: light_sensitivity
+  name: Light Sensitivity
+  text: See Carcass Crawler Issue 3, p. 12.
+  state:
+    id: bright_light
+    name: In bright light
+  granted_modifiers:
+  - target: ac
+    op: add
+    value: -1
+  - target: attack
+    op: add
+    value: -2
+- id: telepathic_communication
+  name: Telepathic Communication
+  text: See Carcass Crawler Issue 3, p. 12.
+- id: rest_and_sustenance
+  name: Rest and Sustenance
+  text: See Carcass Crawler Issue 3, p. 12.

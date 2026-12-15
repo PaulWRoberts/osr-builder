@@ -1,0 +1,225 @@
+- id: ose_gem_value
+  name: Gem Values
+  kind: treasure
+  group: Treasure
+  source: ose_core
+  page: RB p156
+  die: 1d20
+  entries:
+  - roll: 1-4
+    text: 10gp
+  - roll: 5-9
+    text: 50gp
+  - roll: 10-15
+    text: 100gp
+  - roll: 16-19
+    text: 500gp
+  - roll: 20
+    text: 1,000gp
+- id: ose_gem_type_10gp
+  name: 'Gem Types by Value (Optional): 10gp'
+  kind: treasure
+  group: Treasure
+  source: ose_core
+  page: RB p156
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Azurite
+  - roll: 2
+    text: Banded agate
+  - roll: 3
+    text: Clear quartz
+  - roll: 4
+    text: Eye agate
+  - roll: 5
+    text: Hematite
+  - roll: 6
+    text: Lapis lazuli
+  - roll: 7
+    text: Malachite
+  - roll: 8
+    text: Moss agate
+  - roll: 9
+    text: Obsidian
+  - roll: 10
+    text: Rhodochrosite
+  - roll: 11
+    text: Tiger eye
+  - roll: 12
+    text: Turquoise
+- id: ose_gem_type_50gp
+  name: 'Gem Types by Value (Optional): 50gp'
+  kind: treasure
+  group: Treasure
+  source: ose_core
+  page: RB p156
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Bloodstone
+  - roll: 2
+    text: Carnelian
+  - roll: 3
+    text: Chalcedony
+  - roll: 4
+    text: Chrysoprase
+  - roll: 5
+    text: Citrine
+  - roll: 6
+    text: Jasper
+  - roll: 7
+    text: Moonstone
+  - roll: 8
+    text: Onyx
+  - roll: 9
+    text: Rose quartz
+  - roll: 10
+    text: Sardonyx
+  - roll: 11
+    text: Smoky quartz
+  - roll: 12
+    text: Zircon
+- id: ose_gem_type_100gp
+  name: 'Gem Types by Value (Optional): 100gp'
+  kind: treasure
+  group: Treasure
+  source: ose_core
+  page: RB p156
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Amber
+  - roll: 2
+    text: Amethyst
+  - roll: 3
+    text: Ametrine
+  - roll: 4
+    text: Chrysoberyl
+  - roll: 5
+    text: Coral
+  - roll: 6
+    text: Grey ioun
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 156.
+  - roll: 7
+    text: Jade
+  - roll: 8
+    text: Jet
+  - roll: 9
+    text: Kunzite
+  - roll: 10
+    text: Red garnet
+  - roll: 11
+    text: Tourmaline
+  - roll: 12
+    text: Violet spinel
+- id: ose_gem_type_500gp
+  name: 'Gem Types by Value (Optional): 500gp'
+  kind: treasure
+  group: Treasure
+  source: ose_core
+  page: RB p156
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Amber + insect
+  - roll: 2
+    text: Aquamarine
+  - roll: 3
+    text: Beryl
+  - roll: 4
+    text: Blue spinel
+  - roll: 5
+    text: Chrysolite
+  - roll: 6
+    text: Diamond
+  - roll: 7
+    text: Pearl
+  - roll: 8
+    text: Peridot
+  - roll: 9
+    text: Red spinel
+  - roll: 10
+    text: Shining ioun
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 156.
+  - roll: 11
+    text: Topaz
+  - roll: 12
+    text: Violet garnet
+- id: ose_gem_type_1_000gp
+  name: 'Gem Types by Value (Optional): 1,000gp'
+  kind: treasure
+  group: Treasure
+  source: ose_core
+  page: RB p156
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Black opal
+  - roll: 2
+    text: Black pearl
+  - roll: 3
+    text: Black sapphire
+  - roll: 4
+    text: Blue diamond
+  - roll: 5
+    text: Emerald
+  - roll: 6
+    text: Fire opal
+  - roll: 7
+    text: Jacinth
+  - roll: 8
+    text: Opal
+  - roll: 9
+    text: Ruby
+  - roll: 10
+    text: Sapphire
+  - roll: 11
+    text: Star ruby
+  - roll: 12
+    text: Star sapphire
+- id: ose_jewellery_type
+  name: Jewellery Type (Optional)
+  kind: treasure
+  group: Treasure
+  source: ose_core
+  page: RB p157
+  die: 1d100
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 157.
+  entries:
+  - roll: 1-3
+    text: Anklet
+  - roll: 4-8
+    text: Armlet
+  - roll: 9-16
+    text: Bracelet
+  - roll: 17-24
+    text: Brooch
+  - roll: 25-27
+    text: Buckle
+  - roll: 28-31
+    text: Choker
+  - roll: 32-34
+    text: Circlet
+  - roll: 35-36
+    text: Coronet
+  - roll: 37-38
+    text: Crown
+  - roll: 39-41
+    text: Diadem
+  - roll: 42-49
+    text: Earrings
+  - roll: 50-54
+    text: Hairpin
+  - roll: 55-60
+    text: Locket
+  - roll: 61-68
+    text: Medallion
+  - roll: 69-78
+    text: Necklace
+  - roll: 79-88
+    text: Pendant
+  - roll: 89-98
+    text: Ring
+  - roll: 99-100
+    text: Tiara

@@ -1,0 +1,141 @@
+{# Read-only game data only. Never render note/role fields or mutation controls. #}
+{% macro detail(card) -%}
+{% if card %}
+{% if card.stats %}<p class="small">{% for stat in card.stats %}<strong>{{ stat.label }}:</strong> {{ stat.value }}{% if not loop.last %}; {% endif %}{% endfor %}</p>{% endif %}
+{% if card.description %}<p class="feature-text" style="white-space:pre-wrap">{{ card.description | inert_text }}</p>{% endif %}
+{% endif %}
+{%- endmacro %}
+
+{% macro attacks(rows) -%}
+<table>
+  <thead><tr><th>Attack</th><th>To hit</th><th>Damage</th><th>Range / state</th></tr></thead>
+  <tbody>{% for attack in rows %}
+  <tr><td>{{ attack.name }}{% if attack.hand %} ({{ attack.hand }} hand){% endif %}</td>
+      <td>{{ '%+d'|format(attack.to_hit_ascending) }}{% if not attack.proficient %} (non-proficient){% endif %}</td>
+      <td>{{ attack.damage }}</td>
+      <td>{% if attack.range_ft %}{{ attack.range_ft|join(' / ') }} ft{% else %}Melee{% endif %}{% if attack.unloaded %}; {{ attack.unloaded_label }}{% elif attack.loaded_ammo_name %}; {{ attack.loaded_ammo_name }}{% endif %}</td></tr>
+  {% if attack.conditional %}<tr><td>{{ attack.conditional.label }}</td><td>{{ '%+d'|format(attack.conditional.to_hit_ascending) }}</td><td>{{ attack.conditional.damage }}</td><td>Conditional</td></tr>{% endif %}
+  {% endfor %}</tbody>
+</table>
+{% if rows and rows[0].matrix and sheet.attack_matrix %}
+<table class="attack-matrix">
+  <caption>Roll needed to hit AC (attack matrix, modifiers applied)</caption>
+  <thead><tr><th>Attack</th>{% for c in sheet.attack_matrix %}<th class="num">{{ c.ac if c.ac >= 0 else '−' ~ (-c.ac) }}</th>{% endfor %}</tr></thead>
+  <tbody>{% for attack in rows %}<tr><td>{{ attack.name }}</td>{% for roll in attack.matrix %}<td class="num">{{ roll }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+</table>
+{% endif %}
+{%- endmacro %}
+
+<section class="section">
+  <h2>Attack profiles</h2>
+  {{ attacks(sheet.attacks) }}
+  {% for quality in sheet.weapon_qualities_reference %}<p class="small"><strong>{{ quality.name }}:</strong> {{ quality.description }}</p>{% endfor %}
+</section>
+
+<section class="section">
+  <h2>Ability references</h2>
+  {% for ability in sheet.abilities %}
+  <h3>{{ ability.ability }} {{ ability.score }}{% if ability.modified %} (base {{ ability.base_score }}){% endif %}</h3>
+  <p class="small">{% for cell in ability.table %}<strong>{{ cell.label }}:</strong> {{ cell.value }}{% if cell.note %} ({{ cell.note }}){% endif %}{% if not loop.last %}; {% endif %}{% endfor %}</p>
+  {% endfor %}
+  <p class="small">Overland {{ game.terms.movement | lower }}: {{ sheet.movement_overland }} miles per day. Literacy: {{ sheet.literacy }}{% if sheet.broken_speech %}; broken speech{% endif %}.</p>
+</section>
+
+{% for caster in sheet.spells %}
+<section class="section">
+  <h2>{{ caster.class_name }} — {{ caster.caster_type }} spells</h2>
+  <h3>Memorized spells</h3>
+  {% for level in caster.slot_groups %}
+  <p class="small"><strong>{% if level.level == 0 %}Cantrips{% else %}Level {{ level.level }}{% endif %}:</strong> {{ level.cap }} slots, {{ level.free }} unfilled.</p>
+  {% if level.slots %}
+  <table><thead><tr><th>Spell</th><th>State</th></tr></thead><tbody>
+    {% for slot in level.slots %}<tr><td>{{ slot.display_name }}{% if slot.reversed %} (reversed){% endif %}</td><td>{{ 'Spent' if slot.spent else 'Ready' }}</td></tr>{% endfor %}
+  </tbody></table>
+  {% endif %}
+  {% else %}<p class="muted">No spell slots at this level.</p>{% endfor %}
+  <h3>Known spells{% if caster.caster_type == 'divine' %} — available class list{% endif %}</h3>
+  {% for spell in caster.known %}
+  <div class="feature"><div class="feature-name">{{ spell.name }} — level {{ spell.level }}</div>{{ detail(spell.detail) }}</div>
+  {% else %}<p class="muted">No known spells.</p>{% endfor %}
+</section>
+{% endfor %}
+
+{% for mental in sheet.mental_powers %}
+<section class="section">
+  <h2>{{ mental.class_name }} — mental powers</h2>
+  <p>{{ mental.uses_remaining }} / {{ mental.uses_total }} uses remaining; {{ mental.uses_used }} spent. {{ mental.known|length }} / {{ mental.cap }} powers known.</p>
+  {% for power in mental.known %}<div class="feature"><div class="feature-name">{{ power.name }}</div>{{ detail(power.detail) }}</div>{% endfor %}
+</section>
+{% endfor %}
+
+{% if sheet.innate_abilities %}
+<section class="section">
+  <h2>Innate abilities</h2>
+  {% for ability in sheet.innate_abilities %}
+  <div class="feature"><div class="feature-name">{{ ability.name }} ({{ ability.source }})</div>
+  <p>{{ ability.remaining }} / {{ ability.max_uses }} uses remaining; {{ ability.used }} spent.</p>
+  <p class="feature-text">{{ ability.text }}</p>{{ detail(ability.spell_detail) }}</div>
+  {% endfor %}
+</section>
+{% endif %}
+{% for block in sheet.spell_lists %}{% for level in block.levels %}{% for ability in level.rows if ability.source_kind == 'innate' %}
+<section class="section">
+  <h2>Innate spell — {{ ability.name }}</h2>
+  <p>{{ ability.ready }} / {{ ability.max_uses }} uses remaining; {{ ability.used }} spent. {{ ability.source_label }}</p>
+  <p class="feature-text">{{ ability.ability_text }}</p>{{ detail(ability.spell_detail) }}
+</section>
+{% endfor %}{% endfor %}{% endfor %}
+
+{% if campaign_documents %}
+<section class="section">
+  <h2>Spell sources — books &amp; scrolls</h2>
+  {% for document in campaign_documents %}{% set source = document.source %}
+  <h3>{{ source.name }} — {{ document.location }}</h3>
+  <p class="small">{{ source.kind }}; {{ source.caster_type }}{% if source.language %}; {{ source.language }}{% endif %}{% if source.caster_type == 'arcane' %}; {{ 'deciphered' if source.unlocked else 'not deciphered' }}{% endif %}. {{ source.entries|length }} recorded spell entries{% if source.kind == 'scroll' %} / charges{% endif %}.</p>
+  {% for spell in source.entries %}<div class="feature"><div class="feature-name">{{ spell.name }} — level {{ spell.level }}{% if spell.copy_failed %}; Copy attempt failed{% endif %}</div>{{ detail(spell.detail) }}</div>{% else %}<p class="muted">Empty document.</p>{% endfor %}
+  {% endfor %}
+</section>
+{% endif %}
+
+{% if campaign_magic %}
+<section class="section">
+  <h2>Magic item properties</h2>
+  {% for entry in campaign_magic %}{% set item = entry.item %}
+  <div class="feature"><div class="feature-name">{{ item.name }} — {{ entry.location }}</div>
+  <p class="small">{{ 'Equipped' if item.equipped else 'Unequipped' }}{% if not item.class_allowed %}; class cannot use{% endif %}{% if item.charges_remaining is not none %}; {{ item.charges_remaining }} / {{ item.charges_max if item.charges_max is not none else '—' }} charges{% endif %}.</p>
+  {% if item.modifier_summary %}<p class="small">{{ item.modifier_summary|join('; ') }}</p>{% endif %}
+  {% if item.description %}<p class="feature-text" style="white-space:pre-wrap">{{ item.description }}</p>{% endif %}</div>
+  {% endfor %}
+</section>
+{% endif %}
+
+{% for node in campaign_inventory %}
+{% if node.equipment or node.ammo or node.coins or node.gems or node.jewellery or node.attacks %}
+<section class="section">
+  <h2>Equipment &amp; treasure details — {{ node.label }}</h2>
+  {% if node.attacks %}{{ attacks(node.attacks) }}{% endif %}
+  {% if node.coins %}<p>Coins: {% for coin in node.coins %}{{ coin.count }} {{ coin.denom }}{% if not loop.last %}, {% endif %}{% endfor %}.</p>{% endif %}
+  {% if node.gems %}<p>Gems: {% for gem in node.gems %}{{ gem.count }} × {{ gem.value }} gp{% if gem.label %} ({{ gem.label }}){% endif %}{% if not loop.last %}; {% endif %}{% endfor %}.</p>{% endif %}
+  {% if node.jewellery %}<p>Jewellery: {% for piece in node.jewellery %}{{ piece.label or 'piece' }} — {{ piece.effective_value }} gp{% if piece.damaged %} (damaged){% endif %}{% if not loop.last %}; {% endif %}{% endfor %}.</p>{% endif %}
+  {% for row in node.equipment %}{% set instance = campaign_instances.get(row.instance_id) %}
+  <div class="feature"><div class="feature-name">{{ row.name }} ×{{ row.count }}{% if instance and instance.equipped %} — Equipped{% endif %}</div>
+  {% if instance and instance.charges_remaining is not none %}<p class="small">{{ instance.charges_remaining }} / {{ instance.charges_max if instance.charges_max is not none else '—' }} charges</p>{% endif %}
+  {% if instance %}{% for modifier in instance.modifiers %}<p class="small">{{ modifier.target }} {{ modifier.op }} {{ modifier.value }}{% if modifier.condition %} ({{ modifier.condition }}){% endif %}</p>{% endfor %}{% endif %}
+  {{ detail(row.detail) }}</div>
+  {% endfor %}
+  {% for ammo in node.ammo %}<div class="feature"><div class="feature-name">{{ ammo.name }} ×{{ ammo.count }}</div>{{ detail(ammo.detail) }}</div>{% endfor %}
+</section>
+{% endif %}
+{% endfor %}
+
+{% if sheet.companions %}
+{% for animal in sheet.companions.animals %}
+<section class="section"><h2>Companion abilities — {{ animal.name }}</h2>
+  <p>{{ game.terms.movement }} {{ animal.movement }}; morale {{ animal.morale }}; load {{ animal.load_used }} / {{ animal.load_capacity if animal.load_capacity is not none else '—' }} cn.</p>
+  {% for trait in animal.traits %}<p class="feature-text">{{ trait }}</p>{% endfor %}{{ detail(animal.detail) }}
+</section>
+{% endfor %}
+{% for vehicle in sheet.companions.vehicles %}
+<section class="section"><h2>Vehicle properties — {{ vehicle.name }}</h2>{{ detail(vehicle.detail) }}</section>
+{% endfor %}
+{% endif %}

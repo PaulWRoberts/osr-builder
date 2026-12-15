@@ -1,0 +1,1533 @@
+- id: ose_dungeon_level_1
+  name: 'Dungeon Encounters: Level 1'
+  kind: wandering
+  group: Dungeon encounters
+  source: ose_core
+  page: RB p138
+  die: d4/d10
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 138.
+  entries:
+  - roll: 1/0
+    text: Acolyte
+    count: 1d8
+    monster: acolyte
+  - roll: 1/1
+    text: Bandit
+    count: 1d8
+    monster: bandit
+  - roll: 1/2
+    text: Beetle, Fire
+    count: 1d8
+    monster: fire_beetle
+  - roll: 1/3
+    text: Beetle, Oil
+    count: 1d3
+    monster: oil_beetle
+  - roll: 1/4
+    text: Berserker
+    count: 1d4
+    monster: berserker
+  - roll: 1/5
+    text: Brown Mould
+    count: 1d3
+    monster: brown_mould
+  - roll: 1/6
+    text: Brownie
+    count: 3d6
+    monster: brownie
+  - roll: 1/7
+    text: Dark Lurker
+    count: '1'
+    monster: dark_lurker
+  - roll: 1/8
+    text: Dog, Wild
+    count: 2d6
+    monster: wild_dog
+  - roll: 1/9
+    text: Dwarf
+    count: 1d6
+    monster: dwarf
+  - roll: 2/0
+    text: Frog, Mutant
+    count: 3d6
+    monster: giant_mutant_frog
+  - roll: 2/1
+    text: Gas Spore
+    count: 1d3
+    monster: gas_spore
+  - roll: 2/2
+    text: Gnome
+    count: 1d6
+    monster: gnome
+  - roll: 2/3
+    text: Goblin
+    count: 2d4
+    monster: goblin
+  - roll: 2/4
+    text: Green Slime
+    count: 1d4
+    monster: green_slime
+  - roll: 2/5
+    text: Gullygug
+    count: 2d6
+    monster: gullygug
+  - roll: 2/6
+    text: Halfling
+    count: 3d6
+    monster: halfling
+  - roll: 2/7
+    text: Homunculus
+    count: '1'
+    monster: homunculus
+  - roll: 2/8
+    text: Killer Bee
+    count: 1d10
+    monster: killer_bee
+  - roll: 2/9
+    text: Kobold
+    count: 4d4
+    monster: kobold
+  - roll: 3/0
+    text: Leprechaun
+    count: '1'
+    monster: leprechaun
+  - roll: 3/1
+    text: Lizard, Gecko
+    count: 1d3
+    monster: gecko
+  - roll: 3/2
+    text: Mutoid
+    count: 1d8
+    monster: mutoid
+  - roll: 3/3
+    text: Necrophidius
+    count: '1'
+    monster: necrophidius
+  - roll: 3/4
+    text: Orc
+    count: 2d4
+    monster: orc
+  - roll: 3/5
+    text: Piercer 1 HD
+    count: 3d6
+    monster: piercer
+  - roll: 3/6
+    text: Poltergeist
+    count: 1d3
+    monster: poltergeist
+  - roll: 3/7
+    text: Robber Fly
+    count: 1d3
+    monster: robber_fly
+  - roll: 3/8
+    text: Rot Grub
+    count: 5d4
+    monster: rot_grub
+  - roll: 3/9
+    text: Shrew, Giant
+    count: 1d10
+    monster: shrew_giant
+  - roll: 4/0
+    text: Skeleton
+    count: 3d4
+    monster: skeleton
+  - roll: 4/1
+    text: Snake, Cobra
+    count: 1d6
+    monster: spitting_cobra
+  - roll: 4/2
+    text: Spider, Crab
+    count: 1d4
+    monster: crab_spider
+  - roll: 4/3
+    text: Sprite
+    count: 3d6
+    monster: sprite
+  - roll: 4/4
+    text: Stirge
+    count: 1d10
+    monster: stirge
+  - roll: 4/5
+    text: Toad, Poisonous
+    count: 1d4
+    monster: poisonous_toad
+  - roll: 4/6
+    text: Trader
+    count: 1d8
+    monster: trader
+  - roll: 4/7
+    text: Troglodyte
+    count: 1d4
+    monster: troglodyte
+  - roll: 4/8
+    text: Wolf
+    count: 2d6
+    monster: normal_wolf
+  - roll: 4/9
+    text: Zombie
+    count: 1d4
+    monster: zombie
+- id: ose_dungeon_level_2
+  name: 'Dungeon Encounters: Level 2'
+  kind: wandering
+  group: Dungeon encounters
+  source: ose_core
+  page: RB p138
+  die: d4/d10
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 138.
+  entries:
+  - roll: 1/0
+    text: Ankheg 3 HD
+    count: 1d2
+    monster: ankheg
+  - roll: 1/1
+    text: Beetle, Oil
+    count: 1d8
+    monster: oil_beetle
+  - roll: 1/2
+    text: Berserker
+    count: 1d6
+    monster: berserker
+  - roll: 1/3
+    text: Brown Mould
+    count: 1d8
+    monster: brown_mould
+  - roll: 1/4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 138.
+    count: 1d4
+    monster: mountain_lion
+  - roll: 1/5
+    text: Coffer Wight
+    count: '1'
+    monster: coffer_wight
+  - roll: 1/6
+    text: Dark Lurker
+    count: '1'
+    monster: dark_lurker
+  - roll: 1/7
+    text: Dog, Wild
+    count: 2d6
+    monster: wild_dog
+  - roll: 1/8
+    text: Elf
+    count: 1d4
+    monster: elf
+  - roll: 1/9
+    text: Frog, Poisonous
+    count: 1d6
+    monster: giant_poisonous_frog
+  - roll: 2/0
+    text: Gas Spore
+    count: 1d3
+    monster: gas_spore
+  - roll: 2/1
+    text: Ghoul
+    count: 1d6
+    monster: ghoul
+  - roll: 2/2
+    text: Gnoll
+    count: 1d6
+    monster: gnoll
+  - roll: 2/3
+    text: Grey Ooze
+    count: '1'
+    monster: grey_ooze
+  - roll: 2/4
+    text: Gullygug
+    count: 2d6
+    monster: gullygug
+  - roll: 2/5
+    text: Hobgoblin
+    count: 1d6
+    monster: hobgoblin
+  - roll: 2/6
+    text: Homunculus
+    count: '1'
+    monster: homunculus
+  - roll: 2/7
+    text: Lizardfolk
+    count: 2d4
+    monster: lizardfolk
+  - roll: 2/8
+    text: Lizard, Draco
+    count: 1d4
+    monster: draco
+  - roll: 2/9
+    text: Lycan., Wererat
+    count: 1d4
+    monster: wererat
+  - roll: 3/0
+    text: Mutoid
+    count: 2d6
+    monster: mutoid
+  - roll: 3/1
+    text: Mycelian
+    count: 1d12
+    monster: mycelian
+  - roll: 3/2
+    text: Neanderthal
+    count: 1d10
+    monster: neanderthal_caveman
+  - roll: 3/3
+    text: Necrophidius
+    count: '1'
+    monster: necrophidius
+  - roll: 3/4
+    text: Noble
+    count: 2d6
+    monster: noble
+  - roll: 3/5
+    text: Piercer 2 HD
+    count: 3d8
+    monster: piercer
+    variant: 1
+  - roll: 3/6
+    text: Pixie
+    count: 2d4
+    monster: pixie
+  - roll: 3/7
+    text: Poltergeist
+    count: 1d8
+    monster: poltergeist
+  - roll: 3/8
+    text: Pseudo-Dragon
+    count: '1'
+    monster: pseudo_dragon
+  - roll: 3/9
+    text: Robber Fly
+    count: 1d6
+    monster: robber_fly
+  - roll: 4/0
+    text: Rock Baboon
+    count: 2d6
+    monster: rock_baboon
+  - roll: 4/1
+    text: Rot Grub
+    count: 5d6
+    monster: rot_grub
+  - roll: 4/2
+    text: Snake, Pit Viper
+    count: 1d8
+    monster: pit_viper
+  - roll: 4/3
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 138.
+    count: 1d3
+    monster: black_widow
+  - roll: 4/4
+    text: Toad, Poisonous
+    count: 1d8
+    monster: poisonous_toad
+  - roll: 4/5
+    text: Troglodyte
+    count: 1d8
+    monster: troglodyte
+  - roll: 4/6
+    text: Veteran
+    count: 2d4
+    monster: veteran
+  - roll: 4/7
+    text: Violet Fungus
+    count: 1d2
+    monster: violet_fungus
+  - roll: 4/8
+    text: Water Fiend
+    count: '1'
+    monster: water_fiend
+  - roll: 4/9
+    text: Zombie
+    count: 2d4
+    monster: zombie
+- id: ose_dungeon_level_3
+  name: 'Dungeon Encounters: Level 3'
+  kind: wandering
+  group: Dungeon encounters
+  source: ose_core
+  page: RB p138
+  die: d4/d10
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 138.
+  entries:
+  - roll: 1/0
+    text: Ankheg 3 HD
+    count: 1d6
+    monster: ankheg
+  - roll: 1/1
+    text: Ape, White
+    count: 1d6
+    monster: ape_white
+  - roll: 1/2
+    text: Beetle, Tiger
+    count: 1d6
+    monster: tiger_beetle
+  - roll: 1/3
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 138.
+    count: 1d4+4
+  - roll: 1/4
+    text: Brown Mould
+    count: 1d10
+    monster: brown_mould
+  - roll: 1/5
+    text: Bugbear
+    count: 2d4
+    monster: bugbear
+  - roll: 1/6
+    text: Carcass Crawler
+    count: 1d3
+    monster: carcass_crawler
+  - roll: 1/7
+    text: Coffer Wight
+    count: 1d3
+    monster: coffer_wight
+  - roll: 1/8
+    text: Dark Lurker
+    count: 1d4
+    monster: dark_lurker
+  - roll: 1/9
+    text: Deep One
+    count: 2d12
+    monster: deep_one
+  - roll: 2/0
+    text: Doppelgänger
+    count: 1d6
+    monster: doppelg_nger
+  - roll: 2/1
+    text: Driver Ant
+    count: 2d4
+    monster: driver_ant
+  - roll: 2/2
+    text: Drow
+    count: 2d4
+    monster: drow
+  - roll: 2/3
+    text: Duergar
+    count: 2d6
+    monster: duergar
+  - roll: 2/4
+    text: Flail Snail
+    count: '1'
+    monster: flail_snail
+  - roll: 2/5
+    text: Gargoyle
+    count: 1d6
+    monster: gargoyle
+  - roll: 2/6
+    text: Gas Spore
+    count: 1d3
+    monster: gas_spore
+  - roll: 2/7
+    text: Gelatinous Cube
+    count: '1'
+    monster: gelatinous_cube
+  - roll: 2/8
+    text: Ghast
+    count: '1'
+    monster: ghast
+  - roll: 2/9
+    text: Harpy
+    count: 1d6
+    monster: harpy
+  - roll: 3/0
+    text: Living Stat., Crystal
+    count: 1d6
+    monster: crystal_living_statue
+  - roll: 3/1
+    text: Lycan., Wererat
+    count: 1d8
+    monster: wererat
+  - roll: 3/2
+    text: Medium
+    count: 1d4
+    monster: medium
+  - roll: 3/3
+    text: Medusa
+    count: 1d3
+    monster: medusa
+  - roll: 3/4
+    text: Mutoid
+    count: 2d8
+    monster: mutoid
+  - roll: 3/5
+    text: Mycelian
+    count: 2d8
+    monster: mycelian
+  - roll: 3/6
+    text: Necrophidius
+    count: 1d3
+    monster: necrophidius
+  - roll: 3/7
+    text: Ochre Jelly
+    count: '1'
+    monster: ochre_jelly
+  - roll: 3/8
+    text: Ogre
+    count: 1d6
+    monster: ogre
+  - roll: 3/9
+    text: Piercer 3 HD
+    count: 4d6
+    monster: piercer
+    variant: 2
+  - roll: 4/0
+    text: Poltergeist
+    count: 2d6
+    monster: poltergeist
+  - roll: 4/1
+    text: Rot Grub
+    count: 5d6
+    monster: rot_grub
+  - roll: 4/2
+    text: Shadow
+    count: 1d8
+    monster: shadow
+  - roll: 4/3
+    text: Spider, Tarantella
+    count: 1d3
+    monster: tarantella
+  - roll: 4/4
+    text: Svirfneblin
+    count: 2d8
+    monster: svirfneblin
+  - roll: 4/5
+    text: Thoul
+    count: 1d6
+    monster: thoul
+  - roll: 4/6
+    text: Toad, Poisonous
+    count: 2d6
+    monster: poisonous_toad
+  - roll: 4/7
+    text: Violet Fungus
+    count: 1d4
+    monster: violet_fungus
+  - roll: 4/8
+    text: Water Fiend
+    count: 1d3
+    monster: water_fiend
+  - roll: 4/9
+    text: Wight
+    count: 1d6
+    monster: wight
+- id: ose_dungeon_level_4_5
+  name: 'Dungeon Encounters: Level 4-5'
+  kind: wandering
+  group: Dungeon encounters
+  source: ose_core
+  page: RB p139
+  die: d4/d10
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 139.
+  entries:
+  - roll: 1/0
+    text: Ankheg 5 HD
+    count: 1d6
+    monster: ankheg
+    variant: 2
+  - roll: 1/1
+    text: Bear, Cave
+    count: 1d2
+    monster: cave_bear
+  - roll: 1/2
+    text: Blink Dog
+    count: 1d6
+    monster: blink_dog
+  - roll: 1/3
+    text: Caecilia
+    count: 1d3
+    monster: caecilia
+  - roll: 1/4
+    text: Caryatid Column
+    count: 1d12
+    monster: caryatid_column
+  - roll: 1/5
+    text: Cockatrice
+    count: 1d4
+    monster: cockatrice
+  - roll: 1/6
+    text: Deep One
+    count: 3d12
+    monster: deep_one
+  - roll: 1/7
+    text: Dispeller
+    count: 1d2
+    monster: dispeller
+  - roll: 1/8
+    text: Doppelgänger
+    count: 1d6
+    monster: doppelg_nger
+  - roll: 1/9
+    text: Drow
+    count: 3d6
+    monster: drow
+  - roll: 2/0
+    text: Duergar
+    count: 3d6
+    monster: duergar
+  - roll: 2/1
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 139.
+    count: 1d6+3
+  - roll: 2/2
+    text: Flail Snail
+    count: '1'
+    monster: flail_snail
+  - roll: 2/3
+    text: Ghast
+    count: 1d3
+    monster: ghast
+  - roll: 2/4
+    text: Gibbering Mouther
+    count: '1'
+    monster: gibbering_mouther
+  - roll: 2/5
+    text: Grey Ooze
+    count: '1'
+    monster: grey_ooze
+  - roll: 2/6
+    text: Hellhound
+    count: 2d4
+    monster: hellhound
+  - roll: 2/7
+    text: Hook Beast
+    count: 2d6
+    monster: hook_beast
+  - roll: 2/8
+    text: Krell
+    count: '1'
+    monster: krell
+  - roll: 2/9
+    text: Lizard, Tuatara
+    count: 1d2
+    monster: tuatara
+  - roll: 3/0
+    text: Lycan., Wereboar
+    count: 1d4
+    monster: wereboar
+  - roll: 3/1
+    text: Lycan., Werewolf
+    count: 1d6
+    monster: werewolf
+  - roll: 3/2
+    text: Minotaur
+    count: 1d6
+    monster: minotaur
+  - roll: 3/3
+    text: Ochre Jelly
+    count: '1'
+    monster: ochre_jelly
+  - roll: 3/4
+    text: Otyugh 6 HD
+    count: '1'
+    monster: otyugh
+  - roll: 3/5
+    text: Owl Bear
+    count: 1d4
+    monster: owl_bear
+  - roll: 3/6
+    text: Rhagodessa
+    count: 1d4
+    monster: rhagodessa
+  - roll: 3/7
+    text: Rust Monster
+    count: 1d4
+    monster: rust_monster
+  - roll: 3/8
+    text: Slithering Stalker
+    count: '1'
+    monster: slithering_stalker
+  - roll: 3/9
+    text: Slyssthra
+    count: 1d3
+    monster: slyssthra_snake_person
+  - roll: 4/0
+    text: Spawn of the Worm
+    count: 1d3
+    monster: spawn_of_the_worm
+  - roll: 4/1
+    text: Spectre
+    count: 1d4
+    monster: spectre
+  - roll: 4/2
+    text: Spider, Phase
+    count: 1d4
+    monster: phase_spider
+  - roll: 4/3
+    text: Toad, Frost
+    count: 1d4
+    monster: frost_toad
+  - roll: 4/4
+    text: Troll
+    count: 1d8
+    monster: troll
+  - roll: 4/5
+    text: Violet Fungus
+    count: 2d4
+    monster: violet_fungus
+  - roll: 4/6
+    text: Water Fiend
+    count: 1d4
+    monster: water_fiend
+  - roll: 4/7
+    text: Weasel, Giant
+    count: 1d4
+    monster: weasel_giant
+  - roll: 4/8
+    text: Will-o’-the-Wisp
+    count: '1'
+    monster: will_o_the_wisp
+  - roll: 4/9
+    text: Wraith
+    count: 1d4
+    monster: wraith
+- id: ose_dungeon_level_6_7
+  name: 'Dungeon Encounters: Level 6-7'
+  kind: wandering
+  group: Dungeon encounters
+  source: ose_core
+  page: RB p139
+  die: d4/d10
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 139.
+  entries:
+  - roll: 1/0
+    text: Amphisbaena
+    count: 1d3
+    monster: amphisbaena
+  - roll: 1/1
+    text: Banshee
+    count: '1'
+    monster: banshee
+  - roll: 1/2
+    text: Basilisk
+    count: 1d6
+    monster: basilisk
+  - roll: 1/3
+    text: Bear, Cave
+    count: 1d2
+    monster: cave_bear
+  - roll: 1/4
+    text: Black Pudding
+    count: '1'
+    monster: black_pudding
+  - roll: 1/5
+    text: Caecilia
+    count: 1d3
+    monster: caecilia
+  - roll: 1/6
+    text: Caryatid Column
+    count: 3d6
+    monster: caryatid_column
+  - roll: 1/7
+    text: Dragon, White
+    count: 1d4
+    monster: white_dragon
+  - roll: 1/8
+    text: Drider
+    count: 1d4
+    monster: drider
+  - roll: 1/9
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 139.
+    count: 1d6+3
+  - roll: 2/0
+    text: Flail Snail
+    count: 1d4
+    monster: flail_snail
+  - roll: 2/1
+    text: Ghast
+    count: 2d4
+    monster: ghast
+  - roll: 2/2
+    text: Gibbering Mouther
+    count: 1d3
+    monster: gibbering_mouther
+  - roll: 2/3
+    text: Gorgon
+    count: 1d2
+    monster: gorgon
+  - roll: 2/4
+    text: Hellhound
+    count: 2d4
+    monster: hellhound
+  - roll: 2/5
+    text: Hook Beast
+    count: 3d6
+    monster: hook_beast
+  - roll: 2/6
+    text: Hydra, 1d4+4 HD
+    count: '1'
+  - roll: 2/7
+    text: Krell
+    count: 1d3
+    monster: krell
+  - roll: 2/8
+    text: Lizard, Flame
+    count: 1d4
+    monster: flame_lizard
+  - roll: 2/9
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 139.
+    count: 1d6
+    monster: subterranean_lizard
+  - roll: 3/0
+    text: Lycan., Weretiger
+    count: 1d4
+    monster: weretiger
+  - roll: 3/1
+    text: Mind Lasher
+    count: 1d4
+    monster: mind_lasher
+  - roll: 3/2
+    text: Minotaur
+    count: 1d6
+    monster: minotaur
+  - roll: 3/3
+    text: Mummy
+    count: 1d4
+    monster: mummy
+  - roll: 3/4
+    text: Ochre Jelly
+    count: '1'
+    monster: ochre_jelly
+  - roll: 3/5
+    text: Otyugh 6 HD
+    count: 1d3
+    monster: otyugh
+  - roll: 3/6
+    text: Owl Bear
+    count: 1d4
+    monster: owl_bear
+  - roll: 3/7
+    text: Rakshasa
+    count: 1d4
+    monster: rakshasa
+  - roll: 3/8
+    text: Remorhaz 7 HD
+    count: '1'
+    monster: remorhaz
+  - roll: 3/9
+    text: Revenant
+    count: '1'
+    monster: revenant
+  - roll: 4/0
+    text: Rust Monster
+    count: 1d4
+    monster: rust_monster
+  - roll: 4/1
+    text: Salam., Flame
+    count: 1d4+1
+    monster: flame_salamander
+  - roll: 4/2
+    text: Scorpion, Giant
+    count: 1d6
+    monster: scorpion_giant
+  - roll: 4/3
+    text: Slithering Stalker
+    count: '1'
+    monster: slithering_stalker
+  - roll: 4/4
+    text: Slyssthra
+    count: 1d6
+    monster: slyssthra_snake_person
+  - roll: 4/5
+    text: Spectre
+    count: 1d4
+    monster: spectre
+  - roll: 4/6
+    text: Troll
+    count: 1d8
+    monster: troll
+  - roll: 4/7
+    text: Warp Beast
+    count: 1d4
+    monster: warp_beast
+  - roll: 4/8
+    text: Will-o’-the-Wisp
+    count: 1d3
+    monster: will_o_the_wisp
+  - roll: 4/9
+    text: Xorn
+    count: 1d4
+    monster: xorn
+- id: ose_dungeon_level_8
+  name: 'Dungeon Encounters: Level 8+'
+  kind: wandering
+  group: Dungeon encounters
+  source: ose_core
+  page: RB p139
+  die: d4/d10
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 139.
+  entries:
+  - roll: 1/0
+    text: Black Pudding
+    count: '1'
+    monster: black_pudding
+  - roll: 1/1
+    text: Chimera
+    count: 1d2
+    monster: chimera
+  - roll: 1/2
+    text: Dragon, Black
+    count: 1d4
+    monster: black_dragon
+  - roll: 1/3
+    text: Dragon, Blue
+    count: 1d4
+    monster: blue_dragon
+  - roll: 1/4
+    text: Dragon, Brass
+    count: 1d4
+    monster: brass_dragon
+  - roll: 1/5
+    text: Dragon, Bronze
+    count: 1d4
+    monster: bronze_dragon
+  - roll: 1/6
+    text: Dragon, Copper
+    count: 1d4
+    monster: copper_dragon
+  - roll: 1/7
+    text: Dragon, Gold
+    count: 1d4
+    monster: gold_dragon
+  - roll: 1/8
+    text: Dragon, Green
+    count: 1d4
+    monster: green_dragon
+  - roll: 1/9
+    text: Dragon, Red
+    count: 1d4
+    monster: red_dragon
+  - roll: 2/0
+    text: Dragon, Silver
+    count: 1d4
+    monster: silver_dragon
+  - roll: 2/1
+    text: Dragonne
+    count: '1'
+    monster: dragonne
+  - roll: 2/2
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 139.
+    count: 1d6+3
+  - roll: 2/3
+    text: Eye of Terror
+    count: '1'
+    monster: eye_of_terror
+  - roll: 2/4
+    text: Ghost
+    count: '1'
+    monster: ghost
+  - roll: 2/5
+    text: Giant, Hill
+    count: 1d4
+    monster: hill_giant
+  - roll: 2/6
+    text: Giant, Stone
+    count: 1d2
+    monster: stone_giant
+  - roll: 2/7
+    text: Golem, Amber
+    count: '1'
+    monster: amber_golem
+  - roll: 2/8
+    text: Golem, Bone
+    count: '1'
+    monster: bone_golem
+  - roll: 2/9
+    text: Golem, Iron
+    count: '1'
+    monster: iron_golem
+  - roll: 3/0
+    text: Golem, Stone
+    count: '1'
+    monster: stone_golem
+  - roll: 3/1
+    text: Hag, Black
+    count: '1'
+    monster: black_hag
+  - roll: 3/2
+    text: Hulker
+    count: 1d4
+    monster: hulker
+  - roll: 3/3
+    text: Hydra, 1d4+8 HD
+    count: '1'
+  - roll: 3/4
+    text: Lamia
+    count: '1'
+    monster: lamia
+  - roll: 3/5
+    text: Lurker Above
+    count: '1'
+    monster: lurker_above
+  - roll: 3/6
+    text: Lycan., Devil Swine
+    count: 1d3
+    monster: devil_swine
+  - roll: 3/7
+    text: Lycan., Werebear
+    count: 1d4
+    monster: werebear
+  - roll: 3/8
+    text: Manticore
+    count: 1d2
+    monster: manticore
+  - roll: 3/9
+    text: Mimic
+    count: '1'
+    monster: mimic
+  - roll: 4/0
+    text: Mind Lasher
+    count: 1d8
+    monster: mind_lasher
+  - roll: 4/1
+    text: Purple Worm
+    count: 1d2
+    monster: purple_worm
+  - roll: 4/2
+    text: Revenant
+    count: '1'
+    monster: revenant
+  - roll: 4/3
+    text: Roper
+    count: 1d2
+    monster: roper
+  - roll: 4/4
+    text: Salam., Flame
+    count: 1d4+1
+    monster: flame_salamander
+  - roll: 4/5
+    text: Salamander, Frost
+    count: 1d3
+    monster: frost_salamander
+  - roll: 4/6
+    text: Shambling Mound
+    count: 1d3
+    monster: shambling_mound
+  - roll: 4/7
+    text: Slug, Giant
+    count: '1'
+    monster: slug_giant
+  - roll: 4/8
+    text: Trapper
+    count: '1'
+    monster: trapper
+  - roll: 4/9
+    text: Vampire
+    count: 1d4
+    monster: vampire
+- id: ose_bx_dungeon_level_1
+  name: 'B/X Dungeon Encounters: Level 1'
+  kind: wandering
+  group: Dungeon encounters (B/X)
+  source: ose_core
+  page: RB p248
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Acolyte
+    count: 1d8
+    monster: acolyte
+  - roll: 2
+    text: Bandit
+    count: 1d8
+    monster: bandit
+  - roll: 3
+    text: Beetle, Fire
+    count: 1d8
+    monster: fire_beetle
+  - roll: 4
+    text: Dwarf
+    count: 1d6
+    monster: dwarf
+  - roll: 5
+    text: Gnome
+    count: 1d6
+    monster: gnome
+  - roll: 6
+    text: Goblin
+    count: 2d4
+    monster: goblin
+  - roll: 7
+    text: Green Slime
+    count: 1d4
+    monster: green_slime
+  - roll: 8
+    text: Halfling
+    count: 3d6
+    monster: halfling
+  - roll: 9
+    text: Killer Bee
+    count: 1d10
+    monster: killer_bee
+  - roll: 10
+    text: Kobold
+    count: 4d4
+    monster: kobold
+  - roll: 11
+    text: Lizard, Gecko
+    count: 1d3
+    monster: gecko
+  - roll: 12
+    text: Orc
+    count: 2d4
+    monster: orc
+  - roll: 13
+    text: Shrew, Giant
+    count: 1d10
+    monster: shrew_giant
+  - roll: 14
+    text: Skeleton
+    count: 3d4
+    monster: skeleton
+  - roll: 15
+    text: Snake, Cobra
+    count: 1d6
+    monster: spitting_cobra
+  - roll: 16
+    text: Spider, Crab
+    count: 1d4
+    monster: crab_spider
+  - roll: 17
+    text: Sprite
+    count: 3d6
+    monster: sprite
+  - roll: 18
+    text: Stirge
+    count: 1d10
+    monster: stirge
+  - roll: 19
+    text: Trader
+    count: 1d8
+    monster: trader
+  - roll: 20
+    text: Wolf
+    count: 2d6
+    monster: normal_wolf
+- id: ose_bx_dungeon_level_2
+  name: 'B/X Dungeon Encounters: Level 2'
+  kind: wandering
+  group: Dungeon encounters (B/X)
+  source: ose_core
+  page: RB p248
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Beetle, Oil
+    count: 1d8
+    monster: oil_beetle
+  - roll: 2
+    text: Berserker
+    count: 1d6
+    monster: berserker
+  - roll: 3
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 248.
+    count: 1d4
+    monster: mountain_lion
+  - roll: 4
+    text: Elf
+    count: 1d4
+    monster: elf
+  - roll: 5
+    text: Ghoul
+    count: 1d6
+    monster: ghoul
+  - roll: 6
+    text: Gnoll
+    count: 1d6
+    monster: gnoll
+  - roll: 7
+    text: Grey Ooze
+    count: '1'
+    monster: grey_ooze
+  - roll: 8
+    text: Hobgoblin
+    count: 1d6
+    monster: hobgoblin
+  - roll: 9
+    text: Lizard, Draco
+    count: 1d4
+    monster: draco
+  - roll: 10
+    text: Lizardfolk
+    count: 2d4
+    monster: lizardfolk
+  - roll: 11
+    text: Neanderthal
+    count: 1d10
+    monster: neanderthal_caveman
+  - roll: 12
+    text: Noble
+    count: 2d6
+    monster: noble
+  - roll: 13
+    text: Pixie
+    count: 2d4
+    monster: pixie
+  - roll: 14
+    text: Robber Fly
+    count: 1d6
+    monster: robber_fly
+  - roll: 15
+    text: Rock Baboon
+    count: 2d6
+    monster: rock_baboon
+  - roll: 16
+    text: Snake, Pit Viper
+    count: 1d8
+    monster: pit_viper
+  - roll: 17
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 248.
+    count: 1d3
+    monster: black_widow
+  - roll: 18
+    text: Troglodyte
+    count: 1d8
+    monster: troglodyte
+  - roll: 19
+    text: Veteran
+    count: 2d4
+    monster: veteran
+  - roll: 20
+    text: Zombie
+    count: 2d4
+    monster: zombie
+- id: ose_bx_dungeon_level_3
+  name: 'B/X Dungeon Encounters: Level 3'
+  kind: wandering
+  group: Dungeon encounters (B/X)
+  source: ose_core
+  page: RB p248
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Ape, White
+    count: 1d6
+    monster: ape_white
+  - roll: 2
+    text: Beetle, Tiger
+    count: 1d6
+    monster: tiger_beetle
+  - roll: 3
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 248.
+    count: 1d4+4
+  - roll: 4
+    text: Bugbear
+    count: 2d4
+    monster: bugbear
+  - roll: 5
+    text: Carcass Crawler
+    count: 1d3
+    monster: carcass_crawler
+  - roll: 6
+    text: Doppelgänger
+    count: 1d6
+    monster: doppelg_nger
+  - roll: 7
+    text: Driver Ant
+    count: 2d4
+    monster: driver_ant
+  - roll: 8
+    text: Gargoyle
+    count: 1d6
+    monster: gargoyle
+  - roll: 9
+    text: Gelatinous Cube
+    count: '1'
+    monster: gelatinous_cube
+  - roll: 10
+    text: Harpy
+    count: 1d6
+    monster: harpy
+  - roll: 11
+    text: Living Stat., Crystal
+    count: 1d6
+    monster: crystal_living_statue
+  - roll: 12
+    text: Lycan., Wererat
+    count: 1d8
+    monster: wererat
+  - roll: 13
+    text: Medium
+    count: 1d4
+    monster: medium
+  - roll: 14
+    text: Medusa
+    count: 1d3
+    monster: medusa
+  - roll: 15
+    text: Ochre Jelly
+    count: '1'
+    monster: ochre_jelly
+  - roll: 16
+    text: Ogre
+    count: 1d6
+    monster: ogre
+  - roll: 17
+    text: Shadow
+    count: 1d8
+    monster: shadow
+  - roll: 18
+    text: Spider, Tarantella
+    count: 1d3
+    monster: tarantella
+  - roll: 19
+    text: Thoul
+    count: 1d6
+    monster: thoul
+  - roll: 20
+    text: Wight
+    count: 1d6
+    monster: wight
+- id: ose_bx_dungeon_level_4_5
+  name: 'B/X Dungeon Encounters: Level 4-5'
+  kind: wandering
+  group: Dungeon encounters (B/X)
+  source: ose_core
+  page: RB p248
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Bear, Cave
+    count: 1d2
+    monster: cave_bear
+  - roll: 2
+    text: Blink Dog
+    count: 1d6
+    monster: blink_dog
+  - roll: 3
+    text: Caecilia
+    count: 1d3
+    monster: caecilia
+  - roll: 4
+    text: Cockatrice
+    count: 1d4
+    monster: cockatrice
+  - roll: 5
+    text: Doppelgänger
+    count: 1d6
+    monster: doppelg_nger
+  - roll: 6
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 248.
+    count: 1d6+3
+  - roll: 7
+    text: Grey Ooze
+    count: '1'
+    monster: grey_ooze
+  - roll: 8
+    text: Hellhound
+    count: 2d4
+    monster: hellhound
+  - roll: 9
+    text: Lizard, Tuatara
+    count: 1d2
+    monster: tuatara
+  - roll: 10
+    text: Lycan., Wereboar
+    count: 1d4
+    monster: wereboar
+  - roll: 11
+    text: Lycan., Werewolf
+    count: 1d6
+    monster: werewolf
+  - roll: 12
+    text: Minotaur
+    count: 1d6
+    monster: minotaur
+  - roll: 13
+    text: Ochre Jelly
+    count: '1'
+    monster: ochre_jelly
+  - roll: 14
+    text: Owl Bear
+    count: 1d4
+    monster: owl_bear
+  - roll: 15
+    text: Rhagodessa
+    count: 1d4
+    monster: rhagodessa
+  - roll: 16
+    text: Rust Monster
+    count: 1d4
+    monster: rust_monster
+  - roll: 17
+    text: Spectre
+    count: 1d4
+    monster: spectre
+  - roll: 18
+    text: Troll
+    count: 1d8
+    monster: troll
+  - roll: 19
+    text: Weasel, Giant
+    count: 1d4
+    monster: weasel_giant
+  - roll: 20
+    text: Wraith
+    count: 1d4
+    monster: wraith
+- id: ose_bx_dungeon_level_6_7
+  name: 'B/X Dungeon Encounters: Level 6-7'
+  kind: wandering
+  group: Dungeon encounters (B/X)
+  source: ose_core
+  page: RB p248
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Basilisk
+    count: 1d6
+    monster: basilisk
+  - roll: 2
+    text: Bear, Cave
+    count: 1d2
+    monster: cave_bear
+  - roll: 3
+    text: Black Pudding
+    count: '1'
+    monster: black_pudding
+  - roll: 4
+    text: Caecilia
+    count: 1d3
+    monster: caecilia
+  - roll: 5
+    text: Dragon, White
+    count: 1d4
+    monster: white_dragon
+  - roll: 6
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 248.
+    count: 1d6+3
+  - roll: 7
+    text: Gorgon
+    count: 1d2
+    monster: gorgon
+  - roll: 8
+    text: Hellhound
+    count: 2d4
+    monster: hellhound
+  - roll: 9
+    text: Hydra, 1d4+4 HD
+    count: '1'
+  - roll: 10
+    text: Lycan., Weretiger
+    count: 1d4
+    monster: weretiger
+  - roll: 11
+    text: Minotaur
+    count: 1d6
+    monster: minotaur
+  - roll: 12
+    text: Mummy
+    count: 1d4
+    monster: mummy
+  - roll: 13
+    text: Ochre Jelly
+    count: '1'
+    monster: ochre_jelly
+  - roll: 14
+    text: Owl Bear
+    count: 1d4
+    monster: owl_bear
+  - roll: 15
+    text: Rust Monster
+    count: 1d4
+    monster: rust_monster
+  - roll: 16
+    text: Salam., Flame
+    count: 1d4+1
+    monster: flame_salamander
+  - roll: 17
+    text: Scorpion, Giant
+    count: 1d6
+    monster: scorpion_giant
+  - roll: 18
+    text: Spectre
+    count: 1d4
+    monster: spectre
+  - roll: 19
+    text: Troll
+    count: 1d8
+    monster: troll
+  - roll: 20
+    text: Warp Beast
+    count: 1d4
+    monster: warp_beast
+- id: ose_bx_dungeon_level_8
+  name: 'B/X Dungeon Encounters: Level 8+'
+  kind: wandering
+  group: Dungeon encounters (B/X)
+  source: ose_core
+  page: RB p248
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Black Pudding
+    count: '1'
+    monster: black_pudding
+  - roll: 2
+    text: Chimera
+    count: 1d2
+    monster: chimera
+  - roll: 3
+    text: Dragon, Black
+    count: 1d4
+    monster: black_dragon
+  - roll: 4
+    text: Dragon, Blue
+    count: 1d4
+    monster: blue_dragon
+  - roll: 5
+    text: Dragon, Gold
+    count: 1d4
+    monster: gold_dragon
+  - roll: 6
+    text: Dragon, Green
+    count: 1d4
+    monster: green_dragon
+  - roll: 7
+    text: Dragon, Red
+    count: 1d4
+    monster: red_dragon
+  - roll: 8
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 248.
+    count: 1d6+3
+  - roll: 9
+    text: Giant, Hill
+    count: 1d4
+    monster: hill_giant
+  - roll: 10
+    text: Giant, Stone
+    count: 1d2
+    monster: stone_giant
+  - roll: 11
+    text: Golem, Amber
+    count: '1'
+    monster: amber_golem
+  - roll: 12
+    text: Golem, Bone
+    count: '1'
+    monster: bone_golem
+  - roll: 13
+    text: Hydra, 1d4+8 HD
+    count: '1'
+  - roll: 14
+    text: Lycan., Devil Swine
+    count: 1d3
+    monster: devil_swine
+  - roll: 15
+    text: Lycan., Werebear
+    count: 1d4
+    monster: werebear
+  - roll: 16
+    text: Manticore
+    count: 1d2
+    monster: manticore
+  - roll: 17
+    text: Purple Worm
+    count: 1d2
+    monster: purple_worm
+  - roll: 18
+    text: Salam., Flame
+    count: 1d4+1
+    monster: flame_salamander
+  - roll: 19
+    text: Salamander, Frost
+    count: 1d3
+    monster: frost_salamander
+  - roll: 20
+    text: Vampire
+    count: 1d4
+    monster: vampire

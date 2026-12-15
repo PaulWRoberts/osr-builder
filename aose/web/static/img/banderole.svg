@@ -1,0 +1,12 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='400' height='64' viewBox='0 0 400 64' preserveAspectRatio='none'>
+<path d='M60 21 L9 23 L23 37.5 L7 55 L60 53 Z' fill='#7d1109' stroke='#2a1409' stroke-width='1.7' stroke-linejoin='round'/>
+<path d='M340 21 L391 23 L377 37.5 L393 55 L340 53 Z' fill='#7d1109' stroke='#2a1409' stroke-width='1.7' stroke-linejoin='round'/>
+<path d='M27 27 L35 51 M36 25 L44 51 M45 24 L52 51 M18 30 L24 44 M373 27 L365 51 M364 25 L356 51 M355 24 L348 51 M382 30 L376 44' stroke='#2a1409' stroke-width='1' opacity='.55'/>
+<path d='M46 45 L60 53 L60 43 Z M354 45 L340 53 L340 43 Z' fill='#3a0503' stroke='#2a1409' stroke-width='1.2' stroke-linejoin='round'/>
+<path d='M47 8 L130 6.6 L210 8.6 L290 6.8 L353 8 C362 18 362 36 353 46 L290 47.4 L210 45.2 L130 47.2 L47 46 C38 36 38 18 47 8 Z' fill='#b4200f' stroke='#2a1409' stroke-width='1.9' stroke-linejoin='round'/>
+<path d='M52 12 L348 11.2' stroke='#ef7a5a' stroke-width='1.6' opacity='.55'/>
+<path d='M50 19 L350 18' stroke='#d8462c' stroke-width='3.4' opacity='.35'/>
+<path d='M50 33 L350 34.5' stroke='#7f0f07' stroke-width='4.5' opacity='.28'/>
+<path d='M51 41 L349 41.6' stroke='#5c0904' stroke-width='2.2' opacity='.35'/>
+<path d='M47 8 C41 18 41 36 47 46 M353 8 C359 18 359 36 353 46' fill='none' stroke='#e8735a' stroke-width='1' opacity='.5'/>
+</svg>

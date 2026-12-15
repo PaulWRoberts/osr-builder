@@ -1,0 +1,16 @@
+# Fixture hiring tables (invented): two kindreds on a d2, classes on a d4.
+page: fixture
+dominant_chance: 1
+dominant_die: 2
+kindred_die: 2
+kindred:
+  - {race: fx_kin, weight: 1}
+  - {race: fx_fey, weight: 1}
+class_die: 4
+classes_by_kindred:
+  fx_kin:
+    - {class_id: fx_warden, weight: 2}
+    - {class_id: fx_prowler, weight: 2}
+  fx_fey:
+    - {class_id: fx_charmer, weight: 3}
+    - {class_id: fx_scribe, weight: 1}

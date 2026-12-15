@@ -1,0 +1,161 @@
+id: hephaestan
+page: CC1 p12
+name: Hephaestan
+source: carcass_crawler_1
+prime_requisites:
+- INT
+- WIS
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - INT: 13
+    WIS: 13
+- bonus_pct: 10
+  any_of:
+  - INT: 16
+    WIS: 13
+ability_requirements:
+  CHA: 9
+  CON: 9
+max_level: 10
+hit_die: 1d6
+name_level: 9
+hp_after_name_level: 2
+weapons_allowed: all
+armor_allowed:
+- leather
+- chain_mail
+shields_allowed: true
+race_locked: hephaestan
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 13
+      breath: 15
+      spells: 15
+  2:
+    xp_required: 3000
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 13
+      breath: 15
+      spells: 15
+  3:
+    xp_required: 6000
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 13
+      breath: 15
+      spells: 15
+  4:
+    xp_required: 12000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 11
+      breath: 12
+      spells: 12
+  5:
+    xp_required: 25000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 11
+      breath: 12
+      spells: 12
+  6:
+    xp_required: 50000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 11
+      breath: 12
+      spells: 12
+  7:
+    xp_required: 100000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 9
+      breath: 10
+      spells: 10
+  8:
+    xp_required: 200000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 9
+      breath: 10
+      spells: 10
+  9:
+    xp_required: 300000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 9
+      breath: 10
+      spells: 10
+  10:
+    xp_required: 400000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 8
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Carcass Crawler Issue 1, p. 12.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Carcass Crawler Issue 1, p. 12.
+  gained_at_level: 1
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Carcass Crawler Issue 1, p. 12.
+  gained_at_level: 1
+  mechanical:
+    chance_in_6: 2
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+- id: mental_powers
+  name: Mental Powers
+  text: See Carcass Crawler Issue 1, p. 12.
+  gained_at_level: 1
+  mechanical:
+    uses_per_day: 2
+    uses_per_day_scale: per_level
+- id: neuropressure
+  name: Neuropressure
+  text: See Carcass Crawler Issue 1, p. 12.
+  gained_at_level: 1
+  mechanical:
+    max_target_hd: 4+1
+    uses_per_day: per_level
+    requires: unaware_opponent
+    effect: unconscious
+    duration: 4d4_rounds
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Carcass Crawler Issue 1, p. 12.
+  gained_at_level: 9
+  stronghold: {}

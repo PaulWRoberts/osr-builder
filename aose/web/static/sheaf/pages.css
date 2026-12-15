@@ -1,0 +1,230 @@
+/* ============================================================
+   The Sheaf — every other page: the roster (small sheafs on the
+   desk), the wizard (a record being written), Rules of the Table,
+   and the not-found card. Pages scope themselves under .leafpage.
+   Reference: docs/redesign/glowup/c5-scrolls.html
+   ============================================================ */
+
+/* shared page furniture */
+.leafpage .strip{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;border-bottom:3px double var(--ink);padding-bottom:6px;margin:0 0 14px}
+.leafpage .strip h1{margin:0;font-size:32px;line-height:1}
+.leafpage .strip .of{font-style:italic;font-size:18px}
+.leafpage .strip .r{margin-left:auto;display:flex;gap:16px;align-items:center}
+.leafpage .rib-row{display:flex;align-items:center;gap:10px;margin:14px 0 8px}
+.leafpage .rib-row .ribbon{margin:0 0 4px -10px;font-weight:400}
+.leafpage .rib-row .tools{margin-left:auto;display:flex;gap:16px}
+.leafpage .hint,.leafpage .muted{color:var(--mute);font-style:italic}
+.leafpage .ctl-label{font-family:var(--sc);font-size:15px;display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap}
+
+/* a heading lettered straight onto the desk (pages with no backing parchment) */
+.desk-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px;margin:10px 0 14px;padding:0 6px;color:#ead2a0;text-shadow:0 2px 4px #000}
+.desk-head h1{margin:0;font-size:34px;line-height:1.05}
+.desk-head .of{font-style:italic;font-size:18px;opacity:.9}
+.desk-note{color:#ead2a0;font-style:italic;text-shadow:0 1px 3px #000;padding:0 6px}
+
+/* ── roster: small sheafs on the desk ─────────────────────── */
+.roster-page{max-width:1180px;margin:0 auto;padding:18px 28px 10px}
+.slip-wrap{filter:drop-shadow(0 6px 8px rgba(0,0,0,.55));margin:0 0 22px;max-width:760px;rotate:-.4deg}
+.slip{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding:18px 26px}
+.slip .game-menu{flex-basis:100%;display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.game-switch{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 14px}
+.game-switch .on{outline:2px solid var(--rubric-dk);outline-offset:2px}
+.slip .import-form{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0}
+.slip input[type=file]{font-family:var(--body);font-size:14px;max-width:100%}
+.roster{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:34px 30px}
+.rcard{position:relative;min-height:196px}
+.rcard:nth-child(3n+1){rotate:-.5deg} .rcard:nth-child(3n+2){rotate:.4deg} .rcard:nth-child(3n){rotate:-.2deg}
+/* the sheets beneath: two plain leaves peeking out */
+.rpile i{position:absolute;inset:0;background:var(--paper-lo);box-shadow:0 4px 8px rgba(0,0,0,.55)}
+.rpile i:first-child{transform:translate(8px,8px) rotate(1.1deg)}
+.rpile i:last-child{transform:translate(-6px,12px) rotate(-.9deg);background:var(--paper)}
+.rlay{position:relative;height:100%;filter:drop-shadow(0 6px 8px rgba(0,0,0,.5))}
+.rtop{height:100%;min-height:196px;padding:20px 24px 16px;display:flex;flex-direction:column;gap:4px}
+.rname{font-family:var(--unc);font-size:27px;line-height:1.1;color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--rule);padding-bottom:4px}
+.rname .cap1{color:var(--rubric)}
+.rname:hover{color:var(--rubric-dk)}
+.rname::after{content:"";position:absolute;inset:0;z-index:0}   /* the whole card opens the sheet */
+.rtop .char-meta{font-family:var(--sc);font-size:15px;color:var(--ink-2)}
+.rmarks{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;min-height:26px}
+.char-shared{font-family:var(--sc);font-size:13px;color:var(--rubric-dk);border:1.5px solid var(--rubric-dk);padding:0 6px;rotate:-3deg}
+.rseal{position:relative;z-index:1;display:inline-flex;gap:6px;align-items:center;text-decoration:none}
+.ractions{position:relative;z-index:1;margin-top:auto;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;border-top:1px solid rgba(42,26,14,.35);padding-top:8px}
+.ractions form{margin:0}
+
+/* ── wizard: a record being written ───────────────────────── */
+.wizard-page .strip .seal{width:20px;height:20px}
+.wizard-steps{list-style:none;display:flex;flex-wrap:wrap;gap:0;margin:0 0 18px;padding:0;border-bottom:2px solid var(--ink)}
+.wizard-steps li{position:relative;margin:0 -4px -2px 0}
+.wizard-steps li > a,.wizard-steps li > span.tabface{display:flex;align-items:center;gap:6px;padding:6px 14px 5px;font-family:var(--sc);font-size:16px;color:var(--ink);text-decoration:none;
+  background:linear-gradient(var(--paper-hi),var(--paper));border:1.5px solid var(--ink);border-bottom:0;border-radius:6px 6px 0 0;box-shadow:inset 0 -3px 4px rgba(90,60,20,.12)}
+.wizard-steps .step-num{font-family:var(--cap);font-weight:800;font-size:11px;color:var(--rubric-dk)}
+.wizard-steps li.done > a:hover{background:var(--paper-hi);color:var(--rubric-dk)}
+.wizard-steps li.current > span.tabface{background:var(--paper-hi);padding-bottom:8px;margin-top:-3px;border-color:var(--ink);z-index:1;position:relative;border-bottom:2px solid var(--paper-hi);margin-bottom:-2px}
+.wizard-steps li.todo > span.tabface{color:rgba(42,26,14,.62);background:rgba(214,189,134,.55);border-style:dashed;border-color:rgba(42,26,14,.5)}
+.wizard-steps li.todo .step-num{color:rgba(42,26,14,.55)}
+.wizard-steps li.locked > span.tabface{opacity:.8}
+.wizard-steps li.locked .seal{width:16px;height:16px}
+.wiz-where{display:none;margin:-10px 0 16px;font-family:var(--body);font-style:italic;font-size:16px;color:var(--ink-2)}
+.wiz-where strong{font-family:var(--sc);font-style:normal;font-weight:400;color:var(--ink)}
+.wizard-page .wiz-foot{display:flex;justify-content:flex-end;margin-top:22px;border-top:1px solid rgba(42,26,14,.4);padding-top:10px}
+
+/* "Select one": a parchment list with gem markers beside a detail card */
+.select-one{display:grid;grid-template-columns:minmax(240px,340px) 1fr;gap:22px;align-items:start;margin:6px 0 16px}
+.select-one .so-head{grid-column:1/-1;font-family:var(--sc);font-size:15px;color:var(--mute);margin:0}
+.so-list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.so-list li{border-bottom:1.5px solid var(--rule)}
+.so-opt{display:flex;align-items:center;gap:10px;padding:6px 6px;cursor:pointer;min-height:38px}
+.so-opt input{position:absolute;opacity:0;pointer-events:none}
+.so-opt .gem{width:20px;height:14px;opacity:.28}
+.so-opt.selected .gem{opacity:1}
+.so-opt.active{background:rgba(163,22,13,.08)}
+.so-opt:focus-within{outline:2px solid rgba(163,22,13,.35);outline-offset:-2px}
+.so-opt .so-name{font-family:var(--sc);font-size:17px;letter-spacing:.02em}
+.so-opt .so-sub{margin-left:auto;font-family:var(--sc);font-size:13px;color:var(--mute);text-align:right}
+.so-opt.disabled{cursor:pointer;color:var(--mute)}
+.so-opt.disabled .so-name{text-decoration:line-through;text-decoration-color:rgba(163,22,13,.5)}
+/* A struck row names what it needs (rubric); a class row its prime and XP. */
+.so-opt.disabled .so-sub{color:var(--rubric-dk)}
+.so-opt .so-sub .num{font-family:var(--num);font-size:14px}
+.so-opt .so-better{font-style:italic;font-family:var(--body);text-transform:none}
+.so-card{position:sticky;top:10px;border:1.5px solid var(--ink);background:rgba(255,250,230,.35);padding:14px 18px;max-height:70vh;overflow:auto;box-shadow:inset 0 0 18px rgba(120,80,30,.18)}
+.so-card h3{margin:0 0 4px;font-size:24px}
+.so-card .so-facts{font-family:var(--sc);font-size:14px;color:var(--ink-2);margin:0 0 8px;display:flex;flex-direction:column;gap:2px}
+.so-card .so-reason{color:var(--rubric-dk);font-style:italic}
+.so-card .so-act{display:flex;justify-content:flex-end;gap:12px;border-top:1px solid rgba(42,26,14,.4);padding-top:8px;margin-top:10px}
+
+/* ── rules of the table: ink checkboxes ───────────────────── */
+.rules-page{max-width:900px}
+.leafpage input[type=checkbox],.leafpage input[type=radio]{appearance:none;-webkit-appearance:none;width:18px;height:18px;flex:none;margin:2px 0 0;
+  border:1.5px solid var(--ink);background:rgba(255,250,230,.45);display:inline-grid;place-content:center;cursor:pointer}
+.leafpage input[type=radio]{border-radius:50%}
+.leafpage input[type=checkbox]::before{content:"✓";font-family:var(--num);font-weight:800;font-size:16px;line-height:1;color:var(--rubric);transform:scale(0) rotate(-8deg);transition:transform .12s}
+.leafpage input[type=radio]::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--rubric);transform:scale(0);transition:transform .12s}
+.leafpage input:checked::before{transform:scale(1) rotate(-8deg)}
+.leafpage input:disabled{opacity:.4;cursor:default}
+.leafpage .so-opt input{position:absolute}
+.rules-page .form-actions,.leafpage .form-actions{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:16px;border-top:1px solid rgba(42,26,14,.4);padding-top:10px}
+/* a long gem link ("Manage presets and my default") wraps rather than running off a phone */
+.rules-page .form-actions .mini,.leafpage .form-actions .mini{white-space:normal;min-width:0}
+/* rules presets: built-in and own preset rows, and the editor's name field */
+.leafpage .preset-list{list-style:none;margin:4px 0 18px;padding:0;border-top:2px solid var(--ink)}
+.leafpage .preset-row{display:flex;align-items:center;gap:14px;padding:7px 6px;border-bottom:1.5px solid var(--rule)}
+.leafpage .preset-text{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1}
+.leafpage .preset-title{font-family:var(--unc);font-size:19px;line-height:1.2}
+.leafpage .preset-summary{font-style:italic;color:var(--ink-2);font-size:15px}
+.leafpage .preset-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.leafpage .preset-actions form{margin:0}
+.leafpage .preset-row.is-default{background:rgba(163,22,13,.06)}
+.leafpage .preset-default{display:inline-flex;align-items:center;gap:6px;font-family:var(--sc);font-size:16px;color:var(--rubric)}
+.leafpage .preset-default .seal{width:16px;height:16px}
+.leafpage .preset-default-tag{font-family:var(--sc);font-size:14px;color:var(--rubric);margin-left:8px;white-space:nowrap}
+.leafpage .preset-empty{margin:4px 0 12px}
+.leafpage .preset-editor-title{margin:0 0 10px;font-size:24px}
+.leafpage .preset-name{display:grid;gap:4px;margin:0 0 16px;max-width:420px}
+.leafpage .preset-name .k{font-family:var(--cap);font-size:12px;letter-spacing:.08em;color:var(--mute)}
+.leafpage .preset-name input{font:inherit;font-size:20px;padding:4px 8px;background:rgba(255,250,230,.45);color:var(--ink);
+  border:0;border-bottom:1.5px solid var(--ink);border-radius:0}
+/* wizard preset step: one radio card per preset (gem marks the pick), then Customise */
+.leafpage .preset-cards{list-style:none;margin:4px 0 14px;padding:0;border-top:2px solid var(--ink)}
+.leafpage .preset-cards li{border-bottom:1.5px solid var(--rule)}
+.leafpage .preset-custom{margin-top:18px}
+.leafpage .preset-card{position:relative;display:flex;align-items:center;gap:12px;padding:8px 6px;cursor:pointer}
+.leafpage .preset-card input{position:absolute;opacity:0;pointer-events:none}
+.leafpage .preset-card .gem{width:20px;height:14px;flex:none;opacity:.28}
+.leafpage .preset-card.selected .gem{opacity:1}
+.leafpage .preset-card.selected{background:rgba(163,22,13,.08)}
+.leafpage .preset-card:focus-within{outline:2px solid rgba(163,22,13,.35);outline-offset:-2px}
+@media (max-width:900px){.leafpage .preset-row{flex-wrap:wrap;gap:4px 14px}.leafpage .preset-text{flex-basis:100%}.leafpage .preset-actions{justify-content:flex-start}}
+.flash-slip{display:inline-block;border:1.5px solid var(--ink);padding:4px 14px;font-style:italic;background:rgba(255,250,230,.45);rotate:-1deg;margin:0 0 10px}
+
+/* ── not found: a card on the desk ────────────────────────── */
+.lost-page{display:grid;place-items:center;padding:8vh 16px}
+.lost-wrap{filter:drop-shadow(0 8px 10px rgba(0,0,0,.55));width:min(520px,100%);rotate:-.6deg}
+.lost{padding:34px 40px 28px;text-align:center}
+.lost h1{margin:0 0 8px;font-size:30px}
+.lost p{font-style:italic;margin:0 0 16px}
+
+/* welcome (hosted first sign-in): the same card, holding the username form */
+.leafpage .welcome-form{display:grid;justify-items:center;gap:6px;margin:0}
+.leafpage .welcome-field{display:grid;gap:4px;justify-items:center}
+.leafpage .welcome-field .k{font-family:var(--cap);font-size:12px;letter-spacing:.08em;color:var(--mute)}
+.leafpage .welcome-field input{font:inherit;font-size:20px;text-align:center;width:min(280px,100%);padding:4px 8px;
+  background:rgba(255,250,230,.45);color:var(--ink);border:0;border-bottom:1.5px solid var(--ink);border-radius:0}
+.leafpage .welcome-hint{font-size:14px;color:var(--mute);margin:0 0 6px}
+.leafpage .welcome-form .auth-error{margin:0 0 8px}
+
+@media (max-width:900px){
+  .roster-page{padding:12px 10px 6px}
+  .roster{grid-template-columns:1fr;gap:28px}
+  .desk-head h1{font-size:26px}
+  .select-one{grid-template-columns:1fr}
+  .so-card{display:none}
+  /* Phones: one row of numerals (each tab keeps its name for screen readers),
+     and the line under it says where you are and what comes next. */
+  .wizard-steps{flex-wrap:nowrap}
+  .wizard-steps li > a,.wizard-steps li > span.tabface{padding:5px 8px 4px;font-size:13px;min-height:30px;box-sizing:border-box}
+  .wizard-steps .step-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .leafpage .wizard-steps .step-num{font-size:13px}
+  .wiz-where{display:block}
+}
+
+/* the older step forms inside the wizard: their primary buttons become gem buttons */
+.leafpage button.primary,.leafpage .button.primary{display:inline-flex;align-items:center;gap:8px;font-family:var(--sc);font-size:16.5px;font-weight:400;text-transform:none;letter-spacing:0;
+  background:rgba(255,250,230,.35);color:var(--ink);border:1.5px solid var(--ink);border-radius:0;padding:4px 12px;box-shadow:none;cursor:pointer}
+.leafpage button.primary::before,.leafpage .button.primary::before{content:"";width:22px;height:15px;flex:none;border-radius:2px;
+  background:radial-gradient(ellipse at 40% 35%,#ff9a86 0,#e1281a 22%,#8c0e07 62%,#3d0402 100%);box-shadow:0 0 0 3px #1c0703,0 1px 3px 3px rgba(0,0,0,.35);margin:0 4px 0 3px}
+.leafpage button.primary:hover,.leafpage .button.primary:hover{background:rgba(163,22,13,.12)}
+
+/* login: one card on the desk; Google's own sign-in button, unstyled by the sheaf */
+.login-page .lost{clip-path:polygon(0 1%,4% 0,30% .8%,58% 0,88% 1%,100% 0,99.4% 30%,100% 62%,99% 100%,70% 99.2%,40% 100%,12% 99%,0 100%,.6% 60%)}
+.gsi{display:inline-flex;align-items:center;gap:10px;height:40px;padding:0 12px;border:1px solid #747775;border-radius:4px;background:#fff;color:#1f1f1f;
+  font:500 14px/20px Roboto,Arial,sans-serif;letter-spacing:.25px;text-transform:none;cursor:pointer;box-shadow:none}
+.gsi:hover{background:#f8f9fa;box-shadow:0 1px 2px rgba(60,64,67,.3)}
+.auth-error{color:var(--rubric-dk);font-style:italic}
+
+/* the wizard tabs outrank the old zine stepper (removed in stage 7) */
+.leafpage .wizard-steps{gap:0}
+.leafpage .wizard-steps li{flex:none;min-width:0;display:block;padding:0;border:0;background:none;color:var(--ink);overflow:visible}
+.leafpage .wizard-steps li.current{background:none}
+.leafpage .wizard-steps li.current::after,.leafpage .wizard-steps li.locked .step-label::after{content:none}
+.leafpage .wizard-steps li.locked{opacity:1}
+.leafpage .wizard-steps .step-num{display:inline;width:auto;height:auto;border:0;background:none;font-family:var(--cap);font-weight:800;font-size:11px;color:var(--rubric-dk)}
+.leafpage .wizard-steps .step-label{font-family:var(--sc);font-weight:400;font-size:16px;letter-spacing:0;text-transform:none}
+.leafpage .wizard-steps li.done > a:hover{color:var(--rubric-dk)}
+.leafpage .wizard-steps li.todo .step-num{color:rgba(42,26,14,.55)}
+.wiz-body h2{margin:0 0 6px;font-size:26px;border-bottom:2px solid var(--ink);padding-bottom:6px}
+.wiz-body h3{margin:18px 0 8px;font-size:19px;border-bottom:1.5px solid var(--ink);padding-bottom:3px}
+.wiz-body h4{margin:14px 0 6px;font-family:var(--sc);font-weight:400;font-size:15px}
+.wiz-body table{border-collapse:collapse}
+.wiz-body th,.wiz-body td{padding:4px 8px;text-align:left}
+
+/* ── Equipment step: kit or buy, offered up front (Equipment.svelte) ── */
+.leafpage .gear-cards fieldset{border:0;margin:0 0 6px;padding:0;min-width:0}
+.leafpage .gear-cards legend{font-family:var(--cap);font-weight:800;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin:0 0 6px;padding:0}
+.leafpage .gear-card-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}
+.leafpage .gbtn.gear-card{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:8px;row-gap:2px;padding:8px 12px 8px 8px;text-align:left;white-space:normal}
+.leafpage .gbtn.gear-card .gear-card-hint{grid-column:2;font-family:var(--body);font-size:14px;color:var(--ink-2);line-height:1.25}
+.leafpage .gbtn.gear-card.on{background:var(--paper-hi);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.leafpage .gbtn.gear-card .gear-card-tick{color:var(--rubric)}
+.leafpage .gbtn.gear-card:disabled{opacity:.5;cursor:default}
+.leafpage .gbtn.gear-card[aria-pressed=true]{cursor:default}
+/* The equipment step: the shop beside "Your gear" on wide screens, the gear
+   above the shop below 1,100px; the footer (purse, receipt, Next) stays at
+   the foot of the window. */
+.leafpage .equip-layout.with-shop{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:24px;align-items:start}
+.leafpage .equip-gear{position:sticky;top:12px;padding:10px 12px;border:1.5px solid var(--ink);background:rgba(255,250,230,.35)}
+.leafpage .equip-gear h3{margin:0 0 6px;font-size:20px}
+.leafpage .gear-lines{margin:0 0 8px;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;row-gap:4px}
+.leafpage .gear-lines dt{font-family:var(--sc);font-size:15px;color:var(--ink-2)}
+.leafpage .gear-lines dd{margin:0;font-family:var(--body);font-size:15px}
+@media (max-width:1100px){
+  .leafpage .equip-layout.with-shop{grid-template-columns:minmax(0,1fr)}
+  .leafpage .equip-gear{position:static;order:-1}
+}
+.leafpage .equip-foot{position:sticky;bottom:0;z-index:2;margin:14px -6px 0;padding:0 6px}
+.leafpage .equip-foot .shop-foot{border-top:1.5px solid var(--ink)}
+.leafpage .equip-foot > .shop-foot-bar{justify-content:flex-end;border-top:1.5px solid var(--ink);background:var(--paper)}
+/* On phones main.page scrolls sideways (chrome.css), which makes it a scroll
+   box and so stops the pinned foot sticking; the equipment step fits the
+   phone, so it clips instead. */
+@media (max-width:900px){ main.page:has(.equip-foot){overflow-x:clip} }

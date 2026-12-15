@@ -1,0 +1,126 @@
+- id: poison_bloodstream_i
+  item_type: poison
+  name: Bloodstream Poison, Type I
+  page: PB p100
+  category: poisons
+  cost_gp: 10
+  delivery: bloodstream
+  core_type: I
+  save_modifier: 6
+  detection_chance: 80
+  onset: 1d4+1 rounds
+  effect_on_fail: 15hp damage
+  effect_on_save: None
+  description: See Old-School Essentials Player's Book (2026 edition), p. 100.
+- id: poison_bloodstream_ii
+  item_type: poison
+  name: Bloodstream Poison, Type II
+  page: PB p100
+  category: poisons
+  cost_gp: 75
+  delivery: bloodstream
+  core_type: II
+  save_modifier: 5
+  detection_chance: 65
+  onset: 1d3 rounds
+  effect_on_fail: 25hp damage
+  effect_on_save: None
+  description: See Old-School Essentials Player's Book (2026 edition), p. 100.
+- id: poison_bloodstream_iii
+  item_type: poison
+  name: Bloodstream Poison, Type III
+  page: PB p100
+  category: poisons
+  cost_gp: 600
+  delivery: bloodstream
+  core_type: III
+  save_modifier: 4
+  detection_chance: 40
+  onset: 1 round
+  effect_on_fail: 35hp damage
+  effect_on_save: None
+  description: See Old-School Essentials Player's Book (2026 edition), p. 100.
+- id: poison_bloodstream_iv
+  item_type: poison
+  name: Bloodstream Poison, Type IV
+  page: PB p100
+  category: poisons
+  cost_gp: 1500
+  delivery: bloodstream
+  core_type: IV
+  save_modifier: 3
+  detection_chance: 15
+  onset: Instant
+  effect_on_fail: Death
+  effect_on_save: None
+  description: See Old-School Essentials Player's Book (2026 edition), p. 100.
+- id: poison_ingested_i
+  item_type: poison
+  name: Ingested Poison, Type I
+  page: PB p100
+  category: poisons
+  cost_gp: 5
+  delivery: ingested
+  core_type: I
+  save_modifier: 6
+  detection_chance: 80
+  onset: 2d4 rounds
+  effect_on_fail: 20hp damage
+  effect_on_save: 10hp damage
+  description: See Old-School Essentials Player's Book (2026 edition), p. 100.
+- id: poison_ingested_ii
+  item_type: poison
+  name: Ingested Poison, Type II
+  page: PB p100
+  category: poisons
+  cost_gp: 30
+  delivery: ingested
+  core_type: II
+  save_modifier: 5
+  detection_chance: 65
+  onset: 1d4+1 rounds
+  effect_on_fail: 30hp damage
+  effect_on_save: 15hp damage
+  description: See Old-School Essentials Player's Book (2026 edition), p. 100.
+- id: poison_ingested_iii
+  item_type: poison
+  name: Ingested Poison, Type III
+  page: PB p100
+  category: poisons
+  cost_gp: 200
+  delivery: ingested
+  core_type: III
+  save_modifier: 4
+  detection_chance: 40
+  onset: 1d2 rounds
+  effect_on_fail: 40hp damage
+  effect_on_save: 20hp damage
+  description: See Old-School Essentials Player's Book (2026 edition), p. 100.
+- id: poison_ingested_iv
+  item_type: poison
+  name: Ingested Poison, Type IV
+  page: PB p100
+  category: poisons
+  cost_gp: 500
+  delivery: ingested
+  core_type: IV
+  save_modifier: 3
+  detection_chance: 15
+  onset: Instant
+  effect_on_fail: Death
+  effect_on_save: 25hp damage
+  description: See Old-School Essentials Player's Book (2026 edition), p. 100.
+- id: poison_ingested_v
+  item_type: poison
+  name: Ingested Poison, Type V
+  page: PB p100
+  category: poisons
+  cost_gp: 1000
+  delivery: ingested
+  core_type: V
+  save_modifier: 2
+  detection_chance: 0
+  onset: 1d4 turns
+  effect_on_fail: Death
+  effect_on_save: 30hp damage
+  description: See Old-School Essentials Player's Book (2026 edition), p. 100.

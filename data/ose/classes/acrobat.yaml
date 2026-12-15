@@ -1,0 +1,301 @@
+id: acrobat
+name: Acrobat
+page: PB p42
+source: ose_core
+prime_requisites:
+- DEX
+non_reducible_abilities:
+- STR
+max_level: 14
+hit_die: 1d4
+advanced_hit_die: 1d6
+name_level: 9
+hp_after_name_level: 2
+high_level:
+  xp_per_level: 120000
+  hp_per_level: 2
+weapons_allowed:
+- missile weapons
+- dagger
+- sword
+- short sword
+- polearm
+- spear
+- staff
+armor_allowed:
+- leather
+shields_allowed: false
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  2:
+    xp_required: 1200
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  3:
+    xp_required: 2400
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  4:
+    xp_required: 4800
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  5:
+    xp_required: 9600
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  6:
+    xp_required: 20000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  7:
+    xp_required: 40000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  8:
+    xp_required: 80000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  9:
+    xp_required: 160000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  10:
+    xp_required: 280000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  11:
+    xp_required: 400000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  12:
+    xp_required: 520000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  13:
+    xp_required: 640000
+    thac0: 12
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 7
+      breath: 10
+      spells: 8
+  14:
+    xp_required: 760000
+    thac0: 12
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 7
+      breath: 10
+      spells: 8
+skill_table:
+  name: Acrobat Skills
+  feature: acrobat_skills
+  skills:
+  - id: climb_sheer_surfaces
+    name: Climb sheer surfaces
+    short: CS
+    roll: percent
+  - id: falling
+    name: Falling
+    short: FA
+    roll: percent
+  - id: hide_in_shadows
+    name: Hide in shadows
+    short: HS
+    roll: percent
+  - id: move_silently
+    name: Move silently
+    short: MS
+    roll: percent
+  - id: tightrope_walking
+    name: Tightrope walking
+    short: TW
+    roll: percent
+  levels:
+    1:
+      climb_sheer_surfaces: 87
+      falling: 25
+      hide_in_shadows: 10
+      move_silently: 20
+      tightrope_walking: 60
+    2:
+      climb_sheer_surfaces: 88
+      falling: 25
+      hide_in_shadows: 15
+      move_silently: 25
+      tightrope_walking: 65
+    3:
+      climb_sheer_surfaces: 89
+      falling: 25
+      hide_in_shadows: 20
+      move_silently: 30
+      tightrope_walking: 70
+    4:
+      climb_sheer_surfaces: 90
+      falling: 33
+      hide_in_shadows: 25
+      move_silently: 35
+      tightrope_walking: 75
+    5:
+      climb_sheer_surfaces: 91
+      falling: 33
+      hide_in_shadows: 30
+      move_silently: 40
+      tightrope_walking: 80
+    6:
+      climb_sheer_surfaces: 92
+      falling: 33
+      hide_in_shadows: 33
+      move_silently: 43
+      tightrope_walking: 85
+    7:
+      climb_sheer_surfaces: 93
+      falling: 33
+      hide_in_shadows: 36
+      move_silently: 46
+      tightrope_walking: 90
+    8:
+      climb_sheer_surfaces: 94
+      falling: 50
+      hide_in_shadows: 40
+      move_silently: 50
+      tightrope_walking: 95
+    9:
+      climb_sheer_surfaces: 95
+      falling: 50
+      hide_in_shadows: 43
+      move_silently: 53
+      tightrope_walking: 99
+    10:
+      climb_sheer_surfaces: 96
+      falling: 50
+      hide_in_shadows: 46
+      move_silently: 56
+      tightrope_walking: 99
+    11:
+      climb_sheer_surfaces: 97
+      falling: 50
+      hide_in_shadows: 50
+      move_silently: 60
+      tightrope_walking: 99
+    12:
+      climb_sheer_surfaces: 98
+      falling: 66
+      hide_in_shadows: 53
+      move_silently: 63
+      tightrope_walking: 99
+    13:
+      climb_sheer_surfaces: 99
+      falling: 66
+      hide_in_shadows: 56
+      move_silently: 66
+      tightrope_walking: 99
+    14:
+      climb_sheer_surfaces: 99
+      falling: 75
+      hide_in_shadows: 60
+      move_silently: 70
+      tightrope_walking: 99
+features:
+- id: adjust_ability_scores
+  name: Adjust ability scores
+  text: See Old-School Essentials Player's Book (2026 edition), p. 42.
+  gained_at_level: 1
+- id: encumbrance
+  name: Encumbrance
+  text: See Old-School Essentials Player's Book (2026 edition), p. 42.
+  gained_at_level: 1
+- id: acrobat_skills
+  name: Acrobat Skills
+  text: See Old-School Essentials Player's Book (2026 edition), p. 42.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 42.
+  gained_at_level: 1
+- id: evasion
+  name: Evasion
+  text: See Old-School Essentials Player's Book (2026 edition), p. 42.
+  gained_at_level: 1
+- id: jumping
+  name: Jumping
+  text: See Old-School Essentials Player's Book (2026 edition), p. 42.
+  gained_at_level: 1
+- id: tumbling_attack
+  name: Tumbling Attack
+  text: See Old-School Essentials Player's Book (2026 edition), p. 42.
+  gained_at_level: 1
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Old-School Essentials Player's Book (2026 edition), p. 42.
+  gained_at_level: 9
+  stronghold: {}
+- id: rolling_skill_checks
+  name: Rolling Skill Checks
+  text: See Old-School Essentials Player's Book (2026 edition), p. 42.
+  gained_at_level: 1

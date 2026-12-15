@@ -1,0 +1,288 @@
+- id: poison_chrome_orange
+  page: CC5 p18
+  item_type: poison
+  name: Chrome Orange
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 10
+  delivery: bloodstream
+  core_type: I
+  save_modifier: 6
+  detection_chance: 80
+  onset: 1d4+1 rounds
+  effect_on_fail: 15hp damage
+  effect_on_save: None
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_caustic_sludge
+  page: CC5 p18
+  item_type: poison
+  name: Caustic Sludge
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 20
+  delivery: bloodstream
+  save_modifier: 4
+  detection_chance: 70
+  onset: 2d4 rounds
+  effect_on_fail: 10hp damage
+  effect_on_save: None
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_poxvial
+  page: CC5 p18
+  item_type: poison
+  name: Poxvial
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 50
+  delivery: bloodstream
+  save_modifier: 4
+  detection_chance: 60
+  onset: 1 round
+  effect_on_fail: Befuddled
+  effect_on_save: None
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_scarlet_sting
+  page: CC5 p18
+  item_type: poison
+  name: Scarlet Sting
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 75
+  delivery: bloodstream
+  core_type: II
+  save_modifier: 5
+  detection_chance: 65
+  onset: 1d3 rounds
+  effect_on_fail: 25hp damage
+  effect_on_save: None
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_banegel
+  page: CC5 p18
+  item_type: poison
+  name: Banegel
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 175
+  delivery: bloodstream
+  save_modifier: 2
+  detection_chance: 20
+  onset: 2d4 rounds
+  effect_on_fail: 20hp damage
+  effect_on_save: 5hp damage
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_pale_unguent
+  page: CC5 p18
+  item_type: poison
+  name: Pale Unguent
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 500
+  delivery: bloodstream
+  save_modifier: 3
+  detection_chance: 30
+  onset: 1 round
+  effect_on_fail: 20hp damage + weakness
+  effect_on_save: 5hp damage
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_blackblade
+  page: CC5 p18
+  item_type: poison
+  name: Blackblade
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 600
+  delivery: bloodstream
+  core_type: III
+  save_modifier: 4
+  detection_chance: 40
+  onset: 1 round
+  effect_on_fail: 35hp damage
+  effect_on_save: None
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_distillation_of_ichor
+  page: CC5 p18
+  item_type: poison
+  name: Distillation of Ichor
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 1500
+  delivery: bloodstream
+  core_type: IV
+  save_modifier: 3
+  detection_chance: 15
+  onset: Instant
+  effect_on_fail: Death
+  effect_on_save: None
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_blood_of_infernus
+  page: CC5 p18
+  item_type: poison
+  name: Blood of Infernus
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 1750
+  delivery: bloodstream
+  save_modifier: 2
+  detection_chance: 10
+  onset: 1 round
+  effect_on_fail: Death
+  effect_on_save: None
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_cyan_solvent
+  page: CC5 p18
+  item_type: poison
+  name: Cyan Solvent
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 2500
+  delivery: bloodstream
+  detection_chance: 5
+  onset: Instant
+  effect_on_fail: Death
+  effect_on_save: 15hp damage
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_white_hellebore
+  page: CC5 p18
+  item_type: poison
+  name: White Hellebore
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 5
+  delivery: ingested
+  core_type: I
+  save_modifier: 6
+  detection_chance: 80
+  onset: 2d4 rounds
+  effect_on_fail: 20hp damage
+  effect_on_save: 10hp damage
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_extract_of_cinnabar
+  page: CC5 p18
+  item_type: poison
+  name: Extract of Cinnabar
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 30
+  delivery: ingested
+  core_type: II
+  save_modifier: 5
+  detection_chance: 65
+  onset: 1d4+1 rounds
+  effect_on_fail: 30hp damage
+  effect_on_save: 15hp damage
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_bogwretch
+  page: CC5 p18
+  item_type: poison
+  name: Bogwretch
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 50
+  delivery: ingested
+  save_modifier: 4
+  detection_chance: 50
+  onset: 1d4 turns
+  effect_on_fail: 20hp damage + disease
+  effect_on_save: 5hp damage
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_yellow_lotus_powder
+  page: CC5 p18
+  item_type: poison
+  name: Yellow Lotus Powder
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 100
+  delivery: ingested
+  save_modifier: 3
+  detection_chance: 50
+  onset: 2d4 rounds
+  effect_on_fail: Sleep
+  effect_on_save: None
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_black_hellebore
+  page: CC5 p18
+  item_type: poison
+  name: Black Hellebore
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 200
+  delivery: ingested
+  core_type: III
+  save_modifier: 4
+  detection_chance: 40
+  onset: 1d2 rounds
+  effect_on_fail: 40hp damage
+  effect_on_save: 20hp damage
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_purple_lotus_powder
+  page: CC5 p19
+  item_type: poison
+  name: Purple Lotus Powder
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 400
+  delivery: ingested
+  save_modifier: 3
+  detection_chance: 20
+  onset: 2d4 rounds
+  effect_on_fail: Charm
+  effect_on_save: None
+  description: See Carcass Crawler Issue 5, p. 19.
+- id: poison_black_lotus_powder
+  page: CC5 p18
+  item_type: poison
+  name: Black Lotus Powder
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 500
+  delivery: ingested
+  core_type: IV
+  save_modifier: 3
+  detection_chance: 15
+  onset: Instant
+  effect_on_fail: Death
+  effect_on_save: 25hp damage
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_gorgons_tears
+  page: CC5 p18
+  item_type: poison
+  name: Gorgon's Tears
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 800
+  delivery: ingested
+  save_modifier: 2
+  detection_chance: 10
+  onset: 1d4 turns
+  effect_on_fail: Petrification
+  effect_on_save: 10hp damage
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_antithesis_of_weal
+  page: CC5 p18
+  item_type: poison
+  name: Antithesis of Weal
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 1000
+  delivery: ingested
+  core_type: V
+  save_modifier: 2
+  detection_chance: 0
+  onset: 1d4 turns
+  effect_on_fail: Death
+  effect_on_save: 30hp damage
+  description: See Carcass Crawler Issue 5, p. 18.
+- id: poison_ether_of_dissolution
+  page: CC5 p18
+  item_type: poison
+  name: Ether of Dissolution
+  category: poisons
+  source: carcass_crawler_5
+  cost_gp: 2500
+  delivery: ingested
+  save_modifier: 1
+  detection_chance: 10
+  onset: 1d4 rounds
+  effect_on_fail: Death
+  effect_on_save: 30hp damage
+  description: See Carcass Crawler Issue 5, p. 18.

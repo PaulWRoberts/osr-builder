@@ -1,0 +1,32 @@
+- id: brazier_brass
+  item_type: gear
+  name: Brazier, Brass
+  page: DG p129
+  category: adventuring_gear
+  source: ose_demonic_grimoire
+  cost_gp: 25
+  description: See Old-School Essentials Demonic Grimoire, p. 129.
+- id: candle_ritual
+  item_type: gear
+  name: Candle, Ritual
+  page: DG p129
+  category: adventuring_gear
+  source: ose_demonic_grimoire
+  cost_gp: 10
+  description: See Old-School Essentials Demonic Grimoire, p. 129.
+- id: chain
+  item_type: weapon
+  name: Chain
+  page: DG p129
+  category: weapons
+  source: ose_demonic_grimoire
+  cost_gp: 2
+  weight_cn: 100
+  damage:
+    variable: 1d4+1
+  qualities:
+  - blunt
+  - entangle
+  - melee
+  - two_handed
+  description: See Old-School Essentials Demonic Grimoire, p. 129.

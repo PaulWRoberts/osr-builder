@@ -1,0 +1,193 @@
+- id: austerus_order
+  page: CC4 p11
+  name: Order
+  level: 2
+  spell_lists: []
+  cult: austerus
+  source: carcass_crawler_4
+  range: 20′ around the caster
+  duration: 1 round per level
+  description: See Carcass Crawler Issue 4, p. 11.
+- id: austerus_halo_of_protection
+  page: CC4 p11
+  name: Halo of Protection
+  level: 3
+  spell_lists: []
+  cult: austerus
+  source: carcass_crawler_4
+  range: 120′
+  duration: 1 turn
+  description: See Carcass Crawler Issue 4, p. 11.
+  rolls:
+  - label: Damage per round
+    kind: damage
+    dice: 1d3+1
+    note: to chaotic supernatural creatures
+- id: austerus_searing_radiance
+  page: CC4 p11
+  name: Searing Radiance
+  level: 4
+  spell_lists: []
+  cult: austerus
+  source: carcass_crawler_4
+  range: 20′
+  duration: Instant
+  description: See Carcass Crawler Issue 4, p. 11.
+  rolls:
+  - label: Chaotic creatures
+    kind: damage
+    dice: 1d6
+    note: save versus spells to negate
+  - label: Chaotic supernatural creatures
+    kind: damage
+    dice: 2d6
+    note: save versus spells for half
+- id: austerus_redemption
+  page: CC4 p11
+  name: Redemption
+  level: 5
+  spell_lists: []
+  cult: austerus
+  source: carcass_crawler_4
+  range: Touch
+  duration: Instant
+  description: See Carcass Crawler Issue 4, p. 11.
+- id: black_alderman_skull_speech
+  page: CC4 p13
+  name: Skull Speech
+  level: 1
+  spell_lists: []
+  cult: black_alderman
+  source: carcass_crawler_4
+  range: 60′
+  duration: 1 turn per level
+  description: See Carcass Crawler Issue 4, p. 13.
+- id: black_alderman_skull_sentry
+  page: CC4 p13
+  name: Skull Sentry
+  level: 2
+  spell_lists: []
+  cult: black_alderman
+  source: carcass_crawler_4
+  range: Touch
+  duration: 8 hours
+  description: See Carcass Crawler Issue 4, p. 13.
+- id: black_alderman_danse_macabre
+  page: CC4 p13
+  name: Danse Macabre
+  level: 4
+  spell_lists: []
+  cult: black_alderman
+  source: carcass_crawler_4
+  range: 60′
+  duration: Concentration
+  description: See Carcass Crawler Issue 4, p. 13.
+- id: black_alderman_control_skull
+  page: CC4 p13
+  name: Control Skull
+  level: 5
+  spell_lists: []
+  cult: black_alderman
+  source: carcass_crawler_4
+  range: 120′
+  duration: Concentration (up to 6 rounds)
+  description: See Carcass Crawler Issue 4, p. 13.
+- id: klath_karnath_tempt_fate
+  page: CC4 p15
+  name: Tempt Fate
+  level: 1
+  spell_lists: []
+  cult: klath_karnath
+  source: carcass_crawler_4
+  range: The caster or a creature touched
+  duration: 1 round
+  description: See Carcass Crawler Issue 4, p. 15.
+- id: klath_karnath_bless_the_foolhardy
+  page: CC4 p15
+  name: Bless the Foolhardy
+  level: 2
+  spell_lists: []
+  cult: klath_karnath
+  source: carcass_crawler_4
+  range: 60′
+  duration: 6 turns
+  description: See Carcass Crawler Issue 4, p. 15.
+- id: klath_karnath_defy_death
+  page: CC4 p15
+  name: Defy Death
+  level: 3
+  spell_lists: []
+  cult: klath_karnath
+  source: carcass_crawler_4
+  range: 30′
+  duration: 1 round
+  description: See Carcass Crawler Issue 4, p. 15.
+  effects:
+  - bonus_hp:
+      label: Bonus hit points
+      kind: count
+      dice: 1d4
+      per_levels: 1
+- id: klath_karnath_enrage
+  page: CC4 p15
+  name: Enrage
+  level: 4
+  spell_lists: []
+  cult: klath_karnath
+  source: carcass_crawler_4
+  range: 40′
+  duration: Concentration
+  description: See Carcass Crawler Issue 4, p. 15.
+  effects:
+  - name: Blood rage
+    modifiers:
+    - target: attack
+      op: add
+      value: 1
+    - target: damage
+      op: add
+      value: 2
+    - target: ac
+      op: add
+      value: -3
+    note: attacks the nearest creature
+- id: moumb_deep_vision
+  page: CC4 p17
+  name: Deep Vision
+  level: 1
+  spell_lists: []
+  cult: moumb
+  source: carcass_crawler_4
+  range: The caster or a creature touched
+  duration: 6 turns + 1 per level
+  description: See Carcass Crawler Issue 4, p. 17.
+- id: moumb_secret_room
+  page: CC4 p17
+  name: Secret Room
+  level: 3
+  spell_lists: []
+  cult: moumb
+  source: carcass_crawler_4
+  range: Touch
+  duration: 1 hour per level
+  description: See Carcass Crawler Issue 4, p. 17.
+- id: moumb_find_exit
+  page: CC4 p17
+  name: Find Exit
+  level: 4
+  spell_lists: []
+  cult: moumb
+  source: carcass_crawler_4
+  range: Unlimited
+  duration: 1 turn per level
+  description: See Carcass Crawler Issue 4, p. 17.
+- id: moumb_pass_wall
+  page: CC4 p17
+  name: Pass-Wall
+  level: 5
+  spell_lists: []
+  cult: moumb
+  source: carcass_crawler_4
+  range: 30′
+  duration: 3 turns
+  description: See Carcass Crawler Issue 4, p. 17.

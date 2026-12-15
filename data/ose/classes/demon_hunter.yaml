@@ -1,0 +1,274 @@
+id: demon_hunter
+name: Demon Hunter
+page: DG p122
+source: ose_demonic_grimoire
+prime_requisites:
+- INT
+- STR
+ability_requirements:
+  DEX: 9
+max_level: 14
+hit_die: 1d8
+advanced_hit_die: 1d10
+name_level: 9
+hp_after_name_level: 2
+weapons_allowed: all
+armor_allowed:
+- leather
+- chainmail
+shields_allowed: true
+allowed_alignments:
+- law
+- neutral
+spell_lists:
+- magic_user
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 14
+      breath: 15
+      spells: 16
+  2:
+    xp_required: 2500
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 14
+      breath: 15
+      spells: 16
+  3:
+    xp_required: 5000
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 14
+      breath: 15
+      spells: 16
+  4:
+    xp_required: 10000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+    spell_slots:
+      1: 1
+    allowed_spell_ids:
+    - magic_user_detect_magic
+    - magic_user_read_magic
+  5:
+    xp_required: 20000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+    spell_slots:
+      1: 1
+    allowed_spell_ids:
+    - magic_user_detect_magic
+    - magic_user_read_magic
+  6:
+    xp_required: 40000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+    spell_slots:
+      1: 1
+    allowed_spell_ids:
+    - magic_user_detect_magic
+    - magic_user_read_magic
+  7:
+    xp_required: 80000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 10
+      spells: 12
+    spell_slots:
+      1: 1
+    allowed_spell_ids:
+    - magic_user_detect_magic
+    - magic_user_read_magic
+  8:
+    xp_required: 150000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 10
+      spells: 12
+    spell_slots:
+      1: 1
+  9:
+    xp_required: 300000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 10
+      spells: 12
+    spell_slots:
+      1: 2
+  10:
+    xp_required: 450000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+    spell_slots:
+      1: 2
+      2: 1
+  11:
+    xp_required: 600000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+    spell_slots:
+      1: 2
+      2: 2
+  12:
+    xp_required: 750000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+    spell_slots:
+      1: 2
+      2: 2
+      3: 1
+  13:
+    xp_required: 900000
+    thac0: 10
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 5
+      spells: 8
+    spell_slots:
+      1: 3
+      2: 2
+      3: 1
+  14:
+    xp_required: 1050000
+    thac0: 10
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 5
+      spells: 8
+    spell_slots:
+      1: 3
+      2: 2
+      3: 2
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Old-School Essentials Demonic Grimoire, p. 122.
+  gained_at_level: 1
+- id: alignment
+  name: Alignment
+  text: See Old-School Essentials Demonic Grimoire, p. 122.
+  gained_at_level: 1
+- id: arcane_magic
+  name: Arcane Magic
+  text: See Old-School Essentials Demonic Grimoire, p. 122.
+  gained_at_level: 4
+- id: demonic_resistance
+  name: Demonic Resistance
+  text: See Old-School Essentials Demonic Grimoire, p. 122.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: save:vs:demons_and_demonic_divine_spells
+    op: add
+    value: 2
+- id: demon_slayer
+  name: Demon Slayer
+  text: See Old-School Essentials Demonic Grimoire, p. 122.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: attack
+    op: add
+    scale:
+      by: level
+      table:
+        1: 1
+        4: 2
+        9: 3
+    condition: vs demons
+  - target: damage
+    op: add
+    scale:
+      by: level
+      table:
+        1: 1
+        4: 2
+        9: 3
+    condition: vs demons
+- id: languages
+  name: Languages
+  text: See Old-School Essentials Demonic Grimoire, p. 122.
+  gained_at_level: 1
+  mechanical:
+    languages:
+    - demonic
+- id: limited_possessions
+  name: Limited Possessions
+  text: See Old-School Essentials Demonic Grimoire, p. 122.
+  gained_at_level: 1
+- id: ritual_magic
+  name: Ritual Magic
+  text: See Old-School Essentials Demonic Grimoire, p. 122.
+  gained_at_level: 4
+- id: sense_the_demonic
+  name: Sense the Demonic
+  text: See Old-School Essentials Demonic Grimoire, p. 122.
+  gained_at_level: 1
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Old-School Essentials Demonic Grimoire, p. 122.
+  gained_at_level: 9
+- id: understand_chaotic
+  name: Understand Chaotic
+  text: See Old-School Essentials Demonic Grimoire, p. 122.
+  gained_at_level: 5
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - INT: 13
+  - STR: 13
+- bonus_pct: 10
+  any_of:
+  - INT: 16
+    STR: 16
+magic_item_min_level: 4

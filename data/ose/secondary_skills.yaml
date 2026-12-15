@@ -1,0 +1,65 @@
+- name: Animal Trainer
+  weight: 3
+- name: Armourer
+  weight: 2
+- name: Baker
+  weight: 4
+- name: Blacksmith
+  weight: 3
+- name: Bookbinder
+  weight: 1
+- name: Bowyer / Fletcher
+  weight: 3
+- name: Brewer
+  weight: 4
+- name: Butcher
+  weight: 3
+- name: Carpenter
+  weight: 3
+- name: Chandler
+  weight: 2
+- name: Cooper
+  weight: 5
+- name: Coppersmith
+  weight: 2
+- name: Farmer
+  weight: 11
+- name: Fisher
+  weight: 4
+- name: Furrier
+  weight: 4
+- name: Glassblower
+  weight: 1
+- name: Huntsman
+  weight: 4
+- name: Lapidary / Jeweller
+  weight: 3
+- name: Lorimer
+  weight: 4
+- name: Mapmaker
+  weight: 1
+- name: Mason
+  weight: 2
+- name: Miner
+  weight: 4
+- name: Potter
+  weight: 3
+- name: Roper
+  weight: 2
+- name: Seafarer
+  weight: 3
+- name: Shipwright
+  weight: 3
+- name: Tailor
+  weight: 3
+- name: Tanner
+  weight: 3
+- name: Thatcher / Roofer
+  weight: 3
+- name: Woodcutter
+  weight: 3
+- name: Vintner
+  weight: 2
+- name: Roll for two skills
+  weight: 2
+  roll_twice: true

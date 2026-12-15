@@ -1,0 +1,422 @@
+name: Quick equipment
+page: CC2 p16
+steps:
+- step: items
+  id: basic
+  name: Basic equipment
+  page: CC2 p16
+  items:
+  - id: backpack
+  - id: tinder_box
+  - id: torch
+    n: 1d6
+  - id: waterskin
+  - id: iron_rations
+    n: 1d6
+- step: gold
+  id: gold
+  name: Starting gold
+  page: CC2 p16
+  dice: 3d6
+- step: class
+- step: roll
+  id: gear
+  page: CC2 p16
+  table: adventuring_gear
+  rolls: 2
+heuristic:
+  name: Class equipment
+  page: CC2 p16
+  armour_table: armour_d6
+  weapon_table: general
+  weapon_rolls: 2
+  fallback_weapon: dagger
+  launcher_ammo:
+    short_bow: arrow
+    long_bow: arrow
+    crossbow: crossbow_bolt
+    sling: sling_stone
+  ammo_count: 20
+tables:
+  armour_d6:
+    name: Armour
+    page: CC2 p17
+    rows:
+    - grants:
+      - armor: leather_armor
+    - grants:
+      - armor: leather_armor
+      - shield: shield
+    - grants:
+      - armor: chain_mail
+    - grants:
+      - armor: chain_mail
+      - shield: shield
+    - grants:
+      - armor: plate_mail
+    - grants:
+      - armor: plate_mail
+      - shield: shield
+  general:
+    name: Weapons
+    page: CC2 p17
+    rows:
+    - grants:
+      - id: battle_axe
+    - grants:
+      - id: crossbow
+      - ammo: crossbow_bolt
+        n: 20
+    - grants:
+      - id: hand_axe
+    - grants:
+      - id: mace
+    - grants:
+      - id: polearm
+    - grants:
+      - id: short_bow
+      - ammo: arrow
+        n: 20
+    - grants:
+      - id: short_sword
+    - grants:
+      - id: dagger
+        material: silver
+    - grants:
+      - id: sling
+      - ammo: sling_stone
+        n: 20
+    - grants:
+      - id: spear
+    - grants:
+      - id: sword
+    - grants:
+      - id: war_hammer
+  acrobat:
+    name: Acrobat weapons
+    page: CC2 p17
+    rows:
+    - grants:
+      - id: polearm
+    - grants:
+      - id: short_bow
+      - ammo: arrow
+        n: 20
+    - grants:
+      - id: spear
+    - grants:
+      - id: staff
+  bard:
+    name: Bard weapons
+    page: CC2 p17
+    rows:
+    - grants:
+      - id: crossbow
+      - ammo: crossbow_bolt
+        n: 20
+    - grants:
+      - id: short_sword
+    - grants:
+      - id: sling
+      - ammo: sling_stone
+        n: 20
+    - grants:
+      - id: sword
+  cleric:
+    name: Cleric weapons
+    page: CC2 p17
+    rows:
+    - grants:
+      - id: mace
+    - grants:
+      - id: sling
+      - ammo: sling_stone
+        n: 20
+    - grants:
+      - id: staff
+    - grants:
+      - id: war_hammer
+  druid:
+    name: Druid weapons
+    page: CC2 p17
+    rows:
+    - grants:
+      - id: club
+    - grants:
+      - id: dagger
+    - grants:
+      - id: sling
+      - ammo: sling_stone
+        n: 20
+    - grants:
+      - id: staff
+  knight:
+    name: Knight weapons
+    page: CC2 p17
+    rows:
+    - grants:
+      - id: lance
+    - grants:
+      - id: short_sword
+    - grants:
+      - id: sword
+    - grants:
+      - id: war_hammer
+  adventuring_gear:
+    name: Adventuring gear
+    page: CC2 p17
+    rows:
+    - grants:
+      - id: crowbar
+    - grants:
+      - id: hammer_small
+      - id: iron_spike
+        n: 12
+    - grants:
+      - id: holy_water_vial
+    - grants:
+      - id: lantern
+      - id: flask_of_oil
+        n: 3
+    - grants:
+      - id: mirror_small
+    - grants:
+      - id: pole_10ft
+    - grants:
+      - id: rope_50ft
+    - grants:
+      - id: rope_50ft
+      - id: grappling_hook
+    - grants:
+      - id: sack_large
+    - grants:
+      - id: sack_small
+    - grants:
+      - id: stakes_and_mallet
+    - grants:
+      - id: wolfsbane
+classes:
+  fighter:
+  - step: roll
+    id: armour
+    table: armour_d6
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2
+  paladin:
+  - step: roll
+    id: armour
+    table: armour_d6
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2
+  - step: items
+    id: extras
+    name: Extra items
+    items:
+    - id: holy_symbol
+  ranger:
+  - step: roll
+    id: armour
+    table: armour_d6
+    die: 1d4
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2
+  barbarian:
+  - step: roll
+    id: armour
+    table: armour_d6
+    die: 1d4
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2
+  cleric:
+  - step: roll
+    id: armour
+    table: armour_d6
+  - step: roll
+    id: weapons
+    table: cleric
+    rolls: 2
+  - step: items
+    id: extras
+    name: Extra items
+    items:
+    - id: holy_symbol
+  druid:
+  - step: items
+    id: armour
+    name: Armour
+    items:
+    - armor: leather_armor
+  - step: roll
+    id: weapons
+    table: druid
+    rolls: 2
+  - step: items
+    id: extras
+    name: Extra items
+    items:
+    - id: sprig_of_mistletoe
+  thief:
+  - step: items
+    id: armour
+    name: Armour
+    items:
+    - armor: leather_armor
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2
+  - step: items
+    id: extras
+    name: Extra items
+    items:
+    - id: thieves_tools
+  acrobat:
+  - step: items
+    id: armour
+    name: Armour
+    items:
+    - armor: leather_armor
+  - step: roll
+    id: weapons
+    table: acrobat
+    rolls: 2
+  assassin:
+  - step: items
+    id: armour
+    name: Armour
+    items:
+    - armor: leather_armor
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2
+  magic_user:
+  - step: items
+    id: weapons
+    name: Weapons
+    items:
+    - id: dagger
+  illusionist:
+  - step: items
+    id: weapons
+    name: Weapons
+    items:
+    - id: dagger
+  knight:
+  - step: roll
+    id: armour
+    table: armour_d6
+    die: 1d4
+    modifier: 2
+  - step: roll
+    id: weapons
+    table: knight
+    rolls: 2
+  bard:
+  - step: roll
+    id: armour
+    table: armour_d6
+    die: 1d4
+    ignore_shields: true
+  - step: roll
+    id: weapons
+    table: bard
+    rolls: 2
+  drow:
+  - step: roll
+    id: armour
+    table: armour_d6
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2
+  - step: items
+    id: extras
+    name: Extra items
+    items:
+    - id: holy_symbol
+  arcane_bard:
+  - step: roll
+    id: armour
+    table: armour_d6
+    die: 1d4
+    ignore_shields: true
+  - step: roll
+    id: weapons
+    table: bard
+    rolls: 2
+  dwarf:
+  - step: roll
+    id: armour
+    table: armour_d6
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2
+  elf:
+  - step: roll
+    id: armour
+    table: armour_d6
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2
+  halfling:
+  - step: roll
+    id: armour
+    table: armour_d6
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2
+  half_elf:
+  - step: roll
+    id: armour
+    table: armour_d6
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2
+  half_orc:
+  - step: roll
+    id: armour
+    table: armour_d6
+    die: 1d4
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2
+  gnome:
+  - step: items
+    id: armour
+    name: Armour
+    items:
+    - armor: leather_armor
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2
+  duergar:
+  - step: roll
+    id: armour
+    table: armour_d6
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2
+  svirfneblin:
+  - step: roll
+    id: armour
+    table: armour_d6
+  - step: roll
+    id: weapons
+    table: general
+    rolls: 2

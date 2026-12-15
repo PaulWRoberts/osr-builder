@@ -1,0 +1,104 @@
+id: gargantua
+page: CC1 p8
+name: Gargantua
+source: carcass_crawler_1
+ability_requirements:
+  CON: 9
+  STR: 9
+ability_modifiers:
+  INT: -1
+  STR: 1
+languages:
+- common
+allowed_classes:
+- assassin
+- barbarian
+- cleric
+- fighter
+- thief
+class_level_caps:
+  assassin: 6
+  barbarian: 8
+  cleric: 8
+  fighter: 10
+  thief: 6
+features:
+- id: ability_modifiers
+  name: Ability Modifiers
+  text: See Carcass Crawler Issue 1, p. 8.
+- id: npc_only_classes_referee_option
+  name: NPC-Only Classes (Referee Option)
+  text: See Carcass Crawler Issue 1, p. 8.
+  mechanical:
+    referee_option: true
+    npc_only_classes:
+    - cleric
+- id: combat
+  name: Combat
+  text: See Carcass Crawler Issue 1, p. 8.
+  mechanical:
+    armour_requires_tailoring: true
+    one_handed_two_handed_melee: true
+- id: open_doors
+  name: Open Doors
+  text: See Carcass Crawler Issue 1, p. 8.
+  mechanical:
+    str_category_bonus: 1
+- id: resilience
+  name: Resilience
+  text: See Carcass Crawler Issue 1, p. 8.
+  mechanical:
+    save_categories:
+    - poison
+    - spells
+    - magic_wands_rods_staves
+    bonus_by_CON:
+      6_or_lower: 0
+      '7_10': 2
+      '11_14': 3
+      '15_17': 4
+      '18': 5
+  granted_modifiers:
+  - target: save:death
+    op: add
+    condition: poison
+    scale:
+      by: ability:CON
+      table:
+        7: 2
+        11: 3
+        15: 4
+        18: 5
+  - target: save:spells
+    op: add
+    scale:
+      by: ability:CON
+      table:
+        7: 2
+        11: 3
+        15: 4
+        18: 5
+  - target: save:wands
+    op: add
+    scale:
+      by: ability:CON
+      table:
+        7: 2
+        11: 3
+        15: 4
+        18: 5
+- id: rock_throwing
+  name: Rock Throwing
+  text: See Carcass Crawler Issue 1, p. 8.
+  mechanical:
+    weapon:
+      name: Rock
+      damage: 1d6
+      melee: false
+      ranged: true
+      range:
+      - 50
+      - 100
+      - 150
+      qualities:
+      - blunt

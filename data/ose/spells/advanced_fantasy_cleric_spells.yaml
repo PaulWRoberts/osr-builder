@@ -1,0 +1,453 @@
+- id: cleric_cure_light_wounds
+  name: Cure Light Wounds
+  page: PB p142
+  level: 1
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: The caster or a creature touched
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 142.
+  reversible: true
+  reverse_name: Cause Light Wounds
+  rolls:
+  - label: Healing
+    kind: healing
+    dice: 1d6+1
+  - label: Cause Light Wounds
+    kind: damage
+    dice: 1d6+1
+    reversed: true
+    note: See Old-School Essentials Player's Book (2026 edition), p. 142.
+- id: detect_evil
+  name: Detect Evil
+  page: PB p142
+  level: 1
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 120’
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 142.
+- id: cleric_detect_magic
+  name: Detect Magic
+  page: PB p142
+  level: 1
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 60’
+  duration: 2 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 142.
+- id: cleric_light
+  name: Light
+  page: PB p142
+  level: 1
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 120’
+  duration: 12 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 142.
+  reversible: true
+  reverse_name: Darkness
+- id: protection_from_evil
+  name: Protection from Evil
+  page: PB p143
+  level: 1
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: The caster
+  duration: 12 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 143.
+  effects:
+  - modifiers:
+    - target: ac
+      op: add
+      value: 1
+      condition: other_alignment
+      note: against creatures of another alignment
+    - target: save:all
+      op: add
+      value: 1
+      condition: other_alignment
+      note: against creatures of another alignment
+- id: purify_food_and_water
+  name: Purify Food and Water
+  page: PB p143
+  level: 1
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 10’
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 143.
+- id: remove_fear
+  name: Remove Fear
+  page: PB p143
+  level: 1
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: The caster or a creature touched / 120' (cause fear)
+  duration: 2 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 143.
+  reversible: true
+  reverse_name: Cause Fear
+- id: resist_cold
+  name: Resist Cold
+  page: PB p143
+  level: 1
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 30’
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 143.
+  effects:
+  - modifiers:
+    - target: save:vs:cold
+      op: add
+      value: 2
+    note: cold damage −1 per die
+- id: bless
+  name: Bless
+  page: PB p144
+  level: 2
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 60’
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 144.
+  reversible: true
+  reverse_name: Blight
+  effects:
+  - modifiers:
+    - target: attack
+      op: add
+      value: 1
+    - target: damage
+      op: add
+      value: 1
+    note: See Old-School Essentials Player's Book (2026 edition), p. 144.
+  - reversed: true
+    modifiers:
+    - target: attack
+      op: add
+      value: -1
+    - target: damage
+      op: add
+      value: -1
+    note: −1 morale
+- id: find_traps
+  name: Find Traps
+  page: PB p144
+  level: 2
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 30’
+  duration: 2 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 144.
+- id: hold_person
+  name: Hold Person
+  page: PB p144
+  level: 2
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 180’
+  duration: 9 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 144.
+  rolls:
+  - label: Targets in a group
+    kind: count
+    dice: 1d4
+- id: know_alignment
+  name: Know Alignment
+  page: PB p144
+  level: 2
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 10’
+  duration: 1 round
+  description: See Old-School Essentials Player's Book (2026 edition), p. 144.
+- id: resist_fire
+  name: Resist Fire
+  page: PB p145
+  level: 2
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 30’
+  duration: 2 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 145.
+  effects:
+  - modifiers:
+    - target: save:vs:fire
+      op: add
+      value: 2
+    note: fire damage −1 per die
+- id: silence_15_radius
+  name: Silence 15’ Radius
+  page: PB p145
+  level: 2
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 180’
+  duration: 12 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 145.
+- id: snake_charm
+  name: Snake Charm
+  page: PB p145
+  level: 2
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 60’
+  duration: 1d4+1 rounds or turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 145.
+  rolls:
+  - label: Duration (attacking snakes)
+    kind: duration
+    dice: 1d4+1
+    unit: rounds
+  - label: Duration (otherwise)
+    kind: duration
+    dice: 1d4+1
+    unit: turns
+- id: cleric_speak_with_animals
+  name: Speak with Animals
+  page: PB p145
+  level: 2
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 30’
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 145.
+- id: continual_light
+  name: Continual Light
+  page: PB p146
+  level: 3
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 120’
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 146.
+  reversible: true
+  reverse_name: Continual Darkness
+- id: cure_disease
+  name: Cure Disease
+  page: PB p146
+  level: 3
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 30’
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 146.
+  reversible: true
+  reverse_name: Cause Disease
+- id: growth_of_animal
+  name: Growth of Animal
+  page: PB p147
+  level: 3
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 120’
+  duration: 12 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 147.
+- id: locate_object
+  name: Locate Object
+  page: PB p147
+  level: 3
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 120’
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 147.
+- id: remove_curse
+  name: Remove Curse
+  page: PB p147
+  level: 3
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: The caster or a creature touched
+  duration: instant / Permanent (curse)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 147.
+  reversible: true
+  reverse_name: Curse
+- id: striking
+  name: Striking
+  page: PB p147
+  level: 3
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 30’
+  duration: 1 turn
+  description: See Old-School Essentials Player's Book (2026 edition), p. 147.
+  rolls:
+  - label: Extra damage
+    kind: damage
+    dice: 1d6
+- id: cleric_create_water
+  name: Create Water
+  page: PB p148
+  level: 4
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: Touch
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 148.
+- id: cleric_cure_serious_wounds
+  name: Cure Serious Wounds
+  page: PB p148
+  level: 4
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: The caster or a creature touched
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 148.
+  reversible: true
+  reverse_name: Cause Serious Wounds
+  rolls:
+  - label: Healing
+    kind: healing
+    dice: 2d6+2
+  - label: Cause Serious Wounds
+    kind: damage
+    dice: 2d6+2
+    reversed: true
+    note: See Old-School Essentials Player's Book (2026 edition), p. 148.
+- id: neutralize_poison
+  name: Neutralise Poison
+  page: PB p148
+  level: 4
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: The caster or a creature or object touched
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 148.
+- id: protection_from_evil_10_radius
+  name: Protection from Evil 10’ Radius
+  page: PB p148
+  level: 4
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 10’ around the caster
+  duration: 12 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 148.
+  effects:
+  - modifiers:
+    - target: ac
+      op: add
+      value: 1
+      condition: other_alignment
+      note: against creatures of another alignment
+    - target: save:all
+      op: add
+      value: 1
+      condition: other_alignment
+      note: against creatures of another alignment
+- id: cleric_speak_with_plants
+  name: Speak with Plants
+  page: PB p149
+  level: 4
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 30’
+  duration: 3 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 149.
+- id: sticks_to_snakes
+  name: Sticks to Snakes
+  page: PB p149
+  level: 4
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 120’
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 149.
+  rolls:
+  - label: Snakes
+    kind: count
+    dice: 2d8
+- id: commune
+  name: Commune
+  page: PB p150
+  level: 5
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: The caster
+  duration: 3 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 150.
+- id: create_food
+  name: Create Food
+  page: PB p150
+  level: 5
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: Appears in the caster’s presence
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 150.
+- id: dispel_evil
+  name: Dispel Evil
+  page: PB p150
+  level: 5
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 30’
+  duration: concentration (up to 1 turn) or instant (see below)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 150.
+- id: insect_plague
+  name: Insect Plague
+  page: PB p150
+  level: 5
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 480’
+  duration: concentration (up to 1 day)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 150.
+- id: quest
+  name: Quest
+  page: PB p151
+  level: 5
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 30’
+  duration: until quest is completed / Instant (*remove quest*)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 151.
+  reversible: true
+  reverse_name: Remove Quest
+- id: raise_dead
+  name: Raise Dead
+  page: PB p151
+  level: 5
+  spell_lists:
+  - cleric
+  source: ose_core
+  range: 120’
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 151.
+  reversible: true
+  reverse_name: Finger of Death

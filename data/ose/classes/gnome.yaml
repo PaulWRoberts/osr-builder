@@ -1,0 +1,197 @@
+id: gnome
+name: Gnome
+page: PB p78
+source: ose_core
+prime_requisites:
+- DEX
+- INT
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - DEX: 13
+    INT: 13
+- bonus_pct: 10
+  any_of:
+  - DEX: 13
+    INT: 16
+ability_requirements:
+  CON: 9
+max_level: 8
+hit_die: 1d4
+advanced_hit_die: 1d6
+name_level: 8
+hp_after_name_level: 1
+weapons_allowed:
+- any appropriate to size
+weapons_barred:
+- long_bow
+- two_handed_sword
+armor_allowed:
+- leather
+shields_allowed: true
+race_locked: gnome
+spell_lists:
+- illusionist
+research:
+  page: PB p78
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 14
+      spells: 11
+    spell_slots:
+      1: 1
+  2:
+    xp_required: 3000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 14
+      spells: 11
+    spell_slots:
+      1: 2
+  3:
+    xp_required: 6000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 14
+      spells: 11
+    spell_slots:
+      1: 2
+      2: 1
+  4:
+    xp_required: 12000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 14
+      spells: 11
+    spell_slots:
+      1: 2
+      2: 2
+  5:
+    xp_required: 30000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 14
+      spells: 11
+    spell_slots:
+      1: 2
+      2: 2
+      3: 1
+  6:
+    xp_required: 60000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 11
+      spells: 9
+    spell_slots:
+      1: 2
+      2: 2
+      3: 2
+  7:
+    xp_required: 120000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 11
+      spells: 9
+    spell_slots:
+      1: 3
+      2: 2
+      3: 2
+      4: 1
+  8:
+    xp_required: 240000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 11
+      spells: 9
+    spell_slots:
+      1: 3
+      2: 3
+      3: 2
+      4: 2
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Old-School Essentials Player's Book (2026 edition), p. 78.
+  gained_at_level: 1
+- id: arcane_magic
+  name: Arcane Magic
+  text: See Old-School Essentials Player's Book (2026 edition), p. 78.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 78.
+  gained_at_level: 1
+- id: defensive_bonus
+  name: Defensive Bonus
+  text: See Old-School Essentials Player's Book (2026 edition), p. 78.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: ac
+    op: add
+    value: 2
+    condition: large_attacker
+- id: detect_construction_tricks
+  name: Detect Construction Tricks
+  text: See Old-School Essentials Player's Book (2026 edition), p. 78.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:detect_construction
+    op: set_max
+    value: 5
+- id: hiding
+  name: Hiding
+  text: See Old-School Essentials Player's Book (2026 edition), p. 78.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:hiding
+    op: set_max
+    value: 5
+    condition: in_dungeons
+- id: infravision
+  name: Infravision
+  text: See Old-School Essentials Player's Book (2026 edition), p. 78.
+  gained_at_level: 1
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Old-School Essentials Player's Book (2026 edition), p. 78.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+- id: speak_with_burrowing_mammals
+  name: Speak with Burrowing Mammals
+  text: See Old-School Essentials Player's Book (2026 edition), p. 78.
+  gained_at_level: 1
+- id: after_reaching_8th_level
+  name: After Reaching 8th Level
+  text: See Old-School Essentials Player's Book (2026 edition), p. 78.
+  gained_at_level: 8
+  stronghold: {}

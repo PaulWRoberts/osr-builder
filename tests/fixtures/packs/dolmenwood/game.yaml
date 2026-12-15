@@ -1,0 +1,114 @@
+# A test fixture standing in for a second game (see README.md). Not Dolmenwood.
+id: dolmenwood
+name: Fixture Pack (test)
+order: 2
+first_preset: fx_standard
+core_source: fx_core
+terms:
+  race: Kindred
+  races: Kindreds
+  prime_requisite: Prime ability
+  movement: Speed
+  spell_level: Rank
+saves:
+- key: death
+  label: Doom
+  short: D
+- key: wands
+  label: Ray
+  short: R
+- key: paralysis
+  label: Paralysis / Petrify
+  short: P
+- key: breath
+  label: Breath Attacks
+  short: B
+- key: spells
+  label: Spells / Rods / Staves
+  short: S
+skills:
+  page: fixture
+  general:
+  - {id: fx_listen, name: Listen}
+  - {id: fx_search, name: Search}
+  - {id: fx_survival, name: Survival}
+  base_target: 6
+  floor: 2
+  display: target
+# Books of three, learning uncapped (Dolmenwood's shape, DPB p78).
+spell_books:
+  capacity: 3
+  known_capped: false
+  # Studying: an ability check, a failure bars the spell until the next
+  # Level, the book's language gates it, books only (DPB p78's shape).
+  study: {check: ability_check, failure_scope: level, requires_rule: null,
+          language_gate: true, from_scrolls: false}
+ability_check: {die: 6, target: 4, auto_fail: 1, auto_succeed: 6, page: fixture}
+rolls: {page: fixture, ability_check: modifier, save_naturals: true, skill_naturals: true}
+# Research and rewriting (DPB p78's numbers).
+research:
+  page: fixture
+  weeks_per_level: 2
+  gp_per_level: 1000
+  failure: {die: 6, fail_at_or_below: 1}
+  rewrite: {weeks_per_level: 1, gp_per_level: 1000, blank_book_item: fx_blank_book,
+            page: fixture}
+currency:
+- id: gp
+  name: gold
+- id: sp
+  name: silver
+- id: cp
+  name: copper
+# Every rule but the two optional_rules.yaml offers (ac_system,
+# variable_weapon_damage) is fixed here.
+pinned_rules:
+  secondary_skills: false
+  weapon_proficiency: false
+  non_proficient_attacks: false
+  weapon_specialisation: false
+  multiclassing: false
+  reroll_1s_2s_hp_l1: false
+  advanced_hit_dice: false
+  no_alignment_languages: false
+  deaths_door: false
+  resurrection_limits: false
+  subduing: false
+  increasing_backstab_damage: false
+  fighter_combat_dominance: false
+  limits_on_turning_undead: false
+  age_lifespan: false
+  training: false
+  demihumans: race_and_class
+  lift_demihuman_restrictions: false
+  high_level_play: false
+  advanced_spell_books: false
+  human_racial_abilities: false
+  optional_staves: false
+  two_weapon_fighting: false
+  disallowed_gear: false
+  simple_spell_books: false
+  individual_initiative: false
+  combat_talents: false
+  d6_thief_skills: false
+  skill_expertise: false
+  cantrips: false
+  read_magic_cantrip: false
+  cults_carcass_crawler_4: false
+  cults_carcass_crawler_6: false
+  cults_demonic_grimoire: false
+  weaker_materials: false
+  dominant_material: steel
+  enhanced_materials: false
+  energy_weapons: false
+  energy_weapon_availability: commonplace
+  energy_guns_for_clerics: false
+  set_to_stun: false
+  quick_equipment: true   # DW p19: the kit is the standard way
+  buy_equipment: true
+  black_powder_firearms: false
+  firearms_for_clerics: false
+  firearm_armour_penetration: false
+  encumbrance: basic
+  slot_str_modifier: false
+  bx_rules_only: false

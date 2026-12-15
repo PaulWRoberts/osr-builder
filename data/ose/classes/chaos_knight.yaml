@@ -1,0 +1,236 @@
+id: chaos_knight
+name: Chaos Knight
+page: DG p118
+source: ose_demonic_grimoire
+prime_requisites:
+- STR
+- WIS
+ability_requirements:
+  CHA: 9
+max_level: 14
+hit_die: 1d8
+advanced_hit_die: 1d10
+name_level: 9
+hp_after_name_level: 2
+weapons_allowed: all
+armor_allowed: all
+shields_allowed: true
+allowed_alignments:
+- chaos
+spell_lists:
+- cleric
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+  2:
+    xp_required: 2750
+    thac0: 19
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+  3:
+    xp_required: 5500
+    thac0: 19
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+  4:
+    xp_required: 12000
+    thac0: 17
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 11
+      spells: 12
+  5:
+    xp_required: 24000
+    thac0: 17
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 11
+      spells: 12
+  6:
+    xp_required: 45000
+    thac0: 17
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 11
+      spells: 12
+  7:
+    xp_required: 95000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+  8:
+    xp_required: 175000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+  9:
+    xp_required: 350000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+    spell_slots:
+      1: 1
+  10:
+    xp_required: 500000
+    thac0: 12
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 6
+      spells: 8
+    spell_slots:
+      1: 2
+  11:
+    xp_required: 650000
+    thac0: 12
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 6
+      spells: 8
+    spell_slots:
+      1: 2
+      2: 1
+  12:
+    xp_required: 800000
+    thac0: 12
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 6
+      spells: 8
+    spell_slots:
+      1: 2
+      2: 2
+  13:
+    xp_required: 950000
+    thac0: 10
+    saves:
+      death: 2
+      wands: 3
+      paralysis: 4
+      breath: 3
+      spells: 6
+    spell_slots:
+      1: 2
+      2: 2
+      3: 1
+  14:
+    xp_required: 1100000
+    thac0: 10
+    saves:
+      death: 2
+      wands: 3
+      paralysis: 4
+      breath: 3
+      spells: 6
+    spell_slots:
+      1: 3
+      2: 2
+      3: 1
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Old-School Essentials Demonic Grimoire, p. 118.
+  gained_at_level: 1
+- id: alignment
+  name: Alignment
+  text: See Old-School Essentials Demonic Grimoire, p. 118.
+  gained_at_level: 1
+- id: commanding_evil
+  name: Commanding Evil
+  text: See Old-School Essentials Demonic Grimoire, p. 118.
+  gained_at_level: 3
+- id: divine_magic
+  name: Divine Magic
+  text: See Old-School Essentials Demonic Grimoire, p. 118.
+  gained_at_level: 1
+- id: hellish_strike
+  name: Hellish Strike
+  text: See Old-School Essentials Demonic Grimoire, p. 118.
+  gained_at_level: 1
+  daily_uses:
+    per_day_by_level:
+      1: 1
+      5: 2
+      10: 3
+- id: infernal_steed
+  name: Infernal Steed
+  text: See Old-School Essentials Demonic Grimoire, p. 118.
+  gained_at_level: 4
+  companions:
+    noun: infernal steed
+    max_count: 1
+    animal: war_horse
+    overrides:
+      ac: 5
+      hd: 5+5
+      movement: 180' (60')
+    custom: false
+    note: See Old-School Essentials Demonic Grimoire, p. 118.
+- id: unholy_resistance
+  name: Unholy Resistance
+  text: See Old-School Essentials Demonic Grimoire, p. 118.
+  gained_at_level: 1
+- id: vow_of_bondage
+  name: Vow of Bondage
+  text: See Old-School Essentials Demonic Grimoire, p. 118.
+  gained_at_level: 1
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Old-School Essentials Demonic Grimoire, p. 118.
+  gained_at_level: 9
+  stronghold: {}
+- id: chaos_knight_commanding_evil
+  name: Chaos Knight Commanding Evil
+  text: See Old-School Essentials Demonic Grimoire, p. 118.
+  gained_at_level: 3
+- id: commanding_table_results
+  name: Commanding Table Results
+  text: See Old-School Essentials Demonic Grimoire, p. 118.
+  gained_at_level: 3
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - STR: 13
+  - WIS: 13
+- bonus_pct: 10
+  any_of:
+  - STR: 16
+    WIS: 16

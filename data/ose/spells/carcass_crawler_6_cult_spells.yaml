@@ -1,0 +1,135 @@
+- id: assedh_bless_pick
+  page: CC6 p11
+  name: Bless Pick
+  level: 1
+  spell_lists: []
+  cult: assedh
+  source: carcass_crawler_6
+  range: Touch
+  duration: 1 turn per level
+  description: See Carcass Crawler Issue 6, p. 11.
+- id: assedh_vaultpockets
+  page: CC6 p11
+  name: Vaultpockets
+  level: 2
+  spell_lists: []
+  cult: assedh
+  source: carcass_crawler_6
+  range: Touch
+  duration: 12 hours + 1 hour per level
+  description: See Carcass Crawler Issue 6, p. 11.
+- id: assedh_locate_precious_metals
+  page: CC6 p11
+  name: Locate Precious Metals
+  level: 3
+  spell_lists: []
+  cult: assedh
+  source: carcass_crawler_6
+  range: 360′
+  duration: 6 turns
+  description: See Carcass Crawler Issue 6, p. 11.
+- id: assedh_secret_chest
+  page: CC6 p11
+  name: Secret Chest
+  level: 5
+  spell_lists: []
+  cult: assedh
+  source: carcass_crawler_6
+  range: Special
+  duration: 60 days
+  description: See Carcass Crawler Issue 6, p. 11.
+- id: barg_bury
+  page: CC6 p13
+  name: Bury
+  level: 1
+  spell_lists: []
+  cult: barg
+  source: carcass_crawler_6
+  range: 20′
+  duration: Permanent / Instant (unearth)
+  description: See Carcass Crawler Issue 6, p. 13.
+  reversible: true
+  reverse_name: Unearth
+- id: barg_earthen_grasp
+  page: CC6 p13
+  name: Earthen Grasp
+  level: 2
+  spell_lists: []
+  cult: barg
+  source: carcass_crawler_6
+  range: 180′
+  duration: 3 rounds + 1 round per level
+  description: See Carcass Crawler Issue 6, p. 13.
+  rolls:
+  - label: Damage per round
+    kind: damage
+    dice: 1d4
+- id: barg_tremorsense
+  page: CC6 p13
+  name: Tremorsense
+  level: 3
+  spell_lists: []
+  cult: barg
+  source: carcass_crawler_6
+  range: The caster or a creature touched
+  duration: 6 turns
+  description: See Carcass Crawler Issue 6, p. 13.
+- id: barg_rockfall
+  page: CC6 p13
+  name: Rockfall
+  level: 5
+  spell_lists: []
+  cult: barg
+  source: carcass_crawler_6
+  range: 120′
+  duration: Instant
+  description: See Carcass Crawler Issue 6, p. 13.
+  rolls:
+  - label: Damage
+    kind: damage
+    dice: 6d6
+    note: save versus paralysis for half
+- id: ghredga_shield_of_sanctuary
+  page: CC6 p15
+  name: Shield of Sanctuary
+  level: 1
+  spell_lists: []
+  cult: ghredga
+  source: carcass_crawler_6
+  range: The caster
+  duration: Concentration (up to 2 turns)
+  description: See Carcass Crawler Issue 6, p. 15.
+- id: ghredga_mirror_shield
+  page: CC6 p15
+  name: Mirror Shield
+  level: 3
+  spell_lists: []
+  cult: ghredga
+  source: carcass_crawler_6
+  range: Shield touched
+  duration: 1 turn
+  description: See Carcass Crawler Issue 6, p. 15.
+  rolls:
+  - label: Spell levels reflected
+    kind: count
+    dice: 3d4
+- id: ghredga_dome_of_protection
+  page: CC6 p15
+  name: Dome of Protection
+  level: 4
+  spell_lists: []
+  cult: ghredga
+  source: carcass_crawler_6
+  range: 60′
+  duration: 1 hour per level
+  description: See Carcass Crawler Issue 6, p. 15.
+- id: ghredga_wall_of_stone
+  page: CC6 p15
+  name: Wall of Stone
+  level: 5
+  spell_lists: []
+  cult: ghredga
+  source: carcass_crawler_6
+  range: 60′
+  duration: Permanent
+  description: See Carcass Crawler Issue 6, p. 15.

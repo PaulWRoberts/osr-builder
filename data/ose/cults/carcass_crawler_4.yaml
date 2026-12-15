@@ -1,0 +1,131 @@
+- id: austerus
+  name: Austerus
+  epithet: the Shining One
+  source: carcass_crawler_4
+  page: CC4 p10
+  deity_alignment: law
+  alignments:
+  - law
+  - neutral
+  description: See Carcass Crawler Issue 4, p. 10.
+  depiction: See Carcass Crawler Issue 4, p. 10.
+  domain: See Carcass Crawler Issue 4, p. 10.
+  holy_symbol: See Carcass Crawler Issue 4, p. 10.
+  worshippers: See Carcass Crawler Issue 4, p. 10.
+  holy_garb: See Carcass Crawler Issue 4, p. 10.
+  prayer: See Carcass Crawler Issue 4, p. 10.
+  strictures: See Carcass Crawler Issue 4, p. 10.
+  alternative_spells:
+  - spell: austerus_order
+    replaces: cleric_speak_with_animals
+  - spell: austerus_halo_of_protection
+    replaces: growth_of_animal
+  - spell: austerus_searing_radiance
+    replaces: sticks_to_snakes
+  - spell: austerus_redemption
+    replaces: insect_plague
+  marks:
+    1: See Carcass Crawler Issue 4, p. 10.
+    2: See Carcass Crawler Issue 4, p. 10.
+    3: See Carcass Crawler Issue 4, p. 10.
+    4: See Carcass Crawler Issue 4, p. 10.
+    5: See Carcass Crawler Issue 4, p. 10.
+- id: black_alderman
+  name: The Black Alderman
+  epithet: the Smiling God
+  source: carcass_crawler_4
+  page: CC4 p12
+  deity_alignment: neutral
+  deity_alignment_note: See Carcass Crawler Issue 4, p. 12.
+  alignments:
+  - law
+  - neutral
+  description: See Carcass Crawler Issue 4, p. 12.
+  depiction: See Carcass Crawler Issue 4, p. 12.
+  domain: See Carcass Crawler Issue 4, p. 12.
+  holy_symbol: See Carcass Crawler Issue 4, p. 12.
+  worshippers: See Carcass Crawler Issue 4, p. 12.
+  holy_garb: See Carcass Crawler Issue 4, p. 12.
+  prayer: See Carcass Crawler Issue 4, p. 12.
+  strictures: See Carcass Crawler Issue 4, p. 12.
+  alternative_spells:
+  - spell: black_alderman_skull_speech
+    replaces: purify_food_and_water
+  - spell: black_alderman_skull_sentry
+    replaces: cleric_speak_with_animals
+  - spell: black_alderman_danse_macabre
+    replaces: cleric_speak_with_plants
+  - spell: black_alderman_control_skull
+    replaces: create_food
+  marks:
+    1: See Carcass Crawler Issue 4, p. 12.
+    2: See Carcass Crawler Issue 4, p. 12.
+    3: See Carcass Crawler Issue 4, p. 12.
+    4: See Carcass Crawler Issue 4, p. 12.
+    5: See Carcass Crawler Issue 4, p. 12.
+- id: klath_karnath
+  name: Klath-Karnath
+  epithet: the Lady of Troubles
+  source: carcass_crawler_4
+  page: CC4 p14
+  deity_alignment: chaos
+  alignments:
+  - neutral
+  - chaos
+  description: See Carcass Crawler Issue 4, p. 14.
+  depiction: See Carcass Crawler Issue 4, p. 14.
+  domain: See Carcass Crawler Issue 4, p. 14.
+  holy_symbol: See Carcass Crawler Issue 4, p. 14.
+  worshippers: See Carcass Crawler Issue 4, p. 14.
+  holy_garb: See Carcass Crawler Issue 4, p. 14.
+  prayer: See Carcass Crawler Issue 4, p. 14.
+  strictures: See Carcass Crawler Issue 4, p. 14.
+  alternative_spells:
+  - spell: klath_karnath_tempt_fate
+    replaces: purify_food_and_water
+  - spell: klath_karnath_bless_the_foolhardy
+    replaces: bless
+  - spell: klath_karnath_defy_death
+    replaces: locate_object
+  - spell: klath_karnath_enrage
+    replaces: cleric_speak_with_plants
+  marks:
+    1: See Carcass Crawler Issue 4, p. 14.
+    2: See Carcass Crawler Issue 4, p. 14.
+    3: See Carcass Crawler Issue 4, p. 14.
+    4: See Carcass Crawler Issue 4, p. 14.
+    5: See Carcass Crawler Issue 4, p. 14.
+- id: moumb
+  name: Moumb
+  epithet: the Hidden Lord
+  source: carcass_crawler_4
+  page: CC4 p16
+  deity_alignment: neutral
+  deity_alignment_note: See Carcass Crawler Issue 4, p. 16.
+  alignments:
+  - law
+  - neutral
+  - chaos
+  description: See Carcass Crawler Issue 4, p. 16.
+  depiction: See Carcass Crawler Issue 4, p. 16.
+  domain: See Carcass Crawler Issue 4, p. 16.
+  holy_symbol: See Carcass Crawler Issue 4, p. 16.
+  worshippers: See Carcass Crawler Issue 4, p. 16.
+  holy_garb: See Carcass Crawler Issue 4, p. 16.
+  prayer: See Carcass Crawler Issue 4, p. 16.
+  strictures: See Carcass Crawler Issue 4, p. 16.
+  alternative_spells:
+  - spell: moumb_deep_vision
+    replaces: cleric_light
+  - spell: moumb_secret_room
+    replaces: continual_light
+  - spell: moumb_find_exit
+    replaces: sticks_to_snakes
+  - spell: moumb_pass_wall
+    replaces: insect_plague
+  marks:
+    1: See Carcass Crawler Issue 4, p. 16.
+    2: See Carcass Crawler Issue 4, p. 16.
+    3: See Carcass Crawler Issue 4, p. 16.
+    4: See Carcass Crawler Issue 4, p. 16.
+    5: See Carcass Crawler Issue 4, p. 16.

@@ -1,0 +1,127 @@
+id: dwarf
+name: Dwarf
+page: PB p33
+source: ose_core
+ability_requirements:
+  CON: 9
+ability_modifiers:
+  CHA: -1
+  CON: 1
+infravision: 60
+languages:
+- common
+- dwarvish
+- gnomish
+- goblin
+- kobold
+allowed_classes:
+- assassin
+- cleric
+- fighter
+- thief
+class_level_caps:
+  assassin: 9
+  cleric: 8
+  fighter: 10
+  thief: 9
+features:
+- id: ability_modifiers
+  name: Ability Modifiers
+  text: See Old-School Essentials Player's Book (2026 edition), p. 33.
+- id: npc_only_classes_referee_option
+  name: NPC-Only Classes (Referee Option)
+  text: See Old-School Essentials Player's Book (2026 edition), p. 33.
+  mechanical:
+    referee_option: true
+    npc_only_classes:
+    - cleric
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 33.
+  mechanical:
+    weapon_size_restriction:
+    - small
+    - normal
+    prohibited_weapons:
+    - long_bow
+    - two_handed_sword
+- id: detect_construction_tricks
+  name: Detect Construction Tricks
+  text: See Old-School Essentials Player's Book (2026 edition), p. 33.
+  mechanical:
+    chance_in_6: 2
+    condition: searching
+  granted_modifiers:
+  - target: skill:detect_construction
+    op: set_max
+    value: 5
+- id: detect_room_traps
+  name: Detect Room Traps
+  text: See Old-School Essentials Player's Book (2026 edition), p. 33.
+  mechanical:
+    chance_in_6: 2
+    condition: searching
+    trap_type: non_magical_room_traps
+  granted_modifiers:
+  - target: skill:find_room_traps
+    op: set_max
+    value: 5
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Old-School Essentials Player's Book (2026 edition), p. 33.
+  mechanical:
+    chance_in_6: 2
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+- id: resilience
+  name: Resilience
+  text: See Old-School Essentials Player's Book (2026 edition), p. 33.
+  mechanical:
+    save_categories:
+    - poison
+    - spells
+    - magic_wands_rods_staves
+    bonus_by_CON:
+      6_or_lower: 0
+      '7_10': 2
+      '11_14': 3
+      '15_17': 4
+      '18': 5
+  granted_modifiers:
+  - target: save:death
+    op: add
+    condition: poison
+    scale:
+      by: ability:CON
+      table:
+        7: 2
+        11: 3
+        15: 4
+        18: 5
+  - target: save:spells
+    op: add
+    scale:
+      by: ability:CON
+      table:
+        7: 2
+        11: 3
+        15: 4
+        18: 5
+  - target: save:wands
+    op: add
+    scale:
+      by: ability:CON
+      table:
+        7: 2
+        11: 3
+        15: 4
+        18: 5
+age_lifespan:
+  starting:
+    base: 40
+    dice: 5d6
+  lifespan:
+    base: 250
+    dice: 2d100

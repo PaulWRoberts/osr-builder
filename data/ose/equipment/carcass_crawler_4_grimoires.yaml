@@ -1,0 +1,93 @@
+- id: grimoire_book_of_the_hideous_frog
+  page: CC4 p21
+  item_type: grimoire
+  name: Book of the Hideous Frog
+  category: scrolls
+  source: carcass_crawler_4
+  cost_gp: 0
+  author: Neem, Frogmancer
+  language: deepcommon
+  spell_ids:
+  - magic_user_light
+  - magic_user_infravision
+  - magic_user_locate_object
+  - magic_user_ray_of_enfeeblement
+  - magic_user_stinking_cloud
+  - magic_user_tongues
+  - magic_user_web
+  reversed_spell_ids:
+  - magic_user_light
+  description: See Carcass Crawler Issue 4, p. 21.
+- id: grimoire_conjuration_of_smoke_and_flame
+  page: CC4 p21
+  item_type: grimoire
+  name: Conjuration of Smoke and Flame
+  category: scrolls
+  source: carcass_crawler_4
+  cost_gp: 0
+  author: Felecita Wyrm-Slayer
+  language: dragon
+  spell_ids:
+  - magic_user_burning_hands
+  - magic_user_fire_ball
+  - magic_user_fly
+  - magic_user_magic_missile
+  - magic_user_pyrotechnics
+  - magic_user_stinking_cloud
+  - magic_user_wall_of_fire
+  description: See Carcass Crawler Issue 4, p. 21.
+- id: grimoire_song_of_the_hound_and_panther
+  page: CC4 p21
+  item_type: grimoire
+  name: The Song of the Hound and Panther
+  category: scrolls
+  source: carcass_crawler_4
+  cost_gp: 0
+  author: Granston, Monster Zoologist
+  language: common
+  spell_ids:
+  - magic_user_blink
+  - magic_user_charm_monster
+  - magic_user_dimension_door
+  - magic_user_haste
+  - magic_user_mirror_image
+  - magic_user_slow
+  description: See Carcass Crawler Issue 4, p. 21.
+- id: grimoire_tome_of_the_careful_crawler
+  page: CC4 p21
+  item_type: grimoire
+  name: Tome of the Careful Crawler
+  category: scrolls
+  source: carcass_crawler_4
+  cost_gp: 0
+  author: See Carcass Crawler Issue 4, p. 21.
+  language: common
+  spell_ids:
+  - magic_user_detect_invisible
+  - magic_user_feather_fall
+  - magic_user_light
+  - magic_user_protection_from_evil
+  - magic_user_shield
+  - magic_user_tongues
+  - magic_user_water_breathing
+  description: See Carcass Crawler Issue 4, p. 21.
+- id: grimoire_tome_of_the_puppeteer
+  page: CC4 p21
+  item_type: grimoire
+  name: Tome of the Puppeteer
+  category: scrolls
+  source: carcass_crawler_4
+  cost_gp: 0
+  author: See Carcass Crawler Issue 4, p. 21.
+  language: elvish
+  spell_ids:
+  - magic_user_charm_person
+  - magic_user_hold_person
+  - magic_user_invisibility
+  - magic_user_levitate
+  - magic_user_phantasmal_force
+  - magic_user_pyrotechnics
+  - magic_user_shocking_grasp
+  - magic_user_unseen_servant
+  - magic_user_ventriloquism
+  description: See Carcass Crawler Issue 4, p. 21.

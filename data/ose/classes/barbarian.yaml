@@ -1,0 +1,291 @@
+id: barbarian
+name: Barbarian
+page: PB p46
+source: ose_core
+prime_requisites:
+- CON
+- STR
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - CON: 13
+  - STR: 13
+- bonus_pct: 10
+  any_of:
+  - CON: 16
+    STR: 16
+ability_requirements:
+  DEX: 9
+max_level: 14
+hit_die: 1d8
+advanced_hit_die: 1d10
+name_level: 9
+hp_after_name_level: 3
+high_level:
+  xp_per_level: 130000
+  hp_per_level: 3
+weapons_allowed: all
+armor_allowed:
+- leather
+- chainmail
+shields_allowed: true
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 10
+      wands: 13
+      paralysis: 12
+      breath: 15
+      spells: 16
+  2:
+    xp_required: 2500
+    thac0: 19
+    saves:
+      death: 10
+      wands: 13
+      paralysis: 12
+      breath: 15
+      spells: 16
+  3:
+    xp_required: 5000
+    thac0: 19
+    saves:
+      death: 10
+      wands: 13
+      paralysis: 12
+      breath: 15
+      spells: 16
+  4:
+    xp_required: 10000
+    thac0: 17
+    saves:
+      death: 8
+      wands: 11
+      paralysis: 10
+      breath: 13
+      spells: 13
+  5:
+    xp_required: 18500
+    thac0: 17
+    saves:
+      death: 8
+      wands: 11
+      paralysis: 10
+      breath: 13
+      spells: 13
+  6:
+    xp_required: 37000
+    thac0: 17
+    saves:
+      death: 8
+      wands: 11
+      paralysis: 10
+      breath: 13
+      spells: 13
+  7:
+    xp_required: 85000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 9
+      paralysis: 8
+      breath: 10
+      spells: 10
+  8:
+    xp_required: 140000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 9
+      paralysis: 8
+      breath: 10
+      spells: 10
+  9:
+    xp_required: 270000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 9
+      paralysis: 8
+      breath: 10
+      spells: 10
+  10:
+    xp_required: 400000
+    thac0: 12
+    saves:
+      death: 4
+      wands: 7
+      paralysis: 6
+      breath: 8
+      spells: 7
+  11:
+    xp_required: 530000
+    thac0: 12
+    saves:
+      death: 4
+      wands: 7
+      paralysis: 6
+      breath: 8
+      spells: 7
+  12:
+    xp_required: 660000
+    thac0: 12
+    saves:
+      death: 4
+      wands: 7
+      paralysis: 6
+      breath: 8
+      spells: 7
+  13:
+    xp_required: 790000
+    thac0: 10
+    saves:
+      death: 3
+      wands: 5
+      paralysis: 4
+      breath: 5
+      spells: 5
+  14:
+    xp_required: 920000
+    thac0: 10
+    saves:
+      death: 3
+      wands: 5
+      paralysis: 4
+      breath: 5
+      spells: 5
+skill_table:
+  name: Barbarian Skills
+  feature: barbarian_skills
+  skills:
+  - id: climb_sheer_surfaces
+    name: Climb sheer surfaces
+    short: CS
+    roll: percent
+  - id: hide_in_undergrowth
+    name: Hide in undergrowth
+    short: HU
+    roll: percent
+  - id: move_silently
+    name: Move silently
+    short: MS
+    roll: percent
+  levels:
+    1:
+      climb_sheer_surfaces: 87
+      hide_in_undergrowth: 10
+      move_silently: 20
+    2:
+      climb_sheer_surfaces: 88
+      hide_in_undergrowth: 15
+      move_silently: 25
+    3:
+      climb_sheer_surfaces: 89
+      hide_in_undergrowth: 20
+      move_silently: 30
+    4:
+      climb_sheer_surfaces: 90
+      hide_in_undergrowth: 25
+      move_silently: 35
+    5:
+      climb_sheer_surfaces: 91
+      hide_in_undergrowth: 30
+      move_silently: 37
+    6:
+      climb_sheer_surfaces: 92
+      hide_in_undergrowth: 33
+      move_silently: 40
+    7:
+      climb_sheer_surfaces: 93
+      hide_in_undergrowth: 36
+      move_silently: 42
+    8:
+      climb_sheer_surfaces: 94
+      hide_in_undergrowth: 40
+      move_silently: 44
+    9:
+      climb_sheer_surfaces: 95
+      hide_in_undergrowth: 43
+      move_silently: 46
+    10:
+      climb_sheer_surfaces: 96
+      hide_in_undergrowth: 46
+      move_silently: 48
+    11:
+      climb_sheer_surfaces: 97
+      hide_in_undergrowth: 50
+      move_silently: 50
+    12:
+      climb_sheer_surfaces: 98
+      hide_in_undergrowth: 53
+      move_silently: 50
+    13:
+      climb_sheer_surfaces: 99
+      hide_in_undergrowth: 56
+      move_silently: 50
+    14:
+      climb_sheer_surfaces: 99
+      hide_in_undergrowth: 60
+      move_silently: 50
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Old-School Essentials Player's Book (2026 edition), p. 46.
+  gained_at_level: 1
+- id: literacy
+  name: Literacy
+  text: See Old-School Essentials Player's Book (2026 edition), p. 46.
+  gained_at_level: 1
+  mechanical:
+    illiterate_below_level: 2
+- id: agile_fighting
+  name: Agile Fighting
+  text: See Old-School Essentials Player's Book (2026 edition), p. 46.
+  gained_at_level: 4
+  granted_modifiers:
+  - target: ac
+    op: add
+    scale:
+      by: level
+      table:
+        4: 1
+        6: 2
+        8: 3
+        10: 4
+- id: barbarian_skills
+  name: Barbarian Skills
+  text: See Old-School Essentials Player's Book (2026 edition), p. 46.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 46.
+  gained_at_level: 1
+- id: cure_poison
+  name: Cure Poison
+  text: See Old-School Essentials Player's Book (2026 edition), p. 46.
+  gained_at_level: 1
+- id: fear_of_magic
+  name: Fear of Magic
+  text: See Old-School Essentials Player's Book (2026 edition), p. 46.
+  gained_at_level: 1
+- id: foraging_and_hunting
+  name: Foraging and Hunting
+  text: See Old-School Essentials Player's Book (2026 edition), p. 46.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:forage
+    op: set_max
+    value: 5
+  - target: skill:hunt
+    op: set_max
+    value: 2
+- id: after_reaching_8th_level
+  name: After Reaching 8th Level
+  text: See Old-School Essentials Player's Book (2026 edition), p. 46.
+  gained_at_level: 8
+- id: rolling_skill_checks
+  name: Rolling Skill Checks
+  text: See Old-School Essentials Player's Book (2026 edition), p. 46.
+  gained_at_level: 1

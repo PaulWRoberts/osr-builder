@@ -1,0 +1,233 @@
+id: wood_elf
+page: CC2 p8
+name: Wood Elf
+source: carcass_crawler_2
+prime_requisites:
+- DEX
+- WIS
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - DEX: 13
+    WIS: 13
+- bonus_pct: 10
+  any_of:
+  - DEX: 16
+    WIS: 13
+ability_requirements:
+  DEX: 9
+  INT: 9
+max_level: 10
+hit_die: 1d6
+name_level: 9
+hp_after_name_level: 2
+weapons_allowed: all
+armor_allowed:
+- leather
+shields_allowed: true
+race_locked: wood_elf
+spell_lists:
+- druid
+research:
+  page: CC2 p8
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 13
+      breath: 15
+      spells: 15
+    spell_slots:
+      1: 1
+  2:
+    xp_required: 3000
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 13
+      breath: 15
+      spells: 15
+    spell_slots:
+      1: 2
+  3:
+    xp_required: 6000
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 13
+      breath: 15
+      spells: 15
+    spell_slots:
+      1: 2
+      2: 1
+  4:
+    xp_required: 12000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 11
+      breath: 13
+      spells: 12
+    spell_slots:
+      1: 2
+      2: 2
+  5:
+    xp_required: 24000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 11
+      breath: 13
+      spells: 12
+    spell_slots:
+      1: 2
+      2: 2
+      3: 1
+  6:
+    xp_required: 48000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 11
+      breath: 13
+      spells: 12
+    spell_slots:
+      1: 2
+      2: 2
+      3: 2
+  7:
+    xp_required: 100000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 9
+      breath: 10
+      spells: 10
+    spell_slots:
+      1: 3
+      2: 2
+      3: 2
+      4: 1
+  8:
+    xp_required: 200000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 9
+      breath: 10
+      spells: 10
+    spell_slots:
+      1: 3
+      2: 3
+      3: 2
+      4: 2
+  9:
+    xp_required: 350000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 9
+      breath: 10
+      spells: 10
+    spell_slots:
+      1: 3
+      2: 3
+      3: 3
+      4: 2
+      5: 1
+  10:
+    xp_required: 500000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 8
+    spell_slots:
+      1: 3
+      2: 3
+      3: 3
+      4: 3
+      5: 2
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Carcass Crawler Issue 2, p. 8.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Carcass Crawler Issue 2, p. 8.
+  gained_at_level: 1
+- id: awareness
+  name: Awareness
+  text: See Carcass Crawler Issue 2, p. 8.
+  gained_at_level: 1
+- id: detect_secret_doors
+  name: Detect Secret Doors
+  text: See Carcass Crawler Issue 2, p. 8.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:find_secret_doors
+    op: set_max
+    value: 5
+- id: divine_magic
+  name: Divine Magic
+  text: See Carcass Crawler Issue 2, p. 8.
+  gained_at_level: 1
+- id: foraging_and_hunting
+  name: Foraging and Hunting
+  text: See Carcass Crawler Issue 2, p. 8.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:forage
+    op: set_max
+    value: 5
+  - target: skill:hunt
+    op: set_max
+    value: 2
+- id: hiding
+  name: Hiding
+  text: See Carcass Crawler Issue 2, p. 8.
+  gained_at_level: 1
+- id: immunity_to_ghoul_paralysis
+  name: Immunity to Ghoul Paralysis
+  text: See Carcass Crawler Issue 2, p. 8.
+  gained_at_level: 1
+- id: infravision
+  name: Infravision
+  text: See Carcass Crawler Issue 2, p. 8.
+  gained_at_level: 1
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Carcass Crawler Issue 2, p. 8.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+- id: missile_attack_bonus
+  name: Missile Attack Bonus
+  text: See Carcass Crawler Issue 2, p. 8.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: attack
+    op: add
+    value: 1
+    condition: ranged
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Carcass Crawler Issue 2, p. 8.
+  gained_at_level: 9
+  stronghold: {}

@@ -1,0 +1,116 @@
+/* ============================================================
+   The Sheaf — global chrome: the candle-lit desk, the brass
+   plaque, the parchment page, base type, form furniture, credits.
+   ============================================================ */
+
+/* iOS Safari scales text up on its own (text autosizing), which widens labels
+   past the width the phone layout planned for; keep text at its set size. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  min-height:100vh; overflow-x:clip; color:var(--ink);
+  font-family:var(--body); font-size:16.5px; line-height:1.35;
+  background:
+    radial-gradient(ellipse 1100px 800px at 50% 30%,rgba(255,170,70,.18),transparent 65%),
+    radial-gradient(ellipse at 50% 50%,transparent 45%,rgba(0,0,0,.6) 100%),
+    linear-gradient(rgba(28,14,6,.45),rgba(28,14,6,.6)),
+    url('/static/img/desk-wood.jpg') 0 0/820px repeat, #2b170b;
+  background-attachment:fixed;
+}
+
+/* candle glow over the desk */
+.glow{position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse 900px 640px at 50% 20%,rgba(255,190,90,.10),transparent 70%);
+  animation:flick 3.2s infinite alternate ease-in-out}
+@keyframes flick{0%{opacity:.7}35%{opacity:1}55%{opacity:.82}80%{opacity:.97}100%{opacity:.76}}
+@media (prefers-reduced-motion:reduce){ .glow{animation:none} }
+
+/* ── the brass plaque (replaces the old topbar) ───────────── */
+/* z-index 30: above page content (its ☰ menu must cover the sheet), below scrim 40 and overlays 50 */
+.plaque{position:relative;z-index:30;display:flex;align-items:center;gap:22px;max-width:1200px;margin:0 auto;padding:14px 28px 4px}
+.brass{background:linear-gradient(180deg,#f1d98f,#c9a24a 45%,#8d6a22 100%);color:#3a2706;font-family:var(--unc);font-size:20px;padding:5px 22px;border-radius:3px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -2px 3px rgba(0,0,0,.35),0 3px 6px rgba(0,0,0,.6);
+  text-shadow:0 1px 0 rgba(255,240,200,.6);position:relative;text-decoration:none;white-space:nowrap}
+.brass::before,.brass::after{content:"";position:absolute;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c8,#7a5a18)}
+.brass::before{left:7px} .brass::after{right:7px}
+.plaque nav{margin-left:auto;display:flex;gap:26px;align-items:center;min-width:0}
+.plaque nav a{font-family:var(--sc);color:#ead2a0;text-decoration:none;font-size:18.5px;letter-spacing:.02em;text-shadow:0 2px 3px #000}
+.plaque nav a:hover{color:#fff}
+.plaque nav a.on{color:#fff;border-bottom:2px solid var(--rubric)}
+.plaque .who{font-family:var(--body);font-style:italic;font-size:14px;opacity:.85;display:inline-block;max-width:22ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}
+
+/* phone menu: hidden on desktop; on phones only the current section shows beside ☰ */
+/* 3D dice on/off (lib/dice.svelte.js) */
+.dice-toggle{position:relative;display:inline-flex;align-items:center;background:none;border:0;padding:2px;cursor:pointer;color:#ead2a0;filter:drop-shadow(0 2px 2px #000)}
+.dice-toggle svg{width:24px;height:24px;fill:currentColor}
+.dice-toggle .body{fill:none;stroke:currentColor;stroke-width:1.8}
+.dice-toggle .slash{stroke:var(--rubric);stroke-width:2.4;stroke-linecap:round}
+.dice-toggle .hush{position:absolute;right:-6px;bottom:-4px;font:700 13px/1 var(--body);color:var(--rubric)}
+.plaque .dice-toggle:hover{color:#fff}
+.dice-toggle.off{opacity:.7}
+.plaque .menu{display:none;position:relative}
+.plaque .menu summary{list-style:none;cursor:pointer;color:#ead2a0;font-size:22px;line-height:1;text-shadow:0 2px 3px #000;padding:2px 4px}
+.plaque .menu summary::-webkit-details-marker{display:none}
+.burger{display:inline-block;width:22px;height:16px;vertical-align:middle;filter:drop-shadow(0 2px 2px #000);
+  background:linear-gradient(#ead2a0 0 0) top/100% 2.5px no-repeat,linear-gradient(#ead2a0 0 0) center/100% 2.5px no-repeat,linear-gradient(#ead2a0 0 0) bottom/100% 2.5px no-repeat}
+.plaque .menu-list{position:absolute;right:0;top:calc(100% + 8px);z-index:30;min-width:200px;max-width:calc(100vw - 24px);display:flex;flex-direction:column;gap:10px;padding:14px 18px;
+  filter:drop-shadow(0 8px 10px rgba(0,0,0,.55))}
+.plaque .menu-list a{color:var(--ink);text-shadow:none;font-size:17px}
+.plaque .menu-list a.on{color:var(--rubric-dk);border-bottom:0}
+.plaque .menu-list .who{display:block;max-width:none;white-space:normal;overflow-wrap:anywhere}
+
+/* ── the page: a sheet of parchment laid on the desk ──────── */
+/* The parchment is a backing layer behind <main>, never main itself: overlays are
+   position:fixed inside main, and a filter, clip-path or z-index on main or its
+   wrapper would clip them, anchor them to the page, or sink them under the scrim. */
+.page-lay{position:relative;max-width:1180px;margin:6px auto 0}
+.page-paper{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.page-paper > .parch{height:100%}
+main.page{position:relative;padding:40px 54px 34px 66px;min-height:60vh}
+
+/* base type */
+h1,h2,h3{font-family:var(--unc);font-weight:400}
+a{color:var(--rubric-dk)}
+::selection{background:rgba(163,22,13,.22)}
+
+/* form furniture: ink on parchment */
+input[type=text],input[type=number],input[type=email],input[type=search],input:not([type]){
+  font-family:var(--num);background:transparent;border:0;border-bottom:1.5px solid var(--rule);border-radius:0;color:var(--ink)}
+select,textarea{font-family:var(--body);background-color:rgba(255,250,230,.4);border:1.5px solid var(--ink-2);color:var(--ink)}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid rgba(163,22,13,.35);outline-offset:1px}
+
+/* gem button: an Uncial label set beside a red gem */
+.gbtn{display:inline-flex;align-items:center;gap:8px;font-family:var(--sc);font-size:16.5px;background:rgba(255,250,230,.35);border:1.5px solid var(--ink);padding:4px 12px 4px 6px;cursor:pointer;color:var(--ink);text-decoration:none}
+.gbtn:hover{background:rgba(163,22,13,.12)}
+.gbtn.plain{padding-left:12px}
+
+/* credits, lettered on the desk below the page */
+.credits{position:relative;z-index:1;max-width:1180px;margin:10px auto 18px;padding:0 28px;font-size:12px;color:#c7ad84;font-style:italic;text-shadow:0 1px 2px #000;text-align:center}
+.credits a{color:#ead2a0}
+.credits .notice{margin:4px 0 0;font-style:normal}
+
+@media (max-width:900px){
+  body{font-size:15.5px}
+  .plaque{padding:8px 12px 2px;gap:10px}
+  .brass{font-size:13px;padding:4px 16px}
+  .plaque nav{gap:12px}
+  .plaque nav > a{font-size:14px}
+  .plaque nav > a:not(.on){display:none}
+  .plaque .menu{display:block}
+  .page-lay{margin:6px 8px 0}
+  /* the old layouts can be wider than a phone: scroll them on the parchment, never onto the desk */
+  main.page{padding:24px;overflow-x:auto}
+  .credits{font-size:11px;padding:0 14px}
+}
+
+@media (max-width:380px){
+  .brass{font-size:11px;padding:4px 12px}
+  .plaque nav > a{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
+
+@media print{
+  body{background:#fff}
+  .plaque,.glow,.credits{display:none !important}
+  .page-paper{display:none}
+  .page-lay{margin:0;max-width:none}
+  main.page{padding:0}
+}

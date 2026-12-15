@@ -1,0 +1,109 @@
+- id: accelerated_motion
+  page: CC1 p16
+  name: Accelerated Motion
+  level: 1
+  spell_lists:
+  - kineticist
+  source: carcass_crawler_1
+  range: The kineticist
+  duration: 1 round
+  description: See Carcass Crawler Issue 1, p. 16.
+- id: control_density
+  page: CC1 p16
+  name: Control Density
+  level: 1
+  spell_lists:
+  - kineticist
+  source: carcass_crawler_1
+  range: The kineticist
+  duration: 1 round per level
+  description: See Carcass Crawler Issue 1, p. 16.
+- id: crush_life
+  page: CC1 p16
+  name: Crush Life
+  level: 1
+  spell_lists:
+  - kineticist
+  source: carcass_crawler_1
+  range: 30'
+  duration: Concentration, up to 1 round per level
+  description: See Carcass Crawler Issue 1, p. 16.
+  rolls:
+  - label: Damage per round
+    kind: damage
+    dice: 1d3
+- id: kinetic_fist
+  page: CC1 p16
+  name: Kinetic Fist
+  level: 1
+  spell_lists:
+  - kineticist
+  source: carcass_crawler_1
+  range: The kineticist
+  duration: 1 round per level
+  description: See Carcass Crawler Issue 1, p. 16.
+- id: kinetic_leap
+  page: CC1 p17
+  name: Kinetic Leap
+  level: 1
+  spell_lists:
+  - kineticist
+  source: carcass_crawler_1
+  range: 10' + 10' per level
+  duration: Instant
+  description: See Carcass Crawler Issue 1, p. 17.
+- id: kinetic_shield
+  page: CC1 p17
+  name: Kinetic Shield
+  level: 1
+  spell_lists:
+  - kineticist
+  source: carcass_crawler_1
+  range: The kineticist
+  duration: Concentration, up to 1 round per level
+  description: See Carcass Crawler Issue 1, p. 17.
+  effects:
+  - modifiers:
+    - target: ac
+      op: add
+      value: 2
+      condition: melee_attacker
+      note: against melee attacks
+    - target: save:vs:wands_breath_and_energy
+      op: add
+      value: 2
+    note: immune to small non-magical missiles
+- id: kinetic_wave
+  page: CC1 p17
+  name: Kinetic Wave
+  level: 1
+  spell_lists:
+  - kineticist
+  source: carcass_crawler_1
+  range: 30'
+  duration: Instant
+  description: See Carcass Crawler Issue 1, p. 17.
+  rolls:
+  - label: Damage
+    kind: damage
+    dice: 1d6
+- id: telekinetic_attack
+  page: CC1 p17
+  name: Telekinetic Attack
+  level: 1
+  spell_lists:
+  - kineticist
+  source: carcass_crawler_1
+  range: 10' per level
+  duration: Instant
+  description: See Carcass Crawler Issue 1, p. 17.
+- id: throw_weapon
+  page: CC1 p17
+  name: Throw Weapon
+  level: 1
+  spell_lists:
+  - kineticist
+  source: carcass_crawler_1
+  range: 10' per level
+  duration: Instant
+  description: See Carcass Crawler Issue 1, p. 17.

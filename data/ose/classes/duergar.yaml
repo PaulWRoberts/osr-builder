@@ -1,0 +1,182 @@
+id: duergar
+name: Duergar
+page: PB p72
+source: ose_core
+prime_requisites:
+- STR
+ability_requirements:
+  CON: 9
+  INT: 9
+max_level: 10
+hit_die: 1d6
+advanced_hit_die: 1d8
+name_level: 9
+hp_after_name_level: 3
+weapons_allowed:
+- small or normal sized
+weapons_barred:
+- long_bow
+- two_handed_sword
+armor_allowed: all
+shields_allowed: true
+race_locked: duergar
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  2:
+    xp_required: 2800
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  3:
+    xp_required: 5600
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  4:
+    xp_required: 11200
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  5:
+    xp_required: 23000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  6:
+    xp_required: 46000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  7:
+    xp_required: 100000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+  8:
+    xp_required: 200000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+  9:
+    xp_required: 300000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+  10:
+    xp_required: 400000
+    thac0: 12
+    saves:
+      death: 2
+      wands: 3
+      paralysis: 4
+      breath: 4
+      spells: 6
+features:
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 72.
+  gained_at_level: 1
+- id: detect_construction_tricks
+  name: Detect Construction Tricks
+  text: See Old-School Essentials Player's Book (2026 edition), p. 72.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:detect_construction
+    op: set_max
+    value: 5
+- id: detect_room_traps
+  name: Detect Room Traps
+  text: See Old-School Essentials Player's Book (2026 edition), p. 72.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:find_room_traps
+    op: set_max
+    value: 5
+- id: infravision
+  name: Infravision
+  text: See Old-School Essentials Player's Book (2026 edition), p. 72.
+  gained_at_level: 1
+- id: light_sensitivity
+  name: Light Sensitivity
+  text: See Old-School Essentials Player's Book (2026 edition), p. 72.
+  gained_at_level: 1
+  state:
+    id: bright_light
+    name: In bright light
+  granted_modifiers:
+  - target: ac
+    op: add
+    value: -1
+  - target: attack
+    op: add
+    value: -2
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Old-School Essentials Player's Book (2026 edition), p. 72.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+- id: mental_powers
+  name: Mental Powers
+  text: See Old-School Essentials Player's Book (2026 edition), p. 72.
+  gained_at_level: 1
+- id: activating_mental_powers
+  name: Activating Mental Powers
+  text: See Old-School Essentials Player's Book (2026 edition), p. 72.
+  gained_at_level: 1
+- id: stealth
+  name: Stealth
+  text: See Old-School Essentials Player's Book (2026 edition), p. 72.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:stealth
+    op: set_max
+    value: 4
+    condition: underground
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Old-School Essentials Player's Book (2026 edition), p. 72.
+  gained_at_level: 9
+  stronghold: {}

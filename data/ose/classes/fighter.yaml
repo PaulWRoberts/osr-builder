@@ -1,0 +1,207 @@
+id: fighter
+name: Fighter
+page: PB p54
+prime_requisites:
+- STR
+max_level: 14
+hit_die: 1d8
+advanced_hit_die: 1d10
+name_level: 9
+hp_after_name_level: 2
+high_level:
+  xp_per_level: 120000
+  hp_per_level: 2
+weapons_allowed: all
+armor_allowed: all
+shields_allowed: true
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 14
+      breath: 15
+      spells: 16
+  2:
+    xp_required: 2000
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 14
+      breath: 15
+      spells: 16
+  3:
+    xp_required: 4000
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 14
+      breath: 15
+      spells: 16
+  4:
+    xp_required: 8000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+  5:
+    xp_required: 16000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+  6:
+    xp_required: 32000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+  7:
+    xp_required: 64000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 10
+      spells: 12
+  8:
+    xp_required: 120000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 10
+      spells: 12
+  9:
+    xp_required: 240000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 10
+      spells: 12
+  10:
+    xp_required: 360000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+  11:
+    xp_required: 480000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+  12:
+    xp_required: 600000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+  13:
+    xp_required: 720000
+    thac0: 10
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 5
+      spells: 8
+  14:
+    xp_required: 840000
+    thac0: 10
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 5
+      spells: 8
+features:
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 54.
+  gained_at_level: 1
+- id: combat_dominance
+  name: Combat Dominance
+  text: See Old-School Essentials Player's Book (2026 edition), p. 54.
+  mechanical:
+    requires_rule: fighter_combat_dominance
+  gained_at_level: 2
+- id: stronghold
+  name: Stronghold
+  text: See Old-School Essentials Player's Book (2026 edition), p. 54.
+  gained_at_level: 1
+  stronghold: {}
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Old-School Essentials Player's Book (2026 edition), p. 54.
+  gained_at_level: 9
+feature_choices:
+- id: combat_talents
+  name: Combat Talents
+  requires_rule: combat_talents
+  pick_by_level:
+    1: 1
+    5: 2
+    10: 3
+  text: See Old-School Essentials Player's Book (2026 edition), p. 54.
+  options:
+  - id: cleave
+    name: Cleave
+    text: See Old-School Essentials Player's Book (2026 edition), p. 54.
+  - id: defender
+    name: Defender
+    text: See Old-School Essentials Player's Book (2026 edition), p. 54.
+  - id: leader
+    name: Leader
+    text: See Old-School Essentials Player's Book (2026 edition), p. 54.
+  - id: main_gauche
+    name: Main gauche
+    text: See Old-School Essentials Player's Book (2026 edition), p. 54.
+  - id: slayer
+    name: Slayer
+    text: See Old-School Essentials Player's Book (2026 edition), p. 54.
+    param:
+      kind: text
+      label: Enemy type
+    granted_modifiers:
+    - target: attack
+      op: add
+      value: 1
+      condition: vs {param}
+    - target: damage
+      op: add
+      value: 1
+      condition: vs {param}
+  - id: weapon_specialist
+    name: Weapon specialist
+    text: See Old-School Essentials Player's Book (2026 edition), p. 54.
+    excluded_when_rule: weapon_proficiency
+    param:
+      kind: weapon
+      label: Weapon

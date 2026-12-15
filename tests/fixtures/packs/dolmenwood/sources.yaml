@@ -1,0 +1,6 @@
+# The pack's own core book; game.yaml names it as `core_source`.
+- id: fx_core
+  name: Fixture Pack core (test)
+  publisher: Test fixture
+  core: true
+  group: core

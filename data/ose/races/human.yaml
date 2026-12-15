@@ -1,0 +1,57 @@
+id: human
+name: Human
+page: PB p38
+default: true
+languages:
+- common
+allowed_classes: []
+optional_ability_modifiers:
+  CHA: 1
+  CON: 1
+features:
+- id: optional_ability_modifiers
+  name: Ability Modifiers (Optional Rule)
+  text: See Old-School Essentials Player's Book (2026 edition), p. 38.
+  mechanical:
+    optional_rule: true
+    requires_rule: human_racial_abilities
+    ability_modifiers:
+      CHA: 1
+      CON: 1
+- id: blessed
+  name: Blessed
+  text: See Old-School Essentials Player's Book (2026 edition), p. 38.
+  mechanical:
+    optional_rule: true
+    requires_rule: human_racial_abilities
+    hit_point_rolls: 2
+    take: best
+- id: decisiveness
+  name: Decisiveness
+  text: See Old-School Essentials Player's Book (2026 edition), p. 38.
+  mechanical:
+    optional_rule: true
+    requires_rule: human_racial_abilities
+    wins_tied_initiative: true
+    individual_initiative_bonus: 1
+  granted_modifiers:
+  - target: initiative
+    op: add
+    value: 1
+- id: leadership
+  name: Leadership
+  text: See Old-School Essentials Player's Book (2026 edition), p. 38.
+  mechanical:
+    optional_rule: true
+    requires_rule: human_racial_abilities
+    retainer_loyalty_bonus: 1
+    mercenary_morale_bonus: 1
+    retainer_loyalty_modifier:
+      value: 1
+age_lifespan:
+  starting:
+    base: 15
+    dice: 1d4
+  lifespan:
+    base: 90
+    dice: 2d20

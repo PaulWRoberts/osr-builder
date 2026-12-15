@@ -1,0 +1,85 @@
+- item_type: ship_weapon
+  id: catapult
+  name: Catapult
+  page: PB p113
+  category: ship_weaponry
+  cost_gp: 100
+  weight_cn: 10000
+  weapon_kind: catapult
+  fits:
+  - galley_large
+  - galley_small
+  - galley_war
+  - longship
+  - warship_large
+  - warship_small
+  range: 150–300 yards
+  damage_vs_ships: By shot
+  crew_table:
+  - crew: 2
+    thac0: 19
+    attack_bonus: 0
+    fires_every_rounds: 10
+  - crew: 3
+    thac0: 19
+    attack_bonus: 0
+    fires_every_rounds: 8
+  - crew: 4
+    thac0: 17
+    attack_bonus: 2
+    fires_every_rounds: 5
+  notes:
+  - See Old-School Essentials Player's Book (2026 edition), p. 113.
+  - See Old-School Essentials Player's Book (2026 edition), p. 113.
+  - See Old-School Essentials Player's Book (2026 edition), p. 113.
+  description: See Old-School Essentials Player's Book (2026 edition), p. 113.
+- item_type: ship_weapon
+  id: ram_galley_large
+  name: Ram, large galley
+  page: PB p113
+  category: ship_weaponry
+  cost_gp: 10000
+  weapon_kind: ram
+  fits:
+  - galley_large
+  thac0: 19
+  attack_bonus: 0
+  damage_vs_ships: (1d6+5) × 10
+  damage_vs_monsters: 6d6
+  notes:
+  - See Old-School Essentials Player's Book (2026 edition), p. 113.
+  - See Old-School Essentials Player's Book (2026 edition), p. 113.
+  - See Old-School Essentials Player's Book (2026 edition), p. 113.
+  description: See Old-School Essentials Player's Book (2026 edition), p. 113.
+- item_type: ship_weapon
+  id: ram_galley_small
+  name: Ram, small galley
+  page: PB p113
+  category: ship_weaponry
+  cost_gp: 3000
+  weapon_kind: ram
+  fits:
+  - galley_small
+  thac0: 19
+  attack_bonus: 0
+  damage_vs_ships: (1d4+4) × 10
+  damage_vs_monsters: 3d8
+  notes:
+  - See Old-School Essentials Player's Book (2026 edition), p. 113.
+  - See Old-School Essentials Player's Book (2026 edition), p. 113.
+  - See Old-School Essentials Player's Book (2026 edition), p. 113.
+  description: See Old-School Essentials Player's Book (2026 edition), p. 113.
+- item_type: gear
+  id: catapult_shot
+  name: Catapult shot
+  page: PB p113
+  category: ship_weaponry
+  cost_gp: 5
+  description: See Old-School Essentials Player's Book (2026 edition), p. 113.
+- item_type: gear
+  id: catapult_shot_pitch
+  name: Catapult shot, pitch
+  page: PB p113
+  category: ship_weaponry
+  cost_gp: 25
+  description: See Old-School Essentials Player's Book (2026 edition), p. 113.

@@ -1,0 +1,369 @@
+- id: ose_dungeon_setting
+  name: Dungeon Setting
+  kind: other
+  group: Dungeon stocking
+  source: ose_core
+  page: RB p14
+  die: 1d6
+  entries:
+  - roll: 1
+    text: Crypt or tomb complex
+  - roll: 2
+    text: Natural caverns
+  - roll: 3
+    text: Settlement (e.g. stronghold, city)
+  - roll: 4
+    text: Subterranean delving (e.g. mine)
+  - roll: 5
+    text: Temple
+  - roll: 6
+    text: Tower or fortification
+- id: ose_dungeon_room_contents
+  name: Random Dungeon Room Contents
+  kind: other
+  group: Dungeon stocking
+  source: ose_core
+  page: RB p15
+  die: 1d6
+  entries:
+  - roll: 1-2
+    text: Empty
+    note: 'Chance of treasure: 1-in-6'
+  - roll: 3-4
+    text: Monster
+    note: 'Chance of treasure: 3-in-6'
+  - roll: 5
+    text: Special
+    note: 'Chance of treasure: None'
+  - roll: 6
+    text: Trap
+    note: 'Chance of treasure: 2-in-6'
+- id: ose_dungeon_room_trap
+  name: Example Room Traps
+  kind: other
+  group: Dungeon stocking
+  source: ose_core
+  page: RB p15
+  die: 1d6
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 15.
+  entries:
+  - roll: 1
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 15.
+  - roll: 2
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 15.
+  - roll: 3
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 15.
+  - roll: 4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 15.
+  - roll: 5
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 15.
+  - roll: 6
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 15.
+- id: ose_dungeon_treasure_trap
+  name: Example Treasure Traps
+  kind: other
+  group: Dungeon stocking
+  source: ose_core
+  page: RB p15
+  die: 1d6
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 15.
+  entries:
+  - roll: 1
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 15.
+  - roll: 2
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 15.
+  - roll: 3
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 15.
+  - roll: 4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 15.
+  - roll: 5
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 15.
+  - roll: 6
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 15.
+- id: ose_npc_race
+  name: NPC Adventurer Race
+  kind: other
+  group: Adventuring parties
+  source: ose_core
+  page: RB p146
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Dwarf
+    table: ose_npc_class_dwarf
+  - roll: 2
+    text: Elf
+    table: ose_npc_class_elf
+  - roll: 3
+    text: Gnome
+    table: ose_npc_class_gnome
+  - roll: 4
+    text: Half-elf
+    table: ose_npc_class_half_elf
+  - roll: 5
+    text: Halfling
+    table: ose_npc_class_halfling
+  - roll: 6
+    text: Half-orc
+    table: ose_npc_class_half_orc
+  - roll: 7-12
+    text: Human
+    table: ose_npc_human_class
+- id: ose_npc_class_dwarf
+  name: 'NPC Adventurer Class: Dwarf'
+  kind: other
+  group: Adventuring parties
+  source: ose_core
+  page: RB p146
+  die: 1d6
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 146.
+  entries:
+  - roll: 1
+    text: Cleric
+  - roll: 2
+    text: Cleric
+  - roll: 3
+    text: Fighter
+  - roll: 4
+    text: Fighter
+  - roll: 5
+    text: Fighter
+  - roll: 6
+    text: Thief
+- id: ose_npc_class_elf
+  name: 'NPC Adventurer Class: Elf'
+  kind: other
+  group: Adventuring parties
+  source: ose_core
+  page: RB p146
+  die: 1d6
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 146.
+  entries:
+  - roll: 1
+    text: Cleric
+  - roll: 2
+    text: Druid
+  - roll: 3
+    text: Fighter
+  - roll: 4
+    text: Magic-user
+  - roll: 5
+    text: Ranger
+  - roll: 6
+    text: Thief
+- id: ose_npc_class_gnome
+  name: 'NPC Adventurer Class: Gnome'
+  kind: other
+  group: Adventuring parties
+  source: ose_core
+  page: RB p146
+  die: 1d6
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 146.
+  entries:
+  - roll: 1
+    text: Cleric
+  - roll: 2
+    text: Fighter
+  - roll: 3
+    text: Illusionist
+  - roll: 4
+    text: Illusionist
+  - roll: 5
+    text: Thief
+  - roll: 6
+    text: Thief
+- id: ose_npc_class_half_elf
+  name: 'NPC Adventurer Class: Half-elf'
+  kind: other
+  group: Adventuring parties
+  source: ose_core
+  page: RB p146
+  die: 1d6
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 146.
+  entries:
+  - roll: 1
+    text: Cleric
+  - roll: 2
+    text: Druid
+  - roll: 3
+    text: Fighter
+  - roll: 4
+    text: Magic-user
+  - roll: 5
+    text: Ranger
+  - roll: 6
+    text: Thief
+- id: ose_npc_class_halfling
+  name: 'NPC Adventurer Class: Halfling'
+  kind: other
+  group: Adventuring parties
+  source: ose_core
+  page: RB p146
+  die: 1d6
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 146.
+  entries:
+  - roll: 1
+    text: Druid
+  - roll: 2
+    text: Fighter
+  - roll: 3
+    text: Fighter
+  - roll: 4
+    text: Thief
+  - roll: 5
+    text: Thief
+  - roll: 6
+    text: Thief
+- id: ose_npc_class_half_orc
+  name: 'NPC Adventurer Class: Half-orc'
+  kind: other
+  group: Adventuring parties
+  source: ose_core
+  page: RB p146
+  die: 1d6
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 146.
+  entries:
+  - roll: 1
+    text: Cleric
+  - roll: 2
+    text: Fighter
+  - roll: 3
+    text: Fighter
+  - roll: 4
+    text: Fighter
+  - roll: 5
+    text: Thief
+  - roll: 6
+    text: Thief
+- id: ose_npc_human_class
+  name: NPC Adventurer Human Classes
+  kind: other
+  group: Adventuring parties
+  source: ose_core
+  page: RB p146
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Acrobat
+  - roll: 2
+    text: Assassin
+  - roll: 3
+    text: Barbarian
+  - roll: 4
+    text: Bard
+  - roll: 5-6
+    text: Cleric
+  - roll: 7
+    text: Druid
+  - roll: 8-12
+    text: Fighter
+  - roll: 13
+    text: Illusionist
+  - roll: 14
+    text: Knight
+  - roll: 15-16
+    text: Magic-user
+  - roll: 17
+    text: Paladin
+  - roll: 18
+    text: Ranger
+  - roll: 19-20
+    text: Thief
+- id: ose_npc_alignment
+  name: NPC Adventurer Alignment
+  kind: other
+  group: Adventuring parties
+  source: ose_core
+  page: RB p146
+  die: 1d6
+  entries:
+  - roll: 1-2
+    text: Lawful
+  - roll: 3-4
+    text: Neutral
+  - roll: 5-6
+    text: Chaotic
+- id: ose_bx_npc_class_level
+  name: B/X NPC Adventurer Class and Level
+  kind: other
+  group: Adventuring parties
+  source: ose_core
+  page: RB p252
+  die: 1d8
+  entries:
+  - roll: 1
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 2
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 3
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 5
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 6
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 7
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 8
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+- id: ose_ruler_reaction_arcane
+  name: 'Ruler Reaction By Class: Arcane'
+  kind: other
+  group: Reactions
+  source: ose_core
+  page: RB p149
+  die: 1d6
+  entries:
+  - roll: 1
+    text: Chase
+  - roll: 2
+    text: Ignore
+  - roll: 3
+    text: Ignore
+  - roll: 4
+    text: Ignore
+  - roll: 5
+    text: Ignore
+  - roll: 6
+    text: Invite
+- id: ose_ruler_reaction_divine
+  name: 'Ruler Reaction By Class: Divine'
+  kind: other
+  group: Reactions
+  source: ose_core
+  page: RB p149
+  die: 1d6
+  entries:
+  - roll: 1
+    text: Chase
+  - roll: 2
+    text: Chase
+  - roll: 3
+    text: Ignore
+  - roll: 4
+    text: Ignore
+  - roll: 5
+    text: Invite
+  - roll: 6
+    text: Invite
+- id: ose_ruler_reaction_martial
+  name: 'Ruler Reaction By Class: Martial'
+  kind: other
+  group: Reactions
+  source: ose_core
+  page: RB p149
+  die: 1d6
+  entries:
+  - roll: 1
+    text: Chase
+  - roll: 2
+    text: Chase
+  - roll: 3
+    text: Chase
+  - roll: 4
+    text: Ignore
+  - roll: 5
+    text: Ignore
+  - roll: 6
+    text: Invite

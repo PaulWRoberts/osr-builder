@@ -1,0 +1,834 @@
+- id: magic_user_charm_person
+  name: Charm Person
+  page: PB p196
+  level: 1
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: One or more days (see below)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 196.
+- id: magic_user_detect_magic
+  name: Detect Magic
+  page: PB p196
+  level: 1
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 60'
+  duration: 2 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 196.
+- id: magic_user_floating_disc
+  name: Floating Disc
+  page: PB p196
+  level: 1
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 6'
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 196.
+- id: magic_user_hold_portal
+  name: Hold Portal
+  page: PB p196
+  level: 1
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 10'
+  duration: 2d6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 196.
+- id: magic_user_light
+  name: Light
+  page: PB p197
+  level: 1
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: 6 turns +1 per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 197.
+  reversible: true
+  reverse_name: Darkness
+- id: magic_user_magic_missile
+  name: Magic Missile
+  page: PB p197
+  level: 1
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 150'
+  duration: 1 turn
+  description: See Old-School Essentials Player's Book (2026 edition), p. 197.
+  rolls:
+  - label: Damage per missile
+    kind: damage
+    dice: 1d6+1
+    note: See Old-School Essentials Player's Book (2026 edition), p. 197.
+- id: magic_user_protection_from_evil
+  name: Protection from Evil
+  page: PB p197
+  level: 1
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: The caster
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 197.
+  effects:
+  - modifiers:
+    - target: ac
+      op: add
+      value: 1
+      condition: other_alignment
+      note: against creatures of another alignment
+    - target: save:all
+      op: add
+      value: 1
+      condition: other_alignment
+      note: against creatures of another alignment
+- id: magic_user_read_languages
+  name: Read Languages
+  page: PB p197
+  level: 1
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: The caster
+  duration: 2 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 197.
+- id: magic_user_read_magic
+  name: Read Magic
+  page: PB p198
+  level: 1
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: The caster
+  duration: 1 turn
+  description: See Old-School Essentials Player's Book (2026 edition), p. 198.
+- id: magic_user_shield
+  name: Shield
+  page: PB p198
+  level: 1
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: The caster
+  duration: 2 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 198.
+  effects:
+  - modifiers:
+    - target: ac
+      op: set_max
+      value: 4
+    note: AC 2 [17] against missiles
+- id: magic_user_sleep
+  name: Sleep
+  page: PB p198
+  level: 1
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240'
+  duration: 4d4 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 198.
+  rolls:
+  - label: HD affected
+    kind: count
+    dice: 2d8
+    note: See Old-School Essentials Player's Book (2026 edition), p. 198.
+- id: magic_user_ventriloquism
+  name: Ventriloquism
+  page: PB p198
+  level: 1
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 60'
+  duration: 2 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 198.
+- id: magic_user_continual_light
+  name: Continual Light
+  page: PB p199
+  level: 2
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 199.
+  reversible: true
+  reverse_name: Continual Darkness
+- id: magic_user_detect_evil
+  name: Detect Evil
+  page: PB p199
+  level: 2
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 60'
+  duration: 2 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 199.
+- id: magic_user_detect_invisible
+  name: Detect Invisible
+  page: PB p199
+  level: 2
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 10' per level
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 199.
+- id: magic_user_esp
+  name: ESP
+  page: PB p199
+  level: 2
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 60'
+  duration: 12 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 199.
+- id: magic_user_invisibility
+  name: Invisibility
+  page: PB p200
+  level: 2
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240'
+  duration: Permanent (but may be broken, see below)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 200.
+  effects:
+  - note: invisible
+- id: magic_user_knock
+  name: Knock
+  page: PB p200
+  level: 2
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 60'
+  duration: 1 round
+  description: See Old-School Essentials Player's Book (2026 edition), p. 200.
+- id: magic_user_levitate
+  name: Levitate
+  page: PB p200
+  level: 2
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: The caster
+  duration: 6 turns +1 per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 200.
+- id: magic_user_locate_object
+  name: Locate Object
+  page: PB p200
+  level: 2
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 60' +10' per level
+  duration: 2 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 200.
+- id: magic_user_mirror_image
+  name: Mirror Image
+  page: PB p200
+  level: 2
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: The caster
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 200.
+  rolls:
+  - label: Images
+    kind: count
+    dice: 1d4
+- id: magic_user_phantasmal_force
+  name: Phantasmal Force
+  page: PB p201
+  level: 2
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240'
+  duration: Concentration
+  description: See Old-School Essentials Player's Book (2026 edition), p. 201.
+- id: magic_user_web
+  name: Web
+  page: PB p201
+  level: 2
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 10'
+  duration: 48 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 201.
+  rolls:
+  - label: Breaking free
+    kind: duration
+    dice: 2d4
+    unit: turns
+    note: normal Strength (3–18)
+  - label: Burning web
+    kind: damage
+    dice: 1d6
+- id: magic_user_wizard_lock
+  name: Wizard Lock
+  page: PB p201
+  level: 2
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 10'
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 201.
+- id: magic_user_clairvoyance
+  name: Clairvoyance
+  page: PB p202
+  level: 3
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 60'
+  duration: 12 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 202.
+- id: magic_user_dispel_magic
+  name: Dispel Magic
+  page: PB p202
+  level: 3
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 202.
+- id: magic_user_fire_ball
+  name: Fire Ball
+  page: PB p202
+  level: 3
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240'
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 202.
+  rolls:
+  - label: Damage
+    kind: damage
+    dice: 1d6
+    per_levels: 1
+    note: save versus spells for half
+- id: magic_user_fly
+  name: Fly
+  page: PB p202
+  level: 3
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: The caster or a creature touched
+  duration: 1d6 turns +1 per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 202.
+  effects:
+  - note: flying
+- id: magic_user_haste
+  name: Haste
+  page: PB p202
+  level: 3
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240'
+  duration: 3 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 202.
+  effects:
+  - note: double movement and attacks
+- id: magic_user_hold_person
+  name: Hold Person
+  page: PB p202
+  level: 3
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: 1 turn per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 202.
+  rolls:
+  - label: Targets in a group
+    kind: count
+    dice: 1d4
+- id: magic_user_infravision
+  name: Infravision
+  page: PB p203
+  level: 3
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: The caster or a creature touched
+  duration: 1 day
+  description: See Old-School Essentials Player's Book (2026 edition), p. 203.
+- id: magic_user_invisibility_10_radius
+  name: Invisibility 10' Radius
+  page: PB p203
+  level: 3
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: Permanent (but may be broken, see below)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 203.
+- id: magic_user_lightning_bolt
+  name: Lightning Bolt
+  page: PB p203
+  level: 3
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 180'
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 203.
+  rolls:
+  - label: Damage
+    kind: damage
+    dice: 1d6
+    per_levels: 1
+    note: save versus spells for half
+- id: magic_user_protection_from_evil_10_radius
+  name: Protection from Evil 10' Radius
+  page: PB p203
+  level: 3
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 10' around the caster
+  duration: 12 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 203.
+  effects:
+  - modifiers:
+    - target: ac
+      op: add
+      value: 1
+      condition: other_alignment
+      note: against creatures of another alignment
+    - target: save:all
+      op: add
+      value: 1
+      condition: other_alignment
+      note: against creatures of another alignment
+- id: magic_user_protection_from_normal_missiles
+  name: Protection from Normal Missiles
+  page: PB p203
+  level: 3
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 30'
+  duration: 12 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 203.
+- id: magic_user_water_breathing
+  name: Water Breathing
+  page: PB p203
+  level: 3
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 30'
+  duration: 1 day
+  description: See Old-School Essentials Player's Book (2026 edition), p. 203.
+- id: magic_user_charm_monster
+  name: Charm Monster
+  page: PB p204
+  level: 4
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: One or more days (see below)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 204.
+  rolls:
+  - label: Creatures (3 HD or less)
+    kind: count
+    dice: 3d6
+- id: magic_user_confusion
+  name: Confusion
+  page: PB p204
+  level: 4
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: 12 rounds
+  description: See Old-School Essentials Player's Book (2026 edition), p. 204.
+  rolls:
+  - label: Creatures
+    kind: count
+    dice: 3d6
+- id: magic_user_dimension_door
+  name: Dimension Door
+  page: PB p204
+  level: 4
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 10'
+  duration: 1 round
+  description: See Old-School Essentials Player's Book (2026 edition), p. 204.
+- id: magic_user_growth_of_plants
+  name: Growth of Plants
+  page: PB p205
+  level: 4
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 205.
+- id: magic_user_hallucinatory_terrain
+  name: Hallucinatory Terrain
+  page: PB p205
+  level: 4
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240'
+  duration: Until touched
+  description: See Old-School Essentials Player's Book (2026 edition), p. 205.
+- id: magic_user_massmorph
+  name: Massmorph
+  page: PB p205
+  level: 4
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240'
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 205.
+- id: magic_user_polymorph_others
+  name: Polymorph Others
+  page: PB p205
+  level: 4
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 60'
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 205.
+- id: magic_user_polymorph_self
+  name: Polymorph Self
+  page: PB p205
+  level: 4
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: The caster
+  duration: 6 turns +1 per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 205.
+- id: magic_user_remove_curse
+  name: Remove Curse
+  page: PB p206
+  level: 4
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: The caster or a creature touched
+  duration: Instant / Permanent (curse)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 206.
+  reversible: true
+  reverse_name: Curse
+- id: magic_user_wall_of_fire
+  name: Wall of Fire
+  page: PB p206
+  level: 4
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 60'
+  duration: Concentration
+  description: See Old-School Essentials Player's Book (2026 edition), p. 206.
+  rolls:
+  - label: Damage passing through
+    kind: damage
+    dice: 1d6
+    note: See Old-School Essentials Player's Book (2026 edition), p. 206.
+- id: magic_user_wall_of_ice
+  name: Wall of Ice
+  page: PB p206
+  level: 4
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: 12 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 206.
+  rolls:
+  - label: Damage breaking through
+    kind: damage
+    dice: 1d6
+    note: double for fire-based creatures
+- id: magic_user_wizard_eye
+  name: Wizard Eye
+  page: PB p206
+  level: 4
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240'
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 206.
+- id: magic_user_animate_dead
+  name: Animate Dead
+  page: PB p207
+  level: 5
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 60'
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 207.
+- id: magic_user_cloudkill
+  name: Cloudkill
+  page: PB p207
+  level: 5
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 30'
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 207.
+- id: magic_user_conjure_elemental
+  name: Conjure Elemental
+  page: PB p208
+  level: 5
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240'
+  duration: Permanent (until dismissed or slain)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 208.
+- id: magic_user_contact_higher_plane
+  name: Contact Higher Plane
+  page: PB p209
+  level: 5
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: The caster
+  duration: One conversation
+  description: See Old-School Essentials Player's Book (2026 edition), p. 209.
+- id: magic_user_feeblemind
+  name: Feeblemind
+  page: PB p209
+  level: 5
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240'
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 209.
+- id: magic_user_hold_monster
+  name: Hold Monster
+  page: PB p209
+  level: 5
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: 6 turns +1 per level
+  description: See Old-School Essentials Player's Book (2026 edition), p. 209.
+  rolls:
+  - label: Targets in a group
+    kind: count
+    dice: 1d4
+- id: magic_user_magic_jar
+  name: Magic Jar
+  page: PB p210
+  level: 5
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: The caster
+  duration: Special
+  description: See Old-School Essentials Player's Book (2026 edition), p. 210.
+- id: magic_user_pass_wall
+  name: Pass-Wall
+  page: PB p210
+  level: 5
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 30'
+  duration: 3 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 210.
+- id: magic_user_telekinesis
+  name: Telekinesis
+  page: PB p210
+  level: 5
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: Concentration (up to 6 rounds)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 210.
+- id: magic_user_teleport
+  name: Teleport
+  page: PB p211
+  level: 5
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 10'
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 211.
+- id: magic_user_transmute_rock_to_mud
+  name: Transmute Rock to Mud
+  page: PB p211
+  level: 5
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: 3d6 days / Permanent (transmute mud to rock)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 211.
+  reversible: true
+  reverse_name: Transmute Mud to Rock
+- id: magic_user_wall_of_stone
+  name: Wall of Stone
+  page: PB p211
+  level: 5
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 60'
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 211.
+- id: magic_user_anti_magic_shell
+  name: Anti-Magic Shell
+  page: PB p212
+  level: 6
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: The caster
+  duration: 12 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 212.
+- id: magic_user_control_weather
+  name: Control Weather
+  page: PB p212
+  level: 6
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240 yards around the caster
+  duration: Concentration
+  description: See Old-School Essentials Player's Book (2026 edition), p. 212.
+- id: magic_user_death_spell
+  name: Death Spell
+  page: PB p212
+  level: 6
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240'
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 212.
+  rolls:
+  - label: HD affected
+    kind: count
+    dice: 4d8
+    note: save versus death or die
+- id: magic_user_disintegrate
+  name: Disintegrate
+  page: PB p213
+  level: 6
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 60'
+  duration: instant
+  description: See Old-School Essentials Player's Book (2026 edition), p. 213.
+- id: magic_user_geas
+  name: Geas
+  page: PB p213
+  level: 6
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 30'
+  duration: Permanent / Instant (remove geas)
+  description: See Old-School Essentials Player's Book (2026 edition), p. 213.
+  reversible: true
+  reverse_name: Remove Geas
+- id: magic_user_invisible_stalker
+  name: Invisible Stalker
+  page: PB p213
+  level: 6
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: Summoned to caster's presence
+  duration: One mission
+  description: See Old-School Essentials Player's Book (2026 edition), p. 213.
+- id: magic_user_lower_water
+  name: Lower Water
+  page: PB p213
+  level: 6
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240'
+  duration: 10 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 213.
+- id: magic_user_move_earth
+  name: Move Earth
+  page: PB p214
+  level: 6
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240'
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 214.
+- id: magic_user_part_water
+  name: Part Water
+  page: PB p214
+  level: 6
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 214.
+- id: magic_user_projected_image
+  name: Projected Image
+  page: PB p214
+  level: 6
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 240'
+  duration: 6 turns
+  description: See Old-School Essentials Player's Book (2026 edition), p. 214.
+- id: magic_user_reincarnation
+  name: Reincarnation
+  page: PB p214
+  level: 6
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: Appears in the caster's presence
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 214.
+- id: magic_user_stone_to_flesh
+  name: Stone to Flesh
+  page: PB p214
+  level: 6
+  spell_lists:
+  - magic_user
+  source: ose_core
+  range: 120'
+  duration: permanent
+  description: See Old-School Essentials Player's Book (2026 edition), p. 214.
+  reversible: true
+  reverse_name: Flesh to Stone

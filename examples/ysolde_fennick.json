@@ -1,0 +1,346 @@
+{
+  "name": "Ysolde Fennick",
+  "campaign": "",
+  "abilities": {
+    "STR": 13,
+    "INT": 12,
+    "WIS": 9,
+    "DEX": 15,
+    "CON": 16,
+    "CHA": 10
+  },
+  "race_id": "human",
+  "classes": [
+    {
+      "class_id": "fighter",
+      "level": 1,
+      "xp": 0,
+      "hp_rolls": [
+        3
+      ],
+      "spellbook": [],
+      "slots": [],
+      "powers_used": 0,
+      "training": null
+    }
+  ],
+  "monster": null,
+  "alignment": "neutral",
+  "cult": null,
+  "coins": [
+    {
+      "instance_id": "e549178c3f0c4822947e2b29ae347612",
+      "denom": "gp",
+      "count": 13,
+      "location": {
+        "kind": "container",
+        "id": "3861742f46e14cb2a4c5d9bd304b9ece"
+      }
+    }
+  ],
+  "carrying_treasure": false,
+  "damage_taken": 0,
+  "subdual_taken": 0,
+  "death_state": "alive",
+  "damage_before_death": null,
+  "weakened": false,
+  "revive_turns": null,
+  "resurrections": 0,
+  "pending_level_up": {},
+  "pending_level_up_dice": {},
+  "pending_rest_heal": null,
+  "temp_ability_modifiers": {},
+  "items": [
+    {
+      "instance_id": "e00823a7d24e4093a470fa1696b7392e",
+      "catalog_id": "clothes_common",
+      "location": {
+        "kind": "carried",
+        "id": null
+      },
+      "enchantment_id": null,
+      "count": 1,
+      "equip": null,
+      "tailored": true,
+      "loaded_ammo_id": null,
+      "charges_max": null,
+      "charges_remaining": null,
+      "extra_modifiers": [],
+      "note": "",
+      "identified": true,
+      "appearance": "",
+      "material_id": null,
+      "condition": "intact"
+    },
+    {
+      "instance_id": "5a98b227039d4d32b39aa222aef67ae4",
+      "catalog_id": "rations_preserved",
+      "location": {
+        "kind": "container",
+        "id": "758649b119ca43a3aa27bf32708c28b5"
+      },
+      "enchantment_id": null,
+      "count": 2,
+      "equip": null,
+      "tailored": true,
+      "loaded_ammo_id": null,
+      "charges_max": null,
+      "charges_remaining": null,
+      "extra_modifiers": [],
+      "note": "",
+      "identified": true,
+      "appearance": "",
+      "material_id": null,
+      "condition": "intact"
+    },
+    {
+      "instance_id": "ad681d51771741fb8947188bafba30e1",
+      "catalog_id": "waterskin",
+      "location": {
+        "kind": "container",
+        "id": "758649b119ca43a3aa27bf32708c28b5"
+      },
+      "enchantment_id": null,
+      "count": 1,
+      "equip": null,
+      "tailored": true,
+      "loaded_ammo_id": null,
+      "charges_max": null,
+      "charges_remaining": null,
+      "extra_modifiers": [],
+      "note": "",
+      "identified": true,
+      "appearance": "",
+      "material_id": null,
+      "condition": "intact"
+    },
+    {
+      "instance_id": "085dc7b3cb1543d09e298e77d6d3da64",
+      "catalog_id": "tinder_box",
+      "location": {
+        "kind": "container",
+        "id": "758649b119ca43a3aa27bf32708c28b5"
+      },
+      "enchantment_id": null,
+      "count": 1,
+      "equip": null,
+      "tailored": true,
+      "loaded_ammo_id": null,
+      "charges_max": null,
+      "charges_remaining": null,
+      "extra_modifiers": [],
+      "note": "",
+      "identified": true,
+      "appearance": "",
+      "material_id": null,
+      "condition": "intact"
+    },
+    {
+      "instance_id": "256db35e134a4dc48d194ba39326bf2f",
+      "catalog_id": "plate_mail",
+      "location": {
+        "kind": "carried",
+        "id": null
+      },
+      "enchantment_id": null,
+      "count": 1,
+      "equip": "armor",
+      "tailored": true,
+      "loaded_ammo_id": null,
+      "charges_max": null,
+      "charges_remaining": null,
+      "extra_modifiers": [],
+      "note": "",
+      "identified": true,
+      "appearance": "",
+      "material_id": null,
+      "condition": "intact"
+    },
+    {
+      "instance_id": "46f76c47d3d848f2ba7135c8440f793f",
+      "catalog_id": "crossbow",
+      "location": {
+        "kind": "carried",
+        "id": null
+      },
+      "enchantment_id": null,
+      "count": 1,
+      "equip": "main_hand",
+      "tailored": true,
+      "loaded_ammo_id": "c92a6a51a2414f9f92f354f947607d7b",
+      "charges_max": null,
+      "charges_remaining": null,
+      "extra_modifiers": [],
+      "note": "",
+      "identified": true,
+      "appearance": "",
+      "material_id": null,
+      "condition": "intact"
+    },
+    {
+      "instance_id": "696b4d8f56dd4392b9e2e295de5a8a49",
+      "catalog_id": "crossbow",
+      "location": {
+        "kind": "carried",
+        "id": null
+      },
+      "enchantment_id": null,
+      "count": 1,
+      "equip": null,
+      "tailored": true,
+      "loaded_ammo_id": null,
+      "charges_max": null,
+      "charges_remaining": null,
+      "extra_modifiers": [],
+      "note": "",
+      "identified": true,
+      "appearance": "",
+      "material_id": null,
+      "condition": "intact"
+    },
+    {
+      "instance_id": "22ce8c6b8c89453ca350a8401a8c745b",
+      "catalog_id": "hammer_small",
+      "location": {
+        "kind": "carried",
+        "id": null
+      },
+      "enchantment_id": null,
+      "count": 1,
+      "equip": null,
+      "tailored": true,
+      "loaded_ammo_id": null,
+      "charges_max": null,
+      "charges_remaining": null,
+      "extra_modifiers": [],
+      "note": "",
+      "identified": true,
+      "appearance": "",
+      "material_id": null,
+      "condition": "intact"
+    },
+    {
+      "instance_id": "c92a6a51a2414f9f92f354f947607d7b",
+      "catalog_id": "quarrels",
+      "location": {
+        "kind": "carried",
+        "id": null
+      },
+      "enchantment_id": null,
+      "count": 40,
+      "equip": null,
+      "tailored": true,
+      "loaded_ammo_id": null,
+      "charges_max": null,
+      "charges_remaining": null,
+      "extra_modifiers": [],
+      "note": "",
+      "identified": true,
+      "appearance": "",
+      "material_id": null,
+      "condition": "intact"
+    }
+  ],
+  "containers": [
+    {
+      "instance_id": "3861742f46e14cb2a4c5d9bd304b9ece",
+      "catalog_id": "belt_pouch",
+      "location": {
+        "kind": "carried",
+        "id": null
+      }
+    },
+    {
+      "instance_id": "758649b119ca43a3aa27bf32708c28b5",
+      "catalog_id": "backpack",
+      "location": {
+        "kind": "carried",
+        "id": null
+      }
+    }
+  ],
+  "animals": [],
+  "vehicles": [],
+  "magic_items": [],
+  "spell_sources": [],
+  "gems": [],
+  "jewellery": [],
+  "secondary_skills": [],
+  "age": 27,
+  "lifespan": 73,
+  "other_possessions": [
+    "Human trinket 51 (DPB p46)"
+  ],
+  "notes": "",
+  "languages": [],
+  "weapon_proficiencies": [],
+  "weapon_specialisations": [],
+  "feature_choices": {},
+  "choice_params": {},
+  "innate_uses": {},
+  "loadouts": [
+    {
+      "main_hand": null,
+      "off_hand": null
+    },
+    {
+      "main_hand": null,
+      "off_hand": null
+    }
+  ],
+  "active_states": [],
+  "state_hp": {},
+  "ruleset": {
+    "game": "dolmenwood",
+    "ac_system": "ascending",
+    "secondary_skills": false,
+    "weapon_proficiency": false,
+    "non_proficient_attacks": false,
+    "weapon_specialisation": false,
+    "multiclassing": false,
+    "reroll_1s_2s_hp_l1": false,
+    "advanced_hit_dice": false,
+    "no_alignment_languages": true,
+    "deaths_door": false,
+    "resurrection_limits": false,
+    "subduing": false,
+    "increasing_backstab_damage": false,
+    "fighter_combat_dominance": false,
+    "age_lifespan": true,
+    "training": false,
+    "demihumans": "both",
+    "lift_demihuman_restrictions": false,
+    "high_level_play": false,
+    "variable_weapon_damage": true,
+    "advanced_spell_books": false,
+    "human_racial_abilities": false,
+    "optional_staves": false,
+    "two_weapon_fighting": false,
+    "individual_initiative": false,
+    "combat_talents": false,
+    "cantrips": false,
+    "read_magic_cantrip": false,
+    "cults_carcass_crawler_4": false,
+    "cults_carcass_crawler_6": false,
+    "cults_demonic_grimoire": false,
+    "weaker_materials": false,
+    "dominant_material": "steel",
+    "enhanced_materials": false,
+    "energy_weapons": false,
+    "energy_weapon_availability": "commonplace",
+    "energy_guns_for_clerics": false,
+    "set_to_stun": false,
+    "quick_equipment": true,
+    "buy_equipment": false,
+    "black_powder_firearms": false,
+    "firearms_for_clerics": false,
+    "firearm_armour_penetration": false,
+    "encumbrance": "detailed",
+    "core_content": "all",
+    "content_sources": []
+  },
+  "race_method": "race_and_class",
+  "retainers": [],
+  "strongholds": [],
+  "specialists": []
+}

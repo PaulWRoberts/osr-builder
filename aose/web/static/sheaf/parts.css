@@ -1,0 +1,267 @@
+/* ============================================================
+   The Sheaf — primitives used by every sheet and page.
+   Values from docs/redesign/glowup/c5-scrolls.html.
+   ============================================================ */
+
+/* parchment: stains, a coffee ring, fibres, a burnt edge.
+   Lay it on a .lay wrapper so the drop-shadow survives the torn clip-path.
+   The cup ring is per sheet: ringStain(seedFrom(id)) in sheaf.js sets --ring/--ring2
+   inline (seeded, so SSR is stable; sometimes absent). The reset here keeps a nested
+   .parch (an overlay inside a sheet) from inheriting its parent's ring. */
+.lay{filter:drop-shadow(0 14px 16px rgba(0,0,0,.55)) drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+.parch{position:relative;background-color:var(--paper);
+  --ring:linear-gradient(transparent,transparent);--ring2:linear-gradient(transparent,transparent);
+  background-image:
+    radial-gradient(ellipse 220px 160px at 78% 22%,var(--stain),transparent 70%),
+    radial-gradient(ellipse 140px 110px at 18% 82%,var(--stain),transparent 70%),
+    var(--ring,linear-gradient(transparent,transparent)),var(--ring2,linear-gradient(transparent,transparent)),
+    radial-gradient(ellipse at 45% 40%,var(--paper-hi),transparent 70%),
+    repeating-linear-gradient(83deg,rgba(90,60,20,.035) 0 1px,transparent 1px 5px),
+    repeating-linear-gradient(-7deg,rgba(255,255,255,.05) 0 2px,transparent 2px 9px);
+  box-shadow:inset 0 0 50px 6px var(--burn),inset 0 0 12px 2px rgba(60,30,5,.45)}
+
+/* type helpers */
+.num{font-family:var(--num);font-variant-numeric:lining-nums tabular-nums}
+.uc{font-family:var(--unc)}
+.cap{font-family:var(--cap);font-weight:700;font-size:10.5px;letter-spacing:.09em;color:var(--mute);text-transform:uppercase}
+.dag{color:var(--rubric)}
+
+/* ink fields: a small-caps label over a ruled line */
+.f{display:flex;align-items:baseline;gap:8px}
+.f .k,.ret-pay .k{font-family:var(--sc);font-size:15px;letter-spacing:.06em;white-space:nowrap}
+.f .v{flex:1;border-bottom:1.5px solid var(--rule);font-size:18px;padding:0 4px 1px;min-height:24px}
+
+/* game-icons as ink: <i class="gi" style="--i:url(/static/icons/backpack.svg)"> */
+.gi{display:inline-block;width:1em;height:1em;background:currentColor;flex:none;
+  -webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat;mask-mode:luminance}
+
+/* painted banderole — the banner is drawn on the page, not stuck to it */
+.ribbon{display:inline-block;white-space:nowrap;height:46px;line-height:32px;padding:3px 8px 11px;border-style:solid;border-width:0 46px;
+  border-image:url('/static/img/banderole.svg') 0 64 fill / 0 46px stretch;
+  color:#f7e7c4;font-family:var(--unc);font-size:21px;text-shadow:0 1px 0 rgba(70,8,4,.75),0 0 1px rgba(70,8,4,.5);margin:0 0 4px -10px}
+
+/* red gem (inside a .gbtn or a corner action) and wax seal */
+.gem{width:26px;height:18px;flex:none;border-radius:2px;position:relative;background:linear-gradient(#2a0c06,#120402);box-shadow:0 1px 2px rgba(0,0,0,.5)}
+.gem::after{content:"";position:absolute;inset:3px;border-radius:1px;background:radial-gradient(ellipse at 40% 35%,#ff9a86 0,#e1281a 22%,#8c0e07 62%,#3d0402 100%);box-shadow:inset 0 0 3px rgba(0,0,0,.6)}
+.gbtn:hover .gem::after,.mini:hover .gem::after{background:radial-gradient(ellipse at 40% 35%,#fff0d0 0,#ff5a3c 25%,#b5140a 62%,#4d0503 100%);box-shadow:0 0 8px #ff5a3c}
+.seal{width:26px;height:26px;border-radius:50%;flex:none;background:radial-gradient(circle at 36% 32%,#e8584a 0,#b3180f 38%,#6d0a05 78%,#3c0402 100%);box-shadow:0 2px 3px rgba(0,0,0,.45),inset 0 -2px 3px rgba(0,0,0,.4)}
+
+/* vine rails drawn along a sheet's left, top and bottom edges */
+.rail{position:absolute;pointer-events:none}
+.rail.l{left:22px;top:44px;bottom:44px;width:24px;background:url('/static/img/rail-v.svg') center top/24px 72px repeat-y}
+.rail.t,.rail.b{left:60px;right:60px;height:24px;background:url('/static/img/rail-h.svg') left center/72px 24px repeat-x}
+.rail.t{top:12px} .rail.b{bottom:8px}
+
+/* fixed list areas that scroll inside, with an inked rail (BG2 journal) */
+.sa{position:relative;min-height:0}
+.scroller{position:absolute;inset:0 28px 0 0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;display:flex;flex-direction:column}
+.scroller::-webkit-scrollbar{display:none}
+.sa.below .scroller{-webkit-mask-image:linear-gradient(#000 calc(100% - 30px),transparent);mask-image:linear-gradient(#000 calc(100% - 30px),transparent)}
+.sa.above .scroller{-webkit-mask-image:linear-gradient(transparent,#000 24px);mask-image:linear-gradient(transparent,#000 24px)}
+.sa.above.below .scroller{-webkit-mask-image:linear-gradient(transparent,#000 24px,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(transparent,#000 24px,#000 calc(100% - 30px),transparent)}
+.qbar{position:absolute;top:0;bottom:0;right:2px;width:22px;display:none;flex-direction:column;align-items:center;z-index:2}
+.qbar.on{display:flex}
+.qa{width:20px;height:24px;border:0;padding:0;background:var(--arrow) center/contain no-repeat;cursor:pointer;flex:none}
+.qa.dn{transform:scaleY(-1)}
+.qa:hover{filter:drop-shadow(0 0 3px rgba(163,22,13,.7))}
+.qt{position:relative;flex:1;width:100%;margin:1px 0;cursor:pointer;
+  background:linear-gradient(var(--ink-2),var(--ink-2)) 8px 0/1.3px 100% no-repeat,linear-gradient(var(--ink-2),var(--ink-2)) 12.7px 0/1.3px 100% no-repeat,
+    repeating-linear-gradient(transparent 0 14px,var(--ink-2) 14px 15.3px) 7px 0/7px 100% no-repeat}
+.qk{position:absolute;left:0;width:22px;height:32px;background:var(--knot) center/contain no-repeat;cursor:grab;touch-action:none;filter:drop-shadow(0 1px 0 rgba(255,245,220,.6))}
+.qk:active{cursor:grabbing}
+
+/* ── overlays: one surface at a time (contract: lib/overlay.svelte.js).
+      A closed overlay must never catch a click, whatever its opacity. ── */
+.overlay{pointer-events:none}
+.overlay.on{pointer-events:auto}
+
+/* The panel itself is a transparent, shadowed frame; its .ov-card is the torn
+   parchment. The card is a flex column so .ov-head stays put and .ov-body scrolls. */
+.overlay.modal,.overlay.drawer,.overlay.popover{background:transparent;border:0;box-shadow:none;padding:0}
+.ov-card{display:flex;flex-direction:column;max-height:inherit;min-height:0;padding:8px 6px 10px}
+.overlay.popover .ov-card{padding:16px 20px 16px}
+.ov-head{background:none;color:var(--ink);border-bottom:2px solid var(--ink);margin:10px 18px 0;padding:6px 2px 6px}
+.ov-head::after{content:none}
+.ov-head h3{font-family:var(--unc);font-weight:400;font-size:24px;letter-spacing:0;text-transform:none;line-height:1.1}
+.ov-body{min-height:0;padding:12px 20px 14px}
+.ov-section > h4,.overlay.popover h4{font-family:var(--cap);font-weight:800;letter-spacing:.09em}
+
+/* close: a wax seal */
+.overlay [data-close].x{margin-left:auto;width:30px;height:30px;flex:none;border-radius:50%;border:0;padding:0;cursor:pointer;color:#f6d9c8;font-family:var(--unc);font-size:16px;line-height:30px;text-align:center;
+  background:radial-gradient(circle at 36% 32%,#e8584a 0,#b3180f 38%,#6d0a05 78%,#3c0402 100%);box-shadow:0 2px 3px rgba(0,0,0,.45),inset 0 -2px 3px rgba(0,0,0,.4)}
+.overlay [data-close].x:hover{filter:brightness(1.15)}
+
+/* drawers become a wide card in the middle of the desk, not a side panel */
+.overlay.drawer{top:50%;left:50%;right:auto;height:auto;max-height:88vh;width:min(860px,94vw);transform:translate(-50%,-48%) scale(.98);opacity:0;visibility:hidden;
+  transition:transform .16s ease,opacity .16s ease,visibility 0s linear .16s}
+.overlay.drawer.on{transform:translate(-50%,-50%);opacity:1;visibility:visible;transition:transform .16s ease,opacity .16s ease}
+.overlay.drawer .ov-card{height:auto}
+
+@media (max-width:900px){
+  /* phones: modals and drawers fill the screen; popovers sit along the bottom */
+  .overlay.modal,.overlay.drawer{inset:0;top:0;left:0;right:0;bottom:0;width:auto;max-height:none;height:auto;transform:none}
+  .overlay.modal.on,.overlay.drawer.on{transform:none}
+  .overlay.modal .ov-card,.overlay.drawer .ov-card{clip-path:none !important;height:100%;max-height:none}
+  .overlay.popover{left:8px !important;right:8px;bottom:8px;top:auto !important;width:auto;max-width:none}
+}
+
+/* the portrait picker's modal: a preview beside the thumbnails */
+@media (min-width:901px){ .overlay.modal.portrait-modal{width:min(780px,95vw)} }
+
+/* ── companion mini sheets: an index card laid over the sheaf ─────────── */
+.overlay.modal.mini-sheet{width:min(520px,94vw)}
+.overlay.mini-sheet.on .ov-card{animation:lay-down .52s cubic-bezier(.15,.75,.3,1) both}
+@keyframes lay-down{
+  0%{transform:translate(54%,-12px) rotate(2.4deg);opacity:0}
+  46%{transform:translate(54%,-12px) rotate(2.4deg);opacity:1}
+  100%{transform:none}
+}
+@media (prefers-reduced-motion:reduce){ .overlay.mini-sheet.on .ov-card{animation:none} }
+.mini-sheet .mdesc{margin:0 0 10px;color:var(--ink-2)}
+.mini-sheet .mrow{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:flex-end;margin-bottom:10px}
+.mini-sheet .mstat{display:flex;flex-direction:column;align-items:center;gap:2px}
+.mini-sheet .mstat .num{font-size:18px;font-weight:800}
+.mini-sheet .mstep{display:grid;grid-template-columns:auto auto auto;grid-template-rows:auto auto;align-items:center;column-gap:6px;margin:0}
+.mini-sheet .mstep-k{grid-column:1/-1;text-align:center}
+.mini-sheet .mstep-b{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--ink);background:rgba(255,250,230,.4);font-family:var(--num);font-weight:800;font-size:16px;line-height:1;cursor:pointer;color:var(--ink)}
+.mini-sheet .mstep-b:hover{border-color:var(--rubric);color:var(--rubric)}
+.mini-sheet .trap.small{width:96px;height:44px;background:var(--ink);clip-path:polygon(16% 0,84% 0,100% 100%,0 100%);display:grid;place-items:center}
+.mini-sheet .trap.small > span{width:92px;height:41px;margin-top:2px;background:var(--paper);clip-path:polygon(16% 0,84% 0,100% 100%,0 100%);display:flex;align-items:baseline;justify-content:center;padding-top:6px;font-size:22px;font-weight:800}
+.mini-sheet .trap.small small{font-size:12px;color:var(--mute);font-weight:500}
+.mini-sheet .msaves{display:flex;gap:10px;margin:2px 0 10px}
+.mini-sheet .msave{display:flex;flex-direction:column;align-items:center;gap:2px}
+.mini-sheet .msave .circ{width:34px;height:34px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-size:15px;font-weight:700}
+.mini-sheet .mgear{margin:0 0 8px}
+.mini-sheet .mctl{display:flex;flex-direction:column;gap:8px;border-top:1.5px solid var(--rule);padding-top:10px}
+.mini-sheet .mctl .inline-form{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0}
+/* what an animal or vehicle carries: Possessions' own ledger pane, on the card */
+.mini-sheet .mhold{margin:4px 0 10px}
+.mini-sheet .mhold .inv-pane > summary.inv-pane-head{position:static;cursor:default;pointer-events:none}
+.mini-sheet .mhold .hint{margin:6px 0 0}
+.mini-sheet .mbard{margin:0 0 10px}
+.mini-sheet .mremove .gbtn[disabled]{opacity:.45;cursor:not-allowed}
+.mini-sheet .mfull{align-self:flex-start}
+/* load / team status on an animal or vehicle card: cannot move = rubric stamp */
+.mini-sheet .mflag{margin:0 0 8px;display:inline-flex;align-items:center;gap:6px;font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:12px;font-weight:700;
+  color:var(--rubric-dk);border:2px solid var(--rubric-dk);padding:3px 8px;rotate:-1.5deg}
+.mini-sheet .mload.over{color:var(--rubric);font-weight:700}
+.mini-sheet .mband{font-style:italic;color:var(--mute)}
+.mini-sheet .mstat.stopped .num{color:var(--rubric)}
+.mini-sheet .mstat.stopped s{color:var(--mute);font-weight:500;font-size:14px}
+.mini-sheet .mteam{margin:0 0 10px;display:flex;flex-direction:column;gap:4px}
+.mini-sheet .mteam .inline-form{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0}
+.mini-sheet .mteam em{font-family:var(--sc);font-style:normal;font-size:13px;color:var(--mute)}
+.mini-sheet .mteam .gbtn[disabled]{opacity:.45;cursor:not-allowed}
+.mini-sheet .mteam .mdown{color:var(--rubric);text-decoration:line-through}
+/* Company at a glance (from the Record's Combat heading) */
+.company-glance .cg{list-style:none;margin:0;padding:0}
+.company-glance .cg-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;grid-template-rows:auto auto;column-gap:14px;
+  align-items:center;border-bottom:1.5px solid var(--rule);padding:6px 2px}
+.company-glance .cg-row.down .cg-name{color:var(--rubric);text-decoration:line-through}
+.company-glance .cg-name{grid-column:1;grid-row:1;background:none;border:0;padding:0;text-align:left;cursor:pointer;
+  font-family:var(--body);font-size:17px;font-weight:400;text-transform:none;letter-spacing:0;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.company-glance .cg-name em{font-family:var(--sc);font-style:normal;font-size:13px;color:var(--mute);text-transform:none;letter-spacing:.02em}
+.company-glance .cg-name:hover{color:var(--rubric)}
+.company-glance .cg-note{grid-column:1;grid-row:2;font-family:var(--sc);font-size:13px;color:var(--mute)}
+.company-glance .cg-note.low{color:var(--rubric)}
+.company-glance .cg-ac{grid-column:2;grid-row:1 / span 2;white-space:nowrap}
+.company-glance .cg-ac .num{font-weight:800;font-size:16px}
+.company-glance .cg-step{grid-column:3;grid-row:1 / span 2;display:grid;grid-template-columns:auto 64px auto;align-items:center;
+  column-gap:6px;margin:0;text-align:center}
+.company-glance .cg-step .cap{grid-column:1 / -1;font-size:10px}
+.company-glance .cg-hp{font-weight:800;font-size:19px;justify-self:center}
+.company-glance .cg-hp small{font-size:12px;color:var(--mute);font-weight:500}
+
+/* the small gem action (Fell small-caps label after a gem), usable on any page.
+   Action labels are never Uncial: its letterforms mislead on short verbs ("Hire" reads "Dire"). */
+.mini{display:inline-flex;align-items:center;gap:7px;font-family:var(--sc);font-size:16px;color:var(--ink);text-decoration:none;white-space:nowrap;
+  background:none;border:0;padding:0;cursor:pointer;text-transform:none;letter-spacing:0}
+.mini:hover{color:var(--rubric-dk)}
+.mini:disabled{opacity:.45;cursor:default}
+.gbtn.danger,.mini.danger{color:var(--rubric-dk)}
+.mini.danger{background:none} /* the legacy button.danger box fill outranks .mini alone */
+/* Ship weaponry on a vessel's card */
+.mini-sheet .mweap{border-top:1.5px solid var(--rule);padding-top:8px;margin:0 0 10px}
+.mini-sheet .mweapon{margin:0 0 8px}
+.mini-sheet .mweapon-h{display:flex;gap:10px;align-items:center;margin:0 0 4px}
+.mini-sheet .mweapon-h .inline-form{margin:0}
+.mini-sheet .mcrew{border-collapse:collapse;margin:0 0 6px;font-size:14px}
+.mini-sheet .mcrew th{font-family:var(--cap);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);text-align:left;padding:2px 12px 2px 0;border-bottom:1px solid rgba(42,26,14,.2)}
+.mini-sheet .mcrew td{padding:2px 12px 2px 0}
+/* The research drawer (3r): forms, the player's own spells, the rewrite picks.
+   Its action rows wrap with white-space:normal labels (STYLE-GUIDE §6.11). */
+.research-drawer .rs-form{margin:0 0 8px}
+.research-drawer .rs-form input[type=text],.research-drawer .rs-form input[type=number],
+.research-drawer .rs-form select,.research-drawer .rs-form textarea{width:100%;max-width:100%;box-sizing:border-box}
+.research-drawer .rs-form input[type=number]{max-width:7em}
+.research-drawer .rs-actions{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:4px 0 6px}
+.research-drawer .rs-actions form{margin:0}
+.research-drawer .rs-actions .mini,.research-drawer .rs-actions .gbtn{white-space:normal;min-width:0;text-align:left}
+.research-drawer .rs-check{display:flex;align-items:baseline;gap:6px;margin:0 0 6px;font-size:15px}
+.research-drawer .rs-picks{border:0;padding:0;margin:0 0 10px}
+.research-drawer .rs-customs{list-style:none;margin:0;padding:0}
+.research-drawer .rs-customs > li{border-bottom:1.5px solid var(--rule);padding:6px 0}
+.research-drawer .rs-text{white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0}
+.research-drawer .rs-name em{color:var(--ink-2)}
+.research-drawer .rs-picks legend{font-family:var(--display);font-weight:600;font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink);padding:0;margin-bottom:4px}
+
+/* ── On-sheet dice: the dock and the dice box (components/DiceDock.svelte) ──
+   Fixed to the window beside the sheaf, never inside its transformed stage. */
+.dicedock{position:fixed;right:14px;bottom:14px;z-index:40;display:flex;align-items:center;gap:8px;font-family:var(--sc)}
+.dicedock button{-webkit-appearance:none;appearance:none;font:inherit;cursor:pointer;min-height:0}
+.dicedock .dd-die{display:inline-flex;align-items:center;gap:6px;padding:7px 13px 7px 10px;border-radius:22px;border:1px solid #2a160c;
+  background:radial-gradient(circle at 35% 30%,#c4211a,#7d0f0a 70%);color:var(--paper-hi);font-size:16px;box-shadow:0 3px 8px rgba(0,0,0,.45)}
+.dicedock .dd-die:hover,.dicedock .dd-die:focus-visible{filter:brightness(1.12)}
+.dicedock .dd-die svg{width:22px;height:22px}
+.dicedock .dd-die .body{fill:rgba(255,240,210,.18);stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
+.dicedock .dd-die .edge{fill:none;stroke:currentColor;stroke-width:1.1;stroke-linejoin:round;opacity:.8}
+.dicedock .dd-vis{display:inline-flex;border:1px solid var(--ink);border-radius:16px;overflow:hidden;background:var(--paper);box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.dicedock .dd-opt{background:none;border:0;padding:5px 10px;font-size:14px;color:var(--ink-2);border-left:1px solid rgba(42,26,14,.3)}
+.dicedock .dd-opt:first-child{border-left:0}
+.dicedock .dd-opt.on{background:var(--rubric);color:var(--paper-hi)}
+.dicedock .dd-mod{background:var(--paper);border:1px solid var(--rubric);border-radius:14px;padding:4px 10px;font-size:13.5px;color:var(--rubric-dk);box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.dicebox .ov-card{width:min(340px,calc(100vw - 20px))}
+.dicebox h4{margin:0 0 6px}
+.dicebox .db-dice{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:8px}
+.dicebox .db-die{position:relative}
+.dicebox .db-add{width:100%;min-height:42px;display:grid;place-items:center;border:1.5px solid var(--ink);border-radius:6px;background:rgba(255,250,230,.35);cursor:pointer;font:inherit;padding:2px}
+.dicebox .db-add:hover,.dicebox .db-add:focus-visible{border-color:var(--rubric);background:rgba(163,22,13,.08)}
+.dicebox .db-face{font-family:var(--sc);font-size:16px}
+.dicebox .db-n{font-family:var(--num);font-weight:700;font-size:13px;color:var(--rubric-dk);line-height:1}
+.dicebox .db-less{position:absolute;top:-6px;right:-6px;width:20px;height:20px;min-height:0;padding:0;border-radius:50%;border:1px solid var(--ink);background:var(--paper);font:700 14px/1 var(--num);cursor:pointer}
+.dicebox .db-row{display:flex;align-items:center;gap:6px;margin:6px 0;flex-wrap:wrap}
+.dicebox .db-row .k{font-family:var(--sc);min-width:7em}
+.dicebox .db-step{width:26px;height:26px;min-height:0;padding:0;border:1px solid var(--ink);border-radius:50%;background:none;font:700 15px/1 var(--num);cursor:pointer}
+.dicebox .db-val{min-width:2.4em;text-align:center;font-family:var(--num);font-weight:700}
+.dicebox .db-expr{margin-left:auto;font-family:var(--num);color:var(--ink-2)}
+.dicebox .db-vis label{font-family:var(--sc);font-size:14px;display:inline-flex;align-items:center;gap:3px;white-space:nowrap}
+.dicebox .db-recent li:first-child{font-weight:700}
+.dicebox .db-recent-h{margin:10px 0 4px}
+.dicebox .db-recent{list-style:none;margin:0;padding:0;max-height:150px;overflow:auto;font-size:14px;line-height:1.3}
+.dicebox .db-recent li{padding:3px 0;border-bottom:1px solid rgba(42,26,14,.2)}
+.dicebox .db-recent li.notice{font-style:italic;color:var(--mute)}
+@media print{.dicedock{display:none}}
+/* phones: just the die, above the sheaf's divider tabs and clear of the ink
+   rail; who sees the rolls is chosen in the box (the die names it) */
+@media (max-width:900px){
+  .dicedock{right:34px;bottom:calc(66px + env(safe-area-inset-bottom,0px));gap:5px}
+  .dicedock .dd-vis{display:none}
+  .dicedock .dd-die{padding:7px;flex-direction:column;gap:0;border-radius:50%;width:46px;height:46px;justify-content:center}
+  .dicedock .dd-die .dd-label{display:none}
+  .dicedock .dd-die .dd-who{display:block;font-size:10px;line-height:1}
+  /* On a sheet the die sits in the divider-tab bar, at its right end (the tabs
+     make room: sheet.css), instead of floating over the leaf's figures. */
+  body:has(.sheaf .ltab) .dicedock{right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px))}
+  body:has(.dicedock) .sheaf .ltab{left:calc(var(--f,0) * (100% - 52px) + 3px);width:calc((100% - 52px) / var(--n) - 6px)}
+}
+.dicedock .dd-who{display:none}
+/* Company rolls (roll_routes.py): a card's morale/loyalty figure and saves roll when pressed */
+.mini-sheet button.rollfig,.mini-sheet button.circ.roll{cursor:pointer;background:none;font:inherit;color:inherit;padding:0}
+.mini-sheet button.rollfig{font-size:18px;font-weight:800;border:0;border-bottom:1px dotted var(--rubric)}
+.mini-sheet button.circ.roll:hover,.mini-sheet button.circ.roll:focus-visible,.mini-sheet button.rollfig:hover{border-color:var(--rubric);color:var(--rubric-dk)}
+/* Spell dice (SpellModal) and the Effects overlays (EffectModals). */
+.overlay .spell-dice{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 0}
+.overlay .spell-dice .hint{flex-basis:100%}
+.overlay .eff-lines{margin:0 0 8px;padding-left:18px}
+.overlay .eff-catalog{list-style:none;margin:0;padding:0}
+.overlay .eff-catalog li{margin:0 0 6px}

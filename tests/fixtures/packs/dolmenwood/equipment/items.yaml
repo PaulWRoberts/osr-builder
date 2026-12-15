@@ -1,0 +1,31 @@
+# One weapon, one armour, two pieces of gear.
+- id: fx_knife
+  item_type: weapon
+  name: Fixture Knife
+  category: weapons
+  cost_gp: 2
+  weight_cn: 10
+  damage: { variable: "1d4" }
+  qualities: [melee]
+
+- id: fx_hide
+  item_type: armor
+  name: Fixture Hide
+  category: armor
+  cost_gp: 15
+  weight_cn: 200
+  ac_descending: 7
+  movement_impact: leather
+
+- id: fx_lantern
+  item_type: gear
+  name: Fixture Lantern
+  category: adventuring_gear
+  cost_gp: 5
+
+# The blank book a lost spell book is rewritten into (research.rewrite).
+- id: fx_blank_book
+  item_type: gear
+  name: Fixture Blank Book
+  category: adventuring_gear
+  cost_gp: 100

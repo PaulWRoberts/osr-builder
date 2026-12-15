@@ -1,0 +1,61 @@
+- id: blunt
+  name: Blunt
+  description: See Old-School Essentials.
+- id: brace
+  name: Brace
+  description: See Old-School Essentials.
+- id: charge
+  name: Charge
+  description: See Old-School Essentials.
+- id: melee
+  name: Melee
+  description: See Old-School Essentials.
+- id: missile
+  name: Missile
+  param: ranges
+  description: See Old-School Essentials.
+- id: reload
+  name: Reload
+  description: See Old-School Essentials.
+- id: slow
+  name: Slow
+  description: See Old-School Essentials.
+- id: splash_weapon
+  name: Splash weapon
+  description: See Old-School Essentials.
+- id: two_handed
+  name: Two-handed
+  description: See Old-School Essentials.
+- id: versatile
+  name: Versatile
+  param: damage
+  description: See Old-School Essentials.
+- id: knock_out
+  name: Knock-out
+  description: See Old-School Essentials.
+- id: entangle
+  name: Entangle
+  description: See Old-School Essentials.
+- id: stealth
+  name: Stealth
+  description: See Old-School Essentials.
+- id: strangle
+  name: Strangle
+  description: See Old-School Essentials.
+- id: clubbing
+  name: Club
+  param: damage
+  description: See Old-School Essentials.
+- id: point_blank
+  name: Point blank
+  description: See Old-School Essentials.
+- id: loud
+  name: Loud
+  description: See Old-School Essentials.
+- id: spread
+  name: Spread
+  description: See Old-School Essentials.
+- id: misfire
+  name: Misfire
+  param: misfire
+  description: See Old-School Essentials.

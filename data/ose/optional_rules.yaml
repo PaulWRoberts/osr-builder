@@ -1,0 +1,328 @@
+groups:
+- id: armour_class
+  name: Armour Class and Attack Rolls
+  kind: choose_one
+  setting: ac_system
+  options:
+  - id: ascending
+    name: Ascending AC and attack bonus
+    page: PB p13
+    description: See Old-School Essentials Player's Book (2026 edition), p. 13.
+  - id: descending_matrix
+    name: Descending AC and attack matrix
+    page: PB p13
+    description: See Old-School Essentials Player's Book (2026 edition), p. 13.
+  - id: descending_thac0
+    name: Descending AC and THAC0
+    page: PB p244
+    description: See Old-School Essentials Player's Book (2026 edition), p. 244.
+- id: demihumans
+  name: Demihuman Characters
+  kind: choose_one
+  setting: demihumans
+  options:
+  - id: race_and_class
+    name: Race + class only
+    page: PB p18
+    tag: adnd
+    description: See Old-School Essentials Player's Book (2026 edition), p. 18.
+  - id: demihuman_classes
+    name: Demihuman classes only
+    page: PB p18
+    tag: bx
+    description: See Old-School Essentials Player's Book (2026 edition), p. 18.
+  - id: both
+    name: Both options
+    page: PB p18
+    description: See Old-School Essentials Player's Book (2026 edition), p. 18.
+- id: character_customisation
+  name: Character Customisation
+  kind: pick_any
+  rules:
+  - id: age_lifespan
+    name: Age and lifespan
+    page: PB p30
+    tag: adnd
+    setting: age_lifespan
+    description: See Old-School Essentials Player's Book (2026 edition), p. 30.
+  - id: lift_demihuman_restrictions
+    name: Lifting demihuman class and level restrictions
+    page: PB p30
+    setting: lift_demihuman_restrictions
+    requires:
+      demihumans:
+      - race_and_class
+      - both
+    description: See Old-School Essentials Player's Book (2026 edition), p. 30.
+    children:
+    - id: human_racial_abilities
+      name: Human racial abilities
+      page: PB p38
+      setting: human_racial_abilities
+      description: See Old-School Essentials Player's Book (2026 edition), p. 38.
+  - id: multiclassing
+    name: Multiple classes
+    page: PB p26
+    tag: adnd
+    setting: multiclassing
+    requires:
+      demihumans:
+      - race_and_class
+      - both
+    description: See Old-School Essentials Player's Book (2026 edition), p. 26.
+  - id: no_alignment_languages
+    name: No alignment languages
+    page: PB p23
+    setting: no_alignment_languages
+    description: See Old-School Essentials Player's Book (2026 edition), p. 23.
+  - id: secondary_skills
+    name: Secondary skills
+    page: PB p24
+    tag: adnd
+    setting: secondary_skills
+    description: See Old-School Essentials Player's Book (2026 edition), p. 24.
+  - id: weapon_proficiency
+    name: Weapon proficiency
+    page: PB p25
+    tag: adnd
+    setting: weapon_proficiency
+    description: See Old-School Essentials Player's Book (2026 edition), p. 25.
+    children:
+    - id: non_proficient_attacks
+      name: Non-proficient attacks
+      page: PB p25
+      tag: adnd
+      setting: non_proficient_attacks
+      description: See Old-School Essentials Player's Book (2026 edition), p. 25.
+      children:
+      - id: using_restricted_weapons
+        name: Using restricted weapons
+        page: PB p25
+        tag: adnd
+    - id: weapon_specialisation
+      name: Weapon specialisation
+      page: PB p25
+      tag: adnd
+      setting: weapon_specialisation
+      description: See Old-School Essentials Player's Book (2026 edition), p. 25.
+- id: class_capabilities
+  name: Class Capabilities
+  kind: pick_any
+  rules:
+  - id: advanced_spell_books
+    name: Advanced spell book rules
+    page: PB p132
+    tag: adnd
+    setting: advanced_spell_books
+    description: See Old-School Essentials Player's Book (2026 edition), p. 132.
+  - id: optional_staves
+    name: Arcane spell casters and staves
+    page: PB p56, p60
+    tag: adnd
+    setting: optional_staves
+    description: See Old-School Essentials Player's Book (2026 edition), p. 56, p60.
+  - id: fighter_combat_dominance
+    name: Fighter combat dominance
+    page: PB p54
+    tag: adnd
+    setting: fighter_combat_dominance
+    description: See Old-School Essentials Player's Book (2026 edition), p. 54.
+  - id: increasing_backstab_damage
+    name: Increasing back-stab damage
+    page: PB p44, p66, p84
+    tag: adnd
+    setting: increasing_backstab_damage
+    description: See Old-School Essentials Player's Book (2026 edition), p. 44, p66, p84.
+  - id: limits_on_turning_undead
+    name: Limits on turning the undead
+    page: PB p135
+    tag: adnd
+    setting: limits_on_turning_undead
+    description: See Old-School Essentials Player's Book (2026 edition), p. 135.
+- id: survivability
+  name: Survivability
+  kind: pick_any
+  rules:
+  - id: advanced_hit_dice
+    name: Advanced Hit Dice
+    page: PB p13
+    tag: adnd
+    setting: advanced_hit_dice
+    description: See Old-School Essentials Player's Book (2026 edition), p. 13.
+  - id: hovering_at_deaths_door
+    name: Hovering at death's door
+    page: PB p224
+    tag: adnd
+    setting: deaths_door
+    description: See Old-School Essentials Player's Book (2026 edition), p. 224.
+  - id: limits_on_resurrection
+    name: Limits on magical resurrection
+    page: PB p225
+    tag: adnd
+    setting: resurrection_limits
+    description: See Old-School Essentials Player's Book (2026 edition), p. 225.
+  - id: reroll_1s_2s_hp_l1
+    name: Re-rolling hp 1s and 2s
+    page: PB p19
+    tag: bx
+    setting: reroll_1s_2s_hp_l1
+    description: See Old-School Essentials Player's Book (2026 edition), p. 19.
+- id: advancement
+  name: Advancement
+  kind: pick_any
+  rules:
+  - id: high_level_play
+    name: High-level play
+    page: PB p93
+    tag: bx
+    setting: high_level_play
+    description: See Old-School Essentials Player's Book (2026 edition), p. 93.
+  - id: training
+    name: Training
+    page: PB p91
+    tag: adnd
+    setting: training
+    description: See Old-School Essentials Player's Book (2026 edition), p. 91.
+  - id: xp_for_magic_items
+    name: XP for magic items
+    page: RB p11
+    tag: adnd
+- id: adventuring
+  name: Adventuring
+  kind: pick_any
+  rules:
+  - id: detailed_wind_conditions
+    name: Detailed wind conditions
+    page: PB p233
+    tag: bx
+  - id: encumbrance
+    name: Encumbrance
+    page: PB p221
+    setting: encumbrance
+    options:
+    - id: none
+      name: None
+      description: See Old-School Essentials Player's Book (2026 edition), p. 221.
+    - id: basic
+      name: Basic
+      tag: bx
+      description: See Old-School Essentials Player's Book (2026 edition), p. 221.
+    - id: detailed
+      name: Detailed
+      tag: bx
+      description: See Old-School Essentials Player's Book (2026 edition), p. 221.
+    - id: slots
+      name: Slots
+      page: CC2 p28
+      description: See Carcass Crawler Issue 2, p. 28.
+  - id: slot_str_modifier
+    name: STR modifier to packed items
+    page: CC2 p29
+    setting: slot_str_modifier
+    requires:
+      encumbrance:
+      - slots
+    description: See Carcass Crawler Issue 2, p. 29.
+- id: combat_options
+  name: Combat Options
+  kind: pick_any
+  rules:
+  - id: attacking_when_blinded
+    name: Attacking when blinded
+    page: PB p240
+    tag: adnd
+  - id: two_weapon_fighting
+    name: Attacking with two weapons
+    page: PB p240
+    tag: adnd
+    setting: two_weapon_fighting
+    description: See Old-School Essentials Player's Book (2026 edition), p. 240.
+  - id: charging_into_melee
+    name: Charging into melee
+    page: PB p240
+    tag: adnd
+  - id: individual_initiative
+    name: Individual initiative
+    page: PB p238
+    tag: bx
+    setting: individual_initiative
+    description: See Old-School Essentials Player's Book (2026 edition), p. 238.
+  - id: invulnerability
+    name: Invulnerability
+    page: PB p240
+    tag: bx
+  - id: missile_attacks_into_melee
+    name: Missile attacks on targets in melee
+    page: PB p240
+    tag: adnd
+  - id: morale
+    name: Morale
+    page: PB p242
+    tag: bx
+  - id: parrying
+    name: Parrying
+    page: PB p241
+    tag: adnd
+  - id: reload
+    name: Reload
+    page: PB p99
+    tag: bx
+  - id: slow
+    name: Slow
+    page: PB p99
+    tag: bx
+  - id: splash_weapons
+    name: Splash weapons
+    page: PB p241
+    tag: adnd
+  - id: subduing
+    name: Subduing
+    page: PB p241
+    tag: bx
+    setting: subduing
+    description: See Old-School Essentials Player's Book (2026 edition), p. 241.
+  - id: variable_weapon_damage
+    name: Variable weapon damage
+    page: PB p99
+    tag: bx
+    setting: variable_weapon_damage
+    description: See Old-School Essentials Player's Book (2026 edition), p. 99.
+- id: magic_items
+  name: Magic Items
+  kind: pick_any
+  rules:
+  - id: magic_armour_size
+    name: Magic armour size
+    page: RB p160
+    tag: adnd
+  - id: magic_swords_shedding_light
+    name: Magic swords and daggers shedding light
+    page: RB p224, p236
+    tag: adnd
+presets:
+- id: beginner
+  name: Beginner
+  rules:
+  - variable_weapon_damage
+  content: all
+  choices:
+    ac_system: ascending
+    demihumans: race_and_class
+    encumbrance: none
+- id: pure_bx
+  name: Pure B/X
+  content: bx
+  choices:
+    ac_system: descending_matrix
+    demihumans: demihuman_classes
+    encumbrance: none
+- id: adnd_hybrid
+  name: AD&D hybrid
+  include_tags:
+  - bx
+  - adnd
+  content: all
+  choices:
+    ac_system: descending_matrix
+    demihumans: race_and_class
+    encumbrance: detailed

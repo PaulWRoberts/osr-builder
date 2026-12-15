@@ -1,0 +1,94 @@
+# CI for the public copy of the builder.
+#
+# This file lives in the private repository at tools/public/.github/workflows/
+# and tools/export_public.py copies it here on every export, so edit it there:
+# a change made only in this repository is undone by the next sync.
+#
+# It runs the test suite the export ships: every test that doesn't quote the
+# books, against the public packs' safe view. Tests that need a private pack
+# are listed in tests/private_only.txt and skipped. Only Chromium is installed,
+# so the WebKit (iPhone) browser cases skip. Then it starts the app and
+# fetches its pages. Unlike the private repository's CI, nothing deploys.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Lint, build and test
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install Python dependencies
+        run: python -m pip install -e ".[web,dev]"
+
+      - name: Install front-end dependencies
+        run: npm --prefix frontend ci
+
+      - name: Lint (ruff)
+        run: python -m ruff check aose tests tools
+
+      - name: Build the front end
+        run: npm --prefix frontend run build
+
+      - name: Install Playwright Chromium
+        run: python -m playwright install --with-deps chromium
+
+      - name: Run the test suite
+        run: python -m pytest tests/ -q -n auto --durations=15
+
+      - name: Start the app and fetch its pages
+        env:
+          AOSE_STATE_DIR: ${{ runner.temp }}/state
+        run: |
+          python -m uvicorn aose.web.app:app --port 8000 > "$RUNNER_TEMP/app.log" 2>&1 &
+          trap 'cat "$RUNNER_TEMP/app.log"' EXIT
+          for _ in $(seq 30); do
+            curl -sf http://127.0.0.1:8000/healthz > /dev/null && break
+            sleep 1
+          done
+          fetch() {
+            code="$(curl -s -o /dev/null -w '%{http_code}' -L "http://127.0.0.1:8000$1")"
+            echo "$code $1"
+            [ "$code" = 200 ]
+          }
+          fetch /healthz
+          fetch /
+          fetch /wizard/new
+          # The example characters are seeded when the index is first served.
+          shopt -s nullglob
+          sheets=("$AOSE_STATE_DIR"/characters/*.json)
+          [ "${#sheets[@]}" -gt 0 ] || { echo "no example characters were seeded"; exit 1; }
+          for sheet in "${sheets[@]}"; do
+            id="$(basename "$sheet" .json)"
+            fetch "/character/$id"
+            fetch "/character/$id/print"
+          done
+          if grep -q "Traceback" "$RUNNER_TEMP/app.log"; then
+            echo "the app logged an error"; exit 1
+          fi

@@ -1,0 +1,361 @@
+id: thief
+name: Thief
+page: PB p66
+prime_requisites:
+- DEX
+non_reducible_abilities:
+- STR
+max_level: 14
+hit_die: 1d4
+advanced_hit_die: 1d6
+name_level: 9
+hp_after_name_level: 2
+high_level:
+  xp_per_level: 120000
+  hp_per_level: 2
+weapons_allowed: all
+armor_allowed:
+- leather
+shields_allowed: false
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  2:
+    xp_required: 1200
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  3:
+    xp_required: 2400
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  4:
+    xp_required: 4800
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  5:
+    xp_required: 9600
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  6:
+    xp_required: 20000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  7:
+    xp_required: 40000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  8:
+    xp_required: 80000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  9:
+    xp_required: 160000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  10:
+    xp_required: 280000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  11:
+    xp_required: 400000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  12:
+    xp_required: 520000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  13:
+    xp_required: 640000
+    thac0: 12
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 7
+      breath: 10
+      spells: 8
+  14:
+    xp_required: 760000
+    thac0: 12
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 7
+      breath: 10
+      spells: 8
+skills:
+  requires_rule: d6_thief_skills
+  skills:
+  - id: climb_sheer_surfaces
+    name: Climb sheer surfaces
+  - id: find_remove_traps
+    name: Find or remove treasure traps
+  - id: hear_noise
+    name: Hear noise
+  - id: hide_in_shadows
+    name: Hide in shadows
+  - id: move_silently
+    name: Move silently
+  - id: open_locks
+    name: Open locks
+  - id: pick_pockets
+    name: Pick pockets
+  - id: read_languages
+    name: Read languages
+  expertise:
+    start: 4
+    per_level: 2
+    floor: 2
+skill_table:
+  name: Thief Skills
+  feature: thief_skills
+  excluded_when_rule: d6_thief_skills
+  skills:
+  - id: climb_sheer_surfaces
+    name: Climb sheer surfaces
+    short: CS
+    roll: percent
+  - id: find_remove_traps
+    name: Find or remove treasure traps
+    short: TR
+    roll: percent
+  - id: hear_noise
+    name: Hear noise
+    short: HN
+    roll: in_six
+  - id: hide_in_shadows
+    name: Hide in shadows
+    short: HS
+    roll: percent
+  - id: move_silently
+    name: Move silently
+    short: MS
+    roll: percent
+  - id: open_locks
+    name: Open locks
+    short: OL
+    roll: percent
+  - id: pick_pockets
+    name: Pick pockets
+    short: PP
+    roll: percent
+    cap: 99
+  levels:
+    1:
+      climb_sheer_surfaces: 87
+      find_remove_traps: 10
+      hear_noise: 2
+      hide_in_shadows: 10
+      move_silently: 20
+      open_locks: 15
+      pick_pockets: 20
+    2:
+      climb_sheer_surfaces: 88
+      find_remove_traps: 15
+      hear_noise: 2
+      hide_in_shadows: 15
+      move_silently: 25
+      open_locks: 20
+      pick_pockets: 25
+    3:
+      climb_sheer_surfaces: 89
+      find_remove_traps: 20
+      hear_noise: 3
+      hide_in_shadows: 20
+      move_silently: 30
+      open_locks: 25
+      pick_pockets: 30
+    4:
+      climb_sheer_surfaces: 90
+      find_remove_traps: 25
+      hear_noise: 3
+      hide_in_shadows: 25
+      move_silently: 35
+      open_locks: 30
+      pick_pockets: 35
+    5:
+      climb_sheer_surfaces: 91
+      find_remove_traps: 30
+      hear_noise: 3
+      hide_in_shadows: 30
+      move_silently: 40
+      open_locks: 35
+      pick_pockets: 40
+    6:
+      climb_sheer_surfaces: 92
+      find_remove_traps: 40
+      hear_noise: 3
+      hide_in_shadows: 36
+      move_silently: 45
+      open_locks: 45
+      pick_pockets: 45
+    7:
+      climb_sheer_surfaces: 93
+      find_remove_traps: 50
+      hear_noise: 4
+      hide_in_shadows: 45
+      move_silently: 55
+      open_locks: 55
+      pick_pockets: 55
+    8:
+      climb_sheer_surfaces: 94
+      find_remove_traps: 60
+      hear_noise: 4
+      hide_in_shadows: 55
+      move_silently: 65
+      open_locks: 65
+      pick_pockets: 65
+    9:
+      climb_sheer_surfaces: 95
+      find_remove_traps: 70
+      hear_noise: 4
+      hide_in_shadows: 65
+      move_silently: 75
+      open_locks: 75
+      pick_pockets: 75
+    10:
+      climb_sheer_surfaces: 96
+      find_remove_traps: 80
+      hear_noise: 4
+      hide_in_shadows: 75
+      move_silently: 85
+      open_locks: 85
+      pick_pockets: 85
+    11:
+      climb_sheer_surfaces: 97
+      find_remove_traps: 90
+      hear_noise: 5
+      hide_in_shadows: 85
+      move_silently: 95
+      open_locks: 95
+      pick_pockets: 95
+    12:
+      climb_sheer_surfaces: 98
+      find_remove_traps: 95
+      hear_noise: 5
+      hide_in_shadows: 90
+      move_silently: 96
+      open_locks: 96
+      pick_pockets: 105
+    13:
+      climb_sheer_surfaces: 99
+      find_remove_traps: 97
+      hear_noise: 5
+      hide_in_shadows: 95
+      move_silently: 98
+      open_locks: 97
+      pick_pockets: 115
+    14:
+      climb_sheer_surfaces: 99
+      find_remove_traps: 99
+      hear_noise: 5
+      hide_in_shadows: 99
+      move_silently: 99
+      open_locks: 99
+      pick_pockets: 125
+features:
+- id: adjust_ability_scores
+  name: Adjust ability scores
+  text: See Old-School Essentials Player's Book (2026 edition), p. 66.
+  gained_at_level: 1
+- id: back_stab
+  name: Back-stab
+  text: See Old-School Essentials Player's Book (2026 edition), p. 66.
+  rule_text:
+    increasing_backstab_damage: See Old-School Essentials Player's Book (2026 edition), p. 66.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 66.
+  gained_at_level: 1
+- id: read_languages
+  name: Read Languages
+  text: See Old-School Essentials Player's Book (2026 edition), p. 66.
+  gained_at_level: 4
+  excluded_when_rule: d6_thief_skills
+- id: scroll_use
+  name: Scroll Use
+  text: See Old-School Essentials Player's Book (2026 edition), p. 66.
+  gained_at_level: 10
+- id: thief_skills
+  name: Thief Skills
+  text: See Old-School Essentials Player's Book (2026 edition), p. 66.
+  gained_at_level: 1
+  excluded_when_rule: d6_thief_skills
+- id: d6_thief_skills
+  name: D6 Thief Skills (Optional Rule)
+  text: See Old-School Essentials Player's Book (2026 edition), p. 66.
+  gained_at_level: 1
+  mechanical:
+    requires_rule: d6_thief_skills
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Old-School Essentials Player's Book (2026 edition), p. 66.
+  gained_at_level: 9
+  stronghold: {}
+- id: rolling_skill_checks
+  name: Rolling Skill Checks
+  text: See Old-School Essentials Player's Book (2026 edition), p. 66.
+  gained_at_level: 1
+  excluded_when_rule: d6_thief_skills

@@ -1,0 +1,157 @@
+id: gargantua
+page: CC1 p8
+name: Gargantua
+source: carcass_crawler_1
+prime_requisites:
+- CON
+- STR
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - CON: 13
+    STR: 13
+- bonus_pct: 10
+  any_of:
+  - STR: 16
+    CON: 13
+ability_requirements:
+  CON: 9
+  STR: 9
+max_level: 10
+hit_die: 1d10
+name_level: 9
+hp_after_name_level: 3
+weapons_allowed: all
+armor_allowed: all
+shields_allowed: true
+race_locked: gargantua
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  2:
+    xp_required: 2500
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  3:
+    xp_required: 5000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  4:
+    xp_required: 10000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  5:
+    xp_required: 20000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  6:
+    xp_required: 40000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  7:
+    xp_required: 80000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+  8:
+    xp_required: 160000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+  9:
+    xp_required: 300000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+  10:
+    xp_required: 500000
+    thac0: 12
+    saves:
+      death: 2
+      wands: 3
+      paralysis: 4
+      breath: 4
+      spells: 6
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Carcass Crawler Issue 1, p. 8.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Carcass Crawler Issue 1, p. 8.
+  gained_at_level: 1
+  mechanical:
+    armour_requires_tailoring: true
+    one_handed_two_handed_melee: true
+- id: open_doors
+  name: Open Doors
+  text: See Carcass Crawler Issue 1, p. 8.
+  gained_at_level: 1
+  mechanical:
+    str_category_bonus: 1
+- id: rock_throwing
+  name: Rock Throwing
+  text: See Carcass Crawler Issue 1, p. 8.
+  gained_at_level: 1
+  mechanical:
+    weapon:
+      name: Rock
+      damage: 1d6
+      melee: false
+      ranged: true
+      range:
+      - 50
+      - 100
+      - 150
+      qualities:
+      - blunt
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Carcass Crawler Issue 1, p. 8.
+  gained_at_level: 9
+  stronghold: {}

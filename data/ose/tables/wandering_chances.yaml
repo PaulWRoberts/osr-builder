@@ -1,0 +1,92 @@
+- terrain: Aerial
+  chance: 2
+  sides: 6
+  when: once a day
+  page: PB p231
+- terrain: Broken
+  chance: 2
+  sides: 6
+  when: once a day
+  page: PB p231
+  table: ose_wilderness_terrain_broken_hills_mountains
+- terrain: City
+  chance: 1
+  sides: 6
+  when: once a day
+  page: PB p231
+  table: ose_wilderness_terrain_city
+- terrain: Clear
+  chance: 1
+  sides: 6
+  when: once a day
+  page: PB p231
+  table: ose_wilderness_terrain_clear_grasslands
+- terrain: Desert
+  chance: 2
+  sides: 6
+  when: once a day
+  page: PB p231
+  table: ose_wilderness_terrain_desert
+- terrain: Forest
+  chance: 2
+  sides: 6
+  when: once a day
+  page: PB p231
+  table: ose_wilderness_terrain_forest
+- terrain: Grasslands
+  chance: 1
+  sides: 6
+  when: once a day
+  page: PB p231
+  table: ose_wilderness_terrain_clear_grasslands
+- terrain: Hills
+  chance: 2
+  sides: 6
+  when: once a day
+  page: PB p231
+  table: ose_wilderness_terrain_broken_hills_mountains
+- terrain: Jungle
+  chance: 3
+  sides: 6
+  when: once a day
+  page: PB p231
+  table: ose_wilderness_terrain_jungle
+- terrain: Mountains
+  chance: 3
+  sides: 6
+  when: once a day
+  page: PB p231
+  table: ose_wilderness_terrain_broken_hills_mountains
+- terrain: Swamp
+  chance: 3
+  sides: 6
+  when: once a day
+  page: PB p231
+  table: ose_wilderness_terrain_swamp
+- terrain: Sea
+  chance: 2
+  sides: 6
+  when: once a day
+  page: PB p233
+  note: See Old-School Essentials Player's Book (2026 edition), p. 233.
+  table: ose_wilderness_terrain_ocean_sea
+- terrain: River
+  chance: 2
+  sides: 6
+  when: once a day
+  page: PB p233
+  note: Waterborne.
+  table: ose_wilderness_terrain_lake_river
+- terrain: Swamp (waterborne)
+  chance: 3
+  sides: 6
+  when: once a day
+  page: PB p233
+  note: Waterborne.
+  table: ose_wilderness_terrain_swamp
+- terrain: Dungeon
+  chance: 1
+  sides: 6
+  when: every 2 turns
+  page: PB p229
+  note: See Old-School Essentials Player's Book (2026 edition), p. 229.

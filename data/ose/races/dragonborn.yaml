@@ -1,0 +1,82 @@
+id: dragonborn
+page: CC3 p8
+name: Dragonborn
+source: carcass_crawler_3
+ability_requirements:
+  CON: 9
+  INT: 9
+languages:
+- common
+- dragon
+allowed_classes:
+- assassin
+- cleric
+- fighter
+- knight
+- illusionist
+- paladin
+- magic_user
+- thief
+class_level_caps:
+  assassin: 7
+  cleric: 8
+  fighter: 10
+  knight: 10
+  illusionist: 6
+  paladin: 8
+  magic_user: 8
+  thief: 6
+features:
+- id: breath_weapon
+  name: Breath Weapon
+  text: See Carcass Crawler Issue 3, p. 8.
+  daily_uses:
+    per_day: 1
+- id: draconic_resistance
+  name: Draconic Resistance
+  text: See Carcass Crawler Issue 3, p. 8.
+- id: dragon_affecting_magic
+  name: Dragon-Affecting Magic
+  text: See Carcass Crawler Issue 3, p. 8.
+feature_choices:
+- id: draconic_bloodline
+  name: Draconic Bloodline
+  text: See Carcass Crawler Issue 3, p. 8.
+  pick: 1
+  roll_dice: d10
+  options:
+  - id: black
+    name: Black (Acid)
+    text: See Carcass Crawler Issue 3, p. 8.
+    granted_modifiers:
+    - target: save:vs:acid
+      op: add
+      value: 2
+  - id: blue
+    name: Blue (Lightning)
+    text: See Carcass Crawler Issue 3, p. 8.
+    granted_modifiers:
+    - target: save:vs:lightning
+      op: add
+      value: 2
+  - id: green
+    name: Green (Poison)
+    text: See Carcass Crawler Issue 3, p. 8.
+    granted_modifiers:
+    - target: save:vs:poison
+      op: add
+      value: 2
+  - id: red
+    name: Red (Fire)
+    text: See Carcass Crawler Issue 3, p. 8.
+    granted_modifiers:
+    - target: save:vs:fire
+      op: add
+      value: 2
+  - id: white
+    name: White (Cold)
+    text: See Carcass Crawler Issue 3, p. 8.
+    granted_modifiers:
+    - target: save:vs:cold
+      op: add
+      value: 2

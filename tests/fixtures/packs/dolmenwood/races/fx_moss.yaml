@@ -1,0 +1,23 @@
+id: fx_moss
+name: Fixture Moss
+languages:
+- fx_common
+allowed_classes: []
+feature_choices:
+- id: fx_craft
+  name: Craft
+  text: Roll or choose one craft; its later tiers come with Level.
+  pick: 1
+  roll_dice: d6
+  options_from: fx_crafts
+- id: fx_marks
+  name: Moss Marks
+  text: Roll or choose a mark, one more a Level.
+  cosmetic: true
+  roll_dice: d6
+  pick_by_level: {1: 1, 2: 2, 3: 3}
+  options:
+  - {id: fx_mark_lichen, name: Lichen, text: A fixture mark.}
+  - {id: fx_mark_dew, name: Dew, text: A fixture mark.}
+  - {id: fx_mark_spore, name: Spore, text: A fixture mark.}
+  - {id: fx_mark_fern, name: Fern, text: A fixture mark.}

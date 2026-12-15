@@ -1,0 +1,31 @@
+.git/
+.gitignore
+.venv/
+venv/
+env/
+.claude/
+.pytest_cache/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.egg-info/
+
+# Local user data — the container gets these from the mounted volume
+characters/
+drafts/
+users/
+settings.json
+whitelist.txt
+.env
+deploy/data/
+
+# Not needed at runtime
+import/
+docs/
+tests/
+tools/
+
+# Front end is rebuilt in the image's Node stage
+frontend/node_modules/
+frontend/dist-ssr/
+aose/web/static/app/

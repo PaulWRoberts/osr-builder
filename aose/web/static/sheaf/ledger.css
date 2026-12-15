@@ -1,0 +1,63 @@
+/* ============================================================
+   The Sheaf — campaign pages as ledger sheets: Uncial headings,
+   banderole section banners, ruled tables and gem actions.
+   Outranks the old campaigns.css (removed in stage 7).
+   ============================================================ */
+
+.ledger{max-width:1100px}
+.ledger .campaign-nav{font-family:var(--sc);font-size:17px;letter-spacing:0;gap:22px;margin-bottom:18px}
+.ledger .campaign-nav a{text-decoration:none;color:var(--ink)}
+.ledger .campaign-nav a::before{content:"☞ ";color:var(--rubric)}
+.ledger .campaign-heading{border-bottom:3px double var(--ink);padding-bottom:10px;margin-bottom:18px}
+.ledger .campaign-heading h1{font-family:var(--unc);font-weight:400;font-size:clamp(28px,4.5vw,40px);margin:0 0 8px}
+.ledger .campaign-heading h1::first-letter{color:var(--rubric)}
+.ledger .campaign-heading p{font-size:15.5px;font-style:italic}
+
+/* sections: a banderole banner over ruled lines, no box */
+.ledger .group{background:none;border:0;margin-bottom:18px}
+.ledger .bar{background:none;color:var(--paper-hi);font-family:var(--unc);font-weight:400;font-size:17px;letter-spacing:0;text-transform:none;
+  align-self:flex-start;display:inline-flex;height:40px;line-height:28px;padding:2px 10px 10px;margin:0 0 6px -8px;
+  border-style:solid;border-width:0 38px;border-image:url('/static/img/banderole.svg') 0 64 fill / 0 38px stretch;overflow:visible;white-space:nowrap;text-shadow:0 1px 0 rgba(0,0,0,.4)}
+.ledger .bar::after{content:none}
+.ledger .bar .meta{font-family:var(--body);font-style:italic;font-size:13px;opacity:.9;margin-left:14px}
+.ledger details.group > summary.bar{cursor:pointer;list-style:none}
+.ledger details.group > summary.bar::-webkit-details-marker{display:none}
+.ledger .gbody{padding:4px 2px 8px;overflow:visible}
+
+/* ruled lists and tables */
+.ledger .campaign-list li{border-bottom:1.5px solid var(--rule);padding:7px 4px}
+.ledger .campaign-list li:last-child{border-bottom:1.5px solid var(--rule)}
+.ledger table{font-size:15px}
+.ledger th{background:none;font-family:var(--sc);font-weight:400;font-size:14px;letter-spacing:0;border-bottom:2px solid var(--ink)}
+.ledger th,.ledger td{border-bottom:1.5px solid var(--rule)}
+.ledger .campaign-hp{font-family:var(--num);font-weight:800;font-size:22px}
+.ledger .campaign-meta{font-style:italic;font-size:13.5px;color:var(--mute)}
+.ledger .tag{font-family:var(--sc);font-weight:400;font-size:12.5px;letter-spacing:0;text-transform:none;border:1.5px solid var(--rubric-dk);color:var(--rubric-dk);background:none;rotate:-2deg}
+.ledger h2{font-family:var(--unc);font-weight:400;font-size:20px}
+.ledger label{font-family:var(--sc);font-weight:400;font-size:14.5px;letter-spacing:0}
+.ledger .campaign-notice{border-left:4px solid var(--rubric);background:rgba(163,22,13,.06);font-style:italic}
+
+/* gem actions */
+.ledger .btn{display:inline-flex;align-items:center;gap:7px;font-family:var(--sc);font-weight:400;font-size:16px;letter-spacing:0;text-transform:none;
+  line-height:1.2;min-height:0;padding:3px 10px 3px 4px;border:1.5px solid var(--ink);background:rgba(255,250,230,.35);color:var(--ink);text-decoration:none}
+.ledger .btn::before{content:"";width:20px;height:14px;flex:none;border-radius:2px;
+  background:radial-gradient(ellipse at 40% 35%,#ff9a86 0,#e1281a 22%,#8c0e07 62%,#3d0402 100%);box-shadow:0 0 0 2.5px #1c0703}
+.ledger .btn:hover{background:rgba(163,22,13,.12);color:var(--ink)}
+.ledger .btn.dark{border-width:2px}
+.ledger .btn.danger{color:var(--rubric-dk);border-color:var(--rubric-dk)}
+.ledger .campaign-sheet-frame{border:1.5px solid var(--ink);background:transparent}
+
+@media print{ .ledger .btn::before{content:none} }
+
+/* Touch and narrow screens: every control on a campaign page is at least
+   44px tall (Apple's and WCAG's tap target), checkbox rows included. */
+@media (pointer: coarse), (max-width: 600px){
+  .ledger .btn, .ledger button, .ledger select,
+  .ledger input:not([type=hidden]):not([type=checkbox]):not([type=radio]),
+  .ledger summary:not(.bar){min-height:44px;box-sizing:border-box}
+  .ledger .btn{padding-top:6px;padding-bottom:6px}
+  .ledger .campaign-check{display:flex;align-items:center;gap:8px;min-height:44px}
+  .ledger .campaign-check input[type=checkbox], .ledger .campaign-check input[type=radio]{width:22px;height:22px;flex:none}
+  .ledger .campaign-nav a{display:inline-flex;align-items:center;min-height:44px}
+  .ledger summary:not(.bar){display:flex;align-items:center}
+}

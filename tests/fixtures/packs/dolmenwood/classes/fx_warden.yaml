@@ -1,0 +1,42 @@
+id: fx_warden
+name: Fixture Warden
+prime_requisites:
+- STR
+max_level: 3
+hit_die: 1d8
+weapons_allowed: all
+armor_allowed: all
+shields_allowed: true
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves: {death: 12, wands: 13, paralysis: 14, breath: 15, spells: 16}
+  2:
+    xp_required: 2000
+    thac0: 19
+    saves: {death: 12, wands: 13, paralysis: 14, breath: 15, spells: 16}
+  3:
+    xp_required: 4000
+    thac0: 19
+    saves: {death: 12, wands: 13, paralysis: 14, breath: 15, spells: 16}
+kit:                       # the shape of a DW class's printed kit (DW p58)
+  steps:
+  - {step: roll, id: armour, name: Armour, table: warden_armour}
+  - {step: roll, id: weapons, name: Weapons, table: warden_weapons, rolls: 2}
+  - {step: choose, id: class_items, name: Class items, table: warden_tools}
+  tables:
+    warden_armour:
+      die: 1d6
+      rows:
+      - {span: 2, text: None}
+      - {span: 4, grants: [{armor: fx_hide}]}
+    warden_weapons:
+      die: 1d6
+      rows:
+      - {span: 3, text: 3 knives, grants: [{id: fx_knife, n: 3}]}
+      - {span: 3, grants: [{id: fx_knife}]}
+    warden_tools:
+      rows:
+      - {text: Lantern, grants: [{id: fx_lantern}]}
+      - {text: Knife, grants: [{id: fx_knife}]}

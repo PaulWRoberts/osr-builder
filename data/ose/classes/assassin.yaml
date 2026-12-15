@@ -1,0 +1,318 @@
+id: assassin
+name: Assassin
+page: PB p44
+source: ose_core
+prime_requisites:
+- DEX
+non_reducible_abilities:
+- STR
+max_level: 14
+hit_die: 1d4
+advanced_hit_die: 1d6
+name_level: 9
+hp_after_name_level: 2
+high_level:
+  xp_per_level: 125000
+  hp_per_level: 2
+weapons_allowed: all
+armor_allowed:
+- leather
+shields_allowed: true
+allowed_alignments:
+- neutral
+- chaos
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  2:
+    xp_required: 1500
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  3:
+    xp_required: 3000
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  4:
+    xp_required: 6000
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  5:
+    xp_required: 12000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  6:
+    xp_required: 25000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  7:
+    xp_required: 50000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  8:
+    xp_required: 100000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  9:
+    xp_required: 200000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  10:
+    xp_required: 300000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  11:
+    xp_required: 425000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  12:
+    xp_required: 550000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  13:
+    xp_required: 675000
+    thac0: 12
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 7
+      breath: 10
+      spells: 8
+  14:
+    xp_required: 800000
+    thac0: 12
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 7
+      breath: 10
+      spells: 8
+skill_table:
+  name: Assassin Skills
+  feature: assassin_skills
+  skills:
+  - id: assassination
+    name: Assassination
+    short: AS
+    roll: none
+  - id: climb_sheer_surfaces
+    name: Climb sheer surfaces
+    short: CS
+    roll: percent
+  - id: hear_noise
+    name: Hear noise
+    short: HN
+    roll: in_six
+  - id: hide_in_shadows
+    name: Hide in shadows
+    short: HS
+    roll: percent
+  - id: move_silently
+    name: Move silently
+    short: MS
+    roll: percent
+  levels:
+    1:
+      assassination: 0
+      climb_sheer_surfaces: 87
+      hear_noise: 2
+      hide_in_shadows: 10
+      move_silently: 20
+    2:
+      assassination: 0
+      climb_sheer_surfaces: 88
+      hear_noise: 2
+      hide_in_shadows: 15
+      move_silently: 25
+    3:
+      assassination: 0
+      climb_sheer_surfaces: 89
+      hear_noise: 3
+      hide_in_shadows: 20
+      move_silently: 30
+    4:
+      assassination: -1
+      climb_sheer_surfaces: 90
+      hear_noise: 3
+      hide_in_shadows: 25
+      move_silently: 35
+    5:
+      assassination: -1
+      climb_sheer_surfaces: 91
+      hear_noise: 3
+      hide_in_shadows: 30
+      move_silently: 40
+    6:
+      assassination: -2
+      climb_sheer_surfaces: 92
+      hear_noise: 3
+      hide_in_shadows: 33
+      move_silently: 43
+    7:
+      assassination: -2
+      climb_sheer_surfaces: 93
+      hear_noise: 4
+      hide_in_shadows: 36
+      move_silently: 46
+    8:
+      assassination: -3
+      climb_sheer_surfaces: 94
+      hear_noise: 4
+      hide_in_shadows: 40
+      move_silently: 50
+    9:
+      assassination: -3
+      climb_sheer_surfaces: 95
+      hear_noise: 4
+      hide_in_shadows: 43
+      move_silently: 53
+    10:
+      assassination: -4
+      climb_sheer_surfaces: 96
+      hear_noise: 4
+      hide_in_shadows: 46
+      move_silently: 56
+    11:
+      assassination: -4
+      climb_sheer_surfaces: 97
+      hear_noise: 5
+      hide_in_shadows: 50
+      move_silently: 60
+    12:
+      assassination: -5
+      climb_sheer_surfaces: 98
+      hear_noise: 5
+      hide_in_shadows: 53
+      move_silently: 63
+    13:
+      assassination: -5
+      climb_sheer_surfaces: 99
+      hear_noise: 5
+      hide_in_shadows: 56
+      move_silently: 66
+    14:
+      assassination: -6
+      climb_sheer_surfaces: 99
+      hear_noise: 5
+      hide_in_shadows: 60
+      move_silently: 70
+features:
+- id: alignment
+  name: Alignment
+  text: See Old-School Essentials Player's Book (2026 edition), p. 44.
+  gained_at_level: 1
+- id: adjust_ability_scores
+  name: Adjust ability scores
+  text: See Old-School Essentials Player's Book (2026 edition), p. 44.
+  gained_at_level: 1
+- id: assassination
+  name: Assassination
+  text: See Old-School Essentials Player's Book (2026 edition), p. 44.
+  rule_text:
+    increasing_backstab_damage: See Old-School Essentials Player's Book (2026 edition), p. 44.
+  gained_at_level: 1
+- id: assassin_skills
+  name: Assassin Skills
+  text: See Old-School Essentials Player's Book (2026 edition), p. 44.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 44.
+  gained_at_level: 1
+- id: disguise
+  name: Disguise
+  text: See Old-School Essentials Player's Book (2026 edition), p. 44.
+  gained_at_level: 1
+- id: hirelings
+  name: Hirelings
+  text: See Old-School Essentials Player's Book (2026 edition), p. 44.
+  gained_at_level: 1
+- id: poison
+  name: Poisoning
+  text: See Old-School Essentials Player's Book (2026 edition), p. 44.
+  gained_at_level: 1
+- id: poison_manufacture
+  name: Poison Manufacture
+  text: See Old-School Essentials Player's Book (2026 edition), p. 44.
+  gained_at_level: 9
+- id: after_reaching_12th_level
+  name: After Reaching 12th Level
+  text: See Old-School Essentials Player's Book (2026 edition), p. 44.
+  gained_at_level: 12
+- id: rolling_skill_checks
+  name: Rolling Skill Checks
+  text: See Old-School Essentials Player's Book (2026 edition), p. 44.
+  gained_at_level: 1
+retainer_hiring:
+- min_level: 1
+  allows: none
+- min_level: 4
+  allows:
+  - assassin
+- min_level: 8
+  allows:
+  - assassin
+  - thief
+- min_level: 12
+  allows: any

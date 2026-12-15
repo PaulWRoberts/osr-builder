@@ -1,0 +1,76 @@
+id: mutoid
+page: CC3 p10
+name: Mutoid
+source: carcass_crawler_3
+languages:
+- common
+allowed_classes:
+- assassin
+- cleric
+- fighter
+- illusionist
+- thief
+class_level_caps:
+  assassin: 5
+  cleric: 6
+  fighter: 7
+  illusionist: 6
+  thief: 9
+features:
+- id: mutoid_appearance
+  name: Mutoid Appearance
+  text: See Carcass Crawler Issue 3, p. 10.
+feature_choices:
+- id: mutations
+  name: Mutations
+  text: See Carcass Crawler Issue 3, p. 10.
+  pick: 2
+  roll_dice: d8
+  options:
+  - id: beast_ears
+    name: Beast Ears
+    text: See Carcass Crawler Issue 3, p. 10.
+    granted_modifiers:
+    - target: skill:hear_noise
+      op: set_max
+      value: 4
+  - id: beast_eyes
+    name: Beast Eyes
+    text: See Carcass Crawler Issue 3, p. 10.
+  - id: clawed_hand
+    name: Clawed Hand
+    text: See Carcass Crawler Issue 3, p. 10.
+    mechanical:
+      weapon:
+        name: Clawed Hand
+        damage: 1d6
+        melee: true
+  - id: gills
+    name: Gills
+    text: See Carcass Crawler Issue 3, p. 10.
+  - id: pincer
+    name: Pincer
+    text: See Carcass Crawler Issue 3, p. 10.
+    mechanical:
+      weapon:
+        name: Pincer
+        damage: 1d3
+        melee: true
+  - id: scales
+    name: Scales
+    text: See Carcass Crawler Issue 3, p. 10.
+    granted_modifiers:
+    - target: ac
+      op: add
+      value: 2
+  - id: spring_legs
+    name: Spring Legs
+    text: See Carcass Crawler Issue 3, p. 10.
+  - id: sticky_tongue
+    name: Sticky Tongue
+    text: See Carcass Crawler Issue 3, p. 10.
+    mechanical:
+      weapon:
+        name: Sticky Tongue
+        damage: 1d3
+        melee: true

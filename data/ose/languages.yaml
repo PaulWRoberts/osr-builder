@@ -1,0 +1,57 @@
+names:
+  common: Common
+  demonic: Demonic
+  deepcommon: Deepcommon
+  bugbear: Bugbear
+  doppelganger: Doppelgänger
+  dragon: Dragon
+  dryad: Dryad
+  dwarvish: Dwarvish
+  elvish: Elvish
+  gargoyle: Gargoyle
+  gnoll: Gnoll
+  gnomish: Gnomish
+  goblin: Goblin
+  halfling: Halfling
+  harpy: Harpy
+  hobgoblin: Hobgoblin
+  kobold: Kobold
+  lizard_man: Lizard man
+  medusa: Medusa
+  minotaur: Minotaur
+  ogre: Ogre
+  orcish: Orcish
+  pixie: Pixie
+  human_dialect: Human dialect
+  secret_language_of_burrowing_mammals: Secret language of burrowing mammals
+  druidic: Druidic
+  hephaestan: Hephaestan
+  language_of_wolves: Language of wolves
+alignment:
+  law: Lawful
+  neutral: Neutral
+  chaos: Chaotic
+additional:
+- bugbear
+- doppelganger
+- dragon
+- dryad
+- dwarvish
+- elvish
+- gargoyle
+- gnoll
+- gnomish
+- goblin
+- halfling
+- harpy
+- hobgoblin
+- kobold
+- lizard_man
+- medusa
+- minotaur
+- ogre
+- orcish
+- pixie
+- human_dialect
+- hephaestan
+- language_of_wolves

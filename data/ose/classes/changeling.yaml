@@ -1,0 +1,217 @@
+id: changeling
+page: CC5 p6
+name: Changeling
+source: carcass_crawler_5
+prime_requisites:
+- CHA
+- DEX
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - CHA: 13
+  - DEX: 13
+- bonus_pct: 10
+  any_of:
+  - CHA: 16
+    DEX: 16
+ability_requirements:
+  INT: 9
+max_level: 10
+hit_die: 1d6
+name_level: 9
+hp_after_name_level: 2
+weapons_allowed: all
+armor_allowed:
+- leather
+shields_allowed: true
+race_locked: changeling
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 12
+  2:
+    xp_required: 2500
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 12
+  3:
+    xp_required: 5000
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 12
+  4:
+    xp_required: 10000
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 12
+  5:
+    xp_required: 20000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 10
+  6:
+    xp_required: 30000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 10
+  7:
+    xp_required: 60000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 10
+  8:
+    xp_required: 120000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 10
+  9:
+    xp_required: 240000
+    thac0: 14
+    saves:
+      death: 7
+      wands: 8
+      paralysis: 8
+      breath: 11
+      spells: 8
+  10:
+    xp_required: 360000
+    thac0: 14
+    saves:
+      death: 7
+      wands: 8
+      paralysis: 8
+      breath: 11
+      spells: 8
+skill_table:
+  name: Changeling Skills
+  feature: changeling_skills
+  skills:
+  - id: beguile
+    name: Beguile
+    short: BE
+    roll: percent
+  - id: hear_noise
+    name: Hear noise
+    short: HN
+    roll: in_six
+  - id: hide_in_shadows
+    name: Hide in shadows
+    short: HS
+    roll: percent
+  - id: move_silently
+    name: Move silently
+    short: MS
+    roll: percent
+  levels:
+    1:
+      beguile: 20
+      hear_noise: 2
+      hide_in_shadows: 10
+      move_silently: 20
+    2:
+      beguile: 25
+      hear_noise: 2
+      hide_in_shadows: 15
+      move_silently: 25
+    3:
+      beguile: 30
+      hear_noise: 3
+      hide_in_shadows: 20
+      move_silently: 30
+    4:
+      beguile: 35
+      hear_noise: 3
+      hide_in_shadows: 25
+      move_silently: 35
+    5:
+      beguile: 40
+      hear_noise: 3
+      hide_in_shadows: 30
+      move_silently: 40
+    6:
+      beguile: 43
+      hear_noise: 3
+      hide_in_shadows: 36
+      move_silently: 45
+    7:
+      beguile: 46
+      hear_noise: 4
+      hide_in_shadows: 45
+      move_silently: 55
+    8:
+      beguile: 50
+      hear_noise: 4
+      hide_in_shadows: 55
+      move_silently: 65
+    9:
+      beguile: 55
+      hear_noise: 4
+      hide_in_shadows: 65
+      move_silently: 75
+    10:
+      beguile: 60
+      hear_noise: 4
+      hide_in_shadows: 75
+      move_silently: 85
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Carcass Crawler Issue 5, p. 6.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Carcass Crawler Issue 5, p. 6.
+  gained_at_level: 1
+- id: back_stab
+  name: Back-Stab
+  text: See Carcass Crawler Issue 5, p. 6.
+  rule_text:
+    increasing_backstab_damage: See Carcass Crawler Issue 5, p. 6.
+  gained_at_level: 1
+- id: changeling_skills
+  name: Changeling Skills
+  text: See Carcass Crawler Issue 5, p. 6.
+  gained_at_level: 1
+- id: shape_stealing
+  name: Shape-Stealing
+  text: See Carcass Crawler Issue 5, p. 6.
+  gained_at_level: 1
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Carcass Crawler Issue 5, p. 6.
+  gained_at_level: 9
+  stronghold: {}

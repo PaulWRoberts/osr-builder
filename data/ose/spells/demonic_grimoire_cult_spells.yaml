@@ -1,0 +1,375 @@
+- id: avaraz_frozen_heart
+  name: Frozen Heart
+  page: DG p21
+  level: 1
+  spell_lists: []
+  cult: avaraz
+  source: ose_demonic_grimoire
+  range: 30′
+  duration: 1 round per level
+  description: See Old-School Essentials Demonic Grimoire, p. 21.
+- id: avaraz_freezing_breath
+  name: Freezing Breath
+  page: DG p21
+  level: 2
+  spell_lists: []
+  cult: avaraz
+  source: ose_demonic_grimoire
+  range: 10′
+  duration: Instant
+  description: See Old-School Essentials Demonic Grimoire, p. 21.
+  rolls:
+  - label: Slowed
+    kind: duration
+    dice: 1d6
+    unit: rounds
+- id: avaraz_cold_embrace
+  name: Cold Embrace
+  page: DG p21
+  level: 3
+  spell_lists: []
+  cult: avaraz
+  source: ose_demonic_grimoire
+  range: Touch
+  duration: Permanent
+  description: See Old-School Essentials Demonic Grimoire, p. 21.
+- id: avaraz_ice_storm
+  name: Ice Storm
+  page: DG p21
+  level: 4
+  spell_lists: []
+  cult: avaraz
+  source: ose_demonic_grimoire
+  range: 120′
+  duration: Instant / 1 round per level
+  description: See Old-School Essentials Demonic Grimoire, p. 21.
+  rolls:
+  - label: Hail damage
+    kind: damage
+    dice: 3d10
+    note: save versus spells for half
+- id: bethgor_masochism
+  name: Masochism
+  page: DG p27
+  level: 1
+  spell_lists: []
+  cult: bethgor
+  source: ose_demonic_grimoire
+  range: The caster or a creature touched
+  duration: 1 round per level
+  description: See Old-School Essentials Demonic Grimoire, p. 27.
+- id: bethgor_pain_link
+  name: Pain Link
+  page: DG p27
+  level: 3
+  spell_lists: []
+  cult: bethgor
+  source: ose_demonic_grimoire
+  range: 120′
+  duration: 1 turn
+  description: See Old-School Essentials Demonic Grimoire, p. 27.
+- id: bethgor_mark_of_torment
+  name: Mark of Torment
+  page: DG p27
+  level: 4
+  spell_lists: []
+  cult: bethgor
+  source: ose_demonic_grimoire
+  range: 60′
+  duration: 1 turn per level
+  description: See Old-School Essentials Demonic Grimoire, p. 27.
+- id: bethgor_shackles_of_agony
+  name: Shackles of Agony
+  page: DG p27
+  level: 5
+  spell_lists: []
+  cult: bethgor
+  source: ose_demonic_grimoire
+  range: 30′
+  duration: Permanent
+  description: See Old-School Essentials Demonic Grimoire, p. 27.
+- id: drazoggoth_burning_blood
+  name: Burning Blood
+  page: DG p33
+  level: 1
+  spell_lists: []
+  cult: drazoggoth
+  source: ose_demonic_grimoire
+  range: The caster or a creature touched
+  duration: 1 turn per level
+  description: See Old-School Essentials Demonic Grimoire, p. 33.
+  rolls:
+  - label: Burning blood
+    kind: damage
+    dice: 1d6
+    note: save versus breath to avoid
+- id: drazoggoth_battle_frenzy
+  name: Battle Frenzy
+  page: DG p33
+  level: 2
+  spell_lists: []
+  cult: drazoggoth
+  source: ose_demonic_grimoire
+  range: The caster or a creature touched
+  duration: 1 turn
+  description: See Old-School Essentials Demonic Grimoire, p. 33.
+  effects:
+  - modifiers:
+    - target: attack
+      op: add
+      value: 2
+      condition: melee
+    - target: damage
+      op: add
+      value: 2
+      condition: melee
+    note: See Old-School Essentials Demonic Grimoire, p. 33.
+- id: drazoggoth_blood_axe
+  name: Blood Axe
+  page: DG p33
+  level: 3
+  spell_lists: []
+  cult: drazoggoth
+  source: ose_demonic_grimoire
+  range: Touch
+  duration: 1 round per level
+  description: See Old-School Essentials Demonic Grimoire, p. 33.
+  rolls:
+  - label: Self-inflicted damage
+    kind: damage
+    dice: 1d4
+- id: drazoggoth_compelled_duel
+  name: Compelled Duel
+  page: DG p33
+  level: 4
+  spell_lists: []
+  cult: drazoggoth
+  source: ose_demonic_grimoire
+  range: 60′
+  duration: 1 round per level
+  description: See Old-School Essentials Demonic Grimoire, p. 33.
+- id: ghursag_animal_hatred
+  name: Animal Hatred
+  page: DG p39
+  level: 1
+  spell_lists: []
+  cult: ghursag
+  source: ose_demonic_grimoire
+  range: 120′
+  duration: 1d4+1 turns
+  description: See Old-School Essentials Demonic Grimoire, p. 39.
+- id: ghursag_mark_of_the_beast
+  name: Mark of the Beast
+  page: DG p39
+  level: 2
+  spell_lists: []
+  cult: ghursag
+  source: ose_demonic_grimoire
+  range: The caster or a creature touched
+  duration: 1 turn per level
+  description: See Old-School Essentials Demonic Grimoire, p. 39.
+- id: ghursag_bestial_possession
+  name: Bestial Possession
+  page: DG p39
+  level: 3
+  spell_lists: []
+  cult: ghursag
+  source: ose_demonic_grimoire
+  range: 120′
+  duration: 1 turn per level
+  description: See Old-School Essentials Demonic Grimoire, p. 39.
+- id: ghursag_curse_of_lycanthropy
+  name: Curse of Lycanthropy
+  page: DG p39
+  level: 5
+  spell_lists: []
+  cult: ghursag
+  source: ose_demonic_grimoire
+  range: 30′
+  duration: Permanent
+  description: See Old-School Essentials Demonic Grimoire, p. 39.
+- id: infernus_command
+  name: Command
+  page: DG p45
+  level: 1
+  spell_lists: []
+  cult: infernus
+  source: ose_demonic_grimoire
+  range: 60′
+  duration: 1 round
+  description: See Old-School Essentials Demonic Grimoire, p. 45.
+- id: infernus_immolate
+  name: Immolate
+  page: DG p45
+  level: 2
+  spell_lists: []
+  cult: infernus
+  source: ose_demonic_grimoire
+  range: 120′
+  duration: 1d4+1 rounds
+  description: See Old-School Essentials Demonic Grimoire, p. 45.
+  rolls:
+  - label: Burning per round
+    kind: damage
+    dice: 1d4
+- id: infernus_conflagration
+  name: Conflagration
+  page: DG p45
+  level: 3
+  spell_lists: []
+  cult: infernus
+  source: ose_demonic_grimoire
+  range: 120′
+  duration: 1 round per level
+  description: See Old-School Essentials Demonic Grimoire, p. 45.
+  rolls:
+  - label: Damage per round
+    kind: damage
+    dice: 1d6
+- id: infernus_infernal_contract
+  name: Infernal Contract
+  page: DG p45
+  level: 5
+  spell_lists: []
+  cult: infernus
+  source: ose_demonic_grimoire
+  range: Touch
+  duration: Permanent
+  description: See Old-School Essentials Demonic Grimoire, p. 45.
+- id: ooyxblix_speak_with_oozes
+  name: Speak With Oozes
+  page: DG p51
+  level: 1
+  spell_lists: []
+  cult: ooyxblix
+  source: ose_demonic_grimoire
+  range: The caster
+  duration: 6 turns
+  description: See Old-School Essentials Demonic Grimoire, p. 51.
+- id: ooyxblix_gelatinous_transformation
+  name: Gelatinous Transformation
+  page: DG p51
+  level: 3
+  spell_lists: []
+  cult: ooyxblix
+  source: ose_demonic_grimoire
+  range: The caster
+  duration: 1 turn per level
+  description: See Old-School Essentials Demonic Grimoire, p. 51.
+- id: ooyxblix_command_oozes
+  name: Command Oozes
+  page: DG p51
+  level: 4
+  spell_lists: []
+  cult: ooyxblix
+  source: ose_demonic_grimoire
+  range: 60′
+  duration: 6 turns
+  description: See Old-School Essentials Demonic Grimoire, p. 51.
+- id: ooyxblix_slime_vomit
+  name: Slime Vomit
+  page: DG p51
+  level: 5
+  spell_lists: []
+  cult: ooyxblix
+  source: ose_demonic_grimoire
+  range: 20′ long cone, 15′ wide at end
+  duration: Instant
+  description: See Old-School Essentials Demonic Grimoire, p. 51.
+  rolls:
+  - label: Damage per round
+    kind: damage
+    dice: 1d4
+- id: phranax_spore_cloud
+  name: Spore Cloud
+  page: DG p57
+  level: 1
+  spell_lists: []
+  cult: phranax
+  source: ose_demonic_grimoire
+  range: 60′
+  duration: 2d6 rounds
+  description: See Old-School Essentials Demonic Grimoire, p. 57.
+  rolls:
+  - label: Choking
+    kind: duration
+    dice: 1d4+1
+    unit: rounds
+- id: phranax_wither_limbs
+  name: Wither Limbs
+  page: DG p57
+  level: 2
+  spell_lists: []
+  cult: phranax
+  source: ose_demonic_grimoire
+  range: 30′
+  duration: 1 round per level
+  description: See Old-School Essentials Demonic Grimoire, p. 57.
+- id: phranax_infestation
+  name: Infestation
+  page: DG p57
+  level: 3
+  spell_lists: []
+  cult: phranax
+  source: ose_demonic_grimoire
+  range: 30′
+  duration: Instant
+  description: See Old-School Essentials Demonic Grimoire, p. 57.
+  rolls:
+  - label: Damage
+    kind: damage
+    dice: 3d4
+- id: phranax_virulent_plague
+  name: Virulent Plague
+  page: DG p57
+  level: 5
+  spell_lists: []
+  cult: phranax
+  source: ose_demonic_grimoire
+  range: Touch
+  duration: 1 day per level (per victim)
+  description: See Old-School Essentials Demonic Grimoire, p. 57.
+- id: sillith_spider_climb
+  name: Spider Climb
+  page: DG p63
+  level: 1
+  spell_lists: []
+  cult: sillith
+  source: ose_demonic_grimoire
+  range: The caster or a creature touched
+  duration: 1 round + 1 per level
+  description: See Old-School Essentials Demonic Grimoire, p. 63.
+- id: sillith_spider_silk
+  name: Spider Silk
+  page: DG p63
+  level: 2
+  spell_lists: []
+  cult: sillith
+  source: ose_demonic_grimoire
+  range: 60′
+  duration: 6 turns
+  description: See Old-School Essentials Demonic Grimoire, p. 63.
+- id: sillith_creeping_shadow
+  name: Creeping Shadow
+  page: DG p63
+  level: 3
+  spell_lists: []
+  cult: sillith
+  source: ose_demonic_grimoire
+  range: The caster
+  duration: 1 round per level
+  description: See Old-School Essentials Demonic Grimoire, p. 63.
+- id: sillith_envenom
+  name: Envenom
+  page: DG p63
+  level: 4
+  spell_lists: []
+  cult: sillith
+  source: ose_demonic_grimoire
+  range: Touch
+  duration: 1 turn per level, until effective
+  description: See Old-School Essentials Demonic Grimoire, p. 63.
+  rolls:
+  - label: Fang damage
+    kind: damage
+    dice: 1d4

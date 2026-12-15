@@ -1,0 +1,198 @@
+id: ratling
+page: CC5 p4
+name: Ratling
+source: carcass_crawler_5
+prime_requisites:
+- DEX
+ability_requirements:
+  CON: 9
+max_level: 8
+hit_die: 1d6
+name_level: 8
+hp_after_name_level: 1
+weapons_allowed: all
+armor_allowed:
+- leather
+shields_allowed: true
+race_locked: ratling
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  2:
+    xp_required: 2000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  3:
+    xp_required: 4000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  4:
+    xp_required: 8000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  5:
+    xp_required: 16000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  6:
+    xp_required: 32000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  7:
+    xp_required: 64000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  8:
+    xp_required: 128000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+skill_table:
+  name: Ratling Skills
+  feature: ratling_skills
+  skills:
+  - id: climb_sheer_surfaces
+    name: Climb sheer surfaces
+    short: CS
+    roll: percent
+  - id: detect_poison
+    name: Detect poison
+    short: DP
+    roll: percent
+  - id: hear_noise
+    name: Hear noise
+    short: HN
+    roll: in_six
+  - id: hide_in_shadows
+    name: Hide in shadows
+    short: HS
+    roll: percent
+  - id: move_silently
+    name: Move silently
+    short: MS
+    roll: percent
+  levels:
+    1:
+      climb_sheer_surfaces: 87
+      detect_poison: 30
+      hear_noise: 2
+      hide_in_shadows: 10
+      move_silently: 20
+    2:
+      climb_sheer_surfaces: 88
+      detect_poison: 35
+      hear_noise: 2
+      hide_in_shadows: 15
+      move_silently: 25
+    3:
+      climb_sheer_surfaces: 89
+      detect_poison: 40
+      hear_noise: 3
+      hide_in_shadows: 20
+      move_silently: 30
+    4:
+      climb_sheer_surfaces: 90
+      detect_poison: 45
+      hear_noise: 3
+      hide_in_shadows: 25
+      move_silently: 35
+    5:
+      climb_sheer_surfaces: 91
+      detect_poison: 50
+      hear_noise: 3
+      hide_in_shadows: 30
+      move_silently: 40
+    6:
+      climb_sheer_surfaces: 92
+      detect_poison: 55
+      hear_noise: 3
+      hide_in_shadows: 35
+      move_silently: 45
+    7:
+      climb_sheer_surfaces: 93
+      detect_poison: 60
+      hear_noise: 4
+      hide_in_shadows: 40
+      move_silently: 50
+    8:
+      climb_sheer_surfaces: 94
+      detect_poison: 65
+      hear_noise: 4
+      hide_in_shadows: 45
+      move_silently: 55
+features:
+- id: combat
+  name: Combat
+  text: See Carcass Crawler Issue 5, p. 4.
+  gained_at_level: 1
+- id: awareness
+  name: Awareness
+  text: See Carcass Crawler Issue 5, p. 4.
+  gained_at_level: 1
+- id: infravision
+  name: Infravision
+  text: See Carcass Crawler Issue 5, p. 4.
+  gained_at_level: 1
+  mechanical:
+    infravision_feet: 60
+- id: prehensile_tail
+  name: Prehensile Tail
+  text: See Carcass Crawler Issue 5, p. 4.
+  gained_at_level: 1
+- id: rat_affinity
+  name: Rat Affinity
+  text: See Carcass Crawler Issue 5, p. 4.
+  gained_at_level: 1
+  mechanical:
+    reaction_bonus: 1
+    condition: rats
+- id: ratling_skills
+  name: Ratling Skills
+  text: See Carcass Crawler Issue 5, p. 4.
+  gained_at_level: 1
+- id: after_reaching_8th_level
+  name: After Reaching 8th Level
+  text: See Carcass Crawler Issue 5, p. 4.
+  gained_at_level: 8
+  stronghold: {}

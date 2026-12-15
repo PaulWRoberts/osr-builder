@@ -1,0 +1,25 @@
+id: fx_kin
+name: Fixture Kin
+default: true
+languages:
+- fx_common
+allowed_classes: []
+kit:                       # a kindred item (DW p53) and a trinket (DW p34's shape)
+  steps:
+  - {step: items, id: kindred_items, name: Kindred items, items: [{id: fx_lantern}]}
+  - {step: note, id: trinket, name: Trinket, table: trinkets}
+  tables:
+    trinkets:
+      die: 1d100
+      page: FX p34
+      rows:
+      - {span: 50, text: A bent nail}
+      - {span: 50}
+features:
+- id: fx_keen_ears
+  name: Keen Ears
+  text: A fixture grant (not Dolmenwood text).
+  granted_modifiers:
+  - {target: "skill:fx_listen", op: set_max, value: 4}
+  - {target: "skill:fx_search", op: add, value: 1, condition: in_woods}
+  - {target: "skill:fx_survival", op: set_max, value: 5, condition: foraging}   # DW's mossling shape

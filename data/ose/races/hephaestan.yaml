@@ -1,0 +1,57 @@
+id: hephaestan
+page: CC1 p12
+name: Hephaestan
+source: carcass_crawler_1
+ability_requirements:
+  INT: 9
+ability_modifiers:
+  STR: -1
+  CHA: 1
+languages:
+- common
+- hephaestan
+allowed_classes:
+- acrobat
+- assassin
+- cleric
+- fighter
+- illusionist
+- magic_user
+- thief
+class_level_caps:
+  acrobat: 10
+  assassin: 10
+  cleric: 7
+  fighter: 7
+  illusionist: 11
+  magic_user: 11
+  thief: 10
+features:
+- id: ability_modifiers
+  name: Ability Modifiers
+  text: See Carcass Crawler Issue 1, p. 12.
+- id: npc_only_classes_referee_option
+  name: NPC-Only Classes (Referee Option)
+  text: See Carcass Crawler Issue 1, p. 12.
+  mechanical:
+    referee_option: true
+    npc_only_classes:
+    - cleric
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Carcass Crawler Issue 1, p. 12.
+  mechanical:
+    chance_in_6: 2
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+- id: neuropressure
+  name: Neuropressure
+  text: See Carcass Crawler Issue 1, p. 12.
+  mechanical:
+    max_target_hd: 4+1
+    uses_per_day: per_level
+    requires: unaware_opponent
+    effect: unconscious
+    duration: 4d4_rounds

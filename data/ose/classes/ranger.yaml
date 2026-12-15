@@ -1,0 +1,276 @@
+id: ranger
+name: Ranger
+page: PB p64
+source: ose_core
+prime_requisites:
+- STR
+ability_requirements:
+  CON: 9
+  WIS: 9
+max_level: 14
+hit_die: 1d8
+advanced_hit_die: 1d10
+name_level: 9
+hp_after_name_level: 2
+high_level:
+  xp_per_level: 125000
+  hp_per_level: 2
+weapons_allowed: all
+armor_allowed:
+- leather
+- chainmail
+shields_allowed: true
+allowed_alignments:
+- law
+- neutral
+spell_lists:
+- druid
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 14
+      breath: 15
+      spells: 16
+  2:
+    xp_required: 2250
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 14
+      breath: 15
+      spells: 16
+  3:
+    xp_required: 4500
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 14
+      breath: 15
+      spells: 16
+  4:
+    xp_required: 10000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+  5:
+    xp_required: 20000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+  6:
+    xp_required: 40000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 12
+      breath: 13
+      spells: 14
+  7:
+    xp_required: 90000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 10
+      spells: 12
+  8:
+    xp_required: 150000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 10
+      spells: 12
+    spell_slots:
+      1: 1
+  9:
+    xp_required: 300000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 10
+      spells: 12
+    spell_slots:
+      1: 2
+  10:
+    xp_required: 425000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+    spell_slots:
+      1: 2
+      2: 1
+  11:
+    xp_required: 550000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+    spell_slots:
+      1: 2
+      2: 2
+  12:
+    xp_required: 675000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 8
+      spells: 10
+    spell_slots:
+      1: 2
+      2: 2
+      3: 1
+  13:
+    xp_required: 800000
+    thac0: 10
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 5
+      spells: 8
+    spell_slots:
+      1: 3
+      2: 2
+      3: 1
+  14:
+    xp_required: 925000
+    thac0: 10
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 5
+      spells: 8
+    spell_slots:
+      1: 3
+      2: 2
+      3: 2
+skill_table:
+  name: Ranger Tracking
+  feature: tracking
+  skills:
+  - id: tracking
+    name: Tracking
+    short: Tracking
+    roll: percent
+  levels:
+    1:
+      tracking: 20
+    2:
+      tracking: 30
+    3:
+      tracking: 40
+    4:
+      tracking: 50
+    5:
+      tracking: 60
+    6:
+      tracking: 70
+    7:
+      tracking: 80
+    8:
+      tracking: 90
+    9:
+      tracking: 100
+    10:
+      tracking: 110
+features:
+- id: alignment
+  name: Alignment
+  text: See Old-School Essentials Player's Book (2026 edition), p. 64.
+  gained_at_level: 1
+- id: awareness
+  name: Awareness
+  text: See Old-School Essentials Player's Book (2026 edition), p. 64.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 64.
+  gained_at_level: 1
+- id: divine_magic
+  name: Divine Magic
+  text: See Old-School Essentials Player's Book (2026 edition), p. 64.
+  gained_at_level: 8
+- id: foraging_and_hunting
+  name: Foraging and Hunting
+  text: See Old-School Essentials Player's Book (2026 edition), p. 64.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:forage
+    op: set_max
+    value: 5
+  - target: skill:hunt
+    op: set_max
+    value: 2
+- id: giant_slayer
+  name: Giant Slayer
+  text: See Old-School Essentials Player's Book (2026 edition), p. 64.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: attack
+    op: add
+    scale:
+      by: level
+      table:
+        1: 1
+        4: 2
+        9: 3
+    condition: vs giants
+  - target: damage
+    op: add
+    scale:
+      by: level
+      table:
+        1: 1
+        4: 2
+        9: 3
+    condition: vs giants
+- id: limited_possessions
+  name: Limited Possessions
+  text: See Old-School Essentials Player's Book (2026 edition), p. 64.
+  gained_at_level: 1
+- id: pursuit
+  name: Pursuit
+  text: See Old-School Essentials Player's Book (2026 edition), p. 64.
+  gained_at_level: 1
+- id: stealth
+  name: Stealth
+  text: See Old-School Essentials Player's Book (2026 edition), p. 64.
+  gained_at_level: 1
+- id: tracking
+  name: Tracking
+  text: See Old-School Essentials Player's Book (2026 edition), p. 64.
+  gained_at_level: 1
+- id: after_reaching_10th_level
+  name: After Reaching 10th Level
+  text: See Old-School Essentials Player's Book (2026 edition), p. 64.
+  gained_at_level: 10

@@ -1,0 +1,186 @@
+id: beast_master
+page: CC3 p6
+name: Beast Master
+source: carcass_crawler_3
+prime_requisites:
+- STR
+- WIS
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - STR: 13
+  - WIS: 13
+- bonus_pct: 10
+  any_of:
+  - STR: 16
+    WIS: 16
+max_level: 14
+hit_die: 1d6
+name_level: 9
+hp_after_name_level: 2
+weapons_allowed: all
+armor_allowed:
+- leather
+- chainmail
+shields_allowed: true
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 16
+  2:
+    xp_required: 1800
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 16
+  3:
+    xp_required: 3600
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 16
+  4:
+    xp_required: 7250
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 16
+  5:
+    xp_required: 15000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 14
+  6:
+    xp_required: 30000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 14
+  7:
+    xp_required: 60000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 14
+  8:
+    xp_required: 120000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 14
+  9:
+    xp_required: 240000
+    thac0: 14
+    saves:
+      death: 7
+      wands: 8
+      paralysis: 8
+      breath: 11
+      spells: 12
+  10:
+    xp_required: 360000
+    thac0: 14
+    saves:
+      death: 7
+      wands: 8
+      paralysis: 8
+      breath: 11
+      spells: 12
+  11:
+    xp_required: 480000
+    thac0: 14
+    saves:
+      death: 7
+      wands: 8
+      paralysis: 8
+      breath: 11
+      spells: 12
+  12:
+    xp_required: 600000
+    thac0: 14
+    saves:
+      death: 7
+      wands: 8
+      paralysis: 8
+      breath: 11
+      spells: 12
+  13:
+    xp_required: 720000
+    thac0: 12
+    saves:
+      death: 5
+      wands: 6
+      paralysis: 6
+      breath: 9
+      spells: 10
+  14:
+    xp_required: 840000
+    thac0: 12
+    saves:
+      death: 5
+      wands: 6
+      paralysis: 6
+      breath: 9
+      spells: 10
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Carcass Crawler Issue 3, p. 6.
+  gained_at_level: 1
+- id: animal_companions
+  name: Animal Companions
+  text: See Carcass Crawler Issue 3, p. 6.
+  gained_at_level: 1
+  companions:
+    noun: animal companion
+    max_count: level
+    hd_per_level: 1
+- id: clairvoyance
+  name: Clairvoyance
+  text: See Carcass Crawler Issue 3, p. 6.
+  gained_at_level: 5
+- id: identify_tracks
+  name: Identify Tracks
+  text: See Carcass Crawler Issue 3, p. 6.
+  gained_at_level: 1
+- id: reaction_modifier
+  name: Reaction Modifier
+  text: See Carcass Crawler Issue 3, p. 6.
+  gained_at_level: 1
+- id: speak_with_animals
+  name: Speak with Animals
+  text: See Carcass Crawler Issue 3, p. 6.
+  gained_at_level: 1
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Carcass Crawler Issue 3, p. 6.
+  gained_at_level: 9
+  stronghold: {}

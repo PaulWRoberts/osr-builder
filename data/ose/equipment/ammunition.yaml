@@ -1,0 +1,48 @@
+- id: arrow
+  item_type: ammunition
+  name: Arrows (quiver of 20)
+  page: PB p98
+  category: ammunition
+  cost_gp: 5
+  weight_cn: 0
+  bundle_count: 20
+  groups:
+  - arrow
+  unit_name: Arrow
+  description: See Old-School Essentials Player's Book (2026 edition), p. 98.
+- id: crossbow_bolt
+  item_type: ammunition
+  name: Crossbow Bolts (case of 30)
+  page: PB p98
+  category: ammunition
+  cost_gp: 10
+  weight_cn: 0
+  bundle_count: 30
+  groups:
+  - crossbow_bolt
+  unit_name: Crossbow Bolt
+  description: See Old-School Essentials Player's Book (2026 edition), p. 98.
+- id: sling_stone
+  item_type: ammunition
+  name: Sling Stones
+  page: PB p98
+  category: ammunition
+  cost_gp: 0
+  weight_cn: 0
+  bundle_count: 20
+  groups:
+  - sling_stone
+  unit_name: Sling Stone
+  description: See Old-School Essentials Player's Book (2026 edition), p. 98.
+- id: blowgun_dart
+  page: CC3 p22
+  item_type: ammunition
+  name: Blowgun Darts (pouch of 5)
+  category: ammunition
+  cost_gp: 1
+  weight_cn: 0
+  bundle_count: 5
+  groups:
+  - blowgun_dart
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 22.

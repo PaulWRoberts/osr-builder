@@ -1,0 +1,16 @@
+# A hireable fixture villager with printed stats (the pack has no monster tables).
+id: fx_villager
+name: Fixture Villager
+source: fx_core
+ac: 9
+hd: "½"
+hp: 2
+saves: {death: 12, wands: 13, paralysis: 14, breath: 15, spells: 16}
+attack_bonus: -1
+movement: "40"
+morale: 6
+alignment: Any
+xp: 10
+retainer: false
+earns_xp: false
+starting_equipment: false

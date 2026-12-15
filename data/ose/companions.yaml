@@ -1,0 +1,37 @@
+- id: animal_friendship
+  name: Animal Friendship
+  source: ose_core
+  page: PB p154
+  text: See Old-School Essentials Player's Book (2026 edition), p. 154.
+  requires_spell: animal_friendship
+  noun: befriended animal
+  hd_per_level: 2
+  note: See Old-School Essentials Player's Book (2026 edition), p. 154.
+- id: demonic_familiar
+  name: Demonic Familiar
+  source: ose_demonic_grimoire
+  page: DG p142
+  text: See Old-School Essentials Demonic Grimoire, p. 142.
+  requires_caster: true
+  alignments:
+  - neutral
+  - chaos
+  noun: familiar
+  max_count: 1
+  custom: false
+  monsters:
+  - tzaroi_lesser_demon
+  - watcher_lesser_demon
+  - blagraff_lesser_demon
+  - quasit_lesser_demon
+  - imp_lesser_demon
+  - squib_lesser_demon
+  - mephit_lesser_demon
+  - gremlin_lesser_demon
+  owner_hp: 1d4
+  owner_modifiers:
+  - target: save:vs:familiar_magic
+    op: add
+    value: 2
+  level_lost_on_death: true
+  note: See Old-School Essentials Demonic Grimoire, p. 142.

@@ -1,0 +1,3 @@
+- id: melee
+  name: Melee
+  description: May be used to attack adjacent opponents (within 5 feet).

@@ -1,0 +1,166 @@
+id: goblin
+page: CC1 p10
+name: Goblin
+source: carcass_crawler_1
+prime_requisites:
+- DEX
+- STR
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - DEX: 13
+  - STR: 13
+- bonus_pct: 10
+  any_of:
+  - DEX: 16
+    STR: 16
+ability_requirements:
+  DEX: 9
+max_level: 8
+hit_die: 1d6
+name_level: 8
+hp_after_name_level: 0
+weapons_allowed: all
+weapons_barred:
+- long_bow
+- two_handed_sword
+armor_allowed: all
+shields_allowed: true
+race_locked: goblin
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  2:
+    xp_required: 2000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  3:
+    xp_required: 4000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  4:
+    xp_required: 8000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  5:
+    xp_required: 16000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  6:
+    xp_required: 32000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  7:
+    xp_required: 64000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+  8:
+    xp_required: 120000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Carcass Crawler Issue 1, p. 10.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Carcass Crawler Issue 1, p. 10.
+  gained_at_level: 1
+  mechanical:
+    armour_requires_tailoring: true
+- id: defensive_bonus
+  name: Defensive Bonus
+  text: See Carcass Crawler Issue 1, p. 10.
+  gained_at_level: 1
+  mechanical:
+    armour_class_bonus: 2
+    condition: attacked_by_large_opponents
+  granted_modifiers:
+  - target: ac
+    op: add
+    value: 2
+    condition: large_attacker
+- id: detect_construction_tricks
+  name: Detect Construction Tricks
+  text: See Carcass Crawler Issue 1, p. 10.
+  gained_at_level: 1
+  mechanical:
+    chance_in_6: 2
+    condition: searching
+  granted_modifiers:
+  - target: skill:detect_construction
+    op: set_max
+    value: 5
+- id: infravision
+  name: Infravision
+  text: See Carcass Crawler Issue 1, p. 10.
+  gained_at_level: 1
+  mechanical:
+    infravision_feet: 60
+- id: stealth
+  name: Stealth
+  text: See Carcass Crawler Issue 1, p. 10.
+  gained_at_level: 1
+  mechanical:
+    chance_in_6: 3
+    condition: underground
+  granted_modifiers:
+  - target: skill:stealth
+    op: set_max
+    value: 4
+    condition: underground
+- id: wolf_affinity
+  name: Wolf Affinity
+  text: See Carcass Crawler Issue 1, p. 10.
+  gained_at_level: 1
+  mechanical:
+    reaction_bonus: 1
+    applies_to: wolves
+- id: after_reaching_8th_level
+  name: After Reaching 8th Level
+  text: See Carcass Crawler Issue 1, p. 10.
+  gained_at_level: 8
+  stronghold: {}

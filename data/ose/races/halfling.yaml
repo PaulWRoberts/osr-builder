@@ -1,0 +1,134 @@
+id: halfling
+name: Halfling
+page: PB p37
+source: ose_core
+ability_requirements:
+  CON: 9
+  DEX: 9
+ability_modifiers:
+  DEX: 1
+  STR: -1
+languages:
+- common
+- halfling
+allowed_classes:
+- druid
+- fighter
+- thief
+class_level_caps:
+  druid: 6
+  fighter: 6
+  thief: 8
+features:
+- id: ability_modifiers
+  name: Ability Modifiers
+  text: See Old-School Essentials Player's Book (2026 edition), p. 37.
+- id: npc_only_classes_referee_option
+  name: NPC-Only Classes (Referee Option)
+  text: See Old-School Essentials Player's Book (2026 edition), p. 37.
+  mechanical:
+    referee_option: true
+    npc_only_classes:
+    - druid
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 37.
+  mechanical:
+    armour_requires_tailoring: true
+    weapon_size_restriction: appropriate_to_stature_referee_determined
+    prohibited_weapons:
+    - long_bow
+    - two_handed_sword
+- id: defensive_bonus
+  name: Defensive Bonus
+  text: See Old-School Essentials Player's Book (2026 edition), p. 37.
+  mechanical:
+    armour_class_bonus: 2
+    condition: attacked_by_large_opponents
+  granted_modifiers:
+  - target: ac
+    op: add
+    value: 2
+    condition: large_attacker
+- id: initiative_bonus_optional_rule
+  name: Initiative Bonus (Optional Rule)
+  text: See Old-School Essentials Player's Book (2026 edition), p. 37.
+  mechanical:
+    optional_rule: true
+    initiative_bonus: 1
+    condition: individual_initiative
+    requires_rule: individual_initiative
+  granted_modifiers:
+  - target: initiative
+    op: add
+    value: 1
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Old-School Essentials Player's Book (2026 edition), p. 37.
+  mechanical:
+    chance_in_6: 2
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+- id: missile_attack_bonus
+  name: Missile Attack Bonus
+  text: See Old-School Essentials Player's Book (2026 edition), p. 37.
+  mechanical:
+    attack_roll_bonus: 1
+    weapon_category: missile
+  granted_modifiers:
+  - target: attack
+    op: add
+    value: 1
+    condition: ranged
+- id: resilience
+  name: Resilience
+  text: See Old-School Essentials Player's Book (2026 edition), p. 37.
+  mechanical:
+    save_categories:
+    - poison
+    - spells
+    - magic_wands_rods_staves
+    bonus_by_CON:
+      6_or_lower: 0
+      '7_10': 2
+      '11_14': 3
+      '15_17': 4
+      '18': 5
+  granted_modifiers:
+  - target: save:death
+    op: add
+    condition: poison
+    scale:
+      by: ability:CON
+      table:
+        7: 2
+        11: 3
+        15: 4
+        18: 5
+  - target: save:spells
+    op: add
+    scale:
+      by: ability:CON
+      table:
+        7: 2
+        11: 3
+        15: 4
+        18: 5
+  - target: save:wands
+    op: add
+    scale:
+      by: ability:CON
+      table:
+        7: 2
+        11: 3
+        15: 4
+        18: 5
+age_lifespan:
+  starting:
+    base: 20
+    dice: 3d4
+  lifespan:
+    base: 100
+    dice: 1d100

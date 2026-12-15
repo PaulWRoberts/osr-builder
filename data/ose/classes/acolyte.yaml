@@ -1,0 +1,295 @@
+id: acolyte
+page: CC1 p6
+name: Acolyte
+source: carcass_crawler_1
+prime_requisites:
+- WIS
+max_level: 14
+hit_die: 1d6
+name_level: 9
+hp_after_name_level: 1
+weapons_allowed: []
+weapon_qualities_allowed:
+- blunt
+armor_allowed: all
+shields_allowed: true
+spell_lists:
+- cleric
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 14
+      breath: 16
+      spells: 15
+  2:
+    xp_required: 1500
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 14
+      breath: 16
+      spells: 15
+  3:
+    xp_required: 3000
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 14
+      breath: 16
+      spells: 15
+  4:
+    xp_required: 6000
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 14
+      breath: 16
+      spells: 15
+  5:
+    xp_required: 12000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 12
+      breath: 14
+      spells: 12
+  6:
+    xp_required: 25000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 12
+      breath: 14
+      spells: 12
+  7:
+    xp_required: 50000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 12
+      breath: 14
+      spells: 12
+  8:
+    xp_required: 100000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 12
+      breath: 14
+      spells: 12
+  9:
+    xp_required: 200000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 9
+      breath: 11
+      spells: 9
+  10:
+    xp_required: 300000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 9
+      breath: 11
+      spells: 9
+  11:
+    xp_required: 400000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 9
+      breath: 11
+      spells: 9
+  12:
+    xp_required: 500000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 9
+      breath: 11
+      spells: 9
+  13:
+    xp_required: 600000
+    thac0: 12
+    saves:
+      death: 3
+      wands: 5
+      paralysis: 7
+      breath: 8
+      spells: 7
+  14:
+    xp_required: 700000
+    thac0: 12
+    saves:
+      death: 3
+      wands: 5
+      paralysis: 7
+      breath: 8
+      spells: 7
+skill_table:
+  name: Acolyte Skills
+  feature: acolyte_skills
+  skills:
+  - id: bless
+    name: Bless
+    short: BL
+    roll: percent
+  - id: detect_magic
+    name: Detect magic
+    short: DM
+    roll: percent
+  - id: know_alignment
+    name: Know alignment
+    short: KA
+    roll: percent
+  - id: purify
+    name: Purify
+    short: PU
+    roll: percent
+  - id: rally
+    name: Rally
+    short: RA
+    roll: percent
+  - id: turn_undead
+    name: Turn undead
+    short: TU
+    roll: percent
+  levels:
+    1:
+      bless: 10
+      detect_magic: 30
+      know_alignment: 20
+      purify: 20
+      rally: 25
+      turn_undead: 50
+    2:
+      bless: 35
+      detect_magic: 50
+      know_alignment: 35
+      purify: 23
+      rally: 55
+      turn_undead: 55
+    3:
+      bless: 40
+      detect_magic: 55
+      know_alignment: 40
+      purify: 25
+      rally: 60
+      turn_undead: 60
+    4:
+      bless: 45
+      detect_magic: 60
+      know_alignment: 45
+      purify: 26
+      rally: 65
+      turn_undead: 65
+    5:
+      bless: 50
+      detect_magic: 65
+      know_alignment: 50
+      purify: 35
+      rally: 70
+      turn_undead: 70
+    6:
+      bless: 55
+      detect_magic: 70
+      know_alignment: 55
+      purify: 45
+      rally: 75
+      turn_undead: 75
+    7:
+      bless: 60
+      detect_magic: 75
+      know_alignment: 60
+      purify: 55
+      rally: 80
+      turn_undead: 80
+    8:
+      bless: 65
+      detect_magic: 80
+      know_alignment: 65
+      purify: 65
+      rally: 83
+      turn_undead: 85
+    9:
+      bless: 70
+      detect_magic: 85
+      know_alignment: 70
+      purify: 70
+      rally: 86
+      turn_undead: 90
+    10:
+      bless: 71
+      detect_magic: 90
+      know_alignment: 75
+      purify: 75
+      rally: 90
+      turn_undead: 95
+    11:
+      bless: 72
+      detect_magic: 95
+      know_alignment: 80
+      purify: 80
+      rally: 92
+      turn_undead: 100
+    12:
+      bless: 73
+      detect_magic: 97
+      know_alignment: 85
+      purify: 85
+      rally: 95
+      turn_undead: 105
+    13:
+      bless: 74
+      detect_magic: 98
+      know_alignment: 90
+      purify: 90
+      rally: 98
+      turn_undead: 110
+    14:
+      bless: 75
+      detect_magic: 99
+      know_alignment: 95
+      purify: 95
+      rally: 99
+      turn_undead: 115
+features:
+- id: combat
+  name: Combat
+  text: See Carcass Crawler Issue 1, p. 6.
+  gained_at_level: 1
+- id: divine_magic
+  name: Divine Magic
+  text: See Carcass Crawler Issue 1, p. 6.
+  gained_at_level: 1
+- id: acolyte_skills
+  name: Acolyte Skills
+  text: See Carcass Crawler Issue 1, p. 6.
+  gained_at_level: 1
+- id: healing
+  name: Healing
+  text: See Carcass Crawler Issue 1, p. 6.
+  gained_at_level: 2
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Carcass Crawler Issue 1, p. 6.
+  gained_at_level: 9
+  stronghold:
+    price_factor: 0.5
+    price_condition: in favour with their god

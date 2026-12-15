@@ -1,0 +1,118 @@
+id: gnome
+name: Gnome
+page: PB p35
+source: ose_core
+ability_requirements:
+  CON: 9
+  INT: 9
+infravision: 90
+languages:
+- common
+- dwarvish
+- gnomish
+- kobold
+- secret_language_of_burrowing_mammals
+allowed_classes:
+- assassin
+- cleric
+- fighter
+- illusionist
+- thief
+class_level_caps:
+  assassin: 6
+  cleric: 7
+  fighter: 6
+  illusionist: 7
+  thief: 8
+features:
+- id: npc_only_classes_referee_option
+  name: NPC-Only Classes (Referee Option)
+  text: See Old-School Essentials Player's Book (2026 edition), p. 35.
+  mechanical:
+    referee_option: true
+    npc_only_classes:
+    - cleric
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 35.
+  mechanical:
+    armour_requires_tailoring: true
+    weapon_size_restriction: appropriate_to_stature_referee_determined
+    prohibited_weapons:
+    - long_bow
+    - two_handed_sword
+- id: defensive_bonus
+  name: Defensive Bonus
+  text: See Old-School Essentials Player's Book (2026 edition), p. 35.
+  mechanical:
+    armour_class_bonus: 2
+    condition: attacked_by_large_opponents
+  granted_modifiers:
+  - target: ac
+    op: add
+    value: 2
+    condition: large_attacker
+- id: detect_construction_tricks
+  name: Detect Construction Tricks
+  text: See Old-School Essentials Player's Book (2026 edition), p. 35.
+  mechanical:
+    chance_in_6: 2
+    condition: searching
+  granted_modifiers:
+  - target: skill:detect_construction
+    op: set_max
+    value: 5
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Old-School Essentials Player's Book (2026 edition), p. 35.
+  mechanical:
+    chance_in_6: 2
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+- id: magic_resistance
+  name: Magic Resistance
+  text: See Old-School Essentials Player's Book (2026 edition), p. 35.
+  mechanical:
+    save_categories:
+    - spells
+    - magic_wands_rods_staves
+    bonus_by_CON:
+      6_or_lower: 0
+      '7_10': 2
+      '11_14': 3
+      '15_17': 4
+      '18': 5
+  granted_modifiers:
+  - target: save:spells
+    op: add
+    scale:
+      by: ability:CON
+      table:
+        7: 2
+        11: 3
+        15: 4
+        18: 5
+  - target: save:wands
+    op: add
+    scale:
+      by: ability:CON
+      table:
+        7: 2
+        11: 3
+        15: 4
+        18: 5
+- id: speak_with_burrowing_mammals
+  name: Speak with Burrowing Mammals
+  text: See Old-School Essentials Player's Book (2026 edition), p. 35.
+  mechanical:
+    languages:
+    - secret_language_of_burrowing_mammals
+age_lifespan:
+  starting:
+    base: 60
+    dice: 3d12
+  lifespan:
+    base: 200
+    dice: 3d100

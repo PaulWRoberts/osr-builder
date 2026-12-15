@@ -1,0 +1,543 @@
+- id: crowbar
+  item_type: gear
+  name: Crowbar
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 10
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: garlic
+  item_type: gear
+  name: Garlic
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 5
+  tiny: true
+- id: grappling_hook
+  item_type: gear
+  name: Grappling Hook
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 25
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: hammer_small
+  item_type: gear
+  name: Hammer, Small
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 2
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: holy_symbol
+  item_type: gear
+  name: Holy Symbol
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 25
+  tiny: true
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: holy_water_vial
+  item_type: gear
+  name: Holy Water (vial)
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 25
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: iron_spike
+  item_type: gear
+  name: Iron Spike
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 1
+  slot_bundle: 12
+  bundle_count: 12
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: lantern
+  item_type: gear
+  name: Lantern
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 10
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: mirror_small
+  item_type: gear
+  name: Mirror (hand-sized, steel)
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 5
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: flask_of_oil
+  item_type: gear
+  name: Oil (flask)
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 2
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: pole_10ft
+  item_type: gear
+  name: Pole (10' wooden)
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 1
+  slots: 2
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: iron_rations
+  item_type: gear
+  name: Rations, Iron (1 day)
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 15
+  bundle_count: 7
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: standard_rations
+  item_type: gear
+  name: Rations, Standard (1 day)
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 5
+  bundle_count: 7
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: rope_50ft
+  item_type: gear
+  name: Rope (50')
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 1
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: stakes_and_mallet
+  item_type: gear
+  name: Stakes (3) and Mallet
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 3
+  slots: 2
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: thieves_tools
+  item_type: gear
+  name: Thieves' Tools
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 25
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: tinder_box
+  item_type: gear
+  name: Tinder Box (flint & steel)
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 3
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: torch
+  item_type: gear
+  name: Torch
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 1
+  bundle_count: 6
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: waterskin
+  item_type: gear
+  name: Waterskin
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 1
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: wine_pint
+  item_type: gear
+  name: Wine (1 pint)
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 1
+  bundle_count: 2
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: wolfsbane
+  item_type: gear
+  name: Wolfsbane
+  page: PB p96
+  category: adventuring_gear
+  cost_gp: 10
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: backpack
+  name: Backpack
+  page: PB p96
+  category: adventuring_gear
+  item_type: container
+  cost_gp: 5
+  stow_priority: 1
+  capacity_cn: 400
+  weight_multiplier: 1.0
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: sack_small
+  name: Sack, Small
+  page: PB p96
+  category: adventuring_gear
+  item_type: container
+  cost_gp: 1
+  held: true
+  stow_priority: 2
+  capacity_cn: 200
+  weight_multiplier: 1.0
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: sack_large
+  name: Sack, Large
+  page: PB p96
+  category: adventuring_gear
+  item_type: container
+  cost_gp: 2
+  held: true
+  stow_priority: 2
+  capacity_cn: 600
+  weight_multiplier: 1.0
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: barrel
+  page: CC3 p20
+  item_type: gear
+  name: Barrel
+  category: adventuring_gear
+  cost_gp: 1
+  slots: 3
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: bedroll
+  page: CC3 p20
+  item_type: gear
+  name: Bedroll
+  category: adventuring_gear
+  cost_gp: 2
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: bell_miniature
+  page: CC3 p20
+  item_type: gear
+  name: Bell (miniature)
+  category: adventuring_gear
+  cost_gp: 1
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: block_and_tackle
+  page: CC3 p20
+  item_type: gear
+  name: Block and Tackle
+  category: adventuring_gear
+  cost_gp: 5
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: bucket
+  page: CC3 p20
+  item_type: gear
+  name: Bucket
+  category: adventuring_gear
+  cost_gp: 1
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: caltrops
+  page: CC3 p20
+  item_type: gear
+  name: Caltrops (bag of 20)
+  category: adventuring_gear
+  cost_gp: 1
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: candles
+  page: CC3 p20
+  item_type: gear
+  name: Candles (10)
+  category: adventuring_gear
+  cost_gp: 1
+  slot_bundle: 10
+  bundle_count: 10
+  source: carcass_crawler_3
+  additional_sources:
+  - ose_demonic_grimoire
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: chain_10ft
+  page: CC3 p20
+  item_type: gear
+  name: Chain (10')
+  category: adventuring_gear
+  cost_gp: 30
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: chalk
+  page: CC3 p20
+  item_type: gear
+  name: Chalk (10 sticks)
+  category: adventuring_gear
+  cost_gp: 1
+  slot_bundle: 10
+  bundle_count: 10
+  source: carcass_crawler_3
+  additional_sources:
+  - ose_demonic_grimoire
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: chisel
+  page: CC3 p20
+  item_type: gear
+  name: Chisel
+  category: adventuring_gear
+  cost_gp: 2
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: cooking_pots
+  page: CC3 p20
+  item_type: gear
+  name: Cooking Pots
+  category: adventuring_gear
+  cost_gp: 3
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: firewood
+  page: CC3 p20
+  item_type: gear
+  name: Firewood (bundle)
+  category: adventuring_gear
+  cost_gp: 1
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: fishing_rod
+  page: CC3 p20
+  item_type: gear
+  name: Fishing Rod and Tackle
+  category: adventuring_gear
+  cost_gp: 4
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: holy_symbol_gold
+  page: CC3 p20
+  item_type: gear
+  name: Holy Symbol (gold)
+  category: adventuring_gear
+  cost_gp: 100
+  tiny: true
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: holy_symbol_wooden
+  page: CC3 p20
+  item_type: gear
+  name: Holy Symbol (wooden)
+  category: adventuring_gear
+  cost_gp: 5
+  tiny: true
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: ink_vial
+  page: CC3 p20
+  item_type: gear
+  name: Ink (vial)
+  category: adventuring_gear
+  cost_gp: 1
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: ladder_10ft
+  page: CC3 p20
+  item_type: gear
+  name: Ladder (wooden, 10')
+  category: adventuring_gear
+  cost_gp: 5
+  slots: 2
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: lantern_bullseye
+  page: CC3 p20
+  item_type: gear
+  name: Lantern (Bullseye)
+  category: adventuring_gear
+  cost_gp: 20
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: lock
+  page: CC3 p20
+  item_type: gear
+  name: Lock
+  category: adventuring_gear
+  cost_gp: 20
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: magnifying_glass
+  page: CC3 p20
+  item_type: gear
+  name: Magnifying Glass
+  category: adventuring_gear
+  cost_gp: 3
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: manacles
+  page: CC3 p20
+  item_type: gear
+  name: Manacles
+  category: adventuring_gear
+  cost_gp: 15
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: marbles
+  page: CC3 p20
+  item_type: gear
+  name: Marbles (bag of 20)
+  category: adventuring_gear
+  cost_gp: 1
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: mining_pick
+  page: CC3 p20
+  item_type: gear
+  name: Mining Pick
+  category: adventuring_gear
+  cost_gp: 3
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: instrument_string
+  page: CC3 p20
+  item_type: gear
+  name: Musical Instrument (string)
+  category: adventuring_gear
+  cost_gp: 20
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: instrument_wind
+  page: CC3 p20
+  item_type: gear
+  name: Musical Instrument (wind)
+  category: adventuring_gear
+  cost_gp: 5
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: paper
+  page: CC3 p20
+  item_type: gear
+  name: Paper/Parchment (2 sheets)
+  category: adventuring_gear
+  cost_gp: 1
+  slot_bundle: 2
+  bundle_count: 2
+  source: carcass_crawler_3
+  additional_sources:
+  - ose_demonic_grimoire
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: quill
+  page: CC3 p20
+  item_type: gear
+  name: Quill
+  category: adventuring_gear
+  cost_gp: 1
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: saw
+  page: CC3 p20
+  item_type: gear
+  name: Saw
+  category: adventuring_gear
+  cost_gp: 1
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: scroll_case
+  page: CC3 p20
+  item_type: gear
+  name: Scroll Case
+  category: adventuring_gear
+  cost_gp: 1
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: sledgehammer
+  page: CC3 p20
+  item_type: gear
+  name: Sledgehammer
+  category: adventuring_gear
+  cost_gp: 5
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: spade
+  page: CC3 p20
+  item_type: gear
+  name: Spade or Shovel
+  category: adventuring_gear
+  cost_gp: 2
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: tent
+  page: CC3 p20
+  item_type: gear
+  name: Tent
+  category: adventuring_gear
+  cost_gp: 20
+  slots: 3
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: twine
+  page: CC3 p20
+  item_type: gear
+  name: Twine (100' ball)
+  category: adventuring_gear
+  cost_gp: 1
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: vial_glass
+  page: CC3 p20
+  item_type: gear
+  name: Vial (glass)
+  category: adventuring_gear
+  cost_gp: 1
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: whistle
+  page: CC3 p20
+  item_type: gear
+  name: Whistle
+  category: adventuring_gear
+  cost_gp: 1
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: sprig_of_mistletoe
+  page: PB p96
+  item_type: gear
+  name: Sprig of Mistletoe
+  category: adventuring_gear
+  cost_gp: 0
+  tiny: true
+  description: See Old-School Essentials Player's Book (2026 edition), p. 96.
+- id: belt_pouch
+  page: CC3 p20
+  item_type: container
+  name: Belt Pouch
+  category: adventuring_gear
+  cost_gp: 1
+  capacity_cn: 50
+  weight_multiplier: 1.0
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: box_iron_small
+  page: CC3 p20
+  item_type: container
+  name: Box (iron, small)
+  category: adventuring_gear
+  cost_gp: 10
+  capacity_cn: 250
+  weight_multiplier: 1.0
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: box_iron_large
+  page: CC3 p20
+  item_type: container
+  name: Box (iron, large)
+  category: adventuring_gear
+  cost_gp: 30
+  capacity_cn: 800
+  weight_multiplier: 1.0
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: chest_wooden_small
+  page: CC3 p20
+  item_type: container
+  name: Chest (wooden, small)
+  category: adventuring_gear
+  cost_gp: 1
+  capacity_cn: 300
+  weight_multiplier: 1.0
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.
+- id: chest_wooden_large
+  page: CC3 p20
+  item_type: container
+  name: Chest (wooden, large)
+  category: adventuring_gear
+  cost_gp: 5
+  capacity_cn: 1000
+  weight_multiplier: 1.0
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 20.

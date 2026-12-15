@@ -1,0 +1,285 @@
+- id: beaver_giant
+  name: Beaver, Giant
+  source: carcass_crawler_5
+  page: CC5 p24
+  description: See Carcass Crawler Issue 5, p. 24.
+  ac: 6
+  hd: '4'
+  hp: 18
+  thac0: 17
+  attacks_text: 1 × bite 4d4
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 4d4
+  movement: 90′ (30′) / 120′ (40′) swimming
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 10
+  alignment: Neutral
+  xp: 75
+  number_appearing: 1d6 (2d4)
+  treasure_type: C
+  abilities:
+  - name: Territorial
+    text: See Carcass Crawler Issue 5, p. 24.
+- id: freshwater_hag
+  name: Freshwater Hag
+  source: carcass_crawler_5
+  page: CC5 p24
+  description: See Carcass Crawler Issue 5, p. 24.
+  ac: 6
+  hd: 3**
+  hp: 13
+  thac0: 17
+  attacks_text: 1 × dagger (1d4) or 1 × gaze (transformation)
+  attacks:
+  - - name: dagger
+      count: 1
+      damage: 1d4
+  - - name: gaze
+      count: 1
+      effect: transformation
+  movement: 150′ (50′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '3'
+  morale: 10
+  alignment: Chaotic
+  xp: 65
+  number_appearing: 0 (1d4)
+  treasure_type: C
+  abilities:
+  - name: Hideous visage
+    text: See Carcass Crawler Issue 5, p. 24.
+  - name: Transforming gaze
+    text: See Carcass Crawler Issue 5, p. 24.
+- id: grindylow
+  name: Grindylow
+  source: carcass_crawler_5
+  page: CC5 p25
+  description: See Carcass Crawler Issue 5, p. 25.
+  ac: 6
+  hd: ½
+  hp: 2
+  thac0: 19
+  attacks_text: 1 × bite (1d3)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 1d3
+  movement: 30′ (10′) / 180′ (60′) swimming
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 6
+  alignment: Chaotic
+  xp: 5
+  number_appearing: 3d6 (3d6)
+  treasure_type: S
+  abilities:
+  - name: Surprise
+    text: See Carcass Crawler Issue 5, p. 25.
+  - name: Grab
+    text: See Carcass Crawler Issue 5, p. 25.
+  - name: Pranksters
+    text: See Carcass Crawler Issue 5, p. 25.
+  - name: Cowardly
+    text: See Carcass Crawler Issue 5, p. 25.
+- id: lycanthrope_weretoad
+  name: Lycanthrope, Weretoad
+  source: carcass_crawler_5
+  page: CC5 p25
+  description: See Carcass Crawler Issue 5, p. 25.
+  ac: 4
+  ac_text: 4 [15] (9 [10] in human form)
+  hd: 4*
+  hp: 18
+  thac0: 16
+  attacks_text: 1 × bite (2d4)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 2d4
+  movement: 150′ (50′) / 150′ (50′) swimming
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '4'
+  morale: 8
+  alignment: Chaotic
+  xp: 125
+  number_appearing: 1d4 (1d4)
+  treasure_type: C
+  abilities:
+  - name: Mundane damage immunity
+    text: See Carcass Crawler Issue 5, p. 25.
+  - name: Sticky tongue
+    text: See Carcass Crawler Issue 5, p. 25.
+  - name: Swallow whole
+    text: See Carcass Crawler Issue 5, p. 25.
+  - name: See Old-School Essentials
+    text: See Carcass Crawler Issue 5, p. 25.
+- id: mudslinger
+  name: Mudslinger
+  source: carcass_crawler_5
+  page: CC5 p26
+  description: See Carcass Crawler Issue 5, p. 26.
+  ac: 6
+  hd: 3*
+  hp: 13
+  thac0: 16
+  attacks_text: 1 × bite (1d6) or 1 × spit (1d4 + paralysis)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 1d6
+  - - name: spit
+      count: 1
+      damage: 1d4
+      effect: paralysis
+  movement: 90′ (30′) / 150′ (50′) swimming
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 7
+  alignment: Neutral
+  xp: 50
+  number_appearing: 1d6 (2d6)
+  treasure_type: None
+  abilities:
+  - name: Surprise
+    text: See Carcass Crawler Issue 5, p. 26.
+  - name: Mud spit
+    text: See Carcass Crawler Issue 5, p. 26.
+  - name: Drying
+    text: See Carcass Crawler Issue 5, p. 26.
+- id: shellycoat
+  name: Shellycoat
+  source: carcass_crawler_5
+  page: CC5 p26
+  description: See Carcass Crawler Issue 5, p. 26.
+  ac: 5
+  hd: 2*
+  hp: 9
+  thac0: 18
+  attacks_text: 2 × claw (1d4)
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d4
+  movement: 90′ (30′) / 120′ (40′) swimming
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 9
+  alignment: Chaotic
+  xp: 25
+  number_appearing: 1d6 (2d8)
+  treasure_type: B
+  abilities:
+  - name: Grab
+    text: See Carcass Crawler Issue 5, p. 26.
+- id: snallygaster
+  name: Snallygaster
+  source: carcass_crawler_5
+  page: CC5 p27
+  description: See Carcass Crawler Issue 5, p. 27.
+  ac: 6
+  hd: 5*
+  hp: 22
+  thac0: 15
+  attacks_text: 1 × beak (1d6 + blood sucking)
+  attacks:
+  - - name: beak
+      count: 1
+      damage: 1d6
+      effect: blood sucking
+  movement: 90′ (30′) / 180′ (60′) flying
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '5'
+  morale: 7
+  alignment: Neutral
+  xp: 300
+  number_appearing: 1d4 (1d8)
+  treasure_type: D
+  abilities:
+  - name: Dive attack
+    text: See Carcass Crawler Issue 5, p. 27.
+  - name: Swoop
+    text: See Carcass Crawler Issue 5, p. 27.
+  - name: Blood sucking
+    text: See Carcass Crawler Issue 5, p. 27.
+  - name: Detach
+    text: See Carcass Crawler Issue 5, p. 27.
+- id: troll_river
+  name: Troll, River
+  source: carcass_crawler_5
+  page: CC5 p27
+  description: See Carcass Crawler Issue 5, p. 27.
+  ac: 5
+  hd: 6+3**
+  hp: 30
+  thac0: 13
+  attacks_text: 2 × talon (1d4), 1 × bite (2d6)
+  attacks:
+  - - name: talon
+      count: 2
+      damage: 1d4
+    - name: bite
+      count: 1
+      damage: 2d6
+  movement: 120′ (40′) / 120′ (40′) swimming
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '6'
+  morale: 10
+  morale_text: 10 (8 fear of fire)
+  alignment: Chaotic
+  xp: 950
+  number_appearing: 1d8 (1d8)
+  treasure_type: D
+  abilities:
+  - name: Watery regeneration
+    text: See Carcass Crawler Issue 5, p. 27.
+  - name: Return from death
+    text: See Carcass Crawler Issue 5, p. 27.
+  - name: Fire and acid
+    text: See Carcass Crawler Issue 5, p. 27.
+  - name: Fear of fire
+    text: See Carcass Crawler Issue 5, p. 27.
+  - name: Nauseating stench
+    text: See Carcass Crawler Issue 5, p. 27.

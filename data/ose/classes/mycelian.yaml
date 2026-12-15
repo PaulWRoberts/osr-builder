@@ -1,0 +1,142 @@
+id: mycelian
+page: CC3 p12
+name: Mycelian
+source: carcass_crawler_3
+prime_requisites:
+- STR
+ability_requirements:
+  CON: 9
+max_level: 6
+hit_die: 1d8
+name_level: 9
+hp_after_name_level: 0
+weapons_allowed: all
+armor_allowed: []
+shields_allowed: true
+race_locked: mycelian
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 9
+      wands: 11
+      paralysis: 9
+      breath: 13
+      spells: 12
+  2:
+    xp_required: 3000
+    thac0: 19
+    saves:
+      death: 9
+      wands: 11
+      paralysis: 9
+      breath: 13
+      spells: 12
+  3:
+    xp_required: 6000
+    thac0: 19
+    saves:
+      death: 9
+      wands: 11
+      paralysis: 9
+      breath: 13
+      spells: 12
+  4:
+    xp_required: 12000
+    thac0: 17
+    saves:
+      death: 7
+      wands: 9
+      paralysis: 7
+      breath: 11
+      spells: 10
+  5:
+    xp_required: 24000
+    thac0: 17
+    saves:
+      death: 7
+      wands: 9
+      paralysis: 7
+      breath: 11
+      spells: 10
+  6:
+    xp_required: 45000
+    thac0: 17
+    saves:
+      death: 7
+      wands: 9
+      paralysis: 7
+      breath: 11
+      spells: 10
+features:
+- id: combat
+  name: Combat
+  text: See Carcass Crawler Issue 3, p. 12.
+  gained_at_level: 1
+- id: natural_armour
+  name: Natural Armour Class
+  text: See Carcass Crawler Issue 3, p. 12.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: ac
+    op: set
+    scale:
+      by: level
+      table:
+        1: 6
+        2: 5
+        3: 4
+        4: 3
+- id: fists
+  name: Fists
+  text: See Carcass Crawler Issue 3, p. 12.
+  gained_at_level: 1
+  mechanical:
+    weapon:
+      name: Fists
+      melee: true
+      damage_per_level_die: d4
+- id: fungal_spores
+  name: Fungal Spores
+  text: See Carcass Crawler Issue 3, p. 12.
+  gained_at_level: 1
+  daily_uses:
+    scales_with_level: true
+- id: infravision
+  name: Infravision
+  text: See Carcass Crawler Issue 3, p. 12.
+  gained_at_level: 1
+  mechanical:
+    infravision_feet: 60
+- id: light_sensitivity
+  name: Light Sensitivity
+  text: See Carcass Crawler Issue 3, p. 12.
+  gained_at_level: 1
+  state:
+    id: bright_light
+    name: In bright light
+  granted_modifiers:
+  - target: ac
+    op: add
+    value: -1
+  - target: attack
+    op: add
+    value: -2
+- id: telepathic_communication
+  name: Telepathic Communication
+  text: See Carcass Crawler Issue 3, p. 12.
+  gained_at_level: 1
+- id: growth
+  name: Growth
+  text: See Carcass Crawler Issue 3, p. 12.
+  gained_at_level: 1
+- id: rest_and_sustenance
+  name: Rest and Sustenance
+  text: See Carcass Crawler Issue 3, p. 12.
+  gained_at_level: 1
+- id: after_reaching_6th_level
+  name: After Reaching 6th Level
+  text: See Carcass Crawler Issue 3, p. 12.
+  gained_at_level: 6
+  stronghold: {}

@@ -1,0 +1,59 @@
+# Default stack is the app alone, published to 127.0.0.1 only, so an existing
+# host reverse proxy (the EC2 box already runs Caddy for Foundry VTT) can front
+# it without any port contention.
+#
+# On a host with no proxy of its own:
+#     docker compose --profile proxy up -d
+# which additionally starts a Caddy container that terminates TLS automatically.
+
+services:
+  app:
+    build: .
+    image: aose-builder:local
+    env_file: .env
+    environment:
+      AOSE_STATE_DIR: /data
+      # The games the site offers (the first is the default) and which host
+      # serves which game. Set here, not in .env: these entries override
+      # env_file, and deploy.sh refuses a .env that defines either. Every host
+      # here needs DNS and a Caddy site block before this deploys, because the
+      # deploy's smoke check fetches /login on each one and rolls back if any
+      # fails (DEPLOYMENT.md "Two sites"). The first host for a game is where
+      # cross-site redirects send people (full sites before :public ones).
+      # builder is the public site: everyone signed in there gets the safe
+      # view, and with it ose is full-only (public-tier accounts can't use
+      # it). The old ose-builder name is retired: Caddy may
+      # redirect it, but it must not be listed here unless Caddy serves it.
+      AOSE_GAMES: ose,dolmenwood
+      AOSE_SITES: builder.dungeoncrawl.quest=ose:public,ose.dungeoncrawl.quest=ose,dolmenwood.dungeoncrawl.quest=dolmenwood
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./deploy/data:/data
+    restart: unless-stopped
+    logging: &logging
+      # Docker keeps container logs forever by default; cap them (30 MB each).
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  caddy:
+    image: caddy:2-alpine
+    profiles: ["proxy"]
+    depends_on:
+      - app
+    env_file: .env
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    restart: unless-stopped
+    logging: *logging
+
+volumes:
+  caddy_data:
+  caddy_config:

@@ -1,0 +1,37 @@
+- item_type: animal_armor
+  id: dog_armour
+  name: Dog armour
+  page: PB p106
+  category: tack_and_harness
+  cost_gp: 25
+  sets_ac: 6
+  fits:
+  - war_dog
+  description: See Old-School Essentials Player's Book (2026 edition), p. 106.
+- item_type: animal_armor
+  id: horse_barding
+  name: Horse barding
+  page: PB p106
+  category: tack_and_harness
+  cost_gp: 150
+  weight_cn: 600
+  sets_ac: 5
+  fits:
+  - draft_horse
+  - riding_horse
+  - war_horse
+  description: See Old-School Essentials Player's Book (2026 edition), p. 106.
+- item_type: gear
+  id: saddle_and_bridle
+  name: Saddle and bridle
+  page: PB p106
+  category: tack_and_harness
+  cost_gp: 25
+- item_type: container
+  id: saddle_bags
+  name: Saddle bags
+  page: PB p106
+  category: tack_and_harness
+  cost_gp: 5
+  capacity_cn: 300
+  description: See Old-School Essentials Player's Book (2026 edition), p. 106.

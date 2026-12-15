@@ -1,0 +1,215 @@
+id: kineticist
+page: CC1 p14
+name: Kineticist
+source: carcass_crawler_1
+prime_requisites:
+- DEX
+- WIS
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - DEX: 13
+    WIS: 13
+- bonus_pct: 10
+  any_of:
+  - DEX: 16
+    WIS: 16
+max_level: 14
+hit_die: 1d6
+name_level: 9
+hp_after_name_level: 2
+weapons_allowed: all
+armor_allowed: []
+shields_allowed: false
+spell_lists:
+- kineticist
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    powers_known: 3
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  2:
+    xp_required: 2000
+    thac0: 19
+    powers_known: 3
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  3:
+    xp_required: 4000
+    thac0: 19
+    powers_known: 4
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  4:
+    xp_required: 8000
+    thac0: 19
+    powers_known: 4
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  5:
+    xp_required: 16000
+    thac0: 17
+    powers_known: 5
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  6:
+    xp_required: 32000
+    thac0: 17
+    powers_known: 5
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  7:
+    xp_required: 64000
+    thac0: 17
+    powers_known: 6
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  8:
+    xp_required: 120000
+    thac0: 17
+    powers_known: 6
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  9:
+    xp_required: 240000
+    thac0: 14
+    powers_known: 7
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  10:
+    xp_required: 360000
+    thac0: 14
+    powers_known: 7
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  11:
+    xp_required: 480000
+    thac0: 14
+    powers_known: 8
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  12:
+    xp_required: 600000
+    thac0: 14
+    powers_known: 8
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+  13:
+    xp_required: 720000
+    thac0: 12
+    powers_known: 9
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 7
+      breath: 10
+      spells: 8
+  14:
+    xp_required: 840000
+    thac0: 12
+    powers_known: 9
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 7
+      breath: 10
+      spells: 8
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Carcass Crawler Issue 1, p. 14.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Carcass Crawler Issue 1, p. 14.
+  gained_at_level: 1
+- id: armour_class
+  name: Armour Class
+  text: See Carcass Crawler Issue 1, p. 14.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: ac
+    op: set
+    scale:
+      by: level
+      table:
+        1: 9
+        2: 8
+        3: 7
+        4: 6
+        5: 5
+        6: 4
+        7: 3
+        8: 2
+        9: 1
+        10: 0
+        11: -1
+        12: -2
+        13: -3
+- id: mental_defence
+  name: Mental Defence
+  text: See Carcass Crawler Issue 1, p. 14.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: save:vs:mental_powers
+    op: add
+    value: 2
+- id: mental_powers
+  name: Mental Powers
+  text: See Carcass Crawler Issue 1, p. 14.
+  gained_at_level: 1
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Carcass Crawler Issue 1, p. 14.
+  gained_at_level: 9
+  stronghold: {}

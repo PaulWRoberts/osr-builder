@@ -1,0 +1,301 @@
+- id: alabaster_serpent
+  name: Alabaster Serpent
+  source: carcass_crawler_2
+  page: CC2 p20
+  description: See Carcass Crawler Issue 2, p. 20.
+  ac: 5
+  hd: 2*
+  hp: 9
+  thac0: 18
+  attacks_text: 1 × bite (1d4 + poison)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 1d4
+      effect: poison
+  movement: 120’ (40’) / 120’ (40’) climbing
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 9
+  alignment: Neutral
+  xp: 25
+  number_appearing: 1d4 (1d4)
+  treasure_type: None
+  abilities:
+  - name: Awaken
+    text: See Carcass Crawler Issue 2, p. 20.
+  - name: Poison
+    text: See Carcass Crawler Issue 2, p. 20.
+- id: hydral
+  name: Hydral
+  source: carcass_crawler_2
+  page: CC2 p20
+  description: See Carcass Crawler Issue 2, p. 20.
+  ac: 6
+  ac_text: body 6 [13], heads 3 [16]
+  hd: 5*
+  hp: 22
+  hd_text: 5* (22hp) + 10hp per head
+  thac0: 15
+  attacks_text: 3-5 × bite (1d6 + constriction)
+  attacks:
+  - - name: bite
+      count: 3
+      damage: 1d6
+      effect: constriction
+      count_text: 3–5
+  movement: 120’ (40’)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '3'
+  morale: 9
+  alignment: Neutral
+  xp: 300
+  number_appearing: 1d3 (1d6)
+  treasure_type: None
+  abilities:
+  - name: Multiple heads
+    text: See Carcass Crawler Issue 2, p. 20.
+  - name: Severing
+    text: See Carcass Crawler Issue 2, p. 20.
+  - name: Killing
+    text: See Carcass Crawler Issue 2, p. 20.
+  - name: Constriction
+    text: See Carcass Crawler Issue 2, p. 20.
+- id: hydral_statue
+  name: Hydral Statue
+  source: carcass_crawler_2
+  page: CC2 p21
+  description: See Carcass Crawler Issue 2, p. 21.
+  ac: 2
+  ac_text: body 2 [17], heads -1 [20]
+  hd: 10**
+  hp: 45
+  hd_text: 10** (45hp) + 15hp per head
+  thac0: 11
+  attacks_text: 5 × bite (1d8+2)
+  attacks:
+  - - name: bite
+      count: 5
+      damage: 1d8+2
+  movement: 120’ (40’)
+  saves:
+    death: 6
+    wands: 7
+    paralysis: 8
+    breath: 8
+    spells: 10
+  save_as: '10'
+  morale: 12
+  alignment: Chaotic
+  xp: 2300
+  number_appearing: 1d2 (1d2)
+  treasure_type: Gem eyes × 10
+  abilities:
+  - name: Guardian
+    text: See Carcass Crawler Issue 2, p. 21.
+  - name: Deactivating
+    text: See Carcass Crawler Issue 2, p. 21.
+  - name: Multiple heads
+    text: See Carcass Crawler Issue 2, p. 21.
+  - name: Severing
+    text: See Carcass Crawler Issue 2, p. 21.
+  - name: Killing
+    text: See Carcass Crawler Issue 2, p. 21.
+  - name: Damage resistance
+    text: See Carcass Crawler Issue 2, p. 21.
+  - name: Fire resistance
+    text: See Carcass Crawler Issue 2, p. 21.
+  - name: Gem eyes
+    text: See Carcass Crawler Issue 2, p. 21.
+- id: mushroom_head_mummy
+  name: Mushroom-Head Mummy
+  source: carcass_crawler_2
+  page: CC2 p21
+  description: See Carcass Crawler Issue 2, p. 21.
+  ac: 8
+  hd: '3'
+  hp: 13
+  thac0: 17
+  attacks_text: 1 × throttling (1d6)
+  attacks:
+  - - name: throttling
+      count: 1
+      damage: 1d6
+  movement: 120’ (40’)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 11
+  alignment: Chaotic
+  xp: 35
+  number_appearing: 1d4 (1d4)
+  treasure_type: None
+  abilities:
+  - name: Awaken
+    text: See Carcass Crawler Issue 2, p. 21.
+  - name: Hateful
+    text: See Carcass Crawler Issue 2, p. 21.
+  - name: Flammable
+    text: See Carcass Crawler Issue 2, p. 21.
+  - name: Screech
+    text: See Carcass Crawler Issue 2, p. 21.
+- id: path_guardian
+  name: Path Guardian
+  source: carcass_crawler_2
+  page: CC2 p22
+  description: See Carcass Crawler Issue 2, p. 22.
+  ac: 9
+  hd: 2+2
+  hp: 11
+  thac0: 17
+  attacks_text: 2 × claw (1d6)
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d6
+  movement: 120’ (40’)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 12
+  alignment: Chaotic
+  xp: 25
+  number_appearing: 1d6 (1d6)
+  treasure_type: None
+  abilities:
+  - name: Undead
+    text: See Carcass Crawler Issue 2, p. 22.
+  - name: Approaching within 30’
+    text: See Carcass Crawler Issue 2, p. 22.
+  - name: If killed
+    text: See Carcass Crawler Issue 2, p. 22.
+- id: puffball_mummy
+  name: Puffball Mummy
+  source: carcass_crawler_2
+  page: CC2 p22
+  description: See Carcass Crawler Issue 2, p. 22.
+  ac: 8
+  hd: 5+2*
+  hp: 24
+  thac0: 14
+  attacks_text: 1 × throttling (1d6)
+  attacks:
+  - - name: throttling
+      count: 1
+      damage: 1d6
+  movement: 90’ (30’)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 11
+  alignment: Chaotic
+  xp: 400
+  number_appearing: 1d4 (1d4)
+  treasure_type: None
+  abilities:
+  - name: Awaken
+    text: See Carcass Crawler Issue 2, p. 22.
+  - name: Hateful
+    text: See Carcass Crawler Issue 2, p. 22.
+  - name: Flammable
+    text: See Carcass Crawler Issue 2, p. 22.
+  - name: Spore cloud
+    text: See Carcass Crawler Issue 2, p. 22.
+- id: zombie_snake_guard
+  name: Zombie Snake-Guard
+  source: carcass_crawler_2
+  page: CC2 p23
+  description: See Carcass Crawler Issue 2, p. 23.
+  ac: 5
+  hd: 4+3*
+  hp: 21
+  thac0: 15
+  attacks_text: 1 × bronze sword (1d8), 1 × bite (1d4 + poison)
+  attacks:
+  - - name: bronze sword
+      count: 1
+      damage: 1d8
+    - name: bite
+      count: 1
+      damage: 1d4
+      effect: poison
+  movement: 60’ (20’)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 12
+  alignment: Chaotic
+  xp: 200
+  number_appearing: 1d4 (2d4)
+  treasure_type: None
+  abilities:
+  - name: Undead
+    text: See Carcass Crawler Issue 2, p. 23.
+  - name: Poison
+    text: See Carcass Crawler Issue 2, p. 23.
+- id: zombie_snake_priestess
+  name: Zombie Snake-Priestess
+  source: carcass_crawler_2
+  page: CC2 p23
+  description: See Carcass Crawler Issue 2, p. 23.
+  ac: 8
+  hd: 4**
+  hp: 18
+  thac0: 16
+  attacks_text: See Carcass Crawler Issue 2, p. 23.
+  attacks:
+  - - name: bronze scimitar
+      count: 1
+      damage: 1d6
+    - name: tail
+      count: 1
+      effect: constriction
+  - - name: gaze
+      count: 1
+      effect: mental slavery
+  movement: 120’ (40’)
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '4'
+  morale: 10
+  alignment: Chaotic
+  xp: 175
+  number_appearing: 1d3 (2d4)
+  treasure_type: D
+  abilities:
+  - name: Undead
+    text: See Carcass Crawler Issue 2, p. 23.
+  - name: Gaze
+    text: See Carcass Crawler Issue 2, p. 23.
+  - name: Constriction
+    text: See Carcass Crawler Issue 2, p. 23.

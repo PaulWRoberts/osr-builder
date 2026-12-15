@@ -1,0 +1,40 @@
+- id: ose_core
+  name: Old-School Essentials
+  publisher: Necrotic Gnome
+  core: true
+  group: core
+- id: ose_demonic_grimoire
+  name: Old-School Essentials Demonic Grimoire
+  short_name: Demonic Grimoire
+  publisher: Necrotic Gnome
+  group: supplement
+- id: carcass_crawler_1
+  name: Carcass Crawler Issue 1
+  short_name: Issue 1
+  publisher: Necrotic Gnome
+  group: carcass_crawler
+- id: carcass_crawler_2
+  name: Carcass Crawler Issue 2
+  short_name: Issue 2
+  publisher: Necrotic Gnome
+  group: carcass_crawler
+- id: carcass_crawler_3
+  name: Carcass Crawler Issue 3
+  short_name: Issue 3
+  publisher: Necrotic Gnome
+  group: carcass_crawler
+- id: carcass_crawler_4
+  name: Carcass Crawler Issue 4
+  short_name: Issue 4
+  publisher: Necrotic Gnome
+  group: carcass_crawler
+- id: carcass_crawler_5
+  name: Carcass Crawler Issue 5
+  short_name: Issue 5
+  publisher: Necrotic Gnome
+  group: carcass_crawler
+- id: carcass_crawler_6
+  name: Carcass Crawler Issue 6
+  short_name: Issue 6
+  publisher: Necrotic Gnome
+  group: carcass_crawler

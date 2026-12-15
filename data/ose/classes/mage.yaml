@@ -1,0 +1,307 @@
+id: mage
+page: CC1 p18
+name: Mage
+source: carcass_crawler_1
+prime_requisites:
+- INT
+- WIS
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - INT: 13
+    WIS: 13
+- bonus_pct: 10
+  any_of:
+  - INT: 16
+    WIS: 13
+max_level: 14
+hit_die: 1d6
+name_level: 9
+hp_after_name_level: 1
+weapons_allowed:
+- dagger
+- short_sword
+- staff
+- sword
+armor_allowed: []
+shields_allowed: false
+spell_lists:
+- magic_user
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 12
+      breath: 15
+      spells: 14
+  2:
+    xp_required: 2800
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 12
+      breath: 15
+      spells: 14
+  3:
+    xp_required: 5600
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 12
+      breath: 15
+      spells: 14
+  4:
+    xp_required: 12000
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 12
+      breath: 15
+      spells: 14
+  5:
+    xp_required: 24000
+    thac0: 19
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 12
+      breath: 15
+      spells: 14
+  6:
+    xp_required: 48000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 10
+      breath: 13
+      spells: 11
+  7:
+    xp_required: 100000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 10
+      breath: 13
+      spells: 11
+  8:
+    xp_required: 200000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 10
+      breath: 13
+      spells: 11
+  9:
+    xp_required: 400000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 10
+      breath: 13
+      spells: 11
+  10:
+    xp_required: 560000
+    thac0: 17
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 10
+      breath: 13
+      spells: 11
+  11:
+    xp_required: 720000
+    thac0: 14
+    saves:
+      death: 7
+      wands: 8
+      paralysis: 7
+      breath: 10
+      spells: 7
+  12:
+    xp_required: 980000
+    thac0: 14
+    saves:
+      death: 7
+      wands: 8
+      paralysis: 7
+      breath: 10
+      spells: 7
+  13:
+    xp_required: 1140000
+    thac0: 14
+    saves:
+      death: 7
+      wands: 8
+      paralysis: 7
+      breath: 10
+      spells: 7
+  14:
+    xp_required: 1300000
+    thac0: 14
+    saves:
+      death: 7
+      wands: 8
+      paralysis: 7
+      breath: 10
+      spells: 7
+skill_table:
+  name: Mage Skills
+  feature: mage_skills
+  skills:
+  - id: detect_magic
+    name: Detect magic
+    short: DM
+    roll: percent
+  - id: open_close
+    name: Open/close
+    short: OC
+    roll: percent
+  - id: rally_fear
+    name: Rally/fear
+    short: RF
+    roll: percent
+  - id: read_magic
+    name: Read magic
+    short: RM
+    roll: percent
+  - id: suggestion
+    name: Suggestion
+    short: SU
+    roll: percent
+  levels:
+    1:
+      detect_magic: 75
+      open_close: 30
+      rally_fear: 20
+      read_magic: 50
+      suggestion: 20
+    2:
+      detect_magic: 80
+      open_close: 35
+      rally_fear: 23
+      read_magic: 55
+      suggestion: 23
+    3:
+      detect_magic: 83
+      open_close: 40
+      rally_fear: 25
+      read_magic: 60
+      suggestion: 25
+    4:
+      detect_magic: 85
+      open_close: 45
+      rally_fear: 26
+      read_magic: 65
+      suggestion: 26
+    5:
+      detect_magic: 87
+      open_close: 50
+      rally_fear: 35
+      read_magic: 70
+      suggestion: 35
+    6:
+      detect_magic: 90
+      open_close: 55
+      rally_fear: 45
+      read_magic: 75
+      suggestion: 45
+    7:
+      detect_magic: 92
+      open_close: 60
+      rally_fear: 55
+      read_magic: 80
+      suggestion: 55
+    8:
+      detect_magic: 93
+      open_close: 65
+      rally_fear: 65
+      read_magic: 83
+      suggestion: 65
+    9:
+      detect_magic: 94
+      open_close: 70
+      rally_fear: 70
+      read_magic: 86
+      suggestion: 70
+    10:
+      detect_magic: 95
+      open_close: 75
+      rally_fear: 75
+      read_magic: 90
+      suggestion: 75
+    11:
+      detect_magic: 96
+      open_close: 80
+      rally_fear: 80
+      read_magic: 92
+      suggestion: 80
+    12:
+      detect_magic: 97
+      open_close: 85
+      rally_fear: 85
+      read_magic: 95
+      suggestion: 85
+    13:
+      detect_magic: 98
+      open_close: 90
+      rally_fear: 90
+      read_magic: 98
+      suggestion: 90
+    14:
+      detect_magic: 99
+      open_close: 95
+      rally_fear: 95
+      read_magic: 99
+      suggestion: 95
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Carcass Crawler Issue 1, p. 18.
+  gained_at_level: 1
+- id: arcane_magic
+  name: Arcane Magic
+  text: See Carcass Crawler Issue 1, p. 18.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Carcass Crawler Issue 1, p. 18.
+  gained_at_level: 1
+- id: healing
+  name: Healing
+  text: See Carcass Crawler Issue 1, p. 18.
+  gained_at_level: 1
+- id: mage_armour
+  name: Mage Armour
+  text: See Carcass Crawler Issue 1, p. 18.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: ac
+    op: add
+    value: 2
+- id: mage_skills
+  name: Mage Skills
+  text: See Carcass Crawler Issue 1, p. 18.
+  gained_at_level: 1
+- id: mage_staff
+  name: Mage's Staff
+  text: See Carcass Crawler Issue 1, p. 18.
+  gained_at_level: 1
+- id: scribing_scrolls
+  name: Scribing Scrolls
+  text: See Carcass Crawler Issue 1, p. 18.
+  gained_at_level: 1
+- id: after_reaching_11th_level
+  name: After Reaching 11th Level
+  text: See Carcass Crawler Issue 1, p. 18.
+  gained_at_level: 11
+  stronghold: {}

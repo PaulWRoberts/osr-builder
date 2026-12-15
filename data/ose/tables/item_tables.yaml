@@ -1,0 +1,387 @@
+- id: ose_feather_token_type
+  name: 'Feather Token: Type'
+  kind: treasure
+  group: Magic item details
+  source: ose_core
+  page: RB p177
+  die: 1d20
+  entries:
+  - roll: 1-4
+    text: Anchor
+  - roll: 5-7
+    text: Bird
+  - roll: 8-10
+    text: Fan
+  - roll: 11-13
+    text: Swan boat
+  - roll: 14-18
+    text: Tree
+  - roll: 19-20
+    text: Whip
+- id: ose_figurine_type
+  name: 'Figurine of Wondrous Power: Type'
+  kind: treasure
+  group: Magic item details
+  source: ose_core
+  page: RB p178
+  die: 1d20
+  entries:
+  - roll: 1-3
+    text: Ebony fly
+  - roll: 4-6
+    text: Pair of golden lions
+  - roll: 7-8
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 178.
+  - roll: 9-11
+    text: Marble elephant
+  - roll: 12-13
+    text: Obsidian steed
+  - roll: 14-17
+    text: Onyx dog
+  - roll: 18-20
+    text: Serpentine owl
+- id: ose_horn_of_valhalla_type
+  name: 'Horn of Valhalla: Type'
+  kind: treasure
+  group: Magic item details
+  source: ose_core
+  page: RB p184
+  die: 1d100
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 184.
+  entries:
+  - roll: 1-40
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 184.
+  - roll: 41-75
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 184.
+  - roll: 76-90
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 184.
+  - roll: 91-100
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 184.
+- id: ose_ioun_stone_type
+  name: 'Ioun Stones: Type'
+  kind: treasure
+  group: Magic item details
+  source: ose_core
+  page: RB p187
+  die: 1d20
+  entries:
+  - roll: 1
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+  - roll: 2
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+  - roll: 3
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+  - roll: 4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+  - roll: 5
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+  - roll: 6
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+  - roll: 7
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+  - roll: 8
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+  - roll: 9
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+  - roll: 10
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+  - roll: 11
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+  - roll: 12
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+  - roll: 13
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+  - roll: 14
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+  - roll: 15-20
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 187.
+- id: ose_necklace_of_fireballs_type
+  name: 'Necklace of Fireballs: Type'
+  kind: treasure
+  group: Magic item details
+  source: ose_core
+  page: RB p191
+  die: 1d20
+  entries:
+  - roll: 1-4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 191.
+  - roll: 5-8
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 191.
+  - roll: 9-12
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 191.
+  - roll: 13-16
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 191.
+  - roll: 17-18
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 191.
+  - roll: 19
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 191.
+  - roll: 20
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 191.
+- id: ose_pearl_of_power_level
+  name: 'Pearl of Power: Maximum Spell Level'
+  kind: treasure
+  group: Magic item details
+  source: ose_core
+  page: RB p192
+  die: 1d20
+  entries:
+  - roll: 1-5
+    text: 1st
+  - roll: 6-10
+    text: 2nd
+  - roll: 11-14
+    text: 3rd
+  - roll: 15-17
+    text: 4th
+  - roll: 18-19
+    text: 5th
+  - roll: 20
+    text: 6th
+- id: ose_periapt_proof_poison_bonus
+  name: 'Periapt of Proof Against Poison: Bonuses'
+  kind: treasure
+  group: Magic item details
+  source: ose_core
+  page: RB p193
+  die: 1d10
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 193.
+  entries:
+  - roll: 1-4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 193.
+  - roll: 5-7
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 193.
+  - roll: 8-9
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 193.
+  - roll: 10
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 193.
+- id: ose_robe_of_useful_items_item
+  name: 'Robe of Useful Items: Item Type'
+  kind: treasure
+  group: Magic item details
+  source: ose_core
+  page: RB p197
+  die: 1d100
+  entries:
+  - roll: 1-8
+    text: Bag of 100gp
+  - roll: 9-15
+    text: Small silver box (worth 500gp)
+  - roll: 16-22
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 197.
+  - roll: 23-30
+    text: 10 gems (worth 100gp each)
+  - roll: 31-44
+    text: Wooden ladder, 24′ long
+  - roll: 45-51
+    text: Mule with saddle bags
+  - roll: 52-59
+    text: 10′ deep pit
+  - roll: 60-68
+    text: Potion that heals 2d6+2 hp
+  - roll: 69-75
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 197.
+  - roll: 76-83
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 197.
+  - roll: 84-90
+    text: Two war dogs (see below)
+  - roll: 91-100
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 197.
+- id: ose_robe_of_useful_items_alignment
+  name: 'Robe of Useful Items: Alignment'
+  kind: treasure
+  group: Magic item details
+  source: ose_core
+  page: RB p197
+  die: 1d20
+  entries:
+  - roll: 1-9
+    text: Lawful
+  - roll: 10-15
+    text: Neutral
+  - roll: 16-20
+    text: Chaotic
+- id: ose_scarab_of_chaos_behaviour
+  name: 'Scarab of Chaos: Subject Behaviour'
+  kind: treasure
+  group: Magic item details
+  source: ose_core
+  page: RB p199
+  die: 2d6
+  entries:
+  - roll: 2-5
+    text: Attack scarab owner’s group
+  - roll: 6-8
+    text: No action
+  - roll: 9-12
+    text: Attack subject’s group
+- id: ose_sentient_sword_communication
+  name: Sentient Sword Communication (by INT)
+  kind: treasure
+  group: Sentient swords
+  source: ose_core
+  page: RB p230
+  die: 1d6+6
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 230.
+  entries:
+  - roll: 7
+    text: 'Empathy; reads: No'
+  - roll: 8
+    text: 'Empathy; reads: No'
+  - roll: 9
+    text: 'Empathy; reads: No'
+  - roll: 10
+    text: 'Speech; reads: No'
+  - roll: 11
+    text: 'Speech; reads: Yes'
+  - roll: 12
+    text: 'Speech; reads: Yes'
+- id: ose_sentient_sword_languages
+  name: Sentient Sword Languages
+  kind: treasure
+  group: Sentient swords
+  source: ose_core
+  page: RB p230
+  die: 1d100
+  entries:
+  - roll: 1-50
+    text: Alignment tongue + 1
+  - roll: 51-70
+    text: Alignment tongue + 2
+  - roll: 71-85
+    text: Alignment tongue + 3
+  - roll: 86-95
+    text: Alignment tongue + 4
+  - roll: 96-99
+    text: Alignment tongue + 5
+  - roll: 100
+    text: Roll twice again, adding results
+    rolls: 2
+    table: ose_sentient_sword_languages
+- id: ose_sentient_sword_alignment
+  name: Sentient Sword Alignment
+  kind: treasure
+  group: Sentient swords
+  source: ose_core
+  page: RB p230
+  die: 1d20
+  entries:
+  - roll: 1-13
+    text: Lawful
+  - roll: 14-18
+    text: Neutral
+  - roll: 19-20
+    text: Chaotic
+- id: ose_sentient_sword_powers
+  name: Sentient Sword Powers (by INT)
+  kind: treasure
+  group: Sentient swords
+  source: ose_core
+  page: RB p230
+  die: 1d6+6
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 230.
+  entries:
+  - roll: 7
+    text: 1 sensory power
+  - roll: 8
+    text: 2 sensory powers
+  - roll: 9
+    text: 3 sensory powers
+  - roll: 10
+    text: 3 sensory powers
+  - roll: 11
+    text: 3 sensory powers
+  - roll: 12
+    text: 3 sensory + 1 extraordinary
+- id: ose_sentient_sword_extraordinary_power
+  name: Sentient Sword Extraordinary Powers
+  kind: treasure
+  group: Sentient swords
+  source: ose_core
+  page: RB p232
+  die: 1d100
+  entries:
+  - roll: 1-10
+    text: Clairaudience
+  - roll: 11-20
+    text: Clairvoyance
+  - roll: 21-30
+    text: ESP
+  - roll: 31-35
+    text: Extra damage (dups. allowed)
+  - roll: 36-40
+    text: Flying
+  - roll: 41-45
+    text: Healing (duplicates allowed)
+  - roll: 46-54
+    text: Illusion
+  - roll: 55-59
+    text: Levitation
+  - roll: 60-69
+    text: Telekinesis
+  - roll: 70-79
+    text: Telepathy
+  - roll: 80-88
+    text: Teleportation
+  - roll: 89-97
+    text: X-ray vision
+  - roll: 98-99
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 232.
+    rolls: 2
+    table: ose_sentient_sword_extraordinary_power
+  - roll: 100
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 232.
+    rolls: 3
+    table: ose_sentient_sword_extraordinary_power
+- id: ose_sentient_sword_sensory_power
+  name: Sentient Sword Sensory Powers
+  kind: treasure
+  group: Sentient swords
+  source: ose_core
+  page: RB p234
+  die: 1d100
+  entries:
+  - roll: 1-10
+    text: Detect evil or good
+  - roll: 11-15
+    text: Detect gems
+  - roll: 16-25
+    text: Detect magic
+  - roll: 26-35
+    text: Detect metals
+  - roll: 36-50
+    text: Detect shifting architecture
+  - roll: 51-65
+    text: Detect slopes
+  - roll: 66-75
+    text: Detect traps
+  - roll: 76-85
+    text: Locate secret doors
+  - roll: 86-95
+    text: See invisible objects
+  - roll: 96-99
+    text: Roll an extraordinary power
+    table: ose_sentient_sword_extraordinary_power
+  - roll: 100
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 234.
+    rolls: 2
+    table: ose_sentient_sword_sensory_power
+- id: ose_sentient_sword_special_purpose
+  name: Sentient Sword Special Purpose
+  kind: treasure
+  group: Sentient swords
+  source: ose_core
+  page: RB p235
+  die: 1d6
+  entries:
+  - roll: 1
+    text: Arcane spell casters
+  - roll: 2
+    text: Divine spell casters
+  - roll: 3
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 235.
+  - roll: 4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 235.
+  - roll: 5
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 235.
+  - roll: 6
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 235.

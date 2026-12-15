@@ -1,0 +1,5 @@
+# The fixture pack's one arcane list (invented; not Dolmenwood's).
+- id: fx_arcane
+  name: Fixture Arcane
+  caster_type: arcane
+  description: A test list for fx_scribe.

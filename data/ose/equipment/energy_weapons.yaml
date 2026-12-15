@@ -1,0 +1,611 @@
+- id: ion_dagger
+  page: CC2 p25
+  item_type: weapon
+  name: Ion Dagger
+  category: weapons
+  cost_gp: 15
+  weight_cn: 10
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d4
+  qualities:
+  - melee
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 1
+    label: Ion
+  min_combat_category: non_martial
+  base_weapon: dagger
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: plasma_dagger
+  page: CC2 p25
+  item_type: weapon
+  name: Plasma Dagger
+  category: weapons
+  cost_gp: 45
+  weight_cn: 10
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d4
+  qualities:
+  - melee
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 2
+    label: Plasma
+  min_combat_category: non_martial
+  base_weapon: dagger
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: laser_dagger
+  page: CC2 p25
+  item_type: weapon
+  name: Laser Dagger
+  category: weapons
+  cost_gp: 150
+  weight_cn: 10
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d4
+  qualities:
+  - melee
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 3
+    label: Laser
+  min_combat_category: non_martial
+  base_weapon: dagger
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: ion_staff
+  page: CC2 p25
+  item_type: weapon
+  name: Ion Staff
+  category: weapons
+  cost_gp: 25
+  weight_cn: 20
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d6
+  qualities:
+  - melee
+  - slow
+  - two_handed
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 1
+    label: Ion
+  min_combat_category: non_martial
+  base_weapon: staff
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: plasma_staff
+  page: CC2 p25
+  item_type: weapon
+  name: Plasma Staff
+  category: weapons
+  cost_gp: 75
+  weight_cn: 20
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d6
+  qualities:
+  - melee
+  - slow
+  - two_handed
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 2
+    label: Plasma
+  min_combat_category: non_martial
+  base_weapon: staff
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: laser_staff
+  page: CC2 p25
+  item_type: weapon
+  name: Laser Staff
+  category: weapons
+  cost_gp: 250
+  weight_cn: 20
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d6
+  qualities:
+  - melee
+  - slow
+  - two_handed
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 3
+    label: Laser
+  min_combat_category: non_martial
+  base_weapon: staff
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: ion_sword
+  page: CC2 p25
+  item_type: weapon
+  name: Ion Sword
+  category: weapons
+  cost_gp: 35
+  weight_cn: 15
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d8
+  qualities:
+  - melee
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 1
+    label: Ion
+  min_combat_category: non_martial
+  base_weapon: sword
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: plasma_sword
+  page: CC2 p25
+  item_type: weapon
+  name: Plasma Sword
+  category: weapons
+  cost_gp: 105
+  weight_cn: 15
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d8
+  qualities:
+  - melee
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 2
+    label: Plasma
+  min_combat_category: non_martial
+  base_weapon: sword
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: laser_sword
+  page: CC2 p25
+  item_type: weapon
+  name: Laser Sword
+  category: weapons
+  cost_gp: 350
+  weight_cn: 15
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d8
+  qualities:
+  - melee
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 3
+    label: Laser
+  min_combat_category: non_martial
+  base_weapon: sword
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: ion_pistol
+  page: CC2 p25
+  item_type: weapon
+  name: Ion Pistol
+  category: weapons
+  cost_gp: 25
+  weight_cn: 20
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d6
+  qualities:
+  - clubbing: 1d4
+  - missile:
+    - 50
+    - 100
+    - 150
+  - point_blank
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 1
+    label: Ion
+  min_combat_category: non_martial
+  class_list: false
+  doctrine_rule: energy_guns_for_clerics
+  type_name: Energy pistol
+  breakage:
+    track: break
+    destroyable: false
+    repair_gp: 20
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 2, p. 25.
+  rule_text:
+    set_to_stun: See Carcass Crawler Issue 2, p. 25.
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: plasma_pistol
+  page: CC2 p25
+  item_type: weapon
+  name: Plasma Pistol
+  category: weapons
+  cost_gp: 75
+  weight_cn: 20
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d6
+  qualities:
+  - clubbing: 1d4
+  - missile:
+    - 50
+    - 100
+    - 150
+  - point_blank
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 2
+    label: Plasma
+  min_combat_category: non_martial
+  base_weapon: ion_pistol
+  class_list: false
+  doctrine_rule: energy_guns_for_clerics
+  type_name: Energy pistol
+  breakage:
+    track: break
+    destroyable: false
+    repair_gp: 20
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 2, p. 25.
+  rule_text:
+    set_to_stun: See Carcass Crawler Issue 2, p. 25.
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: laser_pistol
+  page: CC2 p25
+  item_type: weapon
+  name: Laser Pistol
+  category: weapons
+  cost_gp: 250
+  weight_cn: 20
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d6
+  qualities:
+  - clubbing: 1d4
+  - missile:
+    - 50
+    - 100
+    - 150
+  - point_blank
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 3
+    label: Laser
+  min_combat_category: non_martial
+  base_weapon: ion_pistol
+  class_list: false
+  doctrine_rule: energy_guns_for_clerics
+  type_name: Energy pistol
+  breakage:
+    track: break
+    destroyable: false
+    repair_gp: 20
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 2, p. 25.
+  rule_text:
+    set_to_stun: See Carcass Crawler Issue 2, p. 25.
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: ion_carbine
+  page: CC2 p25
+  item_type: weapon
+  name: Ion Carbine
+  category: weapons
+  cost_gp: 40
+  weight_cn: 50
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d8
+  qualities:
+  - clubbing: 1d4
+  - missile:
+    - 70
+    - 140
+    - 210
+  - two_handed
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 1
+    label: Ion
+  min_combat_category: semi_martial
+  class_list: false
+  doctrine_rule: energy_guns_for_clerics
+  type_name: Energy carbine
+  breakage:
+    track: break
+    destroyable: false
+    repair_gp: 20
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 2, p. 25.
+  rule_text:
+    set_to_stun: See Carcass Crawler Issue 2, p. 25.
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: plasma_carbine
+  page: CC2 p25
+  item_type: weapon
+  name: Plasma Carbine
+  category: weapons
+  cost_gp: 120
+  weight_cn: 50
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d8
+  qualities:
+  - clubbing: 1d4
+  - missile:
+    - 70
+    - 140
+    - 210
+  - two_handed
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 2
+    label: Plasma
+  min_combat_category: semi_martial
+  base_weapon: ion_carbine
+  class_list: false
+  doctrine_rule: energy_guns_for_clerics
+  type_name: Energy carbine
+  breakage:
+    track: break
+    destroyable: false
+    repair_gp: 20
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 2, p. 25.
+  rule_text:
+    set_to_stun: See Carcass Crawler Issue 2, p. 25.
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: laser_carbine
+  page: CC2 p25
+  item_type: weapon
+  name: Laser Carbine
+  category: weapons
+  cost_gp: 400
+  weight_cn: 50
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d8
+  qualities:
+  - clubbing: 1d4
+  - missile:
+    - 70
+    - 140
+    - 210
+  - two_handed
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 3
+    label: Laser
+  min_combat_category: semi_martial
+  base_weapon: ion_carbine
+  class_list: false
+  doctrine_rule: energy_guns_for_clerics
+  type_name: Energy carbine
+  breakage:
+    track: break
+    destroyable: false
+    repair_gp: 20
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 2, p. 25.
+  rule_text:
+    set_to_stun: See Carcass Crawler Issue 2, p. 25.
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: ion_rifle
+  page: CC2 p25
+  item_type: weapon
+  name: Ion Rifle
+  category: weapons
+  cost_gp: 60
+  weight_cn: 120
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d10
+  qualities:
+  - clubbing: 1d6
+  - missile:
+    - 80
+    - 160
+    - 240
+  - two_handed
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 1
+    label: Ion
+  min_combat_category: martial
+  class_list: false
+  doctrine_rule: energy_guns_for_clerics
+  type_name: Energy rifle
+  breakage:
+    track: break
+    destroyable: false
+    repair_gp: 20
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 2, p. 25.
+  rule_text:
+    set_to_stun: See Carcass Crawler Issue 2, p. 25.
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: plasma_rifle
+  page: CC2 p25
+  item_type: weapon
+  name: Plasma Rifle
+  category: weapons
+  cost_gp: 180
+  weight_cn: 120
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d10
+  qualities:
+  - clubbing: 1d6
+  - missile:
+    - 80
+    - 160
+    - 240
+  - two_handed
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 2
+    label: Plasma
+  min_combat_category: martial
+  base_weapon: ion_rifle
+  class_list: false
+  doctrine_rule: energy_guns_for_clerics
+  type_name: Energy rifle
+  breakage:
+    track: break
+    destroyable: false
+    repair_gp: 20
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 2, p. 25.
+  rule_text:
+    set_to_stun: See Carcass Crawler Issue 2, p. 25.
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: laser_rifle
+  page: CC2 p25
+  item_type: weapon
+  name: Laser Rifle
+  category: weapons
+  cost_gp: 600
+  weight_cn: 120
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  damage:
+    variable: 1d10
+  qualities:
+  - clubbing: 1d6
+  - missile:
+    - 80
+    - 160
+    - 240
+  - two_handed
+  accepts_ammo:
+  - power_cell
+  built_in_bonus:
+    value: 3
+    label: Laser
+  min_combat_category: martial
+  base_weapon: ion_rifle
+  class_list: false
+  doctrine_rule: energy_guns_for_clerics
+  type_name: Energy rifle
+  breakage:
+    track: break
+    destroyable: false
+    repair_gp: 20
+    broken_effect: cannot_fire
+    tip: See Carcass Crawler Issue 2, p. 25.
+  rule_text:
+    set_to_stun: See Carcass Crawler Issue 2, p. 25.
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: electric_cell
+  page: CC2 p25
+  item_type: ammunition
+  name: Electric Cell
+  category: ammunition
+  cost_gp: 10
+  weight_cn: 0
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  groups:
+  - power_cell
+  separate_stacks: true
+  bundle_count: 15
+  unit_name: Charge
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: fusion_cell
+  page: CC2 p25
+  item_type: ammunition
+  name: Fusion Cell
+  category: ammunition
+  cost_gp: 15
+  weight_cn: 0
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  groups:
+  - power_cell
+  separate_stacks: true
+  bundle_count: 30
+  unit_name: Charge
+  description: See Carcass Crawler Issue 2, p. 25.
+- id: void_cell
+  page: CC2 p25
+  item_type: ammunition
+  name: Void Cell
+  category: ammunition
+  cost_gp: 250
+  weight_cn: 0
+  source: carcass_crawler_2
+  rule: energy_weapons
+  availability: energy_weapon_availability
+  no_variants: true
+  groups:
+  - power_cell
+  separate_stacks: true
+  unlimited: true
+  description: See Carcass Crawler Issue 2, p. 25.

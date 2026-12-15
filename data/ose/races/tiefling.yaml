@@ -1,0 +1,143 @@
+id: tiefling
+page: CC3 p14
+name: Tiefling (Carcass Crawler)
+source: carcass_crawler_3
+ability_requirements:
+  INT: 9
+ability_modifiers:
+  DEX: 1
+  WIS: -1
+infravision: 60
+languages:
+- common
+allowed_classes:
+- acrobat
+- assassin
+- bard
+- fighter
+- illusionist
+- magic_user
+- ranger
+- thief
+class_level_caps:
+  acrobat: 10
+  assassin: 10
+  bard: 6
+  fighter: 8
+  illusionist: 10
+  magic_user: 10
+  ranger: 6
+  thief: 10
+features:
+- id: ability_modifiers
+  name: Ability Modifiers
+  text: See Carcass Crawler Issue 3, p. 14.
+- id: holy_water_vulnerability
+  name: Holy Water Vulnerability
+  text: See Carcass Crawler Issue 3, p. 14.
+- id: infravision
+  name: Infravision
+  text: See Carcass Crawler Issue 3, p. 14.
+  mechanical:
+    infravision_feet: 60
+feature_choices:
+- id: fiendish_gifts
+  name: Fiendish Gifts
+  text: See Carcass Crawler Issue 3, p. 14.
+  pick: 2
+  roll_dice: d10
+  options:
+  - id: darkness
+    name: Darkness
+    text: See Carcass Crawler Issue 3, p. 14.
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_light
+  - id: detect_invisible
+    name: Detect Invisible
+    text: See Carcass Crawler Issue 3, p. 14.
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_detect_invisible
+  - id: detect_magic
+    name: Detect Magic
+    text: See Carcass Crawler Issue 3, p. 14.
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_detect_magic
+  - id: magic_missile
+    name: Magic Missile
+    text: See Carcass Crawler Issue 3, p. 14.
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_magic_missile
+  - id: mirror_image
+    name: Mirror Image
+    text: See Carcass Crawler Issue 3, p. 14.
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_mirror_image
+  - id: ventriloquism
+    name: Ventriloquism
+    text: See Carcass Crawler Issue 3, p. 14.
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_ventriloquism
+  - id: cold_resistance
+    name: Cold Resistance
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: fire_resistance
+    name: Fire Resistance
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: save_paralysis
+    name: Resist Paralysis
+    text: See Carcass Crawler Issue 3, p. 14.
+    granted_modifiers:
+    - target: save:paralysis
+      op: add
+      value: 2
+  - id: save_poison
+    name: Resist Poison
+    text: See Carcass Crawler Issue 3, p. 14.
+    granted_modifiers:
+    - target: save:death
+      op: add
+      value: 2
+      condition: poison
+- id: fiendish_appearance
+  name: Fiendish Appearance
+  text: See Carcass Crawler Issue 3, p. 14.
+  pick: 2
+  roll_dice: d10
+  cosmetic: true
+  options:
+  - id: digits
+    name: Unusual Digits
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: dark_eyes
+    name: Dark Eyes
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: fangs
+    name: Fangs
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: furred
+    name: Furred or Feathered
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: forked_tongue
+    name: Forked Tongue
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: hooves
+    name: Hooves
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: tail
+    name: Tail
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: scaly_skin
+    name: Scaly Skin
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: tinted_skin
+    name: Tinted Skin
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: horns
+    name: Horns
+    text: See Carcass Crawler Issue 3, p. 14.

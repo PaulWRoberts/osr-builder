@@ -1,0 +1,89 @@
+- id: stunned
+  name: Stunned
+  page: PB p168
+  source: ose_core
+  description: See Old-School Essentials Player's Book (2026 edition), p. 168.
+  modifiers:
+  - target: ac
+    op: add
+    value: -2
+  duration: 1 round
+- id: blinded
+  name: Blinded
+  page: PB p240
+  source: ose_core
+  description: See Old-School Essentials Player's Book (2026 edition), p. 240.
+- id: blinded_optional
+  name: Blinded (optional rule)
+  page: PB p240
+  source: ose_core
+  description: See Old-School Essentials Player's Book (2026 edition), p. 240.
+  modifiers:
+  - target: attack
+    op: add
+    value: -4
+  - target: save:all
+    op: add
+    value: -4
+  - target: ac
+    op: add
+    value: -4
+- id: paralysed
+  name: Paralysed
+  page: PB p240
+  source: ose_core
+  description: See Old-School Essentials Player's Book (2026 edition), p. 240.
+- id: unconscious
+  name: Unconscious
+  page: PB p168
+  source: ose_core
+  description: See Old-School Essentials Player's Book (2026 edition), p. 168.
+- id: charmed
+  name: Charmed
+  page: PB p196
+  source: ose_core
+  description: See Old-School Essentials Player's Book (2026 edition), p. 196.
+- id: confused
+  name: Confused
+  page: PB p204
+  source: ose_core
+  description: See Old-School Essentials Player's Book (2026 edition), p. 204.
+- id: nauseated
+  name: Nauseated
+  page: PB p166
+  source: ose_core
+  description: See Old-School Essentials Player's Book (2026 edition), p. 166.
+- id: overheated
+  name: Overheated
+  page: PB p166
+  source: ose_core
+  description: See Old-School Essentials Player's Book (2026 edition), p. 166.
+  modifiers:
+  - target: attack
+    op: add
+    value: -2
+  - target: save:all
+    op: add
+    value: -2
+  - target: ac
+    op: add
+    value: -2
+  duration: 1d4 rounds
+- id: slowed
+  name: Slowed
+  page: DG p21
+  source: ose_demonic_grimoire
+  description: See Old-School Essentials Demonic Grimoire, p. 21.
+  duration: 1d6 rounds
+- id: plagued
+  name: Plagued
+  page: DG p57
+  source: ose_demonic_grimoire
+  description: See Old-School Essentials Demonic Grimoire, p. 57.
+  modifiers:
+  - target: attack
+    op: add
+    value: -2
+  - target: save:all
+    op: add
+    value: -2

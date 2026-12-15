@@ -1,0 +1,331 @@
+id: arcane_bard
+page: CC4 p8
+name: Arcane Bard
+source: carcass_crawler_4
+prime_requisites:
+- CHA
+- DEX
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - CHA: 13
+    DEX: 13
+- bonus_pct: 10
+  any_of:
+  - CHA: 16
+    DEX: 13
+  - CHA: 13
+    DEX: 16
+ability_requirements:
+  INT: 9
+max_level: 14
+hit_die: 1d6
+name_level: 9
+hp_after_name_level: 2
+weapons_allowed: all
+armor_allowed:
+- leather
+- chainmail
+shields_allowed: false
+spell_lists:
+- magic_user
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  2:
+    xp_required: 2000
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+    spell_slots:
+      1: 1
+  3:
+    xp_required: 4000
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+    spell_slots:
+      1: 2
+  4:
+    xp_required: 8000
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+    spell_slots:
+      1: 3
+  5:
+    xp_required: 16000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+    spell_slots:
+      1: 3
+      2: 1
+  6:
+    xp_required: 32000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+    spell_slots:
+      1: 3
+      2: 2
+  7:
+    xp_required: 64000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+    spell_slots:
+      1: 3
+      2: 3
+  8:
+    xp_required: 120000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+    spell_slots:
+      1: 3
+      2: 3
+      3: 1
+  9:
+    xp_required: 240000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+    spell_slots:
+      1: 3
+      2: 3
+      3: 2
+  10:
+    xp_required: 360000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+    spell_slots:
+      1: 3
+      2: 3
+      3: 3
+  11:
+    xp_required: 480000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+    spell_slots:
+      1: 3
+      2: 3
+      3: 3
+      4: 1
+  12:
+    xp_required: 600000
+    thac0: 14
+    saves:
+      death: 10
+      wands: 11
+      paralysis: 9
+      breath: 12
+      spells: 10
+    spell_slots:
+      1: 3
+      2: 3
+      3: 3
+      4: 2
+  13:
+    xp_required: 720000
+    thac0: 12
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 7
+      breath: 10
+      spells: 8
+    spell_slots:
+      1: 3
+      2: 3
+      3: 3
+      4: 3
+  14:
+    xp_required: 840000
+    thac0: 12
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 7
+      breath: 10
+      spells: 8
+    spell_slots:
+      1: 4
+      2: 4
+      3: 3
+      4: 3
+skill_table:
+  name: Arcane Bard Skills
+  feature: arcane_bard_skills
+  skills:
+  - id: climb_sheer_surfaces
+    name: Climb sheer surfaces
+    short: CS
+    roll: percent
+  - id: hear_noise
+    name: Hear noise
+    short: HN
+    roll: in_six
+  - id: pick_pockets
+    name: Pick pockets
+    short: PP
+    roll: percent
+    cap: 99
+  - id: read_languages
+    name: Read languages
+    short: RL
+    roll: percent
+  levels:
+    1:
+      climb_sheer_surfaces: 77
+      hear_noise: 2
+      pick_pockets: 20
+      read_languages: 40
+    2:
+      climb_sheer_surfaces: 78
+      hear_noise: 2
+      pick_pockets: 25
+      read_languages: 50
+    3:
+      climb_sheer_surfaces: 79
+      hear_noise: 3
+      pick_pockets: 30
+      read_languages: 60
+    4:
+      climb_sheer_surfaces: 80
+      hear_noise: 3
+      pick_pockets: 35
+      read_languages: 70
+    5:
+      climb_sheer_surfaces: 81
+      hear_noise: 3
+      pick_pockets: 40
+      read_languages: 80
+    6:
+      climb_sheer_surfaces: 82
+      hear_noise: 3
+      pick_pockets: 45
+      read_languages: 82
+    7:
+      climb_sheer_surfaces: 83
+      hear_noise: 4
+      pick_pockets: 55
+      read_languages: 84
+    8:
+      climb_sheer_surfaces: 84
+      hear_noise: 4
+      pick_pockets: 65
+      read_languages: 86
+    9:
+      climb_sheer_surfaces: 85
+      hear_noise: 4
+      pick_pockets: 75
+      read_languages: 88
+    10:
+      climb_sheer_surfaces: 86
+      hear_noise: 4
+      pick_pockets: 85
+      read_languages: 90
+    11:
+      climb_sheer_surfaces: 87
+      hear_noise: 5
+      pick_pockets: 95
+      read_languages: 90
+    12:
+      climb_sheer_surfaces: 88
+      hear_noise: 5
+      pick_pockets: 105
+      read_languages: 90
+    13:
+      climb_sheer_surfaces: 90
+      hear_noise: 5
+      pick_pockets: 115
+      read_languages: 90
+    14:
+      climb_sheer_surfaces: 91
+      hear_noise: 5
+      pick_pockets: 125
+      read_languages: 90
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Carcass Crawler Issue 4, p. 8.
+  gained_at_level: 1
+- id: anti_charm
+  name: Anti-Charm
+  text: See Carcass Crawler Issue 4, p. 8.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Carcass Crawler Issue 4, p. 8.
+  gained_at_level: 1
+- id: arcane_bard_skills
+  name: Arcane Bard Skills
+  text: See Carcass Crawler Issue 4, p. 8.
+  gained_at_level: 1
+- id: arcane_magic
+  name: Arcane Magic
+  text: See Carcass Crawler Issue 4, p. 8.
+  gained_at_level: 2
+- id: lore
+  name: Lore
+  text: See Carcass Crawler Issue 4, p. 8.
+  gained_at_level: 2
+  granted_modifiers:
+  - target: skill:lore
+    op: set_max
+    value: 5
+- id: after_reaching_11th_level
+  name: After Reaching 11th Level
+  text: See Carcass Crawler Issue 4, p. 8.
+  gained_at_level: 11
+  stronghold: {}

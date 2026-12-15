@@ -1,0 +1,19 @@
+# A Dolmenwood-shaped starting kit (DW p19's order) made of fixture ids. Not
+# Dolmenwood content: general items, gold, the class kit, up to 4 chosen or
+# rolled adventuring items, then the kindred's items and trinket.
+name: Fixture kit
+page: FX p19
+steps:
+  - {step: items, id: general, name: General items, items: [{id: fx_lantern}]}
+  - {step: gold, id: gold, name: Belt pouch, dice: 3d6}
+  - {step: class}
+  - {step: choose, id: adventuring, table: adventuring, picks: 4, up_to: true}
+  - {step: race}
+tables:
+  adventuring:
+    name: Adventuring items
+    die: 1d20
+    page: FX p20
+    rows:
+      - {span: 10, text: Lantern, grants: [{id: fx_lantern}]}
+      - {span: 10, text: Knife, grants: [{id: fx_knife}]}

@@ -1,0 +1,402 @@
+id: ose
+name: Old-School Essentials
+short_name: OSE
+order: 1
+first_preset: beginner
+shop_categories:
+- id: weapons
+  label: Weapons
+- id: armor
+  label: Armour
+- id: ammunition
+  label: Ammunition
+- id: adventuring_gear
+  label: Adventuring gear
+- id: scrolls
+  label: Scrolls and grimoires
+- id: magic_potions
+  label: Potions
+- id: magic_rings
+  label: Rings
+- id: magic_rods_staves_wands
+  label: Rods, staves and wands
+- id: miscellaneous_magic_items
+  label: Miscellaneous magic items
+- id: animals
+  label: Animals
+  rarely: true
+- id: tack_and_harness
+  label: Tack and harness
+  rarely: true
+- id: vehicles
+  label: Vehicles
+  rarely: true
+- id: ship_weaponry
+  label: Ship weaponry
+  rarely: true
+- id: poisons
+  label: Poisons
+  rarely: true
+core_source: ose_core
+terms:
+  race: Race
+  races: Races
+  a_race: a race
+  prime_requisite: Prime requisite
+  prime_short: Prime
+  xp_adjustment: See Old-School Essentials.
+  movement: Movement
+  equipped: Equipped
+  packed: Packed
+  slot: item
+  slots: items
+  learn_spell: Learn a spell
+  learn_spell_action: Add to spell book
+  learn_spell_hint: ''
+  study_spell: Copy
+  study_failed: copy failed
+  study_spell_hint: ''
+  spell_level: level
+  caster_types:
+    arcane: Arcane
+    divine: Divine
+saves:
+- key: death
+  label: Death / Poison
+  short: D
+- key: wands
+  label: Magic Wands
+  short: W
+- key: paralysis
+  label: Paralysis / Petrify
+  short: P
+- key: breath
+  label: Breath Attacks
+  short: B
+- key: spells
+  label: Spells / Rods / Staves
+  short: S
+magic_resistance:
+  source: Wisdom
+  unconditional:
+  - spells
+  - wands
+  conditional:
+  - death
+  - paralysis
+ability_columns:
+  STR:
+  - id: melee
+    label: Melee
+    bands:
+      '3': −3
+      '4': −2
+      '6': −1
+      '9': None
+      '13': '+1'
+      '16': '+2'
+      '18': '+3'
+  - id: open_doors
+    label: Open Doors
+    bands:
+      '3': 1-in-6
+      '9': 2-in-6
+      '13': 3-in-6
+      '16': 4-in-6
+      '18': 5-in-6
+  INT:
+  - id: spoken_languages
+    label: Spoken Languages
+    short: Languages
+    bands:
+      '3': Native (broken speech)
+      '4': Native
+      '13': Native + 1 additional
+      '16': Native + 2 additional
+      '18': Native + 3 additional
+  - id: literacy
+    label: Literacy
+    bands:
+      '3': Illiterate
+      '6': Basic
+      '9': Literate
+  DEX:
+  - id: ac
+    label: AC
+    bands:
+      '3': −3
+      '4': −2
+      '6': −1
+      '9': None
+      '13': '+1'
+      '16': '+2'
+      '18': '+3'
+  - id: missile
+    label: Missile
+    bands:
+      '3': −3
+      '4': −2
+      '6': −1
+      '9': None
+      '13': '+1'
+      '16': '+2'
+      '18': '+3'
+  - id: initiative
+    label: Initiative
+    bands:
+      '3': −2
+      '4': −1
+      '9': None
+      '13': '+1'
+      '18': '+2'
+  WIS:
+  - id: magic_saves
+    label: Magic Saves
+    bands:
+      '3': −3
+      '4': −2
+      '6': −1
+      '9': None
+      '13': '+1'
+      '16': '+2'
+      '18': '+3'
+  CON:
+  - id: hit_points
+    label: Hit Points
+    bands:
+      '3': −3
+      '4': −2
+      '6': −1
+      '9': None
+      '13': '+1'
+      '16': '+2'
+      '18': '+3'
+  CHA:
+  - id: npc_reactions
+    label: NPC Reactions
+    short: Reactions
+    bands:
+      '3': −2
+      '4': −1
+      '9': None
+      '13': '+1'
+      '18': '+2'
+  - id: retainers_max
+    label: Retainers Max
+    short: Retainers
+    bands:
+      '3': '1'
+      '4': '2'
+      '6': '3'
+      '9': '4'
+      '13': '5'
+      '16': '6'
+      '18': '7'
+  - id: retainers_loyalty
+    label: Retainers Loyalty
+    short: Loyalty
+    bands:
+      '3': '4'
+      '4': '5'
+      '6': '6'
+      '9': '7'
+      '13': '8'
+      '16': '9'
+      '18': '10'
+currency:
+- id: pp
+  name: platinum
+- id: gp
+  name: gold
+- id: ep
+  name: electrum
+- id: sp
+  name: silver
+- id: cp
+  name: copper
+adjustment:
+  lowerable:
+  - STR
+  - INT
+  - WIS
+  floor: 9
+  raise_cap: 18
+slot_encumbrance:
+  page: CC2 p28-29
+  equipped_bands:
+  - 3
+  - 5
+  - 7
+  - 9
+  packed_bands:
+  - 10
+  - 12
+  - 14
+  - 16
+  movement:
+  - 120
+  - 90
+  - 60
+  - 30
+  default: 1
+  two_handed: 2
+  shield: 1
+  armour:
+    light: 1
+    heavy: 2
+  bundle_size: 3
+  coins_per_slot: 100
+  jewellery: 0
+  category_slots:
+    ammunition: 0
+    magic_rings: 0
+  carrier_cn_per_slot: 100
+  held_containers_fill_hand: false
+skills:
+  page: PB p228
+  general:
+  - id: hear_noise
+    name: Hear noise
+  - id: find_secret_doors
+    name: Find secret doors
+  - id: find_room_traps
+    name: Find room traps
+  - id: detect_construction
+    name: Detect construction tricks
+    granted: true
+  - id: hiding
+    name: Hiding
+    granted: true
+  - id: stealth
+    name: Moving silently
+    granted: true
+  - id: forage
+    name: Foraging
+    granted: true
+  - id: hunt
+    name: Hunting
+    granted: true
+  - id: lore
+    name: Lore
+    granted: true
+  - id: stone_murmurs
+    name: Stone murmurs
+    granted: true
+  - id: detect_magic_by_taste
+    name: Detect magic by taste
+    granted: true
+  base_target: 6
+  floor: 2
+  display: chance
+spell_books:
+  capacity: null
+  known_capped: true
+  weight_cn: 0
+  study:
+    check: int_table
+    failure_scope: source
+    requires_rule: advanced_spell_books
+    language_gate: false
+    from_scrolls: true
+ability_check: null
+rolls:
+  page: PB p222
+  ability_check: roll_under
+  save_naturals: false
+  skill_naturals: false
+encounter_rolls:
+  page: PB p234–235
+  surprised_on: 2
+  initiative_tie: See Old-School Essentials Player's Book (2026 edition), p. 234–235.
+  reaction_dice: 2d6
+  reaction_column: npc_reactions
+  reaction_table:
+  - max: 2
+    result: Attacks
+  - max: 5
+    result: Hostile, may attack
+  - max: 8
+    result: Unsure, confused, cautious
+  - max: 11
+    result: Indifferent, may negotiate
+  - max: null
+    result: Eager, friendly
+research:
+  page: PB p134
+  weeks_per_level: 2
+  gp_per_level: 1000
+  failure:
+    die: 100
+    fail_at_or_below: 15
+  rewrite:
+    weeks_per_level: 1
+    gp_per_level: 1000
+    blank_book_item: null
+    fails: false
+    page: PB p133
+retainer_terms:
+  page: PB p116
+  shares:
+  - half
+  - full
+  - none
+xp_awards:
+  monster_table: true
+  magic_item_xp: true
+turn_clock:
+  rest_every: 6
+  rest_penalty: See Old-School Essentials.
+  check_every: 2
+  check_chance: 1
+  lights:
+  - id: torch
+    name: Torch
+    turns: 6
+  - id: lantern
+    name: Lantern (flask of oil)
+    turns: 24
+deaths_door:
+  page: PB p224
+  dying_from: -3
+  floor: -10
+  each_round: bleed
+  death_chance: 2
+  death_die: 6
+  revival: weakened
+  bind_wounds: true
+subdual:
+  page: PB p241
+  magic_heals_first: false
+  recovery_per_level_per_hour: 0
+training:
+  page: PB p91
+  mentor_cp_per_level: 40000
+  alone_cp_per_level: 10000
+disallowed_gear: null
+movement_display: feet
+misc_gear_cn: 80
+overland: miles
+basic_encumbrance_rows:
+- Unarmoured
+- Light armour
+- Heavy armour
+basic_encumbrance_columns:
+- Without Treasure
+- Carrying Treasure
+literacy:
+  3: illiterate
+  6: basic
+  9: literate
+broken_speech_at: 3
+pinned_rules:
+  skill_expertise: false
+  buy_equipment: true
+  disallowed_gear: false
+  simple_spell_books: false
+title: Dungeon Crawl Character Builder
+subtitle: An unofficial character builder for Old-School Essentials
+notices:
+- Requires Old-School Essentials.
+- Old-School Essentials is a trademark of Necrotic Gnome. The trademark and Old-School Essentials logo
+  are used with permission of Necrotic Gnome, under license. This is an independent product not affiliated
+  with Necrotic Gnome.

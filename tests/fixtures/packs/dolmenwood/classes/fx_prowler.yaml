@@ -1,0 +1,33 @@
+id: fx_prowler
+name: Fixture Prowler
+prime_requisites:
+- DEX
+max_level: 3
+hit_die: 1d4
+weapons_allowed: all
+armor_allowed: []
+shields_allowed: false
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves: {death: 12, wands: 13, paralysis: 14, breath: 15, spells: 16}
+  2:
+    xp_required: 2000
+    thac0: 19
+    saves: {death: 12, wands: 13, paralysis: 14, breath: 15, spells: 16}
+  3:
+    xp_required: 4000
+    thac0: 19
+    saves: {death: 12, wands: 13, paralysis: 14, breath: 15, spells: 16}
+skills:
+  skills:
+  - {id: fx_climb, name: Climb}
+  - {id: fx_listen, name: Listen}
+  - {id: fx_pick_lock, name: Pick Lock}
+  - {id: fx_search, name: Search}
+  targets:
+    1: {fx_climb: 5, fx_listen: 5, fx_pick_lock: 6, fx_search: 6}
+    2: {fx_climb: 4, fx_listen: 5, fx_pick_lock: 5, fx_search: 6}
+    3: {fx_climb: 4, fx_listen: 4, fx_pick_lock: 5, fx_search: 5}
+  expertise: {start: 4, per_level: 2, floor: 2, requires_rule: variable_weapon_damage}  # stand-in for Phase 2's skill_expertise

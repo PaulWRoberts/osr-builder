@@ -1,0 +1,57 @@
+id: ratling
+page: CC5 p4
+name: Ratling
+source: carcass_crawler_5
+ability_requirements:
+  CON: 9
+ability_modifiers:
+  CHA: -1
+  DEX: 1
+infravision: 60
+languages:
+- common
+allowed_classes:
+- acrobat
+- assassin
+- fighter
+- illusionist
+- thief
+class_level_caps:
+  acrobat: 8
+  assassin: 7
+  fighter: 6
+  illusionist: 6
+  thief: 8
+features:
+- id: ability_modifiers
+  name: Ability Modifiers
+  text: See Carcass Crawler Issue 5, p. 4.
+- id: awareness
+  name: Awareness
+  text: See Carcass Crawler Issue 5, p. 4.
+  mechanical:
+    surprised_only_on: 1
+- id: detect_poison
+  name: Detect Poison
+  text: See Carcass Crawler Issue 5, p. 4.
+  mechanical:
+    detect_poison_pct: 25
+- id: infravision
+  name: Infravision
+  text: See Carcass Crawler Issue 5, p. 4.
+  mechanical:
+    infravision_feet: 60
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Carcass Crawler Issue 5, p. 4.
+  mechanical:
+    chance_in_6: 2
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+- id: prehensile_tail
+  name: Prehensile Tail
+  text: See Carcass Crawler Issue 5, p. 4.
+  mechanical:
+    tail_carry_coins: 50

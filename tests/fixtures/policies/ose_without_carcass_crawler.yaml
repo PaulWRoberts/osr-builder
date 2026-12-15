@@ -1,0 +1,30 @@
+# What of this pack may be shown to people without full access, and published.
+# Read only by aose/data/public.py (the sanitizer); the loader ignores it.
+# Never exported: it names the private sources.
+# (Test fixture: the policy before every Necrotic Gnome source was made
+# public, used by tests/restricted.py.)
+#
+# Fail closed: everything is `closed` unless tagged otherwise, so only names,
+# numbers, ids and other short strings survive; longer text becomes a pointer
+# to the book. Entries from a private source are removed with every reference
+# to their ids.
+public: true
+default_license: closed
+private_sources: [carcass_crawler_1, carcass_crawler_2, carcass_crawler_3,
+                  carcass_crawler_4, carcass_crawler_5, carcass_crawler_6]
+# A `page:` naming one of these books marks its entry as from that source.
+page_prefixes: {CC1: carcass_crawler_1, CC2: carcass_crawler_2, CC3: carcass_crawler_3,
+                CC4: carcass_crawler_4, CC5: carcass_crawler_5, CC6: carcass_crawler_6}
+# The public books' page prefixes, for pointers ("See <title>, p. 54.").
+page_books:
+  PB: Old-School Essentials Player's Book
+  RB: Old-School Essentials Referee's Book
+  DG: Old-School Essentials Demonic Grimoire
+# Blocks with no `source:` of their own: file, or file#key.
+blocks:
+  quick_equipment.yaml: carcass_crawler_2
+  materials.yaml#price_table: carcass_crawler_5
+  game.yaml#slot_encumbrance: carcass_crawler_2
+# Mappings whose keys only look like removed ids.
+prune_exempt:
+  - strongholds.yaml#constants.town_discount

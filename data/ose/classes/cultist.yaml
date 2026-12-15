@@ -1,0 +1,267 @@
+id: cultist
+name: Cultist
+page: DG p120
+source: ose_demonic_grimoire
+prime_requisites:
+- WIS
+ability_requirements: {}
+max_level: 14
+hit_die: 1d4
+advanced_hit_die: 1d6
+name_level: 9
+hp_after_name_level: 1
+weapons_allowed:
+- dagger
+- garotte
+- staff
+armor_allowed:
+- leather
+shields_allowed: false
+allowed_alignments:
+- chaos
+spell_lists:
+- cleric
+research:
+  page: DG p120
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+    spell_slots:
+      1: 1
+  2:
+    xp_required: 1750
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+    spell_slots:
+      1: 2
+  3:
+    xp_required: 3500
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+    spell_slots:
+      1: 2
+      2: 1
+  4:
+    xp_required: 7000
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+    spell_slots:
+      1: 2
+      2: 2
+  5:
+    xp_required: 14000
+    thac0: 17
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 11
+      breath: 14
+      spells: 12
+    spell_slots:
+      1: 2
+      2: 2
+      3: 1
+      4: 1
+  6:
+    xp_required: 30000
+    thac0: 17
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 11
+      breath: 14
+      spells: 12
+    spell_slots:
+      1: 2
+      2: 2
+      3: 2
+      4: 1
+      5: 1
+  7:
+    xp_required: 60000
+    thac0: 17
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 11
+      breath: 14
+      spells: 12
+    spell_slots:
+      1: 3
+      2: 3
+      3: 2
+      4: 2
+      5: 1
+  8:
+    xp_required: 120000
+    thac0: 17
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 11
+      breath: 14
+      spells: 12
+    spell_slots:
+      1: 3
+      2: 3
+      3: 3
+      4: 2
+      5: 2
+  9:
+    xp_required: 230000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 8
+      breath: 11
+      spells: 8
+    spell_slots:
+      1: 4
+      2: 4
+      3: 3
+      4: 3
+      5: 2
+  10:
+    xp_required: 340000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 8
+      breath: 11
+      spells: 8
+    spell_slots:
+      1: 4
+      2: 4
+      3: 4
+      4: 3
+      5: 3
+  11:
+    xp_required: 450000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 8
+      breath: 11
+      spells: 8
+    spell_slots:
+      1: 5
+      2: 5
+      3: 4
+      4: 4
+      5: 3
+  12:
+    xp_required: 560000
+    thac0: 14
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 8
+      breath: 11
+      spells: 8
+    spell_slots:
+      1: 5
+      2: 5
+      3: 5
+      4: 4
+      5: 4
+  13:
+    xp_required: 670000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 6
+      breath: 9
+      spells: 6
+    spell_slots:
+      1: 6
+      2: 5
+      3: 5
+      4: 5
+      5: 4
+  14:
+    xp_required: 780000
+    thac0: 12
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 6
+      breath: 9
+      spells: 6
+    spell_slots:
+      1: 6
+      2: 6
+      3: 5
+      4: 5
+      5: 5
+features:
+- id: alignment
+  name: Alignment
+  text: See Old-School Essentials Demonic Grimoire, p. 120.
+  gained_at_level: 1
+- id: back_stab
+  name: Back-Stab
+  text: See Old-School Essentials Demonic Grimoire, p. 120.
+  rule_text:
+    increasing_backstab_damage: See Old-School Essentials Demonic Grimoire, p. 120.
+  gained_at_level: 1
+- id: commanding_evil
+  name: Commanding Evil
+  text: See Old-School Essentials Demonic Grimoire, p. 120.
+  gained_at_level: 1
+- id: divine_magic
+  name: Divine Magic
+  text: See Old-School Essentials Demonic Grimoire, p. 120.
+  gained_at_level: 1
+- id: ritual_magic
+  name: Ritual Magic
+  text: See Old-School Essentials Demonic Grimoire, p. 120.
+  gained_at_level: 1
+- id: stealth
+  name: Stealth
+  text: See Old-School Essentials Demonic Grimoire, p. 120.
+  gained_at_level: 1
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Old-School Essentials Demonic Grimoire, p. 120.
+  gained_at_level: 9
+  stronghold:
+    price_factor: 0.5
+    price_condition: in favour with their deity
+- id: cultist_commanding_evil
+  name: Cultist Commanding Evil
+  text: See Old-School Essentials Demonic Grimoire, p. 120.
+  gained_at_level: 1
+- id: commanding_table_results
+  name: Commanding Table Results
+  text: See Old-School Essentials Demonic Grimoire, p. 120.
+  gained_at_level: 1
+- id: weapons
+  name: Weapons
+  text: See Old-School Essentials Demonic Grimoire, p. 120.
+  gained_at_level: 1

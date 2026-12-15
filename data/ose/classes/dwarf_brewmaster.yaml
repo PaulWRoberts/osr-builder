@@ -1,0 +1,191 @@
+id: dwarf_brewmaster
+page: CC6 p4
+name: Dwarf Brewmaster
+source: carcass_crawler_6
+prime_requisites:
+- CON
+- STR
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - CON: 13
+  - STR: 13
+- bonus_pct: 10
+  any_of:
+  - CON: 16
+    STR: 16
+ability_requirements:
+  CON: 9
+max_level: 10
+hit_die: 1d8
+name_level: 9
+hp_after_name_level: 3
+weapons_allowed:
+- battle_axe
+- dagger
+- hand_axe
+- mace
+- short_sword
+- war_hammer
+armor_allowed:
+- leather_armor
+- chain_mail
+shields_allowed: true
+race_locked: dwarf
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  2:
+    xp_required: 2500
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  3:
+    xp_required: 5000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  4:
+    xp_required: 10000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  5:
+    xp_required: 18500
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  6:
+    xp_required: 37000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  7:
+    xp_required: 85000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+  8:
+    xp_required: 140000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+  9:
+    xp_required: 270000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+  10:
+    xp_required: 400000
+    thac0: 12
+    saves:
+      death: 2
+      wands: 3
+      paralysis: 4
+      breath: 4
+      spells: 6
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Carcass Crawler Issue 6, p. 4.
+  gained_at_level: 1
+- id: brewing
+  name: Brewing
+  text: See Carcass Crawler Issue 6, p. 4.
+  gained_at_level: 1
+- id: specialty_brew_effects
+  name: Specialty Brew Effects
+  text: See Carcass Crawler Issue 6, p. 4.
+  gained_at_level: 1
+- id: drunken_fighting
+  name: Drunken Fighting
+  text: See Carcass Crawler Issue 6, p. 4.
+  gained_at_level: 1
+  state:
+    id: drunk
+    name: Drunk
+    bonus_hp:
+      1: 1d4
+      4: 2d4
+      8: 3d4
+    clears_on_rest: true
+  granted_modifiers:
+  - target: damage
+    op: add
+    condition: melee
+    scale:
+      by: level
+      table:
+        1: 1
+        4: 2
+        8: 3
+  - target: attack
+    op: add
+    value: -1
+  - target: save:all
+    op: add
+    value: -1
+- id: infravision
+  name: Infravision
+  text: See Carcass Crawler Issue 6, p. 4.
+  gained_at_level: 1
+- id: ingested_poison_resistance
+  name: Ingested Poison Resistance
+  text: See Carcass Crawler Issue 6, p. 4.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: save:vs:ingested_poisons
+    op: add
+    value: 2
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Carcass Crawler Issue 6, p. 4.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Carcass Crawler Issue 6, p. 4.
+  gained_at_level: 9
+  stronghold: {}

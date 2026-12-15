@@ -1,0 +1,378 @@
+- id: battle_axe
+  item_type: weapon
+  name: Battle Axe
+  page: PB p98
+  category: weapons
+  cost_gp: 7
+  weight_cn: 50
+  damage:
+    variable: 1d8
+  qualities:
+  - melee
+  - slow
+  - two_handed
+  groups:
+  - axe
+- id: club
+  item_type: weapon
+  name: Club
+  page: PB p98
+  category: weapons
+  cost_gp: 3
+  weight_cn: 50
+  damage:
+    variable: 1d4
+  qualities:
+  - blunt
+  - melee
+- id: crossbow
+  item_type: weapon
+  name: Crossbow
+  page: PB p98
+  category: weapons
+  cost_gp: 30
+  weight_cn: 50
+  qualities:
+  - reload
+  - slow
+  - two_handed
+  - missile:
+    - 80
+    - 160
+    - 240
+  accepts_ammo:
+  - crossbow_bolt
+- id: dagger
+  item_type: weapon
+  name: Dagger
+  page: PB p98
+  category: weapons
+  cost_gp: 3
+  weight_cn: 10
+  damage:
+    variable: 1d4
+  qualities:
+  - melee
+  - missile:
+    - 10
+    - 20
+    - 30
+- id: hand_axe
+  item_type: weapon
+  name: Hand Axe
+  page: PB p98
+  category: weapons
+  cost_gp: 4
+  weight_cn: 30
+  qualities:
+  - melee
+  - missile:
+    - 10
+    - 20
+    - 30
+  groups:
+  - axe
+- id: javelin
+  item_type: weapon
+  name: Javelin
+  page: PB p98
+  category: weapons
+  cost_gp: 1
+  weight_cn: 20
+  damage:
+    variable: 1d4
+  qualities:
+  - missile:
+    - 30
+    - 60
+    - 90
+- id: lance
+  item_type: weapon
+  name: Lance
+  page: PB p98
+  category: weapons
+  cost_gp: 5
+  weight_cn: 120
+  qualities:
+  - charge
+  - melee
+- id: long_bow
+  item_type: weapon
+  name: Long Bow
+  page: PB p98
+  category: weapons
+  cost_gp: 40
+  weight_cn: 30
+  qualities:
+  - two_handed
+  - missile:
+    - 70
+    - 140
+    - 210
+  groups:
+  - bow
+  accepts_ammo:
+  - arrow
+- id: mace
+  item_type: weapon
+  name: Mace
+  page: PB p98
+  category: weapons
+  cost_gp: 5
+  weight_cn: 30
+  qualities:
+  - blunt
+  - melee
+- id: polearm
+  item_type: weapon
+  name: Pole-arm
+  page: PB p98
+  category: weapons
+  cost_gp: 7
+  weight_cn: 150
+  damage:
+    variable: 1d10
+  qualities:
+  - brace
+  - melee
+  - slow
+  - two_handed
+- id: short_bow
+  item_type: weapon
+  name: Short Bow
+  page: PB p98
+  category: weapons
+  cost_gp: 25
+  weight_cn: 30
+  qualities:
+  - two_handed
+  - missile:
+    - 50
+    - 100
+    - 150
+  groups:
+  - bow
+  accepts_ammo:
+  - arrow
+- id: short_sword
+  item_type: weapon
+  name: Short Sword
+  page: PB p98
+  category: weapons
+  cost_gp: 7
+  weight_cn: 30
+  qualities:
+  - melee
+  groups:
+  - sword
+- id: sling
+  item_type: weapon
+  name: Sling
+  page: PB p98
+  category: weapons
+  cost_gp: 2
+  weight_cn: 20
+  damage:
+    variable: 1d4
+  qualities:
+  - blunt
+  - missile:
+    - 40
+    - 80
+    - 160
+  accepts_ammo:
+  - sling_stone
+- id: spear
+  item_type: weapon
+  name: Spear
+  page: PB p98
+  category: weapons
+  cost_gp: 4
+  weight_cn: 30
+  qualities:
+  - brace
+  - melee
+  - missile:
+    - 20
+    - 40
+    - 60
+- id: staff
+  item_type: weapon
+  name: Staff
+  page: PB p98
+  category: weapons
+  cost_gp: 2
+  weight_cn: 40
+  damage:
+    variable: 1d4
+  qualities:
+  - blunt
+  - melee
+  - slow
+  - two_handed
+- id: sword
+  item_type: weapon
+  name: Sword
+  page: PB p98
+  category: weapons
+  cost_gp: 10
+  weight_cn: 60
+  damage:
+    variable: 1d8
+  qualities:
+  - melee
+  groups:
+  - sword
+- id: two_handed_sword
+  item_type: weapon
+  name: Two-Handed Sword
+  page: PB p98
+  category: weapons
+  cost_gp: 15
+  weight_cn: 150
+  damage:
+    variable: 1d10
+  qualities:
+  - melee
+  - slow
+  - two_handed
+  groups:
+  - sword
+- id: war_hammer
+  item_type: weapon
+  name: War Hammer
+  page: PB p98
+  category: weapons
+  cost_gp: 5
+  weight_cn: 30
+  qualities:
+  - blunt
+  - melee
+- id: trident
+  item_type: weapon
+  name: Trident
+  page: PB p98
+  category: weapons
+  cost_gp: 5
+  weight_cn: 50
+  qualities:
+  - melee
+  groups:
+  - trident
+- id: bastard_sword
+  page: CC3 p22
+  item_type: weapon
+  name: Bastard Sword
+  category: weapons
+  cost_gp: 15
+  weight_cn: 80
+  damage:
+    variable: 1d6+1
+  qualities:
+  - melee
+  - versatile: 1d8+1
+  groups:
+  - sword
+  source: carcass_crawler_3
+- id: blackjack
+  page: CC3 p22
+  item_type: weapon
+  name: Blackjack
+  category: weapons
+  cost_gp: 1
+  weight_cn: 10
+  damage:
+    variable: 1d2
+  qualities:
+  - blunt
+  - knock_out
+  - melee
+  - stealth
+  source: carcass_crawler_3
+- id: blowgun
+  page: CC3 p22
+  item_type: weapon
+  name: Blowgun
+  category: weapons
+  cost_gp: 3
+  weight_cn: 5
+  damage:
+    default: ''
+    variable: ''
+  qualities:
+  - missile:
+    - 10
+    - 20
+    - 30
+  accepts_ammo:
+  - blowgun_dart
+  source: carcass_crawler_3
+- id: bolas
+  page: CC3 p22
+  item_type: weapon
+  name: Bolas
+  category: weapons
+  cost_gp: 5
+  weight_cn: 40
+  damage:
+    variable: 1d2
+  qualities:
+  - blunt
+  - entangle
+  - missile:
+    - 20
+    - 40
+    - 60
+  source: carcass_crawler_3
+- id: garotte
+  page: CC3 p22
+  item_type: weapon
+  name: Garotte
+  category: weapons
+  cost_gp: 1
+  weight_cn: 5
+  damage:
+    variable: 1d4
+  qualities:
+  - melee
+  - stealth
+  - strangle
+  - two_handed
+  source: carcass_crawler_3
+  additional_sources:
+  - ose_demonic_grimoire
+  description: See Carcass Crawler Issue 3, p. 22.
+- id: net
+  page: CC3 p22
+  item_type: weapon
+  name: Net
+  category: weapons
+  cost_gp: 5
+  weight_cn: 100
+  damage:
+    default: ''
+    variable: ''
+  qualities:
+  - blunt
+  - entangle
+  - missile:
+    - 10
+    - 20
+    - 30
+  source: carcass_crawler_3
+- id: whip
+  page: CC3 p22
+  item_type: weapon
+  name: Whip
+  category: weapons
+  cost_gp: 10
+  weight_cn: 50
+  damage:
+    variable: 1d2
+  qualities:
+  - entangle
+  - melee
+  source: carcass_crawler_3
+  additional_sources:
+  - ose_demonic_grimoire
+  description: See Carcass Crawler Issue 3, p. 22.

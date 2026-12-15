@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{{ product.title if product else 'OSE Character Builder' }}{% endblock %}</title>
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/static/sheaf/components.css">
+    <link rel="stylesheet" href="/static/sheaf/tokens.css">
+    <link rel="stylesheet" href="/static/sheaf/chrome.css">
+    <link rel="stylesheet" href="/static/sheaf/parts.css">
+    <link rel="stylesheet" href="/static/sheaf/sheet.css">
+    <link rel="stylesheet" href="/static/sheaf/pages.css">
+    {% block head %}{% endblock %}
+</head>
+<body>
+    <div class="glow" aria-hidden="true"></div>
+    {% set session_uid = request.scope.get("session", {}).get("uid") %}
+    {% set session_name = session_username(request) if session_uid and session_username is defined else None %}
+    {% macro plaque_links() %}
+        <a href="/">Characters</a>
+        {# campaigns exist only when hosted (signed in); never a dead link locally #}
+        {% if session_uid %}<a href="/campaigns">Campaigns</a>{% endif %}
+        <a href="/settings">Settings</a>
+        {% if session_uid %}<a href="/logout" class="logout-link">Sign out{% if session_name %} <span class="who">({{ session_name }})</span>{% endif %}</a>{% endif %}
+    {% endmacro %}
+    <header class="plaque">
+        <a class="brass" href="/">{{ product.title if product else 'OSE Character Builder' }}</a>
+        <nav>
+            {{ plaque_links() }}
+            <details class="menu"><summary aria-label="Menu"><span class="burger" aria-hidden="true"></span></summary><div class="menu-list parch">{{ plaque_links() }}</div></details>
+        </nav>
+    </header>
+    <div class="page-lay{% block lay_class %}{% endblock %}">
+        <div class="page-paper lay" aria-hidden="true"><div class="parch"></div></div>
+        <main class="page">
+            {% block content %}{% endblock %}
+        </main>
+    </div>
+    <footer class="credits">
+        Fonts: Uncial Antiqua, IM Fell English, Alegreya (SIL OFL) · Icons: <a href="https://game-icons.net">game-icons.net</a>
+        by Lorc &amp; Delapouite (CC BY 3.0) · Desk: Poly Haven (CC0)
+        {% if product %}{% for notice in product.notices %}<p class="notice">{{ notice }}</p>{% endfor %}{% endif %}
+    </footer>
+    {% block scripts %}{% endblock %}
+</body>
+</html>

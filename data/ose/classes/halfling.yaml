@@ -1,0 +1,163 @@
+id: halfling
+name: Halfling
+page: PB p82
+prime_requisites:
+- DEX
+- STR
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - DEX: 13
+  - STR: 13
+- bonus_pct: 10
+  any_of:
+  - DEX: 13
+    STR: 13
+ability_requirements:
+  CON: 9
+  DEX: 9
+max_level: 8
+hit_die: 1d6
+name_level: 8
+hp_after_name_level: 1
+weapons_allowed:
+- any appropriate to size
+weapons_barred:
+- long_bow
+- two_handed_sword
+armor_allowed:
+- any appropriate to size
+shields_allowed: true
+race_locked: halfling
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  2:
+    xp_required: 2000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  3:
+    xp_required: 4000
+    thac0: 19
+    saves:
+      death: 8
+      wands: 9
+      paralysis: 10
+      breath: 13
+      spells: 12
+  4:
+    xp_required: 8000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  5:
+    xp_required: 16000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  6:
+    xp_required: 32000
+    thac0: 17
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 8
+      breath: 10
+      spells: 10
+  7:
+    xp_required: 64000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+  8:
+    xp_required: 120000
+    thac0: 14
+    saves:
+      death: 4
+      wands: 5
+      paralysis: 6
+      breath: 7
+      spells: 8
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Old-School Essentials Player's Book (2026 edition), p. 82.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 82.
+  gained_at_level: 1
+- id: defensive_bonus
+  name: Defensive Bonus
+  text: See Old-School Essentials Player's Book (2026 edition), p. 82.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: ac
+    op: add
+    value: 2
+    condition: large_attacker
+- id: hiding
+  name: Hiding
+  text: See Old-School Essentials Player's Book (2026 edition), p. 82.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:hiding
+    op: set_max
+    value: 5
+    condition: in_dungeons
+- id: initiative_bonus_optional_rule
+  name: Initiative Bonus (Optional Rule)
+  text: See Old-School Essentials Player's Book (2026 edition), p. 82.
+  gained_at_level: 1
+  mechanical:
+    requires_rule: individual_initiative
+  granted_modifiers:
+  - target: initiative
+    op: add
+    value: 1
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Old-School Essentials Player's Book (2026 edition), p. 82.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+- id: missile_attack_bonus
+  name: Missile Attack Bonus
+  text: See Old-School Essentials Player's Book (2026 edition), p. 82.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: attack
+    op: add
+    value: 1
+    condition: ranged
+- id: stronghold
+  name: Stronghold
+  text: See Old-School Essentials Player's Book (2026 edition), p. 82.
+  gained_at_level: 1
+  stronghold: {}

@@ -1,0 +1,42 @@
+id: changeling
+page: CC5 p6
+name: Changeling
+source: carcass_crawler_5
+ability_requirements:
+  INT: 9
+ability_modifiers:
+  CON: -1
+  CHA: 1
+languages:
+- common
+- doppelganger
+allowed_classes:
+- acrobat
+- assassin
+- fighter
+- illusionist
+- magic_user
+- thief
+class_level_caps:
+  acrobat: 8
+  assassin: 10
+  fighter: 6
+  illusionist: 9
+  magic_user: 7
+  thief: 9
+features:
+- id: ability_modifiers
+  name: Ability Modifiers
+  text: See Carcass Crawler Issue 5, p. 6.
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Carcass Crawler Issue 5, p. 6.
+  mechanical:
+    chance_in_6: 2
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+- id: shape_stealing
+  name: Shape-Stealing
+  text: See Carcass Crawler Issue 5, p. 6.

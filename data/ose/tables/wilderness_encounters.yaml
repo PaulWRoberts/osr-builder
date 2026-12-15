@@ -1,0 +1,4946 @@
+- id: ose_wilderness_1_dragon
+  name: 'Wilderness Sub-Table 1: Dragon'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p140
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Chimera
+    monster: chimera
+  - roll: 2
+    text: Dragon, Black
+    monster: black_dragon
+  - roll: 3
+    text: Dragon, Blue
+    monster: blue_dragon
+  - roll: 4
+    text: Dragon, Brass
+    monster: brass_dragon
+  - roll: 5
+    text: Dragon, Bronze
+    monster: bronze_dragon
+  - roll: 6
+    text: Dragon, Copper
+    monster: copper_dragon
+  - roll: 7
+    text: Dragon, Gold
+    monster: gold_dragon
+  - roll: 8
+    text: Dragon, Green
+    monster: green_dragon
+  - roll: 9
+    text: Dragon, Red
+    monster: red_dragon
+  - roll: 10
+    text: Dragon, Silver
+    monster: silver_dragon
+  - roll: 11
+    text: Dragon, White
+    monster: white_dragon
+  - roll: 12
+    text: Hydra (or Sea Hydra)
+    monster: hydra
+  - roll: 13
+    text: Hydra (or Sea Hydra)
+    monster: hydra
+  - roll: 14
+    text: Pseudo-Dragon
+    monster: pseudo_dragon
+  - roll: 15
+    text: Wyvern
+    monster: wyvern
+  - roll: 16
+    text: Amphisbaena
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+    monster: amphisbaena
+  - roll: 17
+    text: Basilisk
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+    monster: basilisk
+  - roll: 18
+    text: Dragonne
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+    monster: dragonne
+  - roll: 19
+    text: Lizard, Flame
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+    monster: flame_lizard
+  - roll: 20
+    text: Salamander
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+  wilderness: true
+- id: ose_wilderness_1_flyer
+  name: 'Wilderness Sub-Table 1: Flyer'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p140
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Cockatrice
+    monster: cockatrice
+  - roll: 2
+    text: Couatl
+    monster: couatl
+  - roll: 3
+    text: Gargoyle
+    monster: gargoyle
+  - roll: 4
+    text: Griffon
+    monster: griffon
+  - roll: 5
+    text: Hawk, Giant
+    monster: giant_hawk
+  - roll: 6
+    text: Hippogriff
+    monster: hippogriff
+  - roll: 7
+    text: Killer Bee
+    monster: killer_bee
+  - roll: 8
+    text: Mantis, Giant
+    monster: mantis_giant
+  - roll: 9
+    text: Nightmare
+    monster: nightmare
+  - roll: 10
+    text: Pegasus
+    monster: pegasus
+  - roll: 11
+    text: Peryton
+    monster: peryton
+  - roll: 12
+    text: Phoenix
+    monster: phoenix
+  - roll: 13
+    text: Pixie
+    monster: pixie
+  - roll: 14
+    text: Pseudo-Dragon
+    monster: pseudo_dragon
+  - roll: 15
+    text: Robber Fly
+    monster: robber_fly
+  - roll: 16
+    text: Roc, Small
+    monster: small_roc
+  - roll: 17
+    text: Sphinx
+    monster: sphinx
+  - roll: 18
+    text: Sprite
+    monster: sprite
+  - roll: 19
+    text: Stirge
+    monster: stirge
+  - roll: 20
+    text: Wasp, Giant
+    monster: wasp_giant
+  wilderness: true
+- id: ose_wilderness_1_insect
+  name: 'Wilderness Sub-Table 1: Insect'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p140
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Ankheg
+    monster: ankheg
+  - roll: 2
+    text: Beetle, Fire
+    monster: fire_beetle
+  - roll: 3
+    text: Beetle, Oil
+    monster: oil_beetle
+  - roll: 4
+    text: Beetle, Tiger
+    monster: tiger_beetle
+  - roll: 5
+    text: Centipede, Giant
+    monster: centipede_giant
+  - roll: 6
+    text: Driver Ant
+    monster: driver_ant
+  - roll: 7
+    text: Driver Ant
+    monster: driver_ant
+  - roll: 8
+    text: Flail Snail
+    monster: flail_snail
+  - roll: 9
+    text: Killer Bee
+    monster: killer_bee
+  - roll: 10
+    text: Mantis, Giant
+    monster: mantis_giant
+  - roll: 11
+    text: Rhagodessa
+    monster: rhagodessa
+  - roll: 12
+    text: Robber Fly
+    monster: robber_fly
+  - roll: 13
+    text: Rot Grub
+    monster: rot_grub
+  - roll: 14
+    text: Scorpion, Giant
+    monster: scorpion_giant
+  - roll: 15
+    text: Slug, Giant
+    monster: slug_giant
+  - roll: 16
+    text: Spider, Black Widow
+    monster: black_widow
+  - roll: 17
+    text: Spider, Crab
+    monster: crab_spider
+  - roll: 18
+    text: Spider, Phase
+    monster: phase_spider
+  - roll: 19
+    text: Spider, Tarantella
+    monster: tarantella
+  - roll: 20
+    text: Wasp, Giant
+    monster: wasp_giant
+  wilderness: true
+- id: ose_wilderness_2_prehistoric_animal
+  name: 'Wilderness Sub-Table 2: Prehistoric Animal'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p141
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Bear, Cave
+    monster: cave_bear
+  - roll: 2
+    text: Bear, Cave
+    monster: cave_bear
+  - roll: 3
+    text: Cat, Sabre-Toothed
+    monster: sabre_toothed_tiger
+  - roll: 4
+    text: Cat, Sabre-Toothed
+    monster: sabre_toothed_tiger
+  - roll: 5
+    text: Crocodile, Giant
+    monster: giant_crocodile
+  - roll: 6
+    text: Crocodile, Giant
+    monster: giant_crocodile
+  - roll: 7
+    text: Gorilla
+    monster: gorilla
+  - roll: 8
+    text: Hippo, Behemoth
+    monster: behemoth_hippopotamus
+  - roll: 9
+    text: Mastodon
+    monster: mastodon
+  - roll: 10
+    text: Pterosaur, Pteranodon
+    monster: pteranodon
+  - roll: 11
+    text: Pterosaur, Pterodactyl
+    monster: pterodactyl
+  - roll: 12
+    text: Rhino, Woolly
+    monster: woolly_rhinoceros
+  - roll: 13
+    text: Rhino, Woolly
+    monster: woolly_rhinoceros
+  - roll: 14
+    text: Snake, Pit Viper
+    monster: pit_viper
+  - roll: 15
+    text: Stegosaurus
+    monster: stegosaurus
+  - roll: 16
+    text: Titanothere
+    monster: titanothere
+  - roll: 17
+    text: Triceratops
+    monster: triceratops
+  - roll: 18
+    text: Tyrannosaurus Rex
+    monster: tyrannosaurus_rex
+  - roll: 19
+    text: Wolf, Dire
+    monster: dire_wolf
+  - roll: 20
+    text: Yeti
+    monster: yeti
+  wilderness: true
+- id: ose_wilderness_2_undead
+  name: 'Wilderness Sub-Table 2: Undead'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p141
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Banshee
+    monster: banshee
+  - roll: 2
+    text: Coffer Wight
+    monster: coffer_wight
+  - roll: 3
+    text: Coffer Wight
+    monster: coffer_wight
+  - roll: 4
+    text: Ghast
+    monster: ghast
+  - roll: 5
+    text: Ghost
+    monster: ghost
+  - roll: 6
+    text: Ghost
+    monster: ghost
+  - roll: 7
+    text: Ghoul
+    monster: ghoul
+  - roll: 8
+    text: Ghoul
+    monster: ghoul
+  - roll: 9
+    text: Mummy
+    monster: mummy
+  - roll: 10
+    text: Necrophidius
+    monster: necrophidius
+  - roll: 11
+    text: Poltergeist
+    monster: poltergeist
+  - roll: 12
+    text: Revenant
+    monster: revenant
+  - roll: 13
+    text: Skeleton
+    monster: skeleton
+  - roll: 14
+    text: Skeleton
+    monster: skeleton
+  - roll: 15
+    text: Spectre
+    monster: spectre
+  - roll: 16
+    text: Vampire
+    monster: vampire
+  - roll: 17
+    text: Wight
+    monster: wight
+  - roll: 18
+    text: Wraith
+    monster: wraith
+  - roll: 19
+    text: Zombie
+    monster: zombie
+  - roll: 20
+    text: Zombie
+    monster: zombie
+  wilderness: true
+- id: ose_wilderness_2_unusual
+  name: 'Wilderness Sub-Table 2: Unusual'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p141
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Basilisk
+    monster: basilisk
+  - roll: 2
+    text: Blink Dog
+    monster: blink_dog
+  - roll: 3
+    text: Bulette
+    monster: bulette
+  - roll: 4
+    text: Catoblepas
+    monster: catoblepas
+  - roll: 5
+    text: Centaur
+    monster: centaur
+  - roll: 6
+    text: Gorgon
+    monster: gorgon
+  - roll: 7
+    text: Jackalwere
+    monster: jackalwere
+  - roll: 8
+    text: Lamia
+    monster: lamia
+  - roll: 9
+    text: Leucrocotta
+    monster: leucrocotta
+  - roll: 10
+    text: Lycanthrope, Werebear
+    monster: werebear
+  - roll: 11
+    text: Lycanthrope, Wereboar
+    monster: wereboar
+  - roll: 12
+    text: Lycanthrope, Wererat
+    monster: wererat
+  - roll: 13
+    text: Lycanthrope, Weretiger
+    monster: weretiger
+  - roll: 14
+    text: Lycanthrope, Werewolf
+    monster: werewolf
+  - roll: 15
+    text: Medusa
+    monster: medusa
+  - roll: 16
+    text: Otyugh
+    monster: otyugh
+  - roll: 17
+    text: Roper
+    monster: roper
+  - roll: 18
+    text: Shambling Mound
+    monster: shambling_mound
+  - roll: 19
+    text: Treant
+    monster: treant
+  - roll: 20
+    text: Warp Beast
+    monster: warp_beast
+  wilderness: true
+- id: ose_wilderness_b_animal
+  name: 'Wilderness Sub-Table B: Broken, Hills, Mountains: Animal'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p141
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Ape, White
+    monster: ape_white
+  - roll: 2
+    text: Ape, White
+    monster: ape_white
+  - roll: 3
+    text: Bear, Cave
+    monster: cave_bear
+  - roll: 4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 141.
+    monster: mountain_lion
+  - roll: 5
+    text: Dog, Wild
+    monster: wild_dog
+  - roll: 6
+    text: Dragonne
+    monster: dragonne
+  - roll: 7
+    text: Gorilla
+    monster: gorilla
+  - roll: 8
+    text: Hawk
+    monster: normal_hawk
+  - roll: 9
+    text: Herd Animal
+  - roll: 10
+    text: Lizard, Flame
+    monster: flame_lizard
+  - roll: 11
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 141.
+    monster: subterranean_lizard
+  - roll: 12
+    text: Mule
+    monster: mule
+  - roll: 13
+    text: Rock Baboon
+    monster: rock_baboon
+  - roll: 14
+    text: Snake, Pit Viper
+    monster: pit_viper
+  - roll: 15
+    text: Snake, Rattler
+    monster: giant_rattler
+  - roll: 16
+    text: Spider, Phase
+    monster: phase_spider
+  - roll: 17
+    text: Wasp, Giant
+    monster: wasp_giant
+  - roll: 18
+    text: Wolf
+    monster: normal_wolf
+  - roll: 19
+    text: Wolf, Dire
+    monster: dire_wolf
+  - roll: 20
+    text: Wolf, Winter
+    monster: winter_wolf
+  wilderness: true
+- id: ose_wilderness_b_human
+  name: 'Wilderness Sub-Table B: Broken, Hills, Mountains: Human'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p141
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Bandit
+    monster: bandit
+  - roll: 2
+    text: Bandit
+    monster: bandit
+  - roll: 3
+    text: Berserker
+    monster: berserker
+  - roll: 4
+    text: Berserker
+    monster: berserker
+  - roll: 5
+    text: Berserker
+    monster: berserker
+  - roll: 6
+    text: Brigand
+    monster: brigand
+  - roll: 7
+    text: Brigand
+    monster: brigand
+  - roll: 8
+    text: Brigand
+    monster: brigand
+  - roll: 9
+    text: Expert Adventurers
+  - roll: 10
+    text: Expert Adventurers
+  - roll: 11
+    text: High-Level Cleric
+  - roll: 12
+    text: High-Level Fighter
+  - roll: 13
+    text: High-Level Fighter
+  - roll: 14
+    text: High-Level MU
+  - roll: 15
+    text: High-Level MU
+  - roll: 16
+    text: Merchant
+    monster: merchant
+  - roll: 17
+    text: Merchant
+    monster: merchant
+  - roll: 18
+    text: Neanderthal
+    monster: neanderthal_caveman
+  - roll: 19
+    text: Neanderthal
+    monster: neanderthal_caveman
+  - roll: 20
+    text: Neanderthal
+    monster: neanderthal_caveman
+  wilderness: true
+- id: ose_wilderness_b_humanoid
+  name: 'Wilderness Sub-Table B: Broken, Hills, Mountains: Humanoid'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p141
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Dwarf
+    monster: dwarf
+  - roll: 2
+    text: Ettin
+    monster: ettin
+  - roll: 3
+    text: Giant, Cloud
+    monster: cloud_giant
+  - roll: 4
+    text: Giant, Frost
+    monster: frost_giant
+  - roll: 5
+    text: Giant, Hill
+    monster: hill_giant
+  - roll: 6
+    text: Giant, Stone
+    monster: stone_giant
+  - roll: 7
+    text: Giant, Storm
+    monster: storm_giant
+  - roll: 8
+    text: Gnome
+    monster: gnome
+  - roll: 9
+    text: Goblin
+    monster: goblin
+  - roll: 10
+    text: Hag, Black
+    monster: black_hag
+  - roll: 11
+    text: Jackalwere
+    monster: jackalwere
+  - roll: 12
+    text: Kobold
+    monster: kobold
+  - roll: 13
+    text: Mutoid
+    monster: mutoid
+  - roll: 14
+    text: Orc
+    monster: orc
+  - roll: 15
+    text: Scorpionoid
+    monster: scorpionoid
+  - roll: 16
+    text: Svirfneblin
+    monster: svirfneblin
+  - roll: 17
+    text: Titan
+    monster: titan
+  - roll: 18
+    text: Troglodyte
+    monster: troglodyte
+  - roll: 19
+    text: Troll
+    monster: troll
+  - roll: 20
+    text: Yeti
+    monster: yeti
+  wilderness: true
+- id: ose_wilderness_b_monster
+  name: 'Wilderness Sub-Table B: Broken, Hills, Mountains: Monster'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p141
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Gargoyle
+    monster: gargoyle
+  - roll: 2
+    text: Griffon
+    monster: griffon
+  - roll: 3
+    text: Harpy
+    monster: harpy
+  - roll: 4
+    text: Hawk
+    monster: normal_hawk
+  - roll: 5
+    text: Hawk, Giant
+    monster: giant_hawk
+  - roll: 6
+    text: Hippogriff
+    monster: hippogriff
+  - roll: 7
+    text: Lamia
+    monster: lamia
+  - roll: 8
+    text: Leucrocotta
+    monster: leucrocotta
+  - roll: 9
+    text: Manticore
+    monster: manticore
+  - roll: 10
+    text: Manticore
+    monster: manticore
+  - roll: 11
+    text: Nightmare
+    monster: nightmare
+  - roll: 12
+    text: Pegasus
+    monster: pegasus
+  - roll: 13
+    text: Peryton
+    monster: peryton
+  - roll: 14
+    text: Peryton
+    monster: peryton
+  - roll: 15
+    text: Roc, Giant
+    monster: giant_roc
+  - roll: 16
+    text: Roc, Large
+    monster: large_roc
+  - roll: 17
+    text: Roc, Small
+    monster: small_roc
+  - roll: 18
+    text: Sphinx
+    monster: sphinx
+  - roll: 19
+    text: Will-o’-the-Wisp
+    monster: will_o_the_wisp
+  - roll: 20
+    text: Xorn
+    monster: xorn
+  wilderness: true
+- id: ose_wilderness_c_animal
+  name: 'Wilderness Sub-Table C: City, Settled: Animal'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p142
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Boar
+    monster: boar
+  - roll: 2
+    text: Boar
+    monster: boar
+  - roll: 3
+    text: Cat, Tiger
+    monster: tiger
+  - roll: 4
+    text: Dog, Hunting
+    monster: hunting_dog
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 142.
+  - roll: 5
+    text: Dog, Hunting
+    monster: hunting_dog
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 142.
+  - roll: 6
+    text: Dog, War
+    monster: war_dog
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 142.
+  - roll: 7
+    text: Ferret, Giant
+    monster: ferret_giant
+  - roll: 8
+    text: Hawk
+    monster: normal_hawk
+  - roll: 9
+    text: Hawk
+    monster: normal_hawk
+  - roll: 10
+    text: Herd Animal
+  - roll: 11
+    text: Herd Animal
+  - roll: 12
+    text: Herd Animal
+  - roll: 13
+    text: Rat, Giant
+    monster: giant_rat
+  - roll: 14
+    text: Rat, Giant
+    monster: giant_rat
+  - roll: 15
+    text: Shrew, Giant
+    monster: shrew_giant
+  - roll: 16
+    text: Snake, Pit Viper
+    monster: pit_viper
+  - roll: 17
+    text: Spider, Tarantella
+    monster: tarantella
+  - roll: 18
+    text: Weasel, Giant
+    monster: weasel_giant
+  - roll: 19
+    text: Wolf
+    monster: normal_wolf
+  - roll: 20
+    text: Wolf
+    monster: normal_wolf
+  wilderness: true
+- id: ose_wilderness_c_human_city
+  name: 'Wilderness Sub-Table C: City, Settled: Human, City'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p142
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Acolyte
+    monster: acolyte
+  - roll: 2
+    text: Acolyte
+    monster: acolyte
+  - roll: 3
+    text: Bandit
+    monster: bandit
+  - roll: 4
+    text: Bandit
+    monster: bandit
+  - roll: 5
+    text: Bandit
+    monster: bandit
+  - roll: 6
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 142.
+  - roll: 7
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 142.
+  - roll: 8
+    text: Expert Adventurers
+  - roll: 9
+    text: High-Level Fighter
+  - roll: 10
+    text: High-Level Fighter
+  - roll: 11
+    text: Medium
+    monster: medium
+  - roll: 12
+    text: Merchant
+    monster: merchant
+  - roll: 13
+    text: Merchant
+    monster: merchant
+  - roll: 14
+    text: Noble
+    monster: noble
+  - roll: 15
+    text: Noble
+    monster: noble
+  - roll: 16
+    text: Trader
+    monster: trader
+  - roll: 17
+    text: Trader
+    monster: trader
+  - roll: 18
+    text: Trader
+    monster: trader
+  - roll: 19
+    text: Trader
+    monster: trader
+  - roll: 20
+    text: Veteran
+    monster: veteran
+  wilderness: true
+- id: ose_wilderness_c_human_settled
+  name: 'Wilderness Sub-Table C: City, Settled: Human, Settled'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p142
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Acolyte
+    monster: acolyte
+  - roll: 2
+    text: Acolyte
+    monster: acolyte
+  - roll: 3
+    text: Bandit
+    monster: bandit
+  - roll: 4
+    text: Bandit
+    monster: bandit
+  - roll: 5
+    text: Bandit
+    monster: bandit
+  - roll: 6
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 142.
+  - roll: 7
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 142.
+  - roll: 8
+    text: Expert Adventurers
+  - roll: 9
+    text: High-Level Cleric
+  - roll: 10
+    text: High-Level Cleric
+  - roll: 11
+    text: High-Level Fighter
+  - roll: 12
+    text: High-Level MU
+  - roll: 13
+    text: Medium
+    monster: medium
+  - roll: 14
+    text: Merchant
+    monster: merchant
+  - roll: 15
+    text: Merchant
+    monster: merchant
+  - roll: 16
+    text: Noble
+    monster: noble
+  - roll: 17
+    text: Noble
+    monster: noble
+  - roll: 18
+    text: Trader
+    monster: trader
+  - roll: 19
+    text: Trader
+    monster: trader
+  - roll: 20
+    text: Veteran
+    monster: veteran
+  wilderness: true
+- id: ose_wilderness_c_humanoid
+  name: 'Wilderness Sub-Table C: City, Settled: Humanoid'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p142
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Brownie
+    monster: brownie
+  - roll: 2
+    text: Dwarf
+    monster: dwarf
+  - roll: 3
+    text: Dwarf
+    monster: dwarf
+  - roll: 4
+    text: Elf
+    monster: elf
+  - roll: 5
+    text: Elf
+    monster: elf
+  - roll: 6
+    text: Giant, Hill
+    monster: hill_giant
+  - roll: 7
+    text: Gnoll
+    monster: gnoll
+  - roll: 8
+    text: Gnome
+    monster: gnome
+  - roll: 9
+    text: Gnome
+    monster: gnome
+  - roll: 10
+    text: Goblin
+    monster: goblin
+  - roll: 11
+    text: Gullygug
+    monster: gullygug
+  - roll: 12
+    text: Halfling
+    monster: halfling
+  - roll: 13
+    text: Halfling
+    monster: halfling
+  - roll: 14
+    text: Hobgoblin
+    monster: hobgoblin
+  - roll: 15
+    text: Leprechaun
+    monster: leprechaun
+  - roll: 16
+    text: Mutoid
+    monster: mutoid
+  - roll: 17
+    text: Ogre
+    monster: ogre
+  - roll: 18
+    text: Orc
+    monster: orc
+  - roll: 19
+    text: Pixie
+    monster: pixie
+  - roll: 20
+    text: Sprite
+    monster: sprite
+  wilderness: true
+- id: ose_wilderness_d_animal
+  name: 'Wilderness Sub-Table D: Desert: Animal'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p142
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Camel
+    monster: camel
+  - roll: 2
+    text: Camel
+    monster: camel
+  - roll: 3
+    text: Camel
+    monster: camel
+  - roll: 4
+    text: Cat, Lion
+    monster: lion
+  - roll: 5
+    text: Cat, Lion
+    monster: lion
+  - roll: 6
+    text: Cat, Lion
+    monster: lion
+  - roll: 7
+    text: Dog, Wild Dog
+    monster: wild_dog
+  - roll: 8
+    text: Hawk
+    monster: normal_hawk
+  - roll: 9
+    text: Herd Animal
+  - roll: 10
+    text: Herd Animal
+  - roll: 11
+    text: Herd Animal
+  - roll: 12
+    text: Lizard, Gecko
+    monster: gecko
+  - roll: 13
+    text: Lizard, Monitor
+    monster: monitor_lizard
+  - roll: 14
+    text: Lizard, Tuatara
+    monster: tuatara
+  - roll: 15
+    text: Mantis, Giant
+    monster: mantis_giant
+  - roll: 16
+    text: Snake, Pit Viper
+    monster: pit_viper
+  - roll: 17
+    text: Snake, Rattler
+    monster: giant_rattler
+  - roll: 18
+    text: Snake, Rattler
+    monster: giant_rattler
+  - roll: 19
+    text: Spider, Tarantella
+    monster: tarantella
+  - roll: 20
+    text: Spider, Tarantella
+    monster: tarantella
+  wilderness: true
+- id: ose_wilderness_d_human
+  name: 'Wilderness Sub-Table D: Desert: Human'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p142
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Devotee
+    monster: devotee
+  - roll: 2
+    text: Devotee
+    monster: devotee
+  - roll: 3
+    text: Devotee
+    monster: devotee
+  - roll: 4
+    text: Expert Adventurers
+  - roll: 5
+    text: Expert Adventurers
+  - roll: 6
+    text: High-Level Cleric
+  - roll: 7
+    text: High-Level Cleric
+  - roll: 8
+    text: High-Level Fighter
+  - roll: 9
+    text: High-Level Fighter
+  - roll: 10
+    text: High-Level MU
+  - roll: 11
+    text: Merchant
+    monster: merchant
+  - roll: 12
+    text: Merchant
+    monster: merchant
+  - roll: 13
+    text: Noble
+    monster: noble
+  - roll: 14
+    text: Noble
+    monster: noble
+  - roll: 15
+    text: Nomad
+    monster: nomad
+  - roll: 16
+    text: Nomad
+    monster: nomad
+  - roll: 17
+    text: Nomad
+    monster: nomad
+  - roll: 18
+    text: Nomad
+    monster: nomad
+  - roll: 19
+    text: Nomad
+    monster: nomad
+  - roll: 20
+    text: Nomad
+    monster: nomad
+  wilderness: true
+- id: ose_wilderness_d_humanoid
+  name: 'Wilderness Sub-Table D: Desert: Humanoid'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p142
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Giant, Fire
+    monster: fire_giant
+  - roll: 2
+    text: Goblin
+    monster: goblin
+  - roll: 3
+    text: Goblin
+    monster: goblin
+  - roll: 4
+    text: Hobgoblin
+    monster: hobgoblin
+  - roll: 5
+    text: Hobgoblin
+    monster: hobgoblin
+  - roll: 6
+    text: Jackalwere
+    monster: jackalwere
+  - roll: 7
+    text: Mantid
+    monster: mantid
+  - roll: 8
+    text: Mutoid
+    monster: mutoid
+  - roll: 9
+    text: Mutoid
+    monster: mutoid
+  - roll: 10
+    text: Ogre
+    monster: ogre
+  - roll: 11
+    text: Ogre
+    monster: ogre
+  - roll: 12
+    text: Ogre
+    monster: ogre
+  - roll: 13
+    text: Orc
+    monster: orc
+  - roll: 14
+    text: Orc
+    monster: orc
+  - roll: 15
+    text: Pixie
+    monster: pixie
+  - roll: 16
+    text: Rakshasa
+    monster: rakshasa
+  - roll: 17
+    text: Scorpionoid
+    monster: scorpionoid
+  - roll: 18
+    text: Slyssthra
+    monster: slyssthra_snake_person
+  - roll: 19
+    text: Sprite
+    monster: sprite
+  - roll: 20
+    text: Thoul
+    monster: thoul
+  wilderness: true
+- id: ose_wilderness_d_monster
+  name: 'Wilderness Sub-Table D: Desert: Monster'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p142
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Amphisbaena
+    monster: amphisbaena
+  - roll: 2
+    text: Bulette
+    monster: bulette
+  - roll: 3
+    text: Dragonne
+    monster: dragonne
+  - roll: 4
+    text: Gargoyle
+    monster: gargoyle
+  - roll: 5
+    text: Gargoyle
+    monster: gargoyle
+  - roll: 6
+    text: Griffon
+    monster: griffon
+  - roll: 7
+    text: Hawk
+    monster: normal_hawk
+  - roll: 8
+    text: Hawk, Giant
+    monster: giant_hawk
+  - roll: 9
+    text: Hawk, Giant
+    monster: giant_hawk
+  - roll: 10
+    text: Lamia
+    monster: lamia
+  - roll: 11
+    text: Leucrocotta
+    monster: leucrocotta
+  - roll: 12
+    text: Manticore
+    monster: manticore
+  - roll: 13
+    text: Manticore
+    monster: manticore
+  - roll: 14
+    text: Manticore
+    monster: manticore
+  - roll: 15
+    text: Roc, Giant
+    monster: giant_roc
+  - roll: 16
+    text: Roc, Large
+    monster: large_roc
+  - roll: 17
+    text: Roc, Small
+    monster: small_roc
+  - roll: 18
+    text: Sphinx
+    monster: sphinx
+  - roll: 19
+    text: Sphinx
+    monster: sphinx
+  - roll: 20
+    text: Wasp, Giant
+    monster: wasp_giant
+  wilderness: true
+- id: ose_wilderness_f_animal
+  name: 'Wilderness Sub-Table F: Forest: Animal'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p143
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Bear, Grizzly
+    monster: grizzly_bear
+  - roll: 2
+    text: Boar
+    monster: boar
+  - roll: 3
+    text: Cat, Panther
+    monster: panther
+  - roll: 4
+    text: Cat, Tiger
+    monster: tiger
+  - roll: 5
+    text: Dog, Wild Dog
+    monster: wild_dog
+  - roll: 6
+    text: Frog, Mutant
+    monster: giant_mutant_frog
+  - roll: 7
+    text: Frog, Poisonous
+    monster: giant_poisonous_frog
+  - roll: 8
+    text: Hawk
+    monster: normal_hawk
+  - roll: 9
+    text: Herd Animal
+  - roll: 10
+    text: Lizard, Gecko
+    monster: gecko
+  - roll: 11
+    text: Lizard, Tuatara
+    monster: tuatara
+  - roll: 12
+    text: Snake, Pit Viper
+    monster: pit_viper
+  - roll: 13
+    text: Spider, Crab
+    monster: crab_spider
+  - roll: 14
+    text: Spider, Crab
+    monster: crab_spider
+  - roll: 15
+    text: Spider, Phase
+    monster: phase_spider
+  - roll: 16
+    text: Toad, Poisonous
+    monster: poisonous_toad
+  - roll: 17
+    text: Unicorn
+    monster: unicorn
+  - roll: 18
+    text: Wolf
+    monster: normal_wolf
+  - roll: 19
+    text: Wolf
+    monster: normal_wolf
+  - roll: 20
+    text: Wolf, Dire
+    monster: dire_wolf
+  wilderness: true
+- id: ose_wilderness_f_human
+  name: 'Wilderness Sub-Table F: Forest: Human'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p143
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Bandit
+    monster: bandit
+  - roll: 2
+    text: Bandit
+    monster: bandit
+  - roll: 3
+    text: Bandit
+    monster: bandit
+  - roll: 4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 143.
+  - roll: 5
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 143.
+  - roll: 6
+    text: Berserker
+    monster: berserker
+  - roll: 7
+    text: Berserker
+    monster: berserker
+  - roll: 8
+    text: Brigand
+    monster: brigand
+  - roll: 9
+    text: Brigand
+    monster: brigand
+  - roll: 10
+    text: Brigand
+    monster: brigand
+  - roll: 11
+    text: Brigand
+    monster: brigand
+  - roll: 12
+    text: Expert Adventurers
+  - roll: 13
+    text: Expert Adventurers
+  - roll: 14
+    text: High-Level Cleric
+  - roll: 15
+    text: High-Level Fighter
+  - roll: 16
+    text: High-Level MU
+  - roll: 17
+    text: Merchant
+    monster: merchant
+  - roll: 18
+    text: Merchant
+    monster: merchant
+  - roll: 19
+    text: Trader
+    monster: trader
+  - roll: 20
+    text: Trader
+    monster: trader
+  wilderness: true
+- id: ose_wilderness_f_humanoid
+  name: 'Wilderness Sub-Table F: Forest: Humanoid'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p143
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Brownie
+    monster: brownie
+  - roll: 2
+    text: Bugbear
+    monster: bugbear
+  - roll: 3
+    text: Cyclops
+    monster: cyclops
+  - roll: 4
+    text: Dryad
+    monster: dryad
+  - roll: 5
+    text: Elf
+    monster: elf
+  - roll: 6
+    text: Ettin
+    monster: ettin
+  - roll: 7
+    text: Giant, Hill
+    monster: hill_giant
+  - roll: 8
+    text: Gnoll
+    monster: gnoll
+  - roll: 9
+    text: Goblin
+    monster: goblin
+  - roll: 10
+    text: Gullygug
+    monster: gullygug
+  - roll: 11
+    text: Hag, Black
+    monster: black_hag
+  - roll: 12
+    text: Hobgoblin
+    monster: hobgoblin
+  - roll: 13
+    text: Leprechaun
+    monster: leprechaun
+  - roll: 14
+    text: Mutoid
+    monster: mutoid
+  - roll: 15
+    text: Ogre
+    monster: ogre
+  - roll: 16
+    text: Ogre
+    monster: ogre
+  - roll: 17
+    text: Orc
+    monster: orc
+  - roll: 18
+    text: Satyr
+    monster: satyr
+  - roll: 19
+    text: Thoul
+    monster: thoul
+  - roll: 20
+    text: Troll
+    monster: troll
+  wilderness: true
+- id: ose_wilderness_f_monster
+  name: 'Wilderness Sub-Table F: Forest: Monster'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p143
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Catoblepas
+    monster: catoblepas
+  - roll: 2
+    text: Centaur
+    monster: centaur
+  - roll: 3
+    text: Cockatrice
+    monster: cockatrice
+  - roll: 4
+    text: Gas Spore
+    monster: gas_spore
+  - roll: 5
+    text: Ghost
+    monster: ghost
+  - roll: 6
+    text: Gibbering Mouther
+    monster: gibbering_mouther
+  - roll: 7
+    text: Manticore
+    monster: manticore
+  - roll: 8
+    text: Otyugh
+    monster: otyugh
+  - roll: 9
+    text: Owl Bear
+    monster: owl_bear
+  - roll: 10
+    text: Peryton
+    monster: peryton
+  - roll: 11
+    text: Poltergeist
+    monster: poltergeist
+  - roll: 12
+    text: Pseudo-Dragon
+    monster: pseudo_dragon
+  - roll: 13
+    text: Roper
+    monster: roper
+  - roll: 14
+    text: Shambling Mound
+    monster: shambling_mound
+  - roll: 15
+    text: Slithering Stalker
+    monster: slithering_stalker
+  - roll: 16
+    text: Spider, Aranea
+    monster: aranea
+  - roll: 17
+    text: Treant
+    monster: treant
+  - roll: 18
+    text: Violet Fungus
+    monster: violet_fungus
+  - roll: 19
+    text: Will-o’-the-Wisp
+    monster: will_o_the_wisp
+  - roll: 20
+    text: Wyvern
+    monster: wyvern
+  wilderness: true
+- id: ose_wilderness_g_animal
+  name: 'Wilderness Sub-Table G: Clear, Grasslands: Animal'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p143
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Ankheg
+    monster: ankheg
+  - roll: 2
+    text: Boar
+    monster: boar
+  - roll: 3
+    text: Cat, Lion
+    monster: lion
+  - roll: 4
+    text: Dog, Wild
+    monster: wild_dog
+  - roll: 5
+    text: Elephant
+    monster: elephant
+  - roll: 6
+    text: Ferret, Giant
+    monster: ferret_giant
+  - roll: 7
+    text: Hawk, Giant
+    monster: giant_hawk
+  - roll: 8
+    text: Herd Animal
+  - roll: 9
+    text: Herd Animal
+  - roll: 10
+    text: Hippo, Normal
+    monster: normal_hippopotamus
+  - roll: 11
+    text: Horse, Wild
+    monster: wild_horse
+  - roll: 12
+    text: Lizard, Flame
+    monster: flame_lizard
+  - roll: 13
+    text: Mantis, Giant
+    monster: mantis_giant
+  - roll: 14
+    text: Mule
+    monster: mule
+  - roll: 15
+    text: Rock Baboon
+    monster: rock_baboon
+  - roll: 16
+    text: Snake, Pit Viper
+    monster: pit_viper
+  - roll: 17
+    text: Snake, Rattler
+    monster: giant_rattler
+  - roll: 18
+    text: Spider, Phase
+    monster: phase_spider
+  - roll: 19
+    text: Wasp, Giant
+    monster: wasp_giant
+  - roll: 20
+    text: Weasel, Giant
+    monster: weasel_giant
+  wilderness: true
+- id: ose_wilderness_g_human
+  name: 'Wilderness Sub-Table G: Clear, Grasslands: Human'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p143
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Bandit
+    monster: bandit
+  - roll: 2
+    text: Bandit
+    monster: bandit
+  - roll: 3
+    text: Bandit
+    monster: bandit
+  - roll: 4
+    text: Berserker
+    monster: berserker
+  - roll: 5
+    text: Berserker
+    monster: berserker
+  - roll: 6
+    text: Brigand
+    monster: brigand
+  - roll: 7
+    text: Brigand
+    monster: brigand
+  - roll: 8
+    text: Expert Adventurers
+  - roll: 9
+    text: Expert Adventurers
+  - roll: 10
+    text: High-Level Cleric
+  - roll: 11
+    text: High-Level Fighter
+  - roll: 12
+    text: High-Level MU
+  - roll: 13
+    text: Merchant
+    monster: merchant
+  - roll: 14
+    text: Merchant
+    monster: merchant
+  - roll: 15
+    text: Merchant
+    monster: merchant
+  - roll: 16
+    text: Noble
+    monster: noble
+  - roll: 17
+    text: Noble
+    monster: noble
+  - roll: 18
+    text: Nomad
+    monster: nomad
+  - roll: 19
+    text: Nomad
+    monster: nomad
+  - roll: 20
+    text: Trader
+    monster: trader
+  wilderness: true
+- id: ose_wilderness_g_humanoid
+  name: 'Wilderness Sub-Table G: Clear, Grasslands: Humanoid'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p143
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Brownie
+    monster: brownie
+  - roll: 2
+    text: Bugbear
+    monster: bugbear
+  - roll: 3
+    text: Elf
+    monster: elf
+  - roll: 4
+    text: Giant, Hill
+    monster: hill_giant
+  - roll: 5
+    text: Gnoll
+    monster: gnoll
+  - roll: 6
+    text: Goblin
+    monster: goblin
+  - roll: 7
+    text: Halfling
+    monster: halfling
+  - roll: 8
+    text: Hobgoblin
+    monster: hobgoblin
+  - roll: 9
+    text: Jackalwere
+    monster: jackalwere
+  - roll: 10
+    text: Leprechaun
+    monster: leprechaun
+  - roll: 11
+    text: Mantid
+    monster: mantid
+  - roll: 12
+    text: Mutoid
+    monster: mutoid
+  - roll: 13
+    text: Ogre
+    monster: ogre
+  - roll: 14
+    text: Orc
+    monster: orc
+  - roll: 15
+    text: Pixie
+    monster: pixie
+  - roll: 16
+    text: Rakshasa
+    monster: rakshasa
+  - roll: 17
+    text: Slyssthra
+    monster: slyssthra_snake_person
+  - roll: 18
+    text: Thoul
+    monster: thoul
+  - roll: 19
+    text: Titan
+    monster: titan
+  - roll: 20
+    text: Troll
+    monster: troll
+  wilderness: true
+- id: ose_wilderness_g_monster
+  name: 'Wilderness Sub-Table G: Clear, Grasslands: Monster'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p143
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Amphisbaena
+    monster: amphisbaena
+  - roll: 2
+    text: Amphisbaena
+    monster: amphisbaena
+  - roll: 3
+    text: Blink Dog
+    monster: blink_dog
+  - roll: 4
+    text: Blink Dog
+    monster: blink_dog
+  - roll: 5
+    text: Bulette
+    monster: bulette
+  - roll: 6
+    text: Bulette
+    monster: bulette
+  - roll: 7
+    text: Dragonne
+    monster: dragonne
+  - roll: 8
+    text: Dragonne
+    monster: dragonne
+  - roll: 9
+    text: Gorgon
+    monster: gorgon
+  - roll: 10
+    text: Griffon
+    monster: griffon
+  - roll: 11
+    text: Griffon
+    monster: griffon
+  - roll: 12
+    text: Harpy
+    monster: harpy
+  - roll: 13
+    text: Hippogriff
+    monster: hippogriff
+  - roll: 14
+    text: Leucrocotta
+    monster: leucrocotta
+  - roll: 15
+    text: Manticore
+    monster: manticore
+  - roll: 16
+    text: Minotaur
+    monster: minotaur
+  - roll: 17
+    text: Nightmare
+    monster: nightmare
+  - roll: 18
+    text: Pegasus
+    monster: pegasus
+  - roll: 19
+    text: Warp Beast
+    monster: warp_beast
+  - roll: 20
+    text: Wyvern
+    monster: wyvern
+  wilderness: true
+- id: ose_wilderness_j_animal
+  name: 'Wilderness Sub-Table J: Jungle: Animal'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p144
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Boar
+    monster: boar
+  - roll: 2
+    text: Cat, Panther
+    monster: panther
+  - roll: 3
+    text: Elephant
+    monster: elephant
+  - roll: 4
+    text: Frog, Poisonous
+    monster: giant_poisonous_frog
+  - roll: 5
+    text: Gorilla
+    monster: gorilla
+  - roll: 6
+    text: Herd Animal
+  - roll: 7
+    text: Hippo, Behemoth
+    monster: behemoth_hippopotamus
+  - roll: 8
+    text: Hippo, Normal
+    monster: normal_hippopotamus
+  - roll: 9
+    text: Lizard, Draco
+    monster: draco
+  - roll: 10
+    text: Lizard, Gecko
+    monster: gecko
+  - roll: 11
+    text: Lizard, Monitor
+    monster: monitor_lizard
+  - roll: 12
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 144.
+    monster: horned_chameleon
+  - roll: 13
+    text: Rat, Giant
+    monster: giant_rat
+  - roll: 14
+    text: Shrew, Giant
+    monster: shrew_giant
+  - roll: 15
+    text: Slug, Giant
+    monster: slug_giant
+  - roll: 16
+    text: Snake, Pit Viper
+    monster: pit_viper
+  - roll: 17
+    text: Snake, Rock Python
+    monster: rock_python
+  - roll: 18
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 144.
+    monster: spitting_cobra
+  - roll: 19
+    text: Spider, Crab
+    monster: crab_spider
+  - roll: 20
+    text: Toad, Poisonous
+    monster: poisonous_toad
+  wilderness: true
+- id: ose_wilderness_j_human
+  name: 'Wilderness Sub-Table J: Jungle: Human'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p144
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Bandit
+    monster: bandit
+  - roll: 2
+    text: Bandit
+    monster: bandit
+  - roll: 3
+    text: Berserker
+    monster: berserker
+  - roll: 4
+    text: Berserker
+    monster: berserker
+  - roll: 5
+    text: Brigand
+    monster: brigand
+  - roll: 6
+    text: Brigand
+    monster: brigand
+  - roll: 7
+    text: Brigand
+    monster: brigand
+  - roll: 8
+    text: Brigand
+    monster: brigand
+  - roll: 9
+    text: Expert Adventurers
+  - roll: 10
+    text: Expert Adventurers
+  - roll: 11
+    text: Expert Adventurers
+  - roll: 12
+    text: High-Level Cleric
+  - roll: 13
+    text: High-Level Fighter
+  - roll: 14
+    text: High-Level Fighter
+  - roll: 15
+    text: High-Level MU
+  - roll: 16
+    text: High-Level MU
+  - roll: 17
+    text: Merchant
+    monster: merchant
+  - roll: 18
+    text: Neanderthal
+    monster: neanderthal_caveman
+  - roll: 19
+    text: Neanderthal
+    monster: neanderthal_caveman
+  - roll: 20
+    text: Trader
+    monster: trader
+  wilderness: true
+- id: ose_wilderness_j_humanoid
+  name: 'Wilderness Sub-Table J: Jungle: Humanoid'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p144
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Bugbear
+    monster: bugbear
+  - roll: 2
+    text: Cyclops
+    monster: cyclops
+  - roll: 3
+    text: Elf
+    monster: elf
+  - roll: 4
+    text: Ettin
+    monster: ettin
+  - roll: 5
+    text: Giant, Fire
+    monster: fire_giant
+  - roll: 6
+    text: Giant, Hill
+    monster: hill_giant
+  - roll: 7
+    text: Gnoll
+    monster: gnoll
+  - roll: 8
+    text: Goblin
+    monster: goblin
+  - roll: 9
+    text: Gullygug
+    monster: gullygug
+  - roll: 10
+    text: Gullygug
+    monster: gullygug
+  - roll: 11
+    text: Hag, Black
+    monster: black_hag
+  - roll: 12
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 13
+    text: Mantid
+    monster: mantid
+  - roll: 14
+    text: Mutoid
+    monster: mutoid
+  - roll: 15
+    text: Ogre
+    monster: ogre
+  - roll: 16
+    text: Orc
+    monster: orc
+  - roll: 17
+    text: Rakshasa
+    monster: rakshasa
+  - roll: 18
+    text: Slyssthra
+    monster: slyssthra_snake_person
+  - roll: 19
+    text: Troglodyte
+    monster: troglodyte
+  - roll: 20
+    text: Troll
+    monster: troll
+  wilderness: true
+- id: ose_wilderness_j_monster
+  name: 'Wilderness Sub-Table J: Jungle: Monster'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p144
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Amphisbaena
+    monster: amphisbaena
+  - roll: 2
+    text: Basilisk
+    monster: basilisk
+  - roll: 3
+    text: Caecilia
+    monster: caecilia
+  - roll: 4
+    text: Couatl
+    monster: couatl
+  - roll: 5
+    text: Couatl
+    monster: couatl
+  - roll: 6
+    text: Flail Snail
+    monster: flail_snail
+  - roll: 7
+    text: Ghost
+    monster: ghost
+  - roll: 8
+    text: Gibbering Mouther
+    monster: gibbering_mouther
+  - roll: 9
+    text: Leech, Giant
+    monster: leech_giant
+  - roll: 10
+    text: Nightmare
+    monster: nightmare
+  - roll: 11
+    text: Otyugh
+    monster: otyugh
+  - roll: 12
+    text: Otyugh
+    monster: otyugh
+  - roll: 13
+    text: Pseudo-Dragon
+    monster: pseudo_dragon
+  - roll: 14
+    text: Roper
+    monster: roper
+  - roll: 15
+    text: Roper
+    monster: roper
+  - roll: 16
+    text: Sphinx
+    monster: sphinx
+  - roll: 17
+    text: Spider, Phase
+    monster: phase_spider
+  - roll: 18
+    text: Violet Fungus
+    monster: violet_fungus
+  - roll: 19
+    text: Violet Fungus
+    monster: violet_fungus
+  - roll: 20
+    text: Warp Beast
+    monster: warp_beast
+  wilderness: true
+- id: ose_wilderness_l_animal
+  name: 'Wilderness Sub-Table L: Lake, River: Animal'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p144
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Boar
+    monster: boar
+  - roll: 2
+    text: Cat, Panther
+    monster: panther
+  - roll: 3
+    text: Cat, Tiger
+    monster: tiger
+  - roll: 4
+    text: Crab, Giant
+    monster: crab_giant
+  - roll: 5
+    text: Crocodile
+    monster: normal_crocodile
+  - roll: 6
+    text: Crocodile
+    monster: normal_crocodile
+  - roll: 7
+    text: Crocodile, Large
+    monster: large_crocodile
+  - roll: 8
+    text: Fish, Piranha
+    monster: giant_piranha
+  - roll: 9
+    text: Frog, Mutant
+    monster: giant_mutant_frog
+  - roll: 10
+    text: Herd Animal
+  - roll: 11
+    text: Herd Animal
+  - roll: 12
+    text: Hippo, Behemoth
+    monster: behemoth_hippopotamus
+  - roll: 13
+    text: Hippo, Normal
+    monster: normal_hippopotamus
+  - roll: 14
+    text: Lamprey, Giant
+    monster: lamprey_giant
+  - roll: 15
+    text: Leech, Giant
+    monster: leech_giant
+  - roll: 16
+    text: Leech, Giant
+    monster: leech_giant
+  - roll: 17
+    text: Rat, Giant
+    monster: giant_rat
+  - roll: 18
+    text: Shrew, Giant
+    monster: shrew_giant
+  - roll: 19
+    text: Toad, Chameleon
+    monster: chameleon_toad
+  - roll: 20
+    text: Toad, Poisonous
+    monster: poisonous_toad
+  wilderness: true
+- id: ose_wilderness_l_human
+  name: 'Wilderness Sub-Table L: Lake, River: Human'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p144
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Bandit
+    monster: bandit
+  - roll: 2
+    text: Bandit
+    monster: bandit
+  - roll: 3
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 144.
+  - roll: 4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 144.
+  - roll: 5
+    text: Brigand
+    monster: brigand
+  - roll: 6
+    text: Buccaneer
+    monster: buccaneer
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 144.
+  - roll: 7
+    text: Buccaneer
+    monster: buccaneer
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 144.
+  - roll: 8
+    text: Buccaneer
+    monster: buccaneer
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 144.
+  - roll: 9
+    text: Buccaneer
+    monster: buccaneer
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 144.
+  - roll: 10
+    text: Expert Adventurers
+  - roll: 11
+    text: Expert Adventurers
+  - roll: 12
+    text: High-Level Cleric
+  - roll: 13
+    text: High-Level Cleric
+  - roll: 14
+    text: High-Level Fighter
+  - roll: 15
+    text: High-Level Fighter
+  - roll: 16
+    text: High-Level MU
+  - roll: 17
+    text: Merchant
+    monster: merchant
+  - roll: 18
+    text: Merchant
+    monster: merchant
+  - roll: 19
+    text: Merchant
+    monster: merchant
+  - roll: 20
+    text: Trader
+    monster: trader
+  wilderness: true
+- id: ose_wilderness_l_humanoid
+  name: 'Wilderness Sub-Table L: Lake, River: Humanoid'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p144
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Brownie
+    monster: brownie
+  - roll: 2
+    text: Brownie
+    monster: brownie
+  - roll: 3
+    text: Bugbear
+    monster: bugbear
+  - roll: 4
+    text: Elf
+    monster: elf
+  - roll: 5
+    text: Gnoll
+    monster: gnoll
+  - roll: 6
+    text: Gullygug
+    monster: gullygug
+  - roll: 7
+    text: Gullygug
+    monster: gullygug
+  - roll: 8
+    text: Hobgoblin
+    monster: hobgoblin
+  - roll: 9
+    text: Leprechaun
+    monster: leprechaun
+  - roll: 10
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 11
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 12
+    text: Merrow
+    monster: merrow
+  - roll: 13
+    text: Merrow
+    monster: merrow
+  - roll: 14
+    text: Mutoid
+    monster: mutoid
+  - roll: 15
+    text: Nixie
+    monster: nixie
+  - roll: 16
+    text: Ogre
+    monster: ogre
+  - roll: 17
+    text: Orc
+    monster: orc
+  - roll: 18
+    text: Sprite
+    monster: sprite
+  - roll: 19
+    text: Thoul
+    monster: thoul
+  - roll: 20
+    text: Troll
+    monster: troll
+  wilderness: true
+- id: ose_wilderness_l_swimmer
+  name: 'Wilderness Sub-Table L: Lake, River: Swimmer'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p144
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Crab, Giant
+    monster: crab_giant
+  - roll: 2
+    text: Crocodile
+    monster: normal_crocodile
+  - roll: 3
+    text: Crocodile, Large
+    monster: large_crocodile
+  - roll: 4
+    text: Fish, Catfish
+    monster: giant_catfish
+  - roll: 5
+    text: Fish, Electric Eel
+    monster: giant_electric_eel
+  - roll: 6
+    text: Fish, Electric Eel
+    monster: giant_electric_eel
+  - roll: 7
+    text: Fish, Pike
+    monster: giant_pike
+  - roll: 8
+    text: Fish, Pike
+    monster: giant_pike
+  - roll: 9
+    text: Fish, Piranha
+    monster: giant_piranha
+  - roll: 10
+    text: Fish, Sturgeon
+    monster: giant_sturgeon
+  - roll: 11
+    text: Frog, Mutant
+    monster: giant_mutant_frog
+  - roll: 12
+    text: Frog, Mutant
+    monster: giant_mutant_frog
+  - roll: 13
+    text: Gullygug
+    monster: gullygug
+  - roll: 14
+    text: Hippo, Normal
+    monster: normal_hippopotamus
+  - roll: 15
+    text: Leech, Giant
+    monster: leech_giant
+  - roll: 16
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 17
+    text: Nixie
+    monster: nixie
+  - roll: 18
+    text: Spider, Aquatic
+    monster: aquatic_spider
+  - roll: 19
+    text: Turtle, Snapping
+    monster: snapping_turtle
+  - roll: 20
+    text: Water Termite
+  wilderness: true
+- id: ose_wilderness_o_human
+  name: 'Wilderness Sub-Table O: Ocean, Sea: Human'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p145
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Buccaneer
+    monster: buccaneer
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 145.
+  - roll: 2
+    text: Buccaneer
+    monster: buccaneer
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 145.
+  - roll: 3
+    text: Buccaneer
+    monster: buccaneer
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 145.
+  - roll: 4
+    text: Buccaneer
+    monster: buccaneer
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 145.
+  - roll: 5
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 145.
+  - roll: 6
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 145.
+  - roll: 7
+    text: Merchant
+    monster: merchant
+  - roll: 8
+    text: Merchant
+    monster: merchant
+  - roll: 9
+    text: Merchant
+    monster: merchant
+  - roll: 10
+    text: Merchant
+    monster: merchant
+  - roll: 11
+    text: Merchant
+    monster: merchant
+  - roll: 12
+    text: Merchant
+    monster: merchant
+  - roll: 13
+    text: Merchant
+    monster: merchant
+  - roll: 14
+    text: Pirate
+    monster: pirate
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 145.
+  - roll: 15
+    text: Pirate
+    monster: pirate
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 145.
+  - roll: 16
+    text: Pirate
+    monster: pirate
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 145.
+  - roll: 17
+    text: Pirate
+    monster: pirate
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 145.
+  - roll: 18
+    text: Pirate
+    monster: pirate
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 145.
+  - roll: 19
+    text: Pirate
+    monster: pirate
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 145.
+  - roll: 20
+    text: Pirate
+    monster: pirate
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 145.
+  wilderness: true
+- id: ose_wilderness_o_swimmer
+  name: 'Wilderness Sub-Table O: Ocean, Sea: Swimmer'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p145
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Dragon Turtle
+    monster: dragon_turtle
+  - roll: 2
+    text: Fish, Swordfish
+    monster: giant_swordfish
+  - roll: 3
+    text: Hag, Sea
+    monster: sea_hag
+  - roll: 4
+    text: Hippocampus
+    monster: hippocampus
+  - roll: 5
+    text: Hydra, Sea
+  - roll: 6
+    text: Jellyfish, Giant
+    monster: jellyfish_giant
+  - roll: 7
+    text: Locanth
+    monster: locanth
+  - roll: 8
+    text: Merfolk
+    monster: merfolk
+  - roll: 9
+    text: Merrow
+    monster: merrow
+  - roll: 10
+    text: Octopus, Giant
+    monster: octopus_giant
+  - roll: 11
+    text: Sahuagin
+    monster: sahuagin
+  - roll: 12
+    text: Sea Dragon
+    monster: sea_dragon
+  - roll: 13
+    text: Sea Serpent
+  - roll: 14
+    text: Shark
+  - roll: 15
+    text: Snake, Sea
+    monster: sea_snake
+  - roll: 16
+    text: Squid, Giant
+    monster: squid_giant
+  - roll: 17
+    text: Triton
+    monster: triton
+  - roll: 18
+    text: Turtle, Sea
+    monster: sea_turtle
+  - roll: 19
+    text: Water Termite
+  - roll: 20
+    text: Whale
+  wilderness: true
+- id: ose_wilderness_s_human
+  name: 'Wilderness Sub-Table S: Swamp: Human'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p145
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Bandit
+    monster: bandit
+  - roll: 2
+    text: Bandit
+    monster: bandit
+  - roll: 3
+    text: Bandit
+    monster: bandit
+  - roll: 4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 145.
+  - roll: 5
+    text: Berserker
+    monster: berserker
+  - roll: 6
+    text: Berserker
+    monster: berserker
+  - roll: 7
+    text: Brigand
+    monster: brigand
+  - roll: 8
+    text: Brigand
+    monster: brigand
+  - roll: 9
+    text: Expert Adventurers
+  - roll: 10
+    text: Expert Adventurers
+  - roll: 11
+    text: Expert Adventurers
+  - roll: 12
+    text: High-Level Cleric
+  - roll: 13
+    text: High-Level Cleric
+  - roll: 14
+    text: High-Level Fighter
+  - roll: 15
+    text: High-Level Fighter
+  - roll: 16
+    text: High-Level MU
+  - roll: 17
+    text: High-Level MU
+  - roll: 18
+    text: Merchant
+    monster: merchant
+  - roll: 19
+    text: Trader
+    monster: trader
+  - roll: 20
+    text: Trader
+    monster: trader
+  wilderness: true
+- id: ose_wilderness_s_humanoid
+  name: 'Wilderness Sub-Table S: Swamp: Humanoid'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p145
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Ettin
+    monster: ettin
+  - roll: 2
+    text: Gnoll
+    monster: gnoll
+  - roll: 3
+    text: Goblin
+    monster: goblin
+  - roll: 4
+    text: Gullygug
+    monster: gullygug
+  - roll: 5
+    text: Gullygug
+    monster: gullygug
+  - roll: 6
+    text: Gullygug
+    monster: gullygug
+  - roll: 7
+    text: Hag, Black
+    monster: black_hag
+  - roll: 8
+    text: Hobgoblin
+    monster: hobgoblin
+  - roll: 9
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 10
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 11
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 12
+    text: Merrow
+    monster: merrow
+  - roll: 13
+    text: Mutoid
+    monster: mutoid
+  - roll: 14
+    text: Nixie
+    monster: nixie
+  - roll: 15
+    text: Ogre
+    monster: ogre
+  - roll: 16
+    text: Orc
+    monster: orc
+  - roll: 17
+    text: Slyssthra
+    monster: slyssthra_snake_person
+  - roll: 18
+    text: Troglodyte
+    monster: troglodyte
+  - roll: 19
+    text: Troll
+    monster: troll
+  - roll: 20
+    text: Troll
+    monster: troll
+  wilderness: true
+- id: ose_wilderness_s_monster
+  name: 'Wilderness Sub-Table S: Swamp: Monster'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p145
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Banshee
+    monster: banshee
+  - roll: 2
+    text: Carcass Crawler
+    monster: carcass_crawler
+  - roll: 3
+    text: Catoblepas
+    monster: catoblepas
+  - roll: 4
+    text: Frog, Mutant
+    monster: giant_mutant_frog
+  - roll: 5
+    text: Frog, Poisonous
+    monster: giant_poisonous_frog
+  - roll: 6
+    text: Ghost
+    monster: ghost
+  - roll: 7
+    text: Ghoul
+    monster: ghoul
+  - roll: 8
+    text: Hydra
+    monster: hydra
+  - roll: 9
+    text: Leucrocotta
+    monster: leucrocotta
+  - roll: 10
+    text: Merrow
+    monster: merrow
+  - roll: 11
+    text: Merrow
+    monster: merrow
+  - roll: 12
+    text: Otyugh
+    monster: otyugh
+  - roll: 13
+    text: Rot Grub
+    monster: rot_grub
+  - roll: 14
+    text: Shambling Mound
+    monster: shambling_mound
+  - roll: 15
+    text: Spawn of the Worm
+    monster: spawn_of_the_worm
+  - roll: 16
+    text: Toad, Poisonous
+    monster: poisonous_toad
+  - roll: 17
+    text: Water Fiend
+    monster: water_fiend
+  - roll: 18
+    text: Will-o'-the-Wisp
+    monster: will_o_the_wisp
+  - roll: 19
+    text: Will-o'-the-Wisp
+    monster: will_o_the_wisp
+  - roll: 20
+    text: Wraith
+    monster: wraith
+  wilderness: true
+- id: ose_wilderness_s_swimmer
+  name: 'Wilderness Sub-Table S: Swamp: Swimmer'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p145
+  die: 1d20
+  entries:
+  - roll: 1
+    text: Crab, Giant
+    monster: crab_giant
+  - roll: 2
+    text: Crocodile
+    monster: normal_crocodile
+  - roll: 3
+    text: Crocodile, Giant
+    monster: giant_crocodile
+  - roll: 4
+    text: Crocodile, Large
+    monster: large_crocodile
+  - roll: 5
+    text: Fish, Catfish
+    monster: giant_catfish
+  - roll: 6
+    text: Fish, Electric Eel
+    monster: giant_electric_eel
+  - roll: 7
+    text: Fish, Pike
+    monster: giant_pike
+  - roll: 8
+    text: Gullygug
+    monster: gullygug
+  - roll: 9
+    text: Gullygug
+    monster: gullygug
+  - roll: 10
+    text: Insect Swarm
+    monster: insect_swarm
+  - roll: 11
+    text: Insect Swarm
+    monster: insect_swarm
+  - roll: 12
+    text: Lamprey, Giant
+    monster: lamprey_giant
+  - roll: 13
+    text: Lamprey, Giant
+    monster: lamprey_giant
+  - roll: 14
+    text: Leech, Giant
+    monster: leech_giant
+  - roll: 15
+    text: Leech, Giant
+    monster: leech_giant
+  - roll: 16
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 17
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 18
+    text: Spider, Aquatic
+    monster: aquatic_spider
+  - roll: 19
+    text: Turtle, Snapping
+    monster: snapping_turtle
+  - roll: 20
+    text: Water Termite
+  wilderness: true
+- id: ose_bx_wilderness_1_dragon
+  name: 'B/X Wilderness Sub-Table 1: Dragon'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Chimera
+    monster: chimera
+  - roll: 2
+    text: Dragon, Black
+    monster: black_dragon
+  - roll: 3
+    text: Dragon, Blue
+    monster: blue_dragon
+  - roll: 4
+    text: Dragon, Gold
+    monster: gold_dragon
+  - roll: 5
+    text: Dragon, Green
+    monster: green_dragon
+  - roll: 6
+    text: Dragon, Red
+    monster: red_dragon
+  - roll: 7
+    text: Dragon, White
+    monster: white_dragon
+  - roll: 8
+    text: Hydra (or Sea Hydra)
+    monster: hydra
+  - roll: 9
+    text: Hydra (or Sea Hydra)
+    monster: hydra
+  - roll: 10
+    text: Wyvern
+    monster: wyvern
+  - roll: 11
+    text: Basilisk
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 249.
+    monster: basilisk
+  - roll: 12
+    text: Salamander
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 249.
+  wilderness: true
+- id: ose_bx_wilderness_1_flyer
+  name: 'B/X Wilderness Sub-Table 1: Flyer'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Cockatrice
+    monster: cockatrice
+  - roll: 2
+    text: Gargoyle
+    monster: gargoyle
+  - roll: 3
+    text: Griffon
+    monster: griffon
+  - roll: 4
+    text: Hawk, Giant
+    monster: giant_hawk
+  - roll: 5
+    text: Hippogriff
+    monster: hippogriff
+  - roll: 6
+    text: Killer Bee
+    monster: killer_bee
+  - roll: 7
+    text: Pegasus
+    monster: pegasus
+  - roll: 8
+    text: Pixie
+    monster: pixie
+  - roll: 9
+    text: Robber Fly
+    monster: robber_fly
+  - roll: 10
+    text: Roc, Small
+    monster: small_roc
+  - roll: 11
+    text: Sprite
+    monster: sprite
+  - roll: 12
+    text: Stirge
+    monster: stirge
+  wilderness: true
+- id: ose_bx_wilderness_1_insect
+  name: 'B/X Wilderness Sub-Table 1: Insect'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Beetle, Fire
+    monster: fire_beetle
+  - roll: 2
+    text: Beetle, Oil
+    monster: oil_beetle
+  - roll: 3
+    text: Beetle, Tiger
+    monster: tiger_beetle
+  - roll: 4
+    text: Driver Ant
+    monster: driver_ant
+  - roll: 5
+    text: Driver Ant
+    monster: driver_ant
+  - roll: 6
+    text: Killer Bee
+    monster: killer_bee
+  - roll: 7
+    text: Rhagodessa
+    monster: rhagodessa
+  - roll: 8
+    text: Robber Fly
+    monster: robber_fly
+  - roll: 9
+    text: Scorpion, Giant
+    monster: scorpion_giant
+  - roll: 10
+    text: Spider, Black Widow
+    monster: black_widow
+  - roll: 11
+    text: Spider, Crab
+    monster: crab_spider
+  - roll: 12
+    text: Spider, Tarantella
+    monster: tarantella
+  wilderness: true
+- id: ose_bx_wilderness_2_prehistoric_animal
+  name: 'B/X Wilderness Sub-Table 2: Prehistoric Animal'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Bear, Cave
+    monster: cave_bear
+  - roll: 2
+    text: Cat, Sabre-Toothed
+    monster: sabre_toothed_tiger
+  - roll: 3
+    text: Crocodile, Giant
+    monster: giant_crocodile
+  - roll: 4
+    text: Mastodon
+    monster: mastodon
+  - roll: 5
+    text: Pterosaur, Pteranodon
+    monster: pteranodon
+  - roll: 6
+    text: Rhino, Woolly
+    monster: woolly_rhinoceros
+  - roll: 7
+    text: Snake, Pit Viper
+    monster: pit_viper
+  - roll: 8
+    text: Stegosaurus
+    monster: stegosaurus
+  - roll: 9
+    text: Titanothere
+    monster: titanothere
+  - roll: 10
+    text: Triceratops
+    monster: triceratops
+  - roll: 11
+    text: Tyrannosaurus Rex
+    monster: tyrannosaurus_rex
+  - roll: 12
+    text: Wolf, Dire
+    monster: dire_wolf
+  wilderness: true
+- id: ose_bx_wilderness_2_undead
+  name: 'B/X Wilderness Sub-Table 2: Undead'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Ghoul
+    monster: ghoul
+  - roll: 2
+    text: Ghoul
+    monster: ghoul
+  - roll: 3
+    text: Ghoul
+    monster: ghoul
+  - roll: 4
+    text: Mummy
+    monster: mummy
+  - roll: 5
+    text: Skeleton
+    monster: skeleton
+  - roll: 6
+    text: Skeleton
+    monster: skeleton
+  - roll: 7
+    text: Spectre
+    monster: spectre
+  - roll: 8
+    text: Vampire
+    monster: vampire
+  - roll: 9
+    text: Wight
+    monster: wight
+  - roll: 10
+    text: Wraith
+    monster: wraith
+  - roll: 11
+    text: Zombie
+    monster: zombie
+  - roll: 12
+    text: Zombie
+    monster: zombie
+  wilderness: true
+- id: ose_bx_wilderness_2_unusual
+  name: 'B/X Wilderness Sub-Table 2: Unusual'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Basilisk
+    monster: basilisk
+  - roll: 2
+    text: Blink Dog
+    monster: blink_dog
+  - roll: 3
+    text: Centaur
+    monster: centaur
+  - roll: 4
+    text: Gorgon
+    monster: gorgon
+  - roll: 5
+    text: Lycanthrope, Werebear
+    monster: werebear
+  - roll: 6
+    text: Lycanthrope, Wereboar
+    monster: wereboar
+  - roll: 7
+    text: Lycanthrope, Wererat
+    monster: wererat
+  - roll: 8
+    text: Lycanthrope, Weretiger
+    monster: weretiger
+  - roll: 9
+    text: Lycanthrope, Werewolf
+    monster: werewolf
+  - roll: 10
+    text: Medusa
+    monster: medusa
+  - roll: 11
+    text: Treant
+    monster: treant
+  - roll: 12
+    text: Warp Beast
+    monster: warp_beast
+  wilderness: true
+- id: ose_bx_wilderness_b_animal
+  name: 'B/X Wilderness Sub-Table B: Broken, Hills, Mountains: Animal'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p250
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Ape, White
+    monster: ape_white
+  - roll: 2
+    text: Ape, White
+    monster: ape_white
+  - roll: 3
+    text: Bear, Cave
+    monster: cave_bear
+  - roll: 4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 250.
+    monster: mountain_lion
+  - roll: 5
+    text: Hawk
+    monster: normal_hawk
+  - roll: 6
+    text: Herd Animal
+  - roll: 7
+    text: Mule
+    monster: mule
+  - roll: 8
+    text: Rock Baboon
+    monster: rock_baboon
+  - roll: 9
+    text: Snake, Pit Viper
+    monster: pit_viper
+  - roll: 10
+    text: Snake, Rattler
+    monster: giant_rattler
+  - roll: 11
+    text: Wolf
+    monster: normal_wolf
+  - roll: 12
+    text: Wolf, Dire
+    monster: dire_wolf
+  wilderness: true
+- id: ose_bx_wilderness_b_flyer
+  name: 'B/X Wilderness Sub-Table B: Broken, Hills, Mountains: Flyer'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p250
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Gargoyle
+    monster: gargoyle
+  - roll: 2
+    text: Griffon
+    monster: griffon
+  - roll: 3
+    text: Harpy
+    monster: harpy
+  - roll: 4
+    text: Hawk
+    monster: normal_hawk
+  - roll: 5
+    text: Hawk, Giant
+    monster: giant_hawk
+  - roll: 6
+    text: Hippogriff
+    monster: hippogriff
+  - roll: 7
+    text: Manticore
+    monster: manticore
+  - roll: 8
+    text: Manticore
+    monster: manticore
+  - roll: 9
+    text: Pegasus
+    monster: pegasus
+  - roll: 10
+    text: Roc, Small
+    monster: small_roc
+  - roll: 11
+    text: Roc, Large
+    monster: large_roc
+  - roll: 12
+    text: Roc, Giant
+    monster: giant_roc
+  wilderness: true
+- id: ose_bx_wilderness_b_human
+  name: 'B/X Wilderness Sub-Table B: Broken, Hills, Mountains: Human'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p250
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Bandit
+    monster: bandit
+  - roll: 2
+    text: Berserker
+    monster: berserker
+  - roll: 3
+    text: Berserker
+    monster: berserker
+  - roll: 4
+    text: Brigand
+    monster: brigand
+  - roll: 5
+    text: Brigand
+    monster: brigand
+  - roll: 6
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 250.
+  - roll: 7
+    text: High-Level Cleric
+  - roll: 8
+    text: High-Level Fighter
+  - roll: 9
+    text: High-Level MU
+  - roll: 10
+    text: Merchant
+    monster: merchant
+  - roll: 11
+    text: Neanderthal
+    monster: neanderthal_caveman
+  - roll: 12
+    text: Neanderthal
+    monster: neanderthal_caveman
+  wilderness: true
+- id: ose_bx_wilderness_b_humanoid
+  name: 'B/X Wilderness Sub-Table B: Broken, Hills, Mountains: Humanoid'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p250
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Dwarf
+    monster: dwarf
+  - roll: 2
+    text: Giant, Cloud
+    monster: cloud_giant
+  - roll: 3
+    text: Giant, Frost
+    monster: frost_giant
+  - roll: 4
+    text: Giant, Hill
+    monster: hill_giant
+  - roll: 5
+    text: Giant, Stone
+    monster: stone_giant
+  - roll: 6
+    text: Giant, Storm
+    monster: storm_giant
+  - roll: 7
+    text: Gnome
+    monster: gnome
+  - roll: 8
+    text: Goblin
+    monster: goblin
+  - roll: 9
+    text: Kobold
+    monster: kobold
+  - roll: 10
+    text: Orc
+    monster: orc
+  - roll: 11
+    text: Troglodyte
+    monster: troglodyte
+  - roll: 12
+    text: Troll
+    monster: troll
+  wilderness: true
+- id: ose_bx_wilderness_c_animal
+  name: 'B/X Wilderness Sub-Table C: City, Settled: Animal'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p250
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Boar
+    monster: boar
+  - roll: 2
+    text: Cat, Tiger
+    monster: tiger
+  - roll: 3
+    text: Ferret, Giant
+    monster: ferret_giant
+  - roll: 4
+    text: Hawk
+    monster: normal_hawk
+  - roll: 5
+    text: Herd Animal
+  - roll: 6
+    text: Herd Animal
+  - roll: 7
+    text: Rat, Giant
+    monster: giant_rat
+  - roll: 8
+    text: Shrew, Giant
+    monster: shrew_giant
+  - roll: 9
+    text: Snake, Pit Viper
+    monster: pit_viper
+  - roll: 10
+    text: Spider, Tarantella
+    monster: tarantella
+  - roll: 11
+    text: Weasel, Giant
+    monster: weasel_giant
+  - roll: 12
+    text: Wolf
+    monster: normal_wolf
+  wilderness: true
+- id: ose_bx_wilderness_c_human_city
+  name: 'B/X Wilderness Sub-Table C: City, Settled: Human, City'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p250
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Acolyte
+    monster: acolyte
+  - roll: 2
+    text: Bandit
+    monster: bandit
+  - roll: 3
+    text: Bandit
+    monster: bandit
+  - roll: 4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 250.
+  - roll: 5
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 250.
+  - roll: 6
+    text: High-Level Fighter
+  - roll: 7
+    text: Merchant
+    monster: merchant
+  - roll: 8
+    text: Noble
+    monster: noble
+  - roll: 9
+    text: Trader
+    monster: trader
+  - roll: 10
+    text: Trader
+    monster: trader
+  - roll: 11
+    text: Trader
+    monster: trader
+  - roll: 12
+    text: Veteran
+    monster: veteran
+  wilderness: true
+- id: ose_bx_wilderness_c_human_settled
+  name: 'B/X Wilderness Sub-Table C: City, Settled: Human, Settled'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p250
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Acolyte
+    monster: acolyte
+  - roll: 2
+    text: Bandit
+    monster: bandit
+  - roll: 3
+    text: Bandit
+    monster: bandit
+  - roll: 4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 250.
+  - roll: 5
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 250.
+  - roll: 6
+    text: High-Level Cleric
+  - roll: 7
+    text: High-Level Fighter
+  - roll: 8
+    text: High-Level MU
+  - roll: 9
+    text: Merchant
+    monster: merchant
+  - roll: 10
+    text: Noble
+    monster: noble
+  - roll: 11
+    text: Trader
+    monster: trader
+  - roll: 12
+    text: Veteran
+    monster: veteran
+  wilderness: true
+- id: ose_bx_wilderness_c_humanoid
+  name: 'B/X Wilderness Sub-Table C: City, Settled: Humanoid'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p250
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Dwarf
+    monster: dwarf
+  - roll: 2
+    text: Elf
+    monster: elf
+  - roll: 3
+    text: Giant, Hill
+    monster: hill_giant
+  - roll: 4
+    text: Gnome
+    monster: gnome
+  - roll: 5
+    text: Gnoll
+    monster: gnoll
+  - roll: 6
+    text: Goblin
+    monster: goblin
+  - roll: 7
+    text: Halfling
+    monster: halfling
+  - roll: 8
+    text: Hobgoblin
+    monster: hobgoblin
+  - roll: 9
+    text: Ogre
+    monster: ogre
+  - roll: 10
+    text: Orc
+    monster: orc
+  - roll: 11
+    text: Pixie
+    monster: pixie
+  - roll: 12
+    text: Sprite
+    monster: sprite
+  wilderness: true
+- id: ose_bx_wilderness_d_animal
+  name: 'B/X Wilderness Sub-Table D: Desert: Animal'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p250
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Camel
+    monster: camel
+  - roll: 2
+    text: Camel
+    monster: camel
+  - roll: 3
+    text: Cat, Lion
+    monster: lion
+  - roll: 4
+    text: Cat, Lion
+    monster: lion
+  - roll: 5
+    text: Hawk
+    monster: normal_hawk
+  - roll: 6
+    text: Herd Animal
+  - roll: 7
+    text: Herd Animal
+  - roll: 8
+    text: Lizard, Gecko
+    monster: gecko
+  - roll: 9
+    text: Lizard, Tuatara
+    monster: tuatara
+  - roll: 10
+    text: Snake, Pit Viper
+    monster: pit_viper
+  - roll: 11
+    text: Snake, Rattler
+    monster: giant_rattler
+  - roll: 12
+    text: Spider, Tarantella
+    monster: tarantella
+  wilderness: true
+- id: ose_bx_wilderness_d_flyer
+  name: 'B/X Wilderness Sub-Table D: Desert: Flyer'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p250
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Gargoyle
+    monster: gargoyle
+  - roll: 2
+    text: Gargoyle
+    monster: gargoyle
+  - roll: 3
+    text: Griffon
+    monster: griffon
+  - roll: 4
+    text: Hawk
+    monster: normal_hawk
+  - roll: 5
+    text: Hawk, Giant
+    monster: giant_hawk
+  - roll: 6
+    text: Hawk, Giant
+    monster: giant_hawk
+  - roll: 7
+    text: Manticore
+    monster: manticore
+  - roll: 8
+    text: Manticore
+    monster: manticore
+  - roll: 9
+    text: Manticore
+    monster: manticore
+  - roll: 10
+    text: Roc, Small
+    monster: small_roc
+  - roll: 11
+    text: Roc, Large
+    monster: large_roc
+  - roll: 12
+    text: Roc, Giant
+    monster: giant_roc
+  wilderness: true
+- id: ose_bx_wilderness_d_human
+  name: 'B/X Wilderness Sub-Table D: Desert: Human'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p250
+  die: 1d12
+  entries:
+  - roll: 1
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 250.
+  - roll: 2
+    text: High-Level Cleric
+  - roll: 3
+    text: Devotee
+    monster: devotee
+  - roll: 4
+    text: Devotee
+    monster: devotee
+  - roll: 5
+    text: High-Level Fighter
+  - roll: 6
+    text: High-Level MU
+  - roll: 7
+    text: Merchant
+    monster: merchant
+  - roll: 8
+    text: Noble
+    monster: noble
+  - roll: 9
+    text: Nomad
+    monster: nomad
+  - roll: 10
+    text: Nomad
+    monster: nomad
+  - roll: 11
+    text: Nomad
+    monster: nomad
+  - roll: 12
+    text: Nomad
+    monster: nomad
+  wilderness: true
+- id: ose_bx_wilderness_d_humanoid
+  name: 'B/X Wilderness Sub-Table D: Desert: Humanoid'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p250
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Giant, Fire
+    monster: fire_giant
+  - roll: 2
+    text: Goblin
+    monster: goblin
+  - roll: 3
+    text: Hobgoblin
+    monster: hobgoblin
+  - roll: 4
+    text: Hobgoblin
+    monster: hobgoblin
+  - roll: 5
+    text: Ogre
+    monster: ogre
+  - roll: 6
+    text: Ogre
+    monster: ogre
+  - roll: 7
+    text: Ogre
+    monster: ogre
+  - roll: 8
+    text: Orc
+    monster: orc
+  - roll: 9
+    text: Orc
+    monster: orc
+  - roll: 10
+    text: Pixie
+    monster: pixie
+  - roll: 11
+    text: Sprite
+    monster: sprite
+  - roll: 12
+    text: Thoul
+    monster: thoul
+  wilderness: true
+- id: ose_bx_wilderness_f_animal
+  name: 'B/X Wilderness Sub-Table F: Forest: Animal'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p251
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Boar
+    monster: boar
+  - roll: 2
+    text: Cat, Panther
+    monster: panther
+  - roll: 3
+    text: Cat, Tiger
+    monster: tiger
+  - roll: 4
+    text: Hawk
+    monster: normal_hawk
+  - roll: 5
+    text: Herd Animal
+  - roll: 6
+    text: Lizard, Gecko
+    monster: gecko
+  - roll: 7
+    text: Lizard, Tuatara
+    monster: tuatara
+  - roll: 8
+    text: Snake, Pit Viper
+    monster: pit_viper
+  - roll: 9
+    text: Spider, Crab
+    monster: crab_spider
+  - roll: 10
+    text: Unicorn
+    monster: unicorn
+  - roll: 11
+    text: Wolf
+    monster: normal_wolf
+  - roll: 12
+    text: Wolf, Dire
+    monster: dire_wolf
+  wilderness: true
+- id: ose_bx_wilderness_f_human
+  name: 'B/X Wilderness Sub-Table F: Forest: Human'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p251
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Bandit
+    monster: bandit
+  - roll: 2
+    text: Bandit
+    monster: bandit
+  - roll: 3
+    text: Beginner Adventurers
+  - roll: 4
+    text: Berserker
+    monster: berserker
+  - roll: 5
+    text: Brigand
+    monster: brigand
+  - roll: 6
+    text: Brigand
+    monster: brigand
+  - roll: 7
+    text: Brigand
+    monster: brigand
+  - roll: 8
+    text: Expert Adventurers
+  - roll: 9
+    text: High-Level Cleric
+  - roll: 10
+    text: High-Level Fighter
+  - roll: 11
+    text: High-Level Magic-User
+  - roll: 12
+    text: Merchant
+    monster: merchant
+  wilderness: true
+- id: ose_bx_wilderness_f_humanoid
+  name: 'B/X Wilderness Sub-Table F: Forest: Humanoid'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p251
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Bugbear
+    monster: bugbear
+  - roll: 2
+    text: Cyclops
+    monster: cyclops
+  - roll: 3
+    text: Dryad
+    monster: dryad
+  - roll: 4
+    text: Elf
+    monster: elf
+  - roll: 5
+    text: Giant, Hill
+    monster: hill_giant
+  - roll: 6
+    text: Gnoll
+    monster: gnoll
+  - roll: 7
+    text: Goblin
+    monster: goblin
+  - roll: 8
+    text: Hobgoblin
+    monster: hobgoblin
+  - roll: 9
+    text: Ogre
+    monster: ogre
+  - roll: 10
+    text: Orc
+    monster: orc
+  - roll: 11
+    text: Thoul
+    monster: thoul
+  - roll: 12
+    text: Troll
+    monster: troll
+  wilderness: true
+- id: ose_bx_wilderness_g_animal
+  name: 'B/X Wilderness Sub-Table G: Clear, Grasslands: Animal'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p251
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Boar
+    monster: boar
+  - roll: 2
+    text: Cat, Lion
+    monster: lion
+  - roll: 3
+    text: Elephant
+    monster: elephant
+  - roll: 4
+    text: Ferret, Giant
+    monster: ferret_giant
+  - roll: 5
+    text: Hawk, Giant
+    monster: giant_hawk
+  - roll: 6
+    text: Herd Animal
+  - roll: 7
+    text: Horse, Wild
+    monster: wild_horse
+  - roll: 8
+    text: Mule
+    monster: mule
+  - roll: 9
+    text: Rock Baboon
+    monster: rock_baboon
+  - roll: 10
+    text: Snake, Pit Viper
+    monster: pit_viper
+  - roll: 11
+    text: Snake, Rattler
+    monster: giant_rattler
+  - roll: 12
+    text: Weasel, Giant
+    monster: weasel_giant
+  wilderness: true
+- id: ose_bx_wilderness_g_human
+  name: 'B/X Wilderness Sub-Table G: Clear, Grasslands: Human'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p251
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Bandit
+    monster: bandit
+  - roll: 2
+    text: Bandit
+    monster: bandit
+  - roll: 3
+    text: Berserker
+    monster: berserker
+  - roll: 4
+    text: Brigand
+    monster: brigand
+  - roll: 5
+    text: Expert Adventurers
+  - roll: 6
+    text: High-Level Cleric
+  - roll: 7
+    text: High-Level Fighter
+  - roll: 8
+    text: High-Level Magic-User
+  - roll: 9
+    text: Merchant
+    monster: merchant
+  - roll: 10
+    text: Merchant
+    monster: merchant
+  - roll: 11
+    text: Noble
+    monster: noble
+  - roll: 12
+    text: Nomad
+    monster: nomad
+  wilderness: true
+- id: ose_bx_wilderness_g_humanoid
+  name: 'B/X Wilderness Sub-Table G: Clear, Grasslands: Humanoid'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p251
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Bugbear
+    monster: bugbear
+  - roll: 2
+    text: Elf
+    monster: elf
+  - roll: 3
+    text: Giant, Hill
+    monster: hill_giant
+  - roll: 4
+    text: Gnoll
+    monster: gnoll
+  - roll: 5
+    text: Goblin
+    monster: goblin
+  - roll: 6
+    text: Halfling
+    monster: halfling
+  - roll: 7
+    text: Hobgoblin
+    monster: hobgoblin
+  - roll: 8
+    text: Ogre
+    monster: ogre
+  - roll: 9
+    text: Orc
+    monster: orc
+  - roll: 10
+    text: Pixie
+    monster: pixie
+  - roll: 11
+    text: Thoul
+    monster: thoul
+  - roll: 12
+    text: Troll
+    monster: troll
+  wilderness: true
+- id: ose_bx_wilderness_j_animal
+  name: 'B/X Wilderness Sub-Table J: Jungle: Animal'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p251
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Boar
+    monster: boar
+  - roll: 2
+    text: Cat, Panther
+    monster: panther
+  - roll: 3
+    text: Herd Animal
+  - roll: 4
+    text: Lizard, Draco
+    monster: draco
+  - roll: 5
+    text: Lizard, Gecko
+    monster: gecko
+  - roll: 6
+    text: Lzd., Horned Chameleon
+    monster: horned_chameleon
+  - roll: 7
+    text: Rat, Giant
+    monster: giant_rat
+  - roll: 8
+    text: Shrew, Giant
+    monster: shrew_giant
+  - roll: 9
+    text: Snake, Pit Viper
+    monster: pit_viper
+  - roll: 10
+    text: Snake, Rock Python
+    monster: rock_python
+  - roll: 11
+    text: Snake, Spitting Cobra
+    monster: spitting_cobra
+  - roll: 12
+    text: Spider, Crab
+    monster: crab_spider
+  wilderness: true
+- id: ose_bx_wilderness_j_human
+  name: 'B/X Wilderness Sub-Table J: Jungle: Human'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p251
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Bandit
+    monster: bandit
+  - roll: 2
+    text: Berserker
+    monster: berserker
+  - roll: 3
+    text: Brigand
+    monster: brigand
+  - roll: 4
+    text: Brigand
+    monster: brigand
+  - roll: 5
+    text: Brigand
+    monster: brigand
+  - roll: 6
+    text: Expert Adventurers
+  - roll: 7
+    text: Expert Adventurers
+  - roll: 8
+    text: High-Level Cleric
+  - roll: 9
+    text: High-Level Fighter
+  - roll: 10
+    text: High-Level Magic-User
+  - roll: 11
+    text: Merchant
+    monster: merchant
+  - roll: 12
+    text: Neanderthal
+    monster: neanderthal_caveman
+  wilderness: true
+- id: ose_bx_wilderness_j_humanoid
+  name: 'B/X Wilderness Sub-Table J: Jungle: Humanoid'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p251
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Bugbear
+    monster: bugbear
+  - roll: 2
+    text: Cyclops
+    monster: cyclops
+  - roll: 3
+    text: Elf
+    monster: elf
+  - roll: 4
+    text: Giant, Fire
+    monster: fire_giant
+  - roll: 5
+    text: Giant, Hill
+    monster: hill_giant
+  - roll: 6
+    text: Gnoll
+    monster: gnoll
+  - roll: 7
+    text: Goblin
+    monster: goblin
+  - roll: 8
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 9
+    text: Ogre
+    monster: ogre
+  - roll: 10
+    text: Orc
+    monster: orc
+  - roll: 11
+    text: Troglodyte
+    monster: troglodyte
+  - roll: 12
+    text: Troll
+    monster: troll
+  wilderness: true
+- id: ose_bx_wilderness_l_animal
+  name: 'B/X Wilderness Sub-Table L: Lake, River: Animal'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p252
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Boar
+    monster: boar
+  - roll: 2
+    text: Cat, Panther
+    monster: panther
+  - roll: 3
+    text: Cat, Tiger
+    monster: tiger
+  - roll: 4
+    text: Crab, Giant
+    monster: crab_giant
+  - roll: 5
+    text: Crocodile
+    monster: normal_crocodile
+  - roll: 6
+    text: Crocodile, Large
+    monster: large_crocodile
+  - roll: 7
+    text: Fish, Piranha
+    monster: giant_piranha
+  - roll: 8
+    text: Herd Animal
+  - roll: 9
+    text: Leech, Giant
+    monster: leech_giant
+  - roll: 10
+    text: Rat, Giant
+    monster: giant_rat
+  - roll: 11
+    text: Shrew, Giant
+    monster: shrew_giant
+  - roll: 12
+    text: Toad, Chameleon
+    monster: chameleon_toad
+  wilderness: true
+- id: ose_bx_wilderness_l_human
+  name: 'B/X Wilderness Sub-Table L: Lake, River: Human'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p252
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Bandit
+    monster: bandit
+  - roll: 2
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 3
+    text: Brigand
+    monster: brigand
+  - roll: 4
+    text: Buccaneer
+    monster: buccaneer
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 5
+    text: Buccaneer
+    monster: buccaneer
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 6
+    text: Buccaneer
+    monster: buccaneer
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 7
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 8
+    text: High-Level Cleric
+  - roll: 9
+    text: High-Level Fighter
+  - roll: 10
+    text: High-Level MU
+  - roll: 11
+    text: Merchant
+    monster: merchant
+  - roll: 12
+    text: Merchant
+    monster: merchant
+  wilderness: true
+- id: ose_bx_wilderness_l_humanoid
+  name: 'B/X Wilderness Sub-Table L: Lake, River: Humanoid'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p252
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Bugbear
+    monster: bugbear
+  - roll: 2
+    text: Elf
+    monster: elf
+  - roll: 3
+    text: Gnoll
+    monster: gnoll
+  - roll: 4
+    text: Hobgoblin
+    monster: hobgoblin
+  - roll: 5
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 6
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 7
+    text: Nixie
+    monster: nixie
+  - roll: 8
+    text: Ogre
+    monster: ogre
+  - roll: 9
+    text: Orc
+    monster: orc
+  - roll: 10
+    text: Sprite
+    monster: sprite
+  - roll: 11
+    text: Thoul
+    monster: thoul
+  - roll: 12
+    text: Troll
+    monster: troll
+  wilderness: true
+- id: ose_bx_wilderness_l_swimmer
+  name: 'B/X Wilderness Sub-Table L: Lake, River: Swimmer'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p252
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Crab, Giant
+    monster: crab_giant
+  - roll: 2
+    text: Crocodile
+    monster: normal_crocodile
+  - roll: 3
+    text: Crocodile
+    monster: normal_crocodile
+  - roll: 4
+    text: Crocodile, Large
+    monster: large_crocodile
+  - roll: 5
+    text: Fish, Catfish
+    monster: giant_catfish
+  - roll: 6
+    text: Fish, Piranha
+    monster: giant_piranha
+  - roll: 7
+    text: Fish, Sturgeon
+    monster: giant_sturgeon
+  - roll: 8
+    text: Leech, Giant
+    monster: leech_giant
+  - roll: 9
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 10
+    text: Merfolk
+    monster: merfolk
+  - roll: 11
+    text: Nixie
+    monster: nixie
+  - roll: 12
+    text: Water Termite
+  wilderness: true
+- id: ose_bx_wilderness_o_human
+  name: 'B/X Wilderness Sub-Table O: Ocean, Sea: Human'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p252
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Buccaneer
+    monster: buccaneer
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 2
+    text: Buccaneer
+    monster: buccaneer
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 3
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 4
+    text: Merchant
+    monster: merchant
+  - roll: 5
+    text: Merchant
+    monster: merchant
+  - roll: 6
+    text: Merchant
+    monster: merchant
+  - roll: 7
+    text: Merchant
+    monster: merchant
+  - roll: 8
+    text: Merchant
+    monster: merchant
+  - roll: 9
+    text: Pirate
+    monster: pirate
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 10
+    text: Pirate
+    monster: pirate
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 11
+    text: Pirate
+    monster: pirate
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  - roll: 12
+    text: Pirate
+    monster: pirate
+    note: See Old-School Essentials Referee's Book (2026 edition), p. 252.
+  wilderness: true
+- id: ose_bx_wilderness_o_swimmer
+  name: 'B/X Wilderness Sub-Table O: Ocean, Sea: Swimmer'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p252
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Dragon Turtle
+    monster: dragon_turtle
+  - roll: 2
+    text: Hydra, Sea
+  - roll: 3
+    text: Merfolk
+    monster: merfolk
+  - roll: 4
+    text: Octopus, Giant
+    monster: octopus_giant
+  - roll: 5
+    text: Sea Dragon
+    monster: sea_dragon
+  - roll: 6
+    text: Sea Serpent
+  - roll: 7
+    text: Shark
+  - roll: 8
+    text: Shark
+  - roll: 9
+    text: Snake, Sea
+    monster: sea_snake
+  - roll: 10
+    text: Squid, Giant
+    monster: squid_giant
+  - roll: 11
+    text: Water Termite
+  - roll: 12
+    text: Whale
+  wilderness: true
+- id: ose_bx_wilderness_s_human
+  name: 'B/X Wilderness Sub-Table S: Swamp: Human'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p252
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Bandit
+    monster: bandit
+  - roll: 2
+    text: Bandit
+    monster: bandit
+  - roll: 3
+    text: Beginner Adventurers
+  - roll: 4
+    text: Berserker
+    monster: berserker
+  - roll: 5
+    text: Brigand
+    monster: brigand
+  - roll: 6
+    text: Expert Adventurers
+  - roll: 7
+    text: Expert Adventurers
+  - roll: 8
+    text: High-Level Cleric
+  - roll: 9
+    text: High-Level Fighter
+  - roll: 10
+    text: High-Level Magic-User
+  - roll: 11
+    text: Merchant
+    monster: merchant
+  - roll: 12
+    text: Trader
+    monster: trader
+  wilderness: true
+- id: ose_bx_wilderness_s_humanoid
+  name: 'B/X Wilderness Sub-Table S: Swamp: Humanoid'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p252
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Gnoll
+    monster: gnoll
+  - roll: 2
+    text: Goblin
+    monster: goblin
+  - roll: 3
+    text: Hobgoblin
+    monster: hobgoblin
+  - roll: 4
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 5
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 6
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 7
+    text: Nixie
+    monster: nixie
+  - roll: 8
+    text: Ogre
+    monster: ogre
+  - roll: 9
+    text: Orc
+    monster: orc
+  - roll: 10
+    text: Troglodyte
+    monster: troglodyte
+  - roll: 11
+    text: Troll
+    monster: troll
+  - roll: 12
+    text: Troll
+    monster: troll
+  wilderness: true
+- id: ose_bx_wilderness_s_swimmer
+  name: 'B/X Wilderness Sub-Table S: Swamp: Swimmer'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p252
+  die: 1d12
+  entries:
+  - roll: 1
+    text: Crab, Giant
+    monster: crab_giant
+  - roll: 2
+    text: Crocodile
+    monster: normal_crocodile
+  - roll: 3
+    text: Crocodile, Large
+    monster: large_crocodile
+  - roll: 4
+    text: Crocodile, Giant
+    monster: giant_crocodile
+  - roll: 5
+    text: Fish, Catfish
+    monster: giant_catfish
+  - roll: 6
+    text: Insect Swarm
+    monster: insect_swarm
+  - roll: 7
+    text: Insect Swarm
+    monster: insect_swarm
+  - roll: 8
+    text: Leech, Giant
+    monster: leech_giant
+  - roll: 9
+    text: Leech, Giant
+    monster: leech_giant
+  - roll: 10
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 11
+    text: Lizardfolk
+    monster: lizardfolk
+  - roll: 12
+    text: Water Termite
+  wilderness: true
+- id: ose_wilderness_terrain_broken_hills_mountains
+  name: 'Wilderness Encounter By Terrain: Broken, Hills, Mountains'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p140
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+  entries:
+  - roll: 1
+    text: Animal (Sub-Table B)
+    table: ose_wilderness_b_animal
+  - roll: 2
+    text: Dragon (Sub-Table 1)
+    table: ose_wilderness_1_dragon
+  - roll: 3
+    text: Dragon (Sub-Table 1)
+    table: ose_wilderness_1_dragon
+  - roll: 4
+    text: Human (Sub-Table B)
+    table: ose_wilderness_b_human
+  - roll: 5
+    text: Humanoid (Sub-Table B)
+    table: ose_wilderness_b_humanoid
+  - roll: 6
+    text: Humanoid (Sub-Table B)
+    table: ose_wilderness_b_humanoid
+  - roll: 7
+    text: Monster (Sub-Table B)
+    table: ose_wilderness_b_monster
+  - roll: 8
+    text: Unusual (Sub-Table 2)
+    table: ose_wilderness_2_unusual
+  wilderness: true
+- id: ose_wilderness_terrain_city
+  name: 'Wilderness Encounter By Terrain: City'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p140
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+  entries:
+  - roll: 1
+    text: Human (Sub-Table C)
+    table: ose_wilderness_c_human_city
+  - roll: 2
+    text: Human (Sub-Table C)
+    table: ose_wilderness_c_human_city
+  - roll: 3
+    text: Human (Sub-Table C)
+    table: ose_wilderness_c_human_city
+  - roll: 4
+    text: Human (Sub-Table C)
+    table: ose_wilderness_c_human_city
+  - roll: 5
+    text: Human (Sub-Table C)
+    table: ose_wilderness_c_human_city
+  - roll: 6
+    text: Human (Sub-Table C)
+    table: ose_wilderness_c_human_city
+  - roll: 7
+    text: Humanoid (Sub-Table C)
+    table: ose_wilderness_c_humanoid
+  - roll: 8
+    text: Undead (Sub-Table 2)
+    table: ose_wilderness_2_undead
+  wilderness: true
+- id: ose_wilderness_terrain_clear_grasslands
+  name: 'Wilderness Encounter By Terrain: Clear, Grasslands'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p140
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+  entries:
+  - roll: 1
+    text: Animal (Sub-Table G)
+    table: ose_wilderness_g_animal
+  - roll: 2
+    text: Dragon (Sub-Table 1)
+    table: ose_wilderness_1_dragon
+  - roll: 3
+    text: Flyer (Sub-Table 1)
+    table: ose_wilderness_1_flyer
+  - roll: 4
+    text: Human (Sub-Table G)
+    table: ose_wilderness_g_human
+  - roll: 5
+    text: Humanoid (Sub-Table G)
+    table: ose_wilderness_g_humanoid
+  - roll: 6
+    text: Insect (Sub-Table 1)
+    table: ose_wilderness_1_insect
+  - roll: 7
+    text: Monster (Sub-Table G)
+    table: ose_wilderness_g_monster
+  - roll: 8
+    text: Unusual (Sub-Table 2)
+    table: ose_wilderness_2_unusual
+  wilderness: true
+- id: ose_wilderness_terrain_desert
+  name: 'Wilderness Encounter By Terrain: Desert'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p140
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+  entries:
+  - roll: 1
+    text: Animal (Sub-Table D)
+    table: ose_wilderness_d_animal
+  - roll: 2
+    text: Animal (Sub-Table D)
+    table: ose_wilderness_d_animal
+  - roll: 3
+    text: Dragon (Sub-Table 1)
+    table: ose_wilderness_1_dragon
+  - roll: 4
+    text: Human (Sub-Table D)
+    table: ose_wilderness_d_human
+  - roll: 5
+    text: Human (Sub-Table D)
+    table: ose_wilderness_d_human
+  - roll: 6
+    text: Humanoid (Sub-Table D)
+    table: ose_wilderness_d_humanoid
+  - roll: 7
+    text: Monster (Sub-Table D)
+    table: ose_wilderness_d_monster
+  - roll: 8
+    text: Undead (Sub-Table 2)
+    table: ose_wilderness_2_undead
+  wilderness: true
+- id: ose_wilderness_terrain_forest
+  name: 'Wilderness Encounter By Terrain: Forest'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p140
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+  entries:
+  - roll: 1
+    text: Animal (Sub-Table F)
+    table: ose_wilderness_f_animal
+  - roll: 2
+    text: Dragon (Sub-Table 1)
+    table: ose_wilderness_1_dragon
+  - roll: 3
+    text: Flyer (Sub-Table 1)
+    table: ose_wilderness_1_flyer
+  - roll: 4
+    text: Human (Sub-Table F)
+    table: ose_wilderness_f_human
+  - roll: 5
+    text: Humanoid (Sub-Table F)
+    table: ose_wilderness_f_humanoid
+  - roll: 6
+    text: Insect (Sub-Table 1)
+    table: ose_wilderness_1_insect
+  - roll: 7
+    text: Monster (Sub-Table F)
+    table: ose_wilderness_f_monster
+  - roll: 8
+    text: Unusual (Sub-Table 2)
+    table: ose_wilderness_2_unusual
+  wilderness: true
+- id: ose_wilderness_terrain_jungle
+  name: 'Wilderness Encounter By Terrain: Jungle'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p140
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+  entries:
+  - roll: 1
+    text: Animal (Sub-Table J)
+    table: ose_wilderness_j_animal
+  - roll: 2
+    text: Dragon (Sub-Table 1)
+    table: ose_wilderness_1_dragon
+  - roll: 3
+    text: Flyer (Sub-Table 1)
+    table: ose_wilderness_1_flyer
+  - roll: 4
+    text: Human (Sub-Table J)
+    table: ose_wilderness_j_human
+  - roll: 5
+    text: Humanoid (Sub-Table J)
+    table: ose_wilderness_j_humanoid
+  - roll: 6
+    text: Insect (Sub-Table 1)
+    table: ose_wilderness_1_insect
+  - roll: 7
+    text: Insect (Sub-Table 1)
+    table: ose_wilderness_1_insect
+  - roll: 8
+    text: Monster (Sub-Table J)
+    table: ose_wilderness_j_monster
+  wilderness: true
+- id: ose_wilderness_terrain_lake_river
+  name: 'Wilderness Encounter By Terrain: Lake, River'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p140
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+  entries:
+  - roll: 1
+    text: Animal (Sub-Table L)
+    table: ose_wilderness_l_animal
+  - roll: 2
+    text: Dragon (Sub-Table 1)
+    table: ose_wilderness_1_dragon
+  - roll: 3
+    text: Flyer (Sub-Table 1)
+    table: ose_wilderness_1_flyer
+  - roll: 4
+    text: Human (Sub-Table L)
+    table: ose_wilderness_l_human
+  - roll: 5
+    text: Humanoid (Sub-Table L)
+    table: ose_wilderness_l_humanoid
+  - roll: 6
+    text: Insect (Sub-Table 1)
+    table: ose_wilderness_1_insect
+  - roll: 7
+    text: Swimmer (Sub-Table L)
+    table: ose_wilderness_l_swimmer
+  - roll: 8
+    text: Swimmer (Sub-Table L)
+    table: ose_wilderness_l_swimmer
+  wilderness: true
+- id: ose_wilderness_terrain_ocean_sea
+  name: 'Wilderness Encounter By Terrain: Ocean, Sea'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p140
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+  entries:
+  - roll: 1
+    text: Dragon (Sub-Table 1)
+    table: ose_wilderness_1_dragon
+  - roll: 2
+    text: Flyer (Sub-Table 1)
+    table: ose_wilderness_1_flyer
+  - roll: 3
+    text: Human (Sub-Table O)
+    table: ose_wilderness_o_human
+  - roll: 4
+    text: Swimmer (Sub-Table O)
+    table: ose_wilderness_o_swimmer
+  - roll: 5
+    text: Swimmer (Sub-Table O)
+    table: ose_wilderness_o_swimmer
+  - roll: 6
+    text: Swimmer (Sub-Table O)
+    table: ose_wilderness_o_swimmer
+  - roll: 7
+    text: Swimmer (Sub-Table O)
+    table: ose_wilderness_o_swimmer
+  - roll: 8
+    text: Swimmer (Sub-Table O)
+    table: ose_wilderness_o_swimmer
+  wilderness: true
+- id: ose_wilderness_terrain_settled
+  name: 'Wilderness Encounter By Terrain: Settled'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p140
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+  entries:
+  - roll: 1
+    text: Animal (Sub-Table C)
+    table: ose_wilderness_c_animal
+  - roll: 2
+    text: Dragon (Sub-Table 1)
+    table: ose_wilderness_1_dragon
+  - roll: 3
+    text: Flyer (Sub-Table 1)
+    table: ose_wilderness_1_flyer
+  - roll: 4
+    text: Human (Sub-Table C)
+    table: ose_wilderness_c_human_settled
+  - roll: 5
+    text: Human (Sub-Table C)
+    table: ose_wilderness_c_human_settled
+  - roll: 6
+    text: Human (Sub-Table C)
+    table: ose_wilderness_c_human_settled
+  - roll: 7
+    text: Humanoid (Sub-Table C)
+    table: ose_wilderness_c_humanoid
+  - roll: 8
+    text: Insect (Sub-Table 1)
+    table: ose_wilderness_1_insect
+  wilderness: true
+- id: ose_wilderness_terrain_swamp
+  name: 'Wilderness Encounter By Terrain: Swamp'
+  kind: wandering
+  group: Wilderness encounters
+  source: ose_core
+  page: RB p140
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 140.
+  entries:
+  - roll: 1
+    text: Dragon (Sub-Table 1)
+    table: ose_wilderness_1_dragon
+  - roll: 2
+    text: Flyer (Sub-Table 1)
+    table: ose_wilderness_1_flyer
+  - roll: 3
+    text: Human (Sub-Table S)
+    table: ose_wilderness_s_human
+  - roll: 4
+    text: Humanoid (Sub-Table S)
+    table: ose_wilderness_s_humanoid
+  - roll: 5
+    text: Insect (Sub-Table 1)
+    table: ose_wilderness_1_insect
+  - roll: 6
+    text: Swimmer (Sub-Table S)
+    table: ose_wilderness_s_swimmer
+  - roll: 7
+    text: Monster (Sub-Table S)
+    table: ose_wilderness_s_monster
+  - roll: 8
+    text: Undead (Sub-Table 2)
+    table: ose_wilderness_2_undead
+  wilderness: true
+- id: ose_bx_wilderness_terrain_broken_hills_mountains
+  name: 'B/X Wilderness Encounter By Terrain: Broken, Hills, Mountains'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 249.
+  entries:
+  - roll: 1
+    text: Animal (Sub-Table B)
+    table: ose_bx_wilderness_b_animal
+  - roll: 2
+    text: Dragon (Sub-Table 1)
+    table: ose_bx_wilderness_1_dragon
+  - roll: 3
+    text: Dragon (Sub-Table 1)
+    table: ose_bx_wilderness_1_dragon
+  - roll: 4
+    text: Flyer (Sub-Table B)
+    table: ose_bx_wilderness_b_flyer
+  - roll: 5
+    text: Human (Sub-Table B)
+    table: ose_bx_wilderness_b_human
+  - roll: 6
+    text: Humanoid (Sub-Table B)
+    table: ose_bx_wilderness_b_humanoid
+  - roll: 7
+    text: Humanoid (Sub-Table B)
+    table: ose_bx_wilderness_b_humanoid
+  - roll: 8
+    text: Unusual (Sub-Table 2)
+    table: ose_bx_wilderness_2_unusual
+  wilderness: true
+- id: ose_bx_wilderness_terrain_city
+  name: 'B/X Wilderness Encounter By Terrain: City'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 249.
+  entries:
+  - roll: 1
+    text: Human (Sub-Table C)
+    table: ose_bx_wilderness_c_human_city
+  - roll: 2
+    text: Human (Sub-Table C)
+    table: ose_bx_wilderness_c_human_city
+  - roll: 3
+    text: Human (Sub-Table C)
+    table: ose_bx_wilderness_c_human_city
+  - roll: 4
+    text: Human (Sub-Table C)
+    table: ose_bx_wilderness_c_human_city
+  - roll: 5
+    text: Human (Sub-Table C)
+    table: ose_bx_wilderness_c_human_city
+  - roll: 6
+    text: Human (Sub-Table C)
+    table: ose_bx_wilderness_c_human_city
+  - roll: 7
+    text: Humanoid (Sub-Table C)
+    table: ose_bx_wilderness_c_humanoid
+  - roll: 8
+    text: Undead (Sub-Table 2)
+    table: ose_bx_wilderness_2_undead
+  wilderness: true
+- id: ose_bx_wilderness_terrain_clear_grasslands
+  name: 'B/X Wilderness Encounter By Terrain: Clear, Grasslands'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 249.
+  entries:
+  - roll: 1
+    text: Animal (Sub-Table G)
+    table: ose_bx_wilderness_g_animal
+  - roll: 2
+    text: Animal (Sub-Table G)
+    table: ose_bx_wilderness_g_animal
+  - roll: 3
+    text: Dragon (Sub-Table 1)
+    table: ose_bx_wilderness_1_dragon
+  - roll: 4
+    text: Flyer (Sub-Table 1)
+    table: ose_bx_wilderness_1_flyer
+  - roll: 5
+    text: Human (Sub-Table G)
+    table: ose_bx_wilderness_g_human
+  - roll: 6
+    text: Humanoid (Sub-Table G)
+    table: ose_bx_wilderness_g_humanoid
+  - roll: 7
+    text: Insect (Sub-Table 1)
+    table: ose_bx_wilderness_1_insect
+  - roll: 8
+    text: Unusual (Sub-Table 2)
+    table: ose_bx_wilderness_2_unusual
+  wilderness: true
+- id: ose_bx_wilderness_terrain_desert
+  name: 'B/X Wilderness Encounter By Terrain: Desert'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 249.
+  entries:
+  - roll: 1
+    text: Animal (Sub-Table D)
+    table: ose_bx_wilderness_d_animal
+  - roll: 2
+    text: Animal (Sub-Table D)
+    table: ose_bx_wilderness_d_animal
+  - roll: 3
+    text: Dragon (Sub-Table 1)
+    table: ose_bx_wilderness_1_dragon
+  - roll: 4
+    text: Flyer (Sub-Table D)
+    table: ose_bx_wilderness_d_flyer
+  - roll: 5
+    text: Human (Sub-Table D)
+    table: ose_bx_wilderness_d_human
+  - roll: 6
+    text: Human (Sub-Table D)
+    table: ose_bx_wilderness_d_human
+  - roll: 7
+    text: Humanoid (Sub-Table D)
+    table: ose_bx_wilderness_d_humanoid
+  - roll: 8
+    text: Undead (Sub-Table 2)
+    table: ose_bx_wilderness_2_undead
+  wilderness: true
+- id: ose_bx_wilderness_terrain_forest
+  name: 'B/X Wilderness Encounter By Terrain: Forest'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 249.
+  entries:
+  - roll: 1
+    text: Animal (Sub-Table F)
+    table: ose_bx_wilderness_f_animal
+  - roll: 2
+    text: Animal (Sub-Table F)
+    table: ose_bx_wilderness_f_animal
+  - roll: 3
+    text: Dragon (Sub-Table 1)
+    table: ose_bx_wilderness_1_dragon
+  - roll: 4
+    text: Flyer (Sub-Table 1)
+    table: ose_bx_wilderness_1_flyer
+  - roll: 5
+    text: Human (Sub-Table F)
+    table: ose_bx_wilderness_f_human
+  - roll: 6
+    text: Humanoid (Sub-Table F)
+    table: ose_bx_wilderness_f_humanoid
+  - roll: 7
+    text: Insect (Sub-Table 1)
+    table: ose_bx_wilderness_1_insect
+  - roll: 8
+    text: Unusual (Sub-Table 2)
+    table: ose_bx_wilderness_2_unusual
+  wilderness: true
+- id: ose_bx_wilderness_terrain_jungle
+  name: 'B/X Wilderness Encounter By Terrain: Jungle'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 249.
+  entries:
+  - roll: 1
+    text: Animal (Sub-Table J)
+    table: ose_bx_wilderness_j_animal
+  - roll: 2
+    text: Animal (Sub-Table J)
+    table: ose_bx_wilderness_j_animal
+  - roll: 3
+    text: Dragon (Sub-Table 1)
+    table: ose_bx_wilderness_1_dragon
+  - roll: 4
+    text: Flyer (Sub-Table 1)
+    table: ose_bx_wilderness_1_flyer
+  - roll: 5
+    text: Human (Sub-Table J)
+    table: ose_bx_wilderness_j_human
+  - roll: 6
+    text: Humanoid (Sub-Table J)
+    table: ose_bx_wilderness_j_humanoid
+  - roll: 7
+    text: Insect (Sub-Table 1)
+    table: ose_bx_wilderness_1_insect
+  - roll: 8
+    text: Insect (Sub-Table 1)
+    table: ose_bx_wilderness_1_insect
+  wilderness: true
+- id: ose_bx_wilderness_terrain_lake_river
+  name: 'B/X Wilderness Encounter By Terrain: Lake, River'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 249.
+  entries:
+  - roll: 1
+    text: Animal (Sub-Table L)
+    table: ose_bx_wilderness_l_animal
+  - roll: 2
+    text: Dragon (Sub-Table 1)
+    table: ose_bx_wilderness_1_dragon
+  - roll: 3
+    text: Flyer (Sub-Table 1)
+    table: ose_bx_wilderness_1_flyer
+  - roll: 4
+    text: Human (Sub-Table L)
+    table: ose_bx_wilderness_l_human
+  - roll: 5
+    text: Humanoid (Sub-Table L)
+    table: ose_bx_wilderness_l_humanoid
+  - roll: 6
+    text: Insect (Sub-Table 1)
+    table: ose_bx_wilderness_1_insect
+  - roll: 7
+    text: Swimmer (Sub-Table L)
+    table: ose_bx_wilderness_l_swimmer
+  - roll: 8
+    text: Swimmer (Sub-Table L)
+    table: ose_bx_wilderness_l_swimmer
+  wilderness: true
+- id: ose_bx_wilderness_terrain_ocean_sea
+  name: 'B/X Wilderness Encounter By Terrain: Ocean, Sea'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 249.
+  entries:
+  - roll: 1
+    text: Dragon (Sub-Table 1)
+    table: ose_bx_wilderness_1_dragon
+  - roll: 2
+    text: Flyer (Sub-Table 1)
+    table: ose_bx_wilderness_1_flyer
+  - roll: 3
+    text: Human (Sub-Table O)
+    table: ose_bx_wilderness_o_human
+  - roll: 4
+    text: Swimmer (Sub-Table O)
+    table: ose_bx_wilderness_o_swimmer
+  - roll: 5
+    text: Swimmer (Sub-Table O)
+    table: ose_bx_wilderness_o_swimmer
+  - roll: 6
+    text: Swimmer (Sub-Table O)
+    table: ose_bx_wilderness_o_swimmer
+  - roll: 7
+    text: Swimmer (Sub-Table O)
+    table: ose_bx_wilderness_o_swimmer
+  - roll: 8
+    text: Swimmer (Sub-Table O)
+    table: ose_bx_wilderness_o_swimmer
+  wilderness: true
+- id: ose_bx_wilderness_terrain_settled
+  name: 'B/X Wilderness Encounter By Terrain: Settled'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 249.
+  entries:
+  - roll: 1
+    text: Animal (Sub-Table C)
+    table: ose_bx_wilderness_c_animal
+  - roll: 2
+    text: Dragon (Sub-Table 1)
+    table: ose_bx_wilderness_1_dragon
+  - roll: 3
+    text: Flyer (Sub-Table 1)
+    table: ose_bx_wilderness_1_flyer
+  - roll: 4
+    text: Human (Sub-Table C)
+    table: ose_bx_wilderness_c_human_settled
+  - roll: 5
+    text: Human (Sub-Table C)
+    table: ose_bx_wilderness_c_human_settled
+  - roll: 6
+    text: Human (Sub-Table C)
+    table: ose_bx_wilderness_c_human_settled
+  - roll: 7
+    text: Humanoid (Sub-Table C)
+    table: ose_bx_wilderness_c_humanoid
+  - roll: 8
+    text: Insect (Sub-Table 1)
+    table: ose_bx_wilderness_1_insect
+  wilderness: true
+- id: ose_bx_wilderness_terrain_swamp
+  name: 'B/X Wilderness Encounter By Terrain: Swamp'
+  kind: wandering
+  group: Wilderness encounters (B/X)
+  source: ose_core
+  page: RB p249
+  die: 1d8
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 249.
+  entries:
+  - roll: 1
+    text: Dragon (Sub-Table 1)
+    table: ose_bx_wilderness_1_dragon
+  - roll: 2
+    text: Flyer (Sub-Table 1)
+    table: ose_bx_wilderness_1_flyer
+  - roll: 3
+    text: Human (Sub-Table S)
+    table: ose_bx_wilderness_s_human
+  - roll: 4
+    text: Humanoid (Sub-Table S)
+    table: ose_bx_wilderness_s_humanoid
+  - roll: 5
+    text: Insect (Sub-Table 1)
+    table: ose_bx_wilderness_1_insect
+  - roll: 6
+    text: Swimmer (Sub-Table S)
+    table: ose_bx_wilderness_s_swimmer
+  - roll: 7
+    text: Undead (Sub-Table 2)
+    table: ose_bx_wilderness_2_undead
+  - roll: 8
+    text: Undead (Sub-Table 2)
+    table: ose_bx_wilderness_2_undead
+  wilderness: true

@@ -1,0 +1,679 @@
+/* ============================================================
+   The Sheaf — the live character sheet: fixed 1100 × 850 sheets
+   laid on the desk, scaled to fit, shuffled by their own tabs.
+   Values from docs/redesign/glowup/c5-scrolls.html (C5).
+   Everything is scoped under .sheaf so the old zine rules can't reach in.
+   ============================================================ */
+
+/* the sheet page lays its own parchment: no backing page, no page padding */
+.page-lay.bare{max-width:none}
+.page-lay.bare > .page-paper{display:none}
+.page-lay.bare > main.page{padding:0;min-height:0}
+
+/* hot cells are real buttons: strip the browser's button furniture first */
+.sheaf :where(button.f,button.score,button.sv,button.L,button.n,button.circ,button.rollfig,button.skh,button.cwrap,button.tmp,button.coin,button.enc,button.notes-body,button.levelup,button.ltab,button.mini,a.mini,button.atkf){
+  text-transform:none;letter-spacing:normal;box-shadow:none;border-radius:0;min-height:0;height:auto;width:auto;
+  font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;text-align:inherit;cursor:pointer;-webkit-appearance:none;appearance:none}
+
+/* ── the stage ─────────────────────────────────────────────── */
+.sheaf{--k:1;font-size:16.5px;line-height:1.35}
+.sheaf .fit{width:calc(1180px * var(--k));height:calc(890px * var(--k));margin:6px auto 0}
+.sheaf .stage{position:relative;width:1180px;height:890px;transform:scale(var(--k));transform-origin:0 0}
+.sheaf .leaf{position:absolute;left:40px;top:14px;width:1100px;height:850px;transition:transform .34s cubic-bezier(.3,.7,.3,1)}
+/* each depth in the pile has its own lie on the desk (Sheaf.svelte sets data-depth) */
+.sheaf .leaf[data-depth="1"]{transform:translate(9px,9px) rotate(.55deg)}
+.sheaf .leaf[data-depth="2"]{transform:translate(-8px,15px) rotate(-.5deg)}
+.sheaf .leaf[data-depth="3"]{transform:translate(5px,21px) rotate(.3deg)}
+.sheaf .leaf[data-depth="4"]{transform:translate(-4px,26px) rotate(-.25deg)}
+.sheaf .folio{position:relative;z-index:1;height:100%;padding:40px 54px 30px 66px;display:flex;flex-direction:column;overflow:hidden}
+.sheaf .leaf:not(.top) .folio::after{content:"";position:absolute;inset:0;background:rgba(45,22,6,.16);pointer-events:none}
+@media (prefers-reduced-motion:reduce){ .sheaf .leaf{transition:none} }
+
+/* divider tabs: one per sheet, on its right edge, staggered so every one shows */
+.sheaf .ltab{position:absolute;z-index:0;left:calc(100% - 8px);top:var(--t);width:54px;height:150px;padding:12px 0 0 8px;
+  border-radius:0 14px 14px 0;background:linear-gradient(90deg,#c9ad74 0,var(--paper) 30%,var(--paper-hi) 70%,var(--paper) 100%);
+  box-shadow:inset -3px 0 6px rgba(70,35,8,.35),inset 0 0 0 1px rgba(60,30,5,.25);
+  writing-mode:vertical-rl;font-family:var(--sc);font-size:17px;color:var(--ink);display:flex;align-items:center;gap:6px;transition:translate .15s}
+.sheaf .ltab b{writing-mode:horizontal-tb;font-family:var(--sc);font-weight:400;font-size:16px;color:var(--rubric)}
+.sheaf .ltab .dot{width:8px;height:8px;border-radius:50%;background:var(--rubric);box-shadow:0 0 0 2px rgba(163,22,13,.2)}
+.sheaf .leaf:not(.top) .ltab{filter:brightness(.88)}
+.sheaf .leaf:not(.top) .ltab:hover{translate:6px 0;filter:brightness(.95)}
+.sheaf .leaf.top .ltab{cursor:default}
+.sheaf .ltab:focus-visible{outline:2px solid #f6c56a;outline-offset:2px}
+
+/* corner actions */
+.sheaf .mini{display:inline-flex;align-items:center;gap:7px;font-family:var(--sc);font-size:16px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.sheaf .mini:hover{color:var(--rubric-dk)}
+.sheaf .mini:disabled{opacity:.45;cursor:default}
+.sheaf .danger{color:var(--rubric-dk)}
+.sheaf .hot{border-radius:2px;transition:background .15s}
+.sheaf .hot:hover,.sheaf button.f:hover{background:rgba(163,22,13,.09);box-shadow:0 0 0 3px rgba(163,22,13,.09)}
+.sheaf :focus-visible{outline:2px solid rgba(163,22,13,.45);outline-offset:1px}
+/* in-place edits (InlineEdit): the value is the button; a one-line form sized to the field */
+.sheaf .f > .v:has(> form.inline-edit){min-width:0}
+.sheaf .namebox form.inline-edit{padding:8px 0 10px}
+.sheaf .sech{font-family:var(--unc);font-weight:400;font-size:24px;margin:0 0 6px;display:flex;align-items:center;gap:12px;line-height:1.1}
+.sheaf .sech.small{font-size:20px}
+.sheaf .sech .mini{margin-left:auto}
+.sheaf .hint{font-style:italic;font-size:13.5px;color:var(--ink-2)}
+.sheaf .hr{border:0;border-top:2px solid var(--rule);margin:12px 0}
+.sheaf input.ink{font-family:var(--num);font-size:16px;width:70px;background:transparent;border:0;border-bottom:1.5px solid var(--rule);padding:1px 4px;color:var(--ink)}
+.sheaf .over{color:var(--rubric);font-family:var(--cap);font-weight:800;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+.sheaf button.f{display:flex;width:100%}
+.sheaf .f .v a{color:var(--ink)}
+.sheaf .f .v.small{font-size:14px}
+
+/* ── sheet I: identity ─────────────────────────────────────── */
+/* The Record keeps a fixed height per band (docs/ARCHITECTURE.md, "The Record's
+   layout"): identity · abilities, saves and combat · arms · footer. The XP track
+   sits under the name, beside the meta column, and the meta column holds one-line
+   fields only, so no state can push the footer off the leaf. */
+.sheaf .idrow{display:grid;grid-template-columns:minmax(0,1fr) 280px;grid-template-areas:"name meta" "fields meta" "xp meta";grid-template-rows:auto auto 1fr;column-gap:34px}
+.sheaf .idrow > .namebox{grid-area:name}
+.sheaf .idrow > .f4{grid-area:fields}
+.sheaf .idrow > .xprow{grid-area:xp}
+.sheaf .idrow > .metab{grid-area:meta}
+/* the name's lettering shrinks to fit its box (Uncial ≈ .7em a letter; --len is
+   the name's length) instead of trailing off in an ellipsis; it wraps only below the floor */
+.sheaf .namebox{border:2.5px solid var(--ink);border-radius:14px;padding:4px 18px 0;box-shadow:0 0 0 4px var(--paper),0 0 0 5.5px var(--ink);container-type:inline-size;
+  display:flex;align-items:center;gap:16px;align-self:start}
+.sheaf .namebox .corner{display:flex;gap:16px;flex:none}
+/* the name shares its frame with Print and PDF (about 190px) */
+.sheaf .namebox .cname{flex:1;min-width:0;margin:0;font-family:var(--unc);font-weight:400;font-size:clamp(26px,calc((100cqi - 190px) / (var(--len,12) * .7)),40px);line-height:1.12;overflow-wrap:anywhere;text-wrap:balance}
+.sheaf .namebox .cname span{color:var(--rubric)}
+/* fields flow and wrap rather than sharing fixed fr columns: a long race
+   (a race with its source in brackets) pushes Align. to a second line instead of
+   widening the grid under the meta block */
+.sheaf .f4{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:10px}
+.sheaf .f4 > .f{flex:1 1 auto;min-width:0;max-width:100%}
+.sheaf .f4 .v{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sheaf .xprow{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:22px;align-items:end;align-self:end;margin-top:10px}
+.sheaf .xps{display:flex;flex-direction:column;gap:6px;min-width:0}
+.sheaf .xp-track{display:grid;grid-template-columns:1fr auto;column-gap:14px;align-items:end;text-align:left}
+/* the legacy .xp-track rules (components.css) right-align and shrink the value */
+.sheaf .xp-track .num{font-size:inherit}
+.sheaf .xp-track .f{grid-column:1}
+.sheaf .xp-track .xpline{grid-column:1}
+.sheaf .xp-track .levelup{grid-column:2;grid-row:1 / span 2;align-self:center}
+.sheaf .of{color:var(--mute);font-size:15px}
+/* a demihuman multiclass keeps two or three XP lines in the room of one:
+   the tracks share one grid (display:contents) so their columns align —
+   label · xp of next · pips · prime req. · seal — and Grant/Drain stack
+   at the side so the pips keep their width */
+.sheaf .xps.multi{display:grid;grid-template-columns:max-content max-content minmax(60px,1fr) max-content max-content;
+  column-gap:9px;row-gap:3px;align-items:center}
+.sheaf .xps.multi .xp-track{display:contents}
+.sheaf .xps.multi .xp-track > *{grid-column:auto;grid-row:auto}
+.sheaf .xps.multi .k{font-family:var(--sc);font-size:14px;letter-spacing:.05em;white-space:nowrap}
+.sheaf .xps.multi .xpv{white-space:nowrap;border-bottom:1.5px solid var(--rule);padding:0 3px;font-size:16.5px;line-height:1.3}
+.sheaf .xps.multi .of{font-size:13px}
+.sheaf .xps.multi .xpline{margin-top:0}
+.sheaf .xps.multi .pr{color:var(--mute);font-size:13px;white-space:nowrap}
+.sheaf .xps.multi .levelup{font-size:13px;gap:6px}
+.sheaf .xps.multi .levelup .seal{width:20px;height:20px}
+.sheaf .xprow.multi{align-items:center}
+.sheaf .xprow.multi .xpgrant{align-self:end}
+.sheaf .xpline{display:flex;gap:2px;margin-top:5px}
+.sheaf .xpline i{flex:1;height:7px;border:1px solid var(--ink)}
+.sheaf .xpline i.f{background:var(--rubric);border-color:var(--rubric)}
+.sheaf .xpgrant{display:flex;flex-direction:column;gap:4px;align-items:flex-end}
+.sheaf .xpgrant form{display:flex;gap:10px;align-items:center}
+.sheaf .levelup{display:inline-flex;align-items:center;gap:8px;font-family:var(--sc);font-size:15px;color:var(--mute);white-space:nowrap}
+.sheaf .levelup:not(.live){cursor:default;opacity:.6}
+.sheaf .levelup .seal.dull{filter:grayscale(1);opacity:.55}
+.sheaf .levelup.live{color:var(--rubric-dk);font-size:15px}
+.sheaf .levelup.live:hover .seal{filter:brightness(1.18);box-shadow:0 0 8px #ff5a3c}
+.sheaf .levelup .seal b{display:grid;place-items:center;height:100%;color:#f6d9c8;font-family:var(--num);font-size:13px}
+.sheaf .metab{display:flex;flex-direction:column;gap:7px;justify-content:space-between}
+.sheaf .metab .f .v{font-size:15.5px}
+/* a hosted note (an offered or employed retainer) is the field's tooltip on
+   desktop and its own line on phones, where the leaf scrolls */
+.sheaf .metab .f.note{display:none}
+
+/* ── sheet I: abilities / saves / combat ───────────────────── */
+.sheaf .core{display:grid;grid-template-columns:446px 222px 1fr;gap:28px}
+/* Combat at a glance (RecordSheet.svelte): phones only, see the ≤ 900px block. */
+.sheaf .glance{display:none}
+.sheaf .abrow{display:grid;grid-template-columns:46px 56px 1fr;gap:8px;align-items:center;margin-bottom:5px}
+.sheaf .L{font-family:var(--unc);font-size:20px;line-height:1;text-align:center;position:relative}
+.sheaf .L sup{position:absolute;right:-2px;top:-8px;color:var(--rubric);font-family:var(--num);font-size:13px}
+.sheaf .score{border:2px solid var(--ink);height:48px;display:grid;grid-auto-flow:column;place-content:center;align-items:baseline;font-size:28px;font-weight:700;background:rgba(255,250,230,.25);text-align:center}
+.sheaf .score .dag{font-size:16px;margin-left:1px}
+.sheaf .score sub{font-size:12.5px;color:var(--mute);font-weight:500;margin-left:2px}
+/* ability detail cells size to their content (auto tracks never squeeze a
+   cell below its longest word), so labels and values can't run into each other */
+.sheaf .subs{border:1.5px solid var(--ink);display:grid;grid-template-columns:repeat(var(--cells),auto);height:48px}
+.sheaf .subs > *{border-left:1px solid var(--ink);display:grid;grid-template-columns:1fr auto;align-items:center;min-width:min-content}
+.sheaf .subs > :first-child{border-left:0}
+.sheaf .subs .cap{font-size:11px;line-height:1.05;padding:0 5px;color:var(--ink-2);letter-spacing:.04em}
+.sheaf .subs .num{text-align:center;font-size:16px;font-weight:700;border-left:1px solid var(--ink);height:100%;display:grid;place-items:center;min-width:30px;padding:0 3px;line-height:1.05}
+.sheaf .subs .num.long{font-size:14px}
+.sheaf .subs .neg{color:var(--rubric)}
+.sheaf .subs .tmp{background:repeating-linear-gradient(-45deg,transparent 0 5px,rgba(163,22,13,.06) 5px 7px)}
+/* four or more cells: each cell stacks its label over its value */
+.sheaf .subs.dense > *{grid-template-columns:none;grid-template-rows:auto 1fr;align-items:stretch}
+.sheaf .subs.dense .cap{padding:3px 4px 0;line-height:1}
+.sheaf .subs.dense .num{border-left:0;height:auto;padding:0 4px 2px;min-width:0}
+.sheaf .subs.dense .num.long{font-size:14px;line-height:1.15}
+.sheaf .sv{display:grid;grid-template-columns:1fr 46px;align-items:center;gap:8px;margin-bottom:6px;width:100%}
+.sheaf .sv .n{text-align:right;font-size:15px;line-height:1.1}
+.sheaf .sv .n i{display:block;font-size:12.5px;color:var(--mute)}
+.sheaf .circ{width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-size:21px;font-weight:700;background:rgba(255,250,230,.25)}
+.sheaf .sv .n{display:block;width:100%;cursor:pointer}
+.sheaf .sv .n:hover{color:var(--rubric-dk)}
+.sheaf button.circ{width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;text-align:center}
+/* a class's printed skills table, as the book prints it (PB p66) */
+.sheaf .sk-when{font-style:italic;font-size:.8em;opacity:.75;margin-left:6px}
+.sheaf .sktab{border-collapse:collapse;margin:2px 0 0;font-size:15px}
+.sheaf .sktab th,.sheaf .sktab td{border:1px solid var(--ink);padding:2px 6px;text-align:center;min-width:38px}
+.sheaf .sktab th{font-family:var(--cap);font-weight:800;font-size:12.5px;letter-spacing:.06em;border-bottom:2px solid var(--ink)}
+.sheaf .sktab .lv{color:var(--mute);min-width:30px}
+.sheaf .sktab td .num{font-family:var(--num);font-weight:700}
+.sheaf .turntab th,.sheaf .turntab td{min-width:30px;padding:2px 4px}
+.sheaf .turn-state{margin:4px 0 0;font-style:italic;font-size:14px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.sheaf .turn-state .gbtn{font-size:13px;padding:1px 8px;font-style:normal}
+.sheaf .turntab button.rollfig:disabled{opacity:.35;cursor:not-allowed}
+.sheaf .weap button.rollfig.dry{opacity:.4;cursor:not-allowed}
+.sheaf button.skh{cursor:pointer;font:inherit;letter-spacing:inherit;border-bottom:1px dotted var(--ink-2)}
+.sheaf button.skh:hover,.sheaf button.skh:focus-visible{color:var(--rubric-dk);background:rgba(163,22,13,.09)}
+/* On-sheet dice (lib/rolls.svelte.js): the figures that roll show a die
+   cursor and a rubric ring; the labels beside them open the breakdowns. */
+.sheaf .roll,.sheaf .rollfig{cursor:pointer}
+.sheaf .circ.roll:hover,.sheaf .circ.roll:focus-visible{border-color:var(--rubric);box-shadow:0 0 0 3px rgba(163,22,13,.15)}
+.sheaf .score.roll:hover,.sheaf .score.roll:focus-visible{border-color:var(--rubric);box-shadow:0 0 0 3px rgba(163,22,13,.15)}
+.sheaf button.L{width:100%;cursor:pointer}
+.sheaf button.rollfig{font-family:var(--num);font-weight:700;font-variant-numeric:lining-nums tabular-nums;border-bottom:1px dotted var(--rubric);padding:0 2px;border-radius:2px;line-height:1.2}
+.sheaf button.rollfig:hover,.sheaf button.rollfig:focus-visible{background:rgba(163,22,13,.14);color:var(--rubric-dk)}
+.sheaf .weap td.l em button.rollfig{font-size:12.5px;font-weight:700;color:var(--ink-2)}
+.sheaf .sit{text-align:right;font-size:12.5px;line-height:1.2;margin-top:2px}
+.sheaf .sit .src{color:var(--mute)}
+.sheaf .combat{position:relative}
+.sheaf .vit{display:grid;grid-template-columns:1fr 1fr;gap:12px 10px;justify-items:center}
+.sheaf .cwrap{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.sheaf .cwrap .hint{font-size:13px}
+.sheaf .core .cap{font-size:12.5px}
+.sheaf .acshield{width:84px;height:98px;background:var(--ink);clip-path:path('M0 0 H84 V48 C84 76 60 90 42 98 C24 90 0 76 0 48 Z');display:grid;place-items:center}
+.sheaf .acshield span{width:76px;height:90px;background:var(--paper);clip-path:path('M0 0 H76 V44 C76 69 54 82 38 90 C22 82 0 69 0 44 Z');display:grid;place-items:center;font-size:38px;font-weight:800;padding-bottom:10px}
+.sheaf .trap{width:150px;height:66px;background:var(--ink);clip-path:polygon(16% 0,84% 0,100% 100%,0 100%);display:grid;place-items:center}
+.sheaf .trap span{width:144px;height:62px;margin-top:2px;background:var(--paper);clip-path:polygon(16% 0,84% 0,100% 100%,0 100%);display:flex;align-items:baseline;justify-content:center;padding-top:10px;font-size:34px;font-weight:800;white-space:nowrap}
+.sheaf .trap small{font-size:16px;color:var(--mute);font-weight:500}
+.sheaf .hpw{grid-column:1/-1}
+.sheaf .hpw:hover .trap,.sheaf .acw:hover .acshield{background:var(--rubric)}
+.sheaf .ring{width:74px;height:74px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-size:28px;font-weight:800;box-shadow:inset 0 0 0 4px var(--paper),inset 0 0 0 5.5px var(--ink);margin-top:14px}
+.sheaf button.cwrap:hover .ring{border-color:var(--rubric)}
+.sheaf .init button.ring,.sheaf .init button.cap{background:none;padding:0;cursor:pointer;-webkit-appearance:none;appearance:none;min-height:0}
+.sheaf .init button.ring{color:inherit;letter-spacing:normal;text-transform:none}
+.sheaf .init button.cap{height:auto}
+.sheaf .init button.cap{border:0;border-radius:0;box-shadow:none;margin:0;width:auto}
+.sheaf button.ring.roll:hover,.sheaf button.ring.roll:focus-visible{border-color:var(--rubric);box-shadow:inset 0 0 0 4px var(--paper),inset 0 0 0 5.5px var(--ink),0 0 0 3px rgba(163,22,13,.15)}
+.sheaf div.cwrap{cursor:default}
+.sheaf .init .ring{margin-top:12px}
+/* ☠ Dead: a red rubber stamp laid across the Combat block */
+.sheaf .stamp{position:absolute;left:50%;top:52%;translate:-50% -50%;rotate:-14deg;pointer-events:none;z-index:2;
+  font-family:var(--cap);font-weight:800;font-size:40px;letter-spacing:.12em;text-transform:uppercase;color:rgba(163,22,13,.82);
+  border:4px double rgba(163,22,13,.82);padding:2px 16px;border-radius:6px;white-space:nowrap}
+
+/* ── sheet I: arms & movement ──────────────────────────────── */
+.sheaf .arms{display:grid;grid-template-columns:minmax(0,1fr) 236px;gap:28px}
+/* the attack line: one line over the table, in every AC system */
+.sheaf .atkline{display:flex;justify-content:flex-end;align-items:baseline;gap:14px;height:24px;white-space:nowrap}
+.sheaf .atkline .warn{margin:0 auto 0 0;color:var(--rubric-dk);overflow:hidden;text-overflow:ellipsis;min-width:0}
+.sheaf .atkf{font-family:var(--sc);font-size:15px;color:var(--ink);display:inline-flex;flex-wrap:wrap;justify-content:flex-end;align-items:baseline;gap:0 6px}
+.sheaf .atkf .g{white-space:nowrap}
+.sheaf .atkf .k{color:var(--mute)}
+.sheaf .atkf b{font-family:var(--num);font-weight:700;font-size:17px;font-variant-numeric:lining-nums}
+.sheaf .atkf i{font-family:var(--body);font-style:italic;color:var(--mute);font-size:14px}
+/* three ruled rows; a fourth weapon scrolls inside, the head stays put */
+.sheaf .weapsa{position:relative;max-height:124px}
+.sheaf .weapscroll{max-height:124px;overflow-y:auto;scrollbar-width:none;overscroll-behavior:contain}
+.sheaf .weapscroll::-webkit-scrollbar{display:none}
+.sheaf .weapsa.scrolls .weapscroll{margin-right:28px}
+.sheaf .weapsa .qbar{top:24px}
+.sheaf .weap thead th{position:sticky;top:0;z-index:1;background:var(--paper-hi)}
+.sheaf .weap.flat th.dmg{width:11%} .sheaf .weap.flat th.hit{width:8%} .sheaf .weap.flat th.rng{width:14%} .sheaf .weap.flat th.nts{width:40%}
+.sheaf .weap.flat th.l{width:auto}
+.sheaf .weap td.nts{text-align:left;font-family:var(--body);font-style:italic;font-size:14px;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:0}
+.sheaf .weap td.nts .pen{color:var(--rubric);font-style:normal;font-family:var(--sc)}
+.sheaf .weap td.nts .sep{color:var(--mute)}
+.sheaf .weap td.nts button.rollfig{font-family:var(--num);font-style:normal;font-weight:700;font-size:14px;color:var(--ink-2)}
+.sheaf .weap td.rng{white-space:nowrap;font-size:14px}
+.sheaf .weap th.acn{width:3.6%;font-family:var(--num);font-size:14px;letter-spacing:0;padding:2px 1px}
+.sheaf .weap .pnotes{display:none}
+.sheaf .weap tr.muted td{color:var(--mute)}
+.sheaf .weap tr.muted td.l{font-style:italic}
+/* the phone matrix (≤ 900px): one AC strip under the head, one roll strip under each weapon */
+.sheaf .weap tr.mxhead,.sheaf .weap tr.mxrow{display:none}
+.sheaf .mxstrip{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));font-family:var(--num);font-variant-numeric:lining-nums tabular-nums}
+.sheaf .mxstrip > span{text-align:center;font-size:13px;font-weight:700;border-left:1px solid var(--hair);padding:1px 0}
+.sheaf .mxstrip > span:first-child{border-left:0}
+.sheaf .mxcap{display:block;text-align:left;font-family:var(--body);font-style:italic;font-weight:400;font-size:13px;text-transform:none;letter-spacing:0;color:var(--mute)}
+.sheaf .mxhead .mxstrip > span{font-family:var(--cap);font-weight:800;font-size:11px;color:var(--mute);border-left-color:transparent}
+.sheaf .weap{width:100%;border-collapse:collapse;font-size:15.5px}
+.sheaf .weap th{font-family:var(--cap);font-weight:800;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:2px 3px;border-bottom:2px solid var(--ink);text-align:center;vertical-align:bottom}
+.sheaf .weap th.span{border-bottom:1px solid var(--ink)}
+.sheaf .weap th.l,.sheaf .weap td.l{text-align:left}
+.sheaf .weap td{border:1px solid var(--ink);padding:3px 4px;text-align:center;height:30px}
+.sheaf .weap td.l{max-width:250px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sheaf .weap td.l em{font-family:var(--sc);font-style:normal;font-size:12.5px;color:var(--mute);margin-left:4px}
+.sheaf .weap td.l em.pen{color:var(--rubric)}
+.sheaf .weap td.l em.note{margin-left:1px;cursor:help}
+.sheaf .weap td.m{font-family:var(--num);font-weight:700;font-variant-numeric:lining-nums tabular-nums}
+.sheaf .weap tr.ac td{border:0;font-family:var(--cap);font-size:12.5px;font-weight:800;padding-top:4px;height:auto}
+.sheaf .weap tr.w{cursor:pointer}
+/* Weapon sets I | II (loadouts) in the "Weapon in hand" head: a two-part switch + …
+   Measured to fit there from 350px up; below 360px the copy under the table shows. */
+.sheaf .weap th .wsets{display:inline-flex;margin:0 0 0 8px;vertical-align:bottom;letter-spacing:0;text-transform:none}
+.sheaf .wsets.under{display:none}
+.sheaf .wsets .k{font-family:var(--sc);font-size:15px;color:var(--ink-2);margin-right:8px;align-self:center}
+.sheaf .wsets .ws{font:400 13px/14px var(--sc);color:var(--ink-2);background:transparent;border:1px solid var(--ink);min-width:24px;padding:0 5px;cursor:pointer}
+.sheaf .wsets .ws + .ws{border-left:0}
+.sheaf .wsets .ws.on{background:var(--ink);color:var(--paper-hi)}
+.sheaf .wsets .ws[aria-disabled="true"]{color:var(--mute);opacity:.55;cursor:default}
+.sheaf .wsets .ws.more{border:0;min-width:0;padding:0 2px 0 6px;color:var(--ink)}
+.sheaf .wsets .ws:not(.on):not([aria-disabled="true"]):hover{background:rgba(163,22,13,.08)}
+.sheaf .wsets .ws:focus-visible{outline:2px solid var(--rubric);outline-offset:1px}
+.sheaf .weap tr.w:hover td{background:rgba(163,22,13,.08)}
+.sheaf .mv{width:100%;border-collapse:collapse;font-size:15px}
+.sheaf .mv td{border-bottom:1.5px solid var(--rule);padding:2px;height:26px}
+.sheaf .mv tr.hot td,.sheaf .mv td.over{height:22px;padding:0 2px}
+.sheaf .mv td.m{font-family:var(--num);font-weight:700;text-align:right;font-size:17px}
+.sheaf .mv tr.hot{cursor:pointer}
+
+/* ── strips & columns (sheets II–IV) ───────────────────────── */
+.sheaf .strip{display:flex;align-items:baseline;gap:14px;border-bottom:3px double var(--ink);padding-bottom:6px;margin:4px 0 12px}
+.sheaf .strip h1{margin:0;font-family:var(--unc);font-weight:400;font-size:32px;line-height:1}
+.sheaf .strip .of{font-style:italic;font-size:18px;color:var(--ink)}
+.sheaf .strip .of b{font-family:var(--unc);font-weight:400;font-style:normal}
+.sheaf .strip .r{margin-left:auto;display:flex;gap:18px;align-items:baseline}
+.sheaf .strip .r button.f{width:auto}
+.sheaf .cols2{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr);gap:40px;flex:1;min-height:0}
+.sheaf .fcol{display:flex;flex-direction:column;min-height:0}
+.sheaf .rib-row{display:flex;align-items:center;gap:10px;flex:none}
+.sheaf .rib-row .ribbon{margin:0 0 4px -10px;font-weight:400}
+.sheaf .rib-row .tools{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap;justify-content:flex-end;row-gap:2px;min-width:0}
+
+/* ruled lines */
+.sheaf .lines{list-style:none;margin:0;padding:0;flex:none}
+.sheaf .lines li{display:flex;gap:8px;align-items:baseline;border-bottom:1.5px solid var(--rule);padding:4px 4px;min-height:31px}
+.sheaf .lines li[data-modal],.sheaf .lines li[data-pop]{cursor:pointer}
+.sheaf .lines li[data-modal]:hover,.sheaf .lines li[data-pop]:hover{background:rgba(163,22,13,.08)}
+.sheaf .lines li .gi{font-size:18px;align-self:center;color:var(--ink-2)}
+.sheaf .lines li .w{margin-left:auto;font-family:var(--num);font-weight:700;font-size:15px;white-space:nowrap}
+.sheaf .lines li em{font-family:var(--sc);font-style:normal;font-size:13px;color:var(--mute)}
+.sheaf .lines li.grp{position:sticky;top:0;z-index:1;background:var(--paper);border-bottom:2px solid var(--ink);min-height:0;padding:8px 4px 2px}
+.sheaf .lines li.grp .cap{color:var(--ink);font-size:12.5px}
+.sheaf .lines li.grp .w{font-family:var(--cap);font-size:12.5px;font-weight:800;color:var(--mute)}
+.sheaf .lines li.empty{color:var(--mute);font-style:italic}
+.sheaf .lines li.spent{color:var(--mute)}
+.sheaf .lines .tag{font-family:var(--cap);font-weight:800;font-size:12.5px;letter-spacing:.06em;margin-left:auto;color:var(--mute)}
+.sheaf .lines .tag.r{color:var(--rubric)}
+.sheaf .fill{flex:1 0 auto;min-height:0;overflow:hidden;background:repeating-linear-gradient(transparent 0 29.5px,var(--rule) 29.5px 31px)}
+.sheaf .scroller > *{flex:none}
+.sheaf .scroller > .fill{flex:1 0 auto}
+.sheaf .pips{display:inline-flex;gap:3px;align-self:center}
+.sheaf .pip{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--rubric);display:inline-block;background:transparent}
+.sheaf .pip.on{background:var(--rubric)}
+
+/* sheet II */
+.sheaf .tongues{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.sheaf .tongues .v{font-size:16px}
+/* the portrait (2:3, its paper already transparent: tools/portraits.py) beside
+   Tongues & Trade; pressing it opens the picker (modal-portrait) */
+.sheaf .likeness{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;align-items:start;flex:none;margin:6px 0 8px}
+.sheaf .likeness .beside{min-width:0}
+/* the banderole beside the portrait at the phone size, so it fits its narrower column */
+.sheaf .likeness .ribbon{font-size:18px;border-width:0 36px;border-image-width:0 36px}
+.sheaf .portrait{border:2px solid var(--ink);padding:5px;position:relative;margin:0}
+.sheaf .portrait .cap{position:absolute;top:-8px;left:50%;transform:translateX(-50%);background:var(--paper);padding:0 6px;z-index:1;white-space:nowrap}
+.sheaf .pframe{display:block;width:100%;aspect-ratio:2/3;padding:0;border:0;background:none;cursor:pointer;position:relative;font:inherit;color:inherit}
+.sheaf .pframe img{display:block;width:100%;height:100%;object-fit:cover}
+.sheaf .pframe-empty{display:flex;align-items:center;justify-content:center;height:100%;font-family:var(--sc);font-style:italic;color:var(--mute);border:1.5px dashed var(--rule)}
+.sheaf .pframe-hint{position:absolute;right:2px;bottom:2px;font-family:var(--sc);font-size:14px;color:var(--rubric-dk);background:var(--paper);padding:0 5px;opacity:0;transition:opacity .15s}
+.sheaf .pframe:hover .pframe-hint,.sheaf .pframe:focus-visible .pframe-hint{opacity:1}
+.sheaf .pframe:focus-visible{outline:2px solid var(--rubric);outline-offset:4px}
+.sheaf .notes-sa{border:1.5px solid var(--ink)}
+.sheaf .notes-sa:hover{box-shadow:0 0 0 3px rgba(163,22,13,.12)}
+.sheaf .scroller.notes{background:repeating-linear-gradient(transparent 0 30px,var(--rule) 30px 31.5px);background-attachment:local}
+/* the notes are handwriting on the rules: a <button> centres its content, so
+   lay it out as a flex column pinned to the top — the first line sits on the
+   first rule, one line per rule (31.5px), and a long note scrolls inside */
+.sheaf .notes-body{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;text-align:left;width:100%;min-height:100%;flex:1 0 auto;padding:0 10px;line-height:31.5px;font-style:italic;font-size:17px;white-space:pre-wrap;overflow-wrap:anywhere}
+.sheaf .notes-body .notes-text{display:block;width:100%}
+/* special abilities: C5 body size, the source inline in small caps after the name */
+.sheaf .abil-list li em.src{font-size:13px;letter-spacing:.02em}
+.sheaf .portrait .cap,.sheaf .innate-list .tag{font-size:12.5px}
+/* C5's READY / SPENT / KNOWN are inked words, not the old boxed tag */
+.sheaf .innate-list .tag,.sheaf .spell-lines .tag{border:0;background:none;padding:0;font-family:var(--cap)}
+
+/* sheet III: equipment by location — C5's quiet ledger. Each location is a
+   small-caps ruled header (sticky, collapsible: click to fold), then ruled rows:
+   glyph · name · rubric ×N · muted note · the cn column. Sizes keep ≥10px at
+   the 1440×900 desk scale (--k≈0.91): 11px captions, 13px+ for play text. */
+.sheaf .inv-accordion{display:block}
+.sheaf .inv-pane{border:0;margin:0;background:none}
+.sheaf .inv-pane > summary.inv-pane-head{position:sticky;top:0;z-index:1;display:flex;align-items:baseline;gap:8px;list-style:none;cursor:pointer;
+  background:color-mix(in srgb,var(--paper-hi) 45%,var(--paper));border:0;border-bottom:2px solid var(--ink);padding:9px 4px 2px;
+  font-family:var(--cap);font-weight:800;font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink)}
+.sheaf .inv-pane > summary::-webkit-details-marker{display:none}
+.sheaf .inv-pane > summary.inv-pane-head::before{content:none}
+.sheaf .inv-pane > summary.inv-pane-head:hover .inv-pane-name{color:var(--rubric)}
+.sheaf .inv-pane:not([open]) > summary.inv-pane-head .inv-pane-name::after{content:" ☞";color:var(--mute)}
+.sheaf .inv-pane-head .tag{display:none}
+.sheaf .inv-pane-summary{margin-left:auto;font-size:12.5px;font-weight:800;color:var(--mute);letter-spacing:.06em}
+.sheaf .inv-pane-body{padding:0}
+.sheaf .inv-list{list-style:none;margin:0;padding:0}
+.sheaf .inv-list li{display:flex;gap:8px;align-items:baseline;justify-content:flex-start;border-bottom:1.5px solid var(--rule);padding:4px 4px;min-height:31px;font-size:16.5px;background:none;min-width:0}
+.sheaf .inv-list li.clickable,.sheaf .inv-list .clickable{cursor:pointer}
+.sheaf .inv-list li.clickable:hover{background:rgba(163,22,13,.08)}
+.sheaf .inv-list li .gi{font-size:18px;align-self:center;color:var(--ink-2)}
+.sheaf .inv-list li .nm{flex:none;max-width:70%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sheaf .inv-list li .x{font-family:var(--num);font-weight:800;font-size:14px;color:var(--rubric);white-space:nowrap;font-variant-numeric:lining-nums}
+.sheaf .inv-list li em{font-family:var(--sc);font-style:normal;font-size:13px;color:var(--mute);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sheaf .inv-list li .w{margin-left:auto;padding-left:6px;font-family:var(--num);font-weight:700;font-size:15px;white-space:nowrap;color:var(--ink-2);font-variant-numeric:lining-nums tabular-nums}
+.sheaf .inv-list li.in{padding-left:30px}
+/* a destroyed weapon: still owned (drop or move it), but struck from use */
+.sheaf .inv-list li.destroyed .nm{text-decoration:line-through;text-decoration-color:var(--rubric);color:var(--mute)}
+.sheaf .inv-list li.empty{color:var(--mute);font-style:italic}
+.sheaf .inv-list li.sub{min-height:0;border-bottom:1px solid var(--hair);padding:7px 4px 1px;font-family:var(--sc);font-size:13px;color:var(--mute);letter-spacing:.04em}
+.sheaf .inv-list .tag{font-family:var(--cap);font-weight:800;font-size:12.5px;letter-spacing:.06em;color:var(--mute);background:none;border:0;padding:0;text-transform:uppercase;white-space:nowrap}
+/* a rubric word here, not Sheet I's rotated ☠ rubber stamp */
+.sheaf .inv-list .tag.stamp{position:static;translate:none;rotate:none;z-index:auto;pointer-events:auto;color:var(--rubric);font-size:12.5px;border:0;padding:0;opacity:1}
+.sheaf .inv-list .capacity-badge{display:inline;background:none;border:0;padding:0;font:inherit;color:inherit}
+.sheaf .inv-list .capacity-badge.capacity-full{color:var(--rubric)}
+.sheaf .inv-list li.add form{display:flex;gap:10px;width:100%;align-items:center}
+.sheaf .inv-list li.add input{flex:1;min-width:0;font-family:var(--body);font-size:15px}
+.sheaf .inv-list form.rm{margin:0 0 0 auto}
+.sheaf .x-ink{background:none;border:0;cursor:pointer;color:var(--rubric);font-family:var(--num);font-weight:800;font-size:16px;padding:0 4px}
+
+.sheaf .purse{display:flex;gap:14px;margin:4px 0 2px;flex:none}
+.sheaf .coin{display:flex;flex-direction:column;align-items:center;background:none;border:0;text-align:center}
+.sheaf .coin .c{width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-size:18px;font-weight:800;padding:0;box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 4px var(--ink)}
+.sheaf .coin .cap{font-size:12.5px}
+.sheaf .coin.empty{cursor:default;opacity:.7}
+.sheaf button.coin:hover .c{border-color:var(--rubric)}
+.sheaf .purse-note{margin:2px 0 6px;font-size:12.5px}
+.sheaf .enc{display:block;width:100%;margin-top:8px;flex:none}
+.sheaf .enc .f{display:flex}
+.sheaf .enc .v i{white-space:nowrap}
+.sheaf .encbar{display:block;height:14px;border:1.5px solid var(--ink);position:relative;margin-top:8px}
+.sheaf .encbar i{position:absolute;inset:0 auto 0 0;background:var(--ink)}
+.sheaf .enc.over .encbar i{background:var(--rubric)}
+.sheaf .encbar b{position:absolute;top:-5px;bottom:-5px;width:2px;margin-left:-1px;background:var(--rubric)}
+.sheaf .marks{display:block;position:relative;height:18px}
+.sheaf .marks span{position:absolute;transform:translateX(-50%);font-family:var(--cap);font-size:12.5px;font-weight:800;color:var(--mute);top:3px}
+.sheaf .marks .max{left:auto;right:0;transform:none}
+
+/* sheet IV */
+.sheaf .slots{display:grid;grid-template-columns:90px repeat(var(--lv),1fr);border:1.5px solid var(--ink);margin:2px 0 8px;flex:none}
+.sheaf .slots > div{border-left:1px solid var(--ink);text-align:center;padding:2px 0}
+.sheaf .slots > .hd{font-family:var(--cap);font-size:12.5px;font-weight:800;border-bottom:1px solid var(--ink);text-transform:uppercase}
+.sheaf .slots > .hd:first-child,.sheaf .slots > .cap{border-left:0;text-align:left;padding-left:6px}
+.sheaf .slots > .cap{padding-top:5px;font-size:12.5px}
+.sheaf .slot{display:inline-block;width:22px;height:18px;border:1.5px solid var(--ink);margin:3px 1px;background:linear-gradient(to top right,transparent calc(50% - 1px),var(--ink) calc(50% - 1px) calc(50% + 1px),transparent calc(50% + 1px))}
+.sheaf .slot.on{background:var(--rubric);border-color:var(--rubric-dk)}
+.sheaf .spell-lines li.row{padding:0 0 0 4px;align-items:center;gap:0}
+.sheaf .spell-lines li.grp .cap,.sheaf .spell-lines li.grp .w,.sheaf .spell-lines .tag{font-size:12.5px}
+.sheaf .spell-lines li[data-drawer]{cursor:pointer}
+.sheaf .spell-lines li[data-drawer]:hover{background:rgba(163,22,13,.08)}
+.sheaf .spell-lines li.memo{font-size:15px}
+.sheaf .spell-lines .spell{display:flex;gap:8px;align-items:center;flex:1;min-width:0;padding:4px 4px 4px 8px;min-height:29px;cursor:pointer;border:0;background:none}
+.sheaf .spell-lines .spell:hover{background:rgba(163,22,13,.08)}
+.sheaf .spell .snm{flex:1}
+.sheaf .spell .src-tag{font-family:var(--sc);font-style:normal;font-size:13px;color:var(--mute)}
+/* C5's memorise circles: hollow = in the book, filled = memorised and ready,
+   struck = memorised and spent; the hollow one is a button that memorises */
+.sheaf .spell-lines .mem-f{margin:0;display:flex}
+.sheaf .spell-lines .mem,.sheaf .spell .mem-gap{flex:none;width:14px;height:14px;border-radius:50%;border:1.5px solid var(--rubric);background:transparent;padding:0;display:inline-block}
+.sheaf .spell .mem-gap{border-color:transparent}
+.sheaf .spell-lines button.mem{cursor:pointer}
+.sheaf .spell-lines button.mem:hover,.sheaf .spell-lines button.mem:focus-visible{background:rgba(163,22,13,.35);outline:none;box-shadow:0 0 0 3px rgba(163,22,13,.15)}
+.sheaf .spell .pips.lead,.sheaf .spell .mem-gap{margin-left:-8px}
+.sheaf .spell .mem.on{background:var(--rubric)}
+.sheaf .spell .mem.spent{background:linear-gradient(135deg,transparent calc(50% - 1px),var(--rubric) calc(50% - 1px) calc(50% + 1px),transparent calc(50% + 1px))}
+.sheaf .spell .mem.locked-pip{background:var(--mute);border-color:var(--mute)}
+.sheaf .spell.allspent .snm{color:var(--mute);text-decoration:line-through}
+.sheaf .spell .scroll-reason{font-size:12.5px}
+.sheaf .powers-uses{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:0 0 6px}
+.sheaf .powers-uses form{margin:0}
+
+/* footer: ☜ previous · ❦ Sheet II of IV ❦ · next ☞ */
+.sheaf .foot{margin-top:auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-top:3px double var(--ink);padding-top:7px;font-size:15px;flex:none}
+.sheaf .cols2 + .foot{margin-top:14px}
+.sheaf .foot .mid{font-style:italic;color:var(--ink-2)}
+.sheaf .foot > :last-child{justify-self:end}
+
+
+/* ── a list area's phone slip, and the leaf's own rail (hidden on desktop) ── */
+.sheaf .qbar.leafbar{display:none}
+.sheaf .sa > .more,.sheaf .sa > .sa-head{display:none}
+
+/* ============================================================
+   Phones and portrait tablets (≤ 900px): one leaf per screen.
+   The leaf scrolls inside itself with the ink rail on its right edge;
+   tabs sit along the bottom; lists show six rows and "… n more ☞".
+   ============================================================ */
+@media (max-width:900px){
+  .page-lay.bare{margin:0}
+  /* the leaf plus its bottom tabs fill the screen (66px: 8px above, the 46px the
+     tabs hang below the leaf, 12px clear of the bottom edge / home indicator) */
+  .sheaf .fit{width:auto;height:calc(100dvh - var(--ph,50px) - 66px - env(safe-area-inset-bottom,0px));margin:8px 10px 0}
+  /* the tabs hang below the page box: don't clip them, and keep the credits off
+     them (the frozen reference drops the credits from the phone sheet too) */
+  .page-lay.bare:has(.sheaf) > main.page{overflow:visible}
+  .page-lay.bare:has(.sheaf) ~ .credits{display:none}
+  .sheaf .stage{width:100%;height:100%;transform:none}
+  .sheaf .leaf{left:0;top:0;width:100%;height:100%;filter:drop-shadow(0 6px 8px rgba(0,0,0,.5))}
+  /* one leaf per screen: the pile lies square, so every tab shares one baseline */
+  .sheaf .leaf[data-depth]{transform:none}
+  .sheaf .folio{display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding:22px 34px 26px 18px}
+  .sheaf .folio::-webkit-scrollbar{display:none}
+  .sheaf .folio > *{flex:none}
+  .sheaf .rail{display:none}
+  .sheaf .qbar.leafbar.on{display:flex;right:6px;top:22px;bottom:22px}
+
+  /* The Record: identity → abilities → saves → combat → weapons → movement → meta → footer */
+  .sheaf .idrow{display:contents}
+  /* Combat at a glance: AC, HP and initiative pinned to the top of the leaf as
+     it scrolls, so a fight needs no hunt; Combat itself keeps its place below. */
+  .sheaf .glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;position:sticky;top:-22px;z-index:3;
+    margin:0 -6px 14px;padding:6px;background:linear-gradient(var(--paper-hi),var(--paper));
+    border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);box-shadow:0 4px 6px -4px rgba(42,26,14,.35)}
+  .sheaf .glance .g-fig{-webkit-appearance:none;appearance:none;font:inherit;display:flex;align-items:center;justify-content:center;gap:7px;
+    min-height:44px;margin:0;padding:2px;background:none;border:0;color:var(--ink);cursor:pointer}
+  .sheaf .glance .k{font-family:var(--sc);font-size:15px}
+  .sheaf .glance .num{font-family:var(--num);font-weight:700;font-size:20px;line-height:1;font-variant:normal;text-transform:none}
+  .sheaf .glance .num small{font-size:13px;font-weight:500;color:var(--mute)}
+  .sheaf .glance .g-shield{display:grid;place-items:center;width:32px;height:36px;border:2px solid var(--ink);
+    border-radius:3px 3px 50% 50% / 3px 3px 62% 62%;padding-bottom:3px;box-sizing:border-box}
+  .sheaf .glance .g-trap{padding:5px 9px;border:2px solid var(--ink);border-radius:2px}
+  .sheaf .glance .g-ring{display:grid;place-items:center;width:36px;height:36px;border:3px double var(--ink);border-radius:50%;box-sizing:border-box;font-size:16px}
+  .sheaf .metab{order:1;margin-top:18px}
+  .sheaf .foot{order:2;margin-top:20px;font-size:13px}
+  .sheaf .idrow,.sheaf .core,.sheaf .arms,.sheaf .cols2{grid-template-columns:1fr;gap:18px}
+  .sheaf .cols2{grid-template-rows:none;flex:none}
+  .sheaf .namebox{padding:2px 12px 0}
+  .sheaf .namebox .cname{font-size:clamp(20px,calc(100cqi / (var(--len,12) * .7)),29px)}
+  .sheaf .f4{display:grid;grid-template-columns:minmax(0,1fr) auto}
+  .sheaf .f4 .v{white-space:normal}
+  .sheaf .xprow{grid-template-columns:1fr;gap:10px}
+  .sheaf .xps:not(.multi) .xp-track{grid-template-columns:1fr}
+  .sheaf .xps:not(.multi) .xp-track .levelup{grid-column:1;grid-row:auto;justify-self:start}
+  .sheaf .xpgrant{flex-direction:row;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:12px}
+  .sheaf .metab .corner{justify-content:flex-start}
+  .sheaf .abrow{grid-template-columns:34px 46px 1fr;gap:6px}
+  .sheaf .L{font-size:18px}
+  /* every ability row stacks label over value: side by side cannot fit 215px */
+  .sheaf .subs{height:auto;min-height:44px}
+  .sheaf .subs > *{grid-template-columns:none;grid-template-rows:auto 1fr;align-items:stretch}
+  .sheaf .subs .cap{font-size:11px;padding:3px 2px 0;line-height:1;letter-spacing:0}
+  .sheaf .subs .num{font-size:14px;border-left:0;height:auto;padding:0 3px 2px;min-width:0}
+  .sheaf .subs .num.long{font-size:11px;line-height:1.25}
+  .sheaf .xprow.multi .xpgrant{flex-direction:row;align-items:center;gap:12px}
+  /* phone multiclass: each class takes two lines — label · xp · seal, then pips · prime req. */
+  .sheaf .xps.multi{display:flex;flex-direction:column;gap:8px}
+  .sheaf .xps.multi .xp-track{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;
+    grid-template-areas:"k v s" "p p r";column-gap:8px;row-gap:4px;align-items:center}
+  .sheaf .xps.multi .k{grid-area:k}
+  .sheaf .xps.multi .xpv{grid-area:v;justify-self:start}
+  .sheaf .xps.multi .levelup{grid-area:s}
+  .sheaf .xps.multi .xpline{grid-area:p}
+  .sheaf .xps.multi .pr{grid-area:r}
+  .sheaf .vit{grid-template-columns:auto auto auto;justify-content:space-between;align-items:end}
+  .sheaf .hpw{grid-column:auto}
+  .sheaf .trap{width:118px}
+  .sheaf .trap span{width:112px;font-size:28px}
+  /* the to-hit table drops its AC columns: "full matrix ☞" keeps them one touch away */
+  .sheaf .weap tr > :nth-child(n+4){display:none}
+  .sheaf .weapsa,.sheaf .weapscroll{max-height:none;overflow:visible}
+  .sheaf .weap thead th{position:static;background:none}
+  .sheaf .weap .pnotes{display:inline}
+  .sheaf .atkf{justify-content:flex-start;text-align:left}
+  .sheaf .weapsa.scrolls .weapscroll{margin-right:0}
+  .sheaf .weapsa .qbar{display:none !important}
+  .sheaf .atkline{height:auto;flex-wrap:wrap;justify-content:flex-start;white-space:normal;margin-bottom:4px}
+  .sheaf .weap.matrix tr.mxhead,.sheaf .weap.matrix tr.mxrow{display:table-row}
+  .sheaf .weap.matrix tr.mxhead th{border-bottom:2px solid var(--ink);padding:0 4px 2px}
+  .sheaf .weap.matrix thead tr:first-child th{border-bottom:0}
+  .sheaf .weap.matrix tr.w td{border-bottom:0;height:auto}
+  .sheaf .weap.matrix tr.mxrow td{border-top:0;padding:0 4px 4px;height:auto}
+  .sheaf .metab .f.note{display:flex}
+  /* the folio is a column here (.idrow is display:contents), so align-self
+     sets the frame's width, and a size container has none of its own: the
+     desktop start would shrink it to its padding */
+  .sheaf .namebox{flex-wrap:wrap;row-gap:0;align-self:stretch}
+  .sheaf .namebox .corner{flex-basis:100%;padding:0 0 8px}
+  .sheaf .weap td.l{max-width:none;white-space:normal}
+  .sheaf .wsets .ws{min-width:28px;line-height:22px}
+  .sheaf .wsets .ws.more{padding:0 4px 0 6px}
+  .sheaf .strip{flex-wrap:wrap}
+  .sheaf .strip h1{font-size:26px}
+  .sheaf .strip .r{margin-left:0;width:100%}
+  .sheaf .purse{flex-wrap:wrap;gap:8px}
+  .sheaf .ribbon{font-size:18px}
+  .sheaf .rib-row{flex-wrap:wrap;row-gap:0}
+  .sheaf .rib-row .tools{margin:0 0 6px auto;flex-wrap:wrap;justify-content:flex-end;gap:4px 12px;min-width:0}
+  /* Two or more tools tile on their own full-width row: fixed grid tracks, not
+     the flex row's intrinsic width, so iOS WebKit cannot push a label past the
+     leaf's edge and under its ink rail. A long label wraps inside its tile. */
+  .sheaf .rib-row .tools:has(> :nth-child(2)){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    flex:0 0 100%;width:100%;margin:2px 0 8px;gap:6px 12px}
+  .sheaf .rib-row .tools:has(> :nth-child(2)) > .mini{white-space:normal;min-width:0;min-height:30px;line-height:1.1;text-align:left}
+  .sheaf .likeness{grid-template-columns:minmax(0,1fr);gap:12px}
+  .sheaf .portrait{width:min(240px,72%);margin:4px auto 0}
+
+  /* list areas: six rows, never a nested scroll */
+  .sheaf .sa{position:relative;height:auto !important;flex:none !important}
+  .sheaf .sa > .scroller{position:static;max-height:calc(6 * 31px + 12px);overflow:hidden;display:block;
+    -webkit-mask-image:none !important;mask-image:none !important}
+  .sheaf .sa > .qbar{display:none !important}
+  .sheaf .sa .fill{display:none}
+  .sheaf .sa.capped > .more{display:block;width:100%;text-align:left;font:inherit;font-style:italic;color:var(--rubric-dk);
+    background:none;border:0;border-bottom:1.5px solid var(--rule);padding:4px;min-height:31px;cursor:pointer}
+  .sheaf .notes-body{min-height:190px}
+  /* "… n more ☞" lays the whole list over the screen as a full-screen slip with
+     its own rail. A fixed box is anchored to its nearest transformed/filtered
+     ancestor (STYLE-GUIDE invariant 2), so while a list is open its leaf drops
+     the drop-shadow filter and any lie on the desk, the folio drops its torn
+     clip-path (which would clip the slip to the leaf): the viewport becomes the
+     slip's containing block. The leaf rises above the plaque (30) but stays under
+     the overlay scrim (40), so a row's modal still lays over the slip. */
+  .sheaf .leaf:has(.sa.open){filter:none;transform:none !important;z-index:35 !important}
+  /* …and the folio stops being a scroller and a stacking context: iOS WebKit
+     (every iPhone browser) lays a fixed box inside a scrolled overflow box
+     against that box's content, not the screen, so the slip's × went off-screen
+     and its body sat over the bottom tabs. ScrollArea restores the scroll. */
+  .sheaf .leaf:has(.sa.open) > .folio{clip-path:none !important;overflow:visible !important;z-index:auto}
+  .sheaf .leaf:has(.sa.open) .qbar.leafbar{display:none !important}
+  .sheaf .sa.open{position:fixed;inset:0;z-index:20;background:var(--paper);display:flex;flex-direction:column;
+    padding:calc(14px + env(safe-area-inset-top,0px)) calc(8px + env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) calc(16px + env(safe-area-inset-left,0px))}
+  .sheaf .sa.open > .sa-head{display:flex;align-items:center;gap:10px;border-bottom:2px solid var(--ink);padding:0 4px 6px;margin-bottom:6px}
+  .sheaf .sa.open > .scroller{position:relative;flex:1;max-height:none;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;padding-right:28px}
+  .sheaf .sa.open > .qbar{display:none !important}
+  .sheaf .sa.open > .qbar.on{display:flex !important;top:calc(52px + env(safe-area-inset-top,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+  .sheaf .seal-x{position:relative;flex:none;margin-left:auto;width:30px;height:30px;border-radius:50%;border:0;padding:0;cursor:pointer;color:#f6d9c8;font-family:var(--unc);font-size:16px;line-height:30px;text-align:center;
+    background:radial-gradient(circle at 36% 32%,#e8584a 0,#b3180f 38%,#6d0a05 78%,#3c0402 100%);box-shadow:0 2px 3px rgba(0,0,0,.45),inset 0 -2px 3px rgba(0,0,0,.4)}
+  .sheaf .seal-x::after{content:"";position:absolute;inset:-7px;border-radius:50%} /* a 44px touch target */
+
+  /* tabs along the bottom edge, roman numeral over the name */
+  .sheaf .ltab{top:calc(100% - 8px);left:calc(var(--x) + 3px);width:calc(100% / var(--n) - 6px);height:54px;writing-mode:horizontal-tb;flex-direction:column;justify-content:center;gap:0;padding:8px 2px 0;
+    border-radius:0 0 12px 12px;font-size:11px;letter-spacing:-.01em;line-height:1.1;white-space:nowrap;
+    background:linear-gradient(180deg,#c9ad74 0,var(--paper) 30%,var(--paper-hi) 70%,var(--paper) 100%);box-shadow:inset 0 -3px 6px rgba(70,35,8,.35),inset 0 0 0 1px rgba(60,30,5,.25)}
+  .sheaf .ltab b{font-size:13px}
+  .sheaf .ltab .dot{position:absolute;top:13px;right:9px}
+  .sheaf .leaf:not(.top) .ltab:hover{translate:0 4px}
+}
+/* The narrowest phones: the weapon-set switch would wrap in the table head (measured
+   at 345px), so it sits on its own line under the table instead. */
+@media (max-width:359px){
+  .sheaf .weap th .wsets{display:none}
+  .sheaf .wsets.under{display:flex;align-items:center;margin:8px 0 2px}
+}
+.sheaf .lines .loy.low{color:var(--rubric)}
+/* an animal or vehicle that cannot move (over capacity, no team): stamped in rubric */
+.sheaf .lines .carrier-stop{font-family:var(--sc);font-size:12.5px;color:var(--rubric-dk);border:1.5px solid var(--rubric-dk);padding:0 5px;margin-left:6px;rotate:-2deg;display:inline-block;white-space:nowrap}
+
+/* ── a retainer's own sheaf (RetainerSheet.svelte), laid in place of the PC's ── */
+.sheaf .ret-strip .of b{font-size:18px}
+.sheaf .ret-id .f4{margin-top:0}
+.sheaf .ret-id .v .inline-edit{font:inherit;color:inherit}
+.sheaf .loy-low{color:var(--rubric)}
+.sheaf .xp-track .ret-lvl{grid-column:2;grid-row:1 / span 2;align-self:center;margin:0}
+.sheaf .ret-promote select{font-family:var(--body);font-size:14px}
+.sheaf .ret-hp{display:flex;flex-direction:column;align-items:center;gap:4px;margin:0}
+.sheaf .ret-hp-row{display:flex;align-items:center;gap:8px}
+.sheaf .ret-hp .mstep-b{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--ink);background:rgba(255,250,230,.4);
+  font-family:var(--num);font-weight:800;font-size:17px;line-height:1;cursor:pointer;color:var(--ink)}
+.sheaf .ret-hp .mstep-b:hover{border-color:var(--rubric);color:var(--rubric)}
+.sheaf .ret-note{font-size:15.5px;line-height:1.45}
+.sheaf .ret-note p{margin:0 0 8px}
+.sheaf .ret-note form{margin-top:6px}
+.sheaf .ret-rest{margin:-4px 0 8px}
+
+/* Possessions: an animal's or vehicle's header opens its companion card */
+.sheaf .inv-pane-head .inv-pane-card{background:none;border:0;padding:0 2px;cursor:pointer;pointer-events:auto;
+  font:inherit;letter-spacing:.06em;color:var(--mute);text-transform:none;font-family:var(--sc);font-size:13px}
+.sheaf .inv-pane-head .inv-pane-card:hover{color:var(--rubric)}
+.sheaf .rib-row .mini.muted{opacity:.6;cursor:default}
+.sheaf .sech .sech-tools{margin-left:auto;display:flex;gap:12px;align-items:center}
+.sheaf .sech .sech-tools .mini{margin-left:0}
+/* Switchable feature states (StateToggles.svelte): dim gem off, lit gem on */
+.sheaf .state-row{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin:6px 0 0}
+.sheaf .state-tog{display:inline;margin:0}
+.sheaf .mini.state .gem{opacity:.28}
+.sheaf .mini.state.on .gem{opacity:1}
+.sheaf .mini.state.on{color:var(--rubric)}
+/* Stronghold sheet (StrongholdSheet.svelte, PB p123-127) and its Company row */
+.sheaf .lines li .sh-open{background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer;display:flex;gap:8px;align-items:baseline}
+.sheaf .lines li .sh-open:hover{color:var(--rubric)}
+.sheaf .sh-lines li{flex-wrap:wrap}
+.sheaf .sh-lines .sh-what{flex:1 1 60%}
+.sheaf .sh-lines .w s{color:var(--mute);font-weight:400}
+.sheaf .sh-edit{flex-basis:100%;margin:0}
+.sheaf .sh-edit > summary{list-style:none;display:inline-flex;cursor:pointer}
+.sheaf .sh-edit > summary::-webkit-details-marker{display:none}
+.sheaf .sh-row,.sheaf .sh-add,.sheaf .sh-settings{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:flex-end;margin:6px 0}
+.sheaf .sh-add{border-top:3px double var(--ink);padding-top:8px;margin-top:8px}
+.sheaf .sh-f{display:flex;flex-direction:column;font-family:var(--cap);font-size:12.5px;font-weight:800;letter-spacing:.06em;color:var(--mute);text-transform:uppercase}
+.sheaf .sh-f input,.sheaf .sh-f select{font-family:var(--body);font-size:15px;text-transform:none;letter-spacing:0;color:var(--ink);width:6.5em}
+.sheaf .sh-f input[type=number]{font-family:var(--num)}
+.sheaf .sh-f.sh-wide{flex:1 1 14em}
+.sheaf .sh-f.sh-wide input,.sheaf .sh-f.sh-wide select,.sheaf .sh-kind select{width:100%}
+.sheaf .sh-kind{flex:1 1 100%}
+.sheaf .sh-check{display:flex;gap:6px;align-items:center;font-size:15px;flex-basis:100%}
+.sheaf .sh-hint{flex-basis:100%;margin:0}
+.sheaf .sh-ledger{display:grid;grid-template-columns:1fr auto;gap:2px 16px;margin:4px 0 6px;font-size:15.5px}
+.sheaf .sh-ledger dt{margin:0}
+.sheaf .sh-ledger dd{margin:0;text-align:right;font-family:var(--num)}
+.sheaf .sh-ledger .sum{border-top:1.5px solid var(--rule);padding-top:2px;font-weight:700}
+.sheaf .sh-warn{color:var(--rubric-dk)}
+.sheaf .sh-notes textarea{width:100%;font-family:var(--body);font-size:15px}
+.sheaf .sh-acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+.sheaf .sh-acts form{margin:0}
+.sheaf .ret-pay{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:4px 0 0}
+.sheaf .ret-pay input[type=number]{width:4.5em}
+.sheaf .ret-paid{margin:2px 0 0}
+.sheaf .ret-checks{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+/* Active effects strip (EffectsStrip.svelte): lit chips with their time left. */
+.sheaf .effect-row{margin-top:4px}
+.sheaf .mini.effect-chip .eff-time{font-family:var(--num);font-size:.8em;opacity:.8}
+.sheaf .mini.effect-add .gem{opacity:.28}

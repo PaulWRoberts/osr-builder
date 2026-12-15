@@ -1,0 +1,281 @@
+id: druid
+name: Druid
+page: PB p52
+source: ose_core
+prime_requisites:
+- WIS
+max_level: 14
+hit_die: 1d6
+advanced_hit_die: 1d8
+name_level: 9
+hp_after_name_level: 1
+high_level:
+  xp_per_level: 150000
+  hp_per_level: 1
+weapons_allowed:
+- club
+- dagger
+- sling
+- spear
+- staff
+armor_allowed:
+- leather
+shields_allowed: true
+allowed_alignments:
+- neutral
+spell_lists:
+- druid
+research:
+  page: PB p52
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 14
+      breath: 16
+      spells: 15
+    spell_slots:
+      1: 1
+  2:
+    xp_required: 2000
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 14
+      breath: 16
+      spells: 15
+    spell_slots:
+      1: 2
+  3:
+    xp_required: 4000
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 14
+      breath: 16
+      spells: 15
+    spell_slots:
+      1: 2
+      2: 1
+  4:
+    xp_required: 7500
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 14
+      breath: 16
+      spells: 15
+    spell_slots:
+      1: 2
+      2: 2
+  5:
+    xp_required: 12500
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 12
+      breath: 14
+      spells: 12
+    spell_slots:
+      1: 2
+      2: 2
+      3: 1
+      4: 1
+  6:
+    xp_required: 20000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 12
+      breath: 14
+      spells: 12
+    spell_slots:
+      1: 2
+      2: 2
+      3: 2
+      4: 1
+      5: 1
+  7:
+    xp_required: 35000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 12
+      breath: 14
+      spells: 12
+    spell_slots:
+      1: 3
+      2: 3
+      3: 2
+      4: 2
+      5: 1
+  8:
+    xp_required: 60000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 12
+      breath: 14
+      spells: 12
+    spell_slots:
+      1: 3
+      2: 3
+      3: 3
+      4: 2
+      5: 2
+  9:
+    xp_required: 90000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 9
+      breath: 11
+      spells: 9
+    spell_slots:
+      1: 4
+      2: 4
+      3: 3
+      4: 3
+      5: 2
+  10:
+    xp_required: 125000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 9
+      breath: 11
+      spells: 9
+    spell_slots:
+      1: 4
+      2: 4
+      3: 4
+      4: 3
+      5: 3
+  11:
+    xp_required: 200000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 9
+      breath: 11
+      spells: 9
+    spell_slots:
+      1: 5
+      2: 5
+      3: 4
+      4: 4
+      5: 3
+  12:
+    xp_required: 300000
+    thac0: 14
+    saves:
+      death: 6
+      wands: 7
+      paralysis: 9
+      breath: 11
+      spells: 9
+    spell_slots:
+      1: 5
+      2: 5
+      3: 5
+      4: 4
+      5: 4
+  13:
+    xp_required: 750000
+    thac0: 12
+    saves:
+      death: 3
+      wands: 5
+      paralysis: 7
+      breath: 8
+      spells: 7
+    spell_slots:
+      1: 6
+      2: 5
+      3: 5
+      4: 5
+      5: 4
+  14:
+    xp_required: 1500000
+    thac0: 12
+    saves:
+      death: 3
+      wands: 5
+      paralysis: 7
+      breath: 8
+      spells: 7
+    spell_slots:
+      1: 6
+      2: 6
+      3: 5
+      4: 5
+      5: 5
+features:
+- id: alignment
+  name: Alignment
+  text: See Old-School Essentials Player's Book (2026 edition), p. 52.
+  gained_at_level: 1
+- id: charm_immunity
+  name: Charm Immunity
+  text: See Old-School Essentials Player's Book (2026 edition), p. 52.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 52.
+  gained_at_level: 1
+- id: divine_magic
+  name: Divine Magic
+  text: See Old-School Essentials Player's Book (2026 edition), p. 52.
+  gained_at_level: 1
+- id: energy_resistance
+  name: Energy Resistance
+  text: See Old-School Essentials Player's Book (2026 edition), p. 52.
+  gained_at_level: 1
+  granted_modifiers:
+  - target: save:vs:fire
+    op: add
+    value: 2
+  - target: save:vs:lightning
+    op: add
+    value: 2
+- id: identification
+  name: Identification
+  text: See Old-School Essentials Player's Book (2026 edition), p. 52.
+  gained_at_level: 1
+- id: languages
+  name: Languages
+  text: See Old-School Essentials Player's Book (2026 edition), p. 52.
+  gained_at_level: 1
+  mechanical:
+    languages:
+    - druidic
+- id: pass_without_trace
+  name: Pass Without Trace
+  text: See Old-School Essentials Player's Book (2026 edition), p. 52.
+  gained_at_level: 3
+- id: path_finding
+  name: Path-Finding
+  text: See Old-School Essentials Player's Book (2026 edition), p. 52.
+  gained_at_level: 1
+- id: shape_change
+  name: Shape Change
+  text: See Old-School Essentials Player's Book (2026 edition), p. 52.
+  gained_at_level: 7
+- id: reaching_12th_level_and_above
+  name: Reaching 12th Level and Above
+  text: See Old-School Essentials Player's Book (2026 edition), p. 52.
+  gained_at_level: 12
+  stronghold: {}

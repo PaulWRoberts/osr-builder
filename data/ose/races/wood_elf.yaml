@@ -1,0 +1,85 @@
+id: wood_elf
+page: CC2 p8
+name: Wood Elf
+source: carcass_crawler_2
+ability_requirements:
+  DEX: 9
+  INT: 9
+ability_modifiers:
+  CHA: -1
+  WIS: 1
+infravision: 60
+languages:
+- common
+- elvish
+- bugbear
+- dryad
+- gnoll
+allowed_classes:
+- acrobat
+- assassin
+- druid
+- fighter
+- magic_user
+- ranger
+- thief
+class_level_caps:
+  acrobat: 10
+  assassin: 8
+  druid: 10
+  fighter: 7
+  magic_user: 7
+  ranger: 11
+  thief: 10
+features:
+- id: ability_modifiers
+  name: Ability Modifiers
+  text: See Carcass Crawler Issue 2, p. 8.
+- id: npc_only_classes_referee_option
+  name: NPC-Only Classes (Referee Option)
+  text: See Carcass Crawler Issue 2, p. 8.
+  mechanical:
+    referee_option: true
+    npc_only_classes:
+    - druid
+- id: detect_secret_doors
+  name: Detect Secret Doors
+  text: See Carcass Crawler Issue 2, p. 8.
+  mechanical:
+    chance_in_6: 2
+    condition: actively_searching
+  granted_modifiers:
+  - target: skill:find_secret_doors
+    op: set_max
+    value: 5
+- id: immunity_to_ghoul_paralysis
+  name: Immunity to Ghoul Paralysis
+  text: See Carcass Crawler Issue 2, p. 8.
+  mechanical:
+    immunities:
+    - ghoul_paralysis
+- id: infravision
+  name: Infravision
+  text: See Carcass Crawler Issue 2, p. 8.
+  mechanical:
+    infravision_feet: 60
+- id: listening_at_doors
+  name: Listening at Doors
+  text: See Carcass Crawler Issue 2, p. 8.
+  mechanical:
+    chance_in_6: 2
+  granted_modifiers:
+  - target: skill:hear_noise
+    op: set_max
+    value: 5
+- id: missile_attack_bonus
+  name: Missile Attack Bonus
+  text: See Carcass Crawler Issue 2, p. 8.
+  mechanical:
+    attack_roll_bonus: 1
+    weapon_category: missile
+  granted_modifiers:
+  - target: attack
+    op: add
+    value: 1
+    condition: ranged

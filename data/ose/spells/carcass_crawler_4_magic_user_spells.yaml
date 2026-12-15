@@ -1,0 +1,118 @@
+- id: magic_user_burning_hands
+  page: CC4 p18
+  name: Burning Hands
+  level: 1
+  spell_lists:
+  - magic_user
+  source: carcass_crawler_4
+  range: 5'
+  duration: Instant
+  description: See Carcass Crawler Issue 4, p. 18.
+- id: magic_user_feather_fall
+  page: CC4 p18
+  name: Feather Fall
+  level: 1
+  spell_lists:
+  - magic_user
+  source: carcass_crawler_4
+  range: 60'
+  duration: 1 round per level
+  description: See Carcass Crawler Issue 4, p. 18.
+- id: magic_user_shocking_grasp
+  page: CC4 p18
+  name: Shocking Grasp
+  level: 1
+  spell_lists:
+  - magic_user
+  source: carcass_crawler_4
+  range: Creature or object touched
+  duration: Instant
+  description: See Carcass Crawler Issue 4, p. 18.
+  rolls:
+  - label: Damage
+    kind: damage
+    dice: 1d8
+    bonus_per_level: 1
+    note: See Carcass Crawler Issue 4, p. 18.
+- id: magic_user_unseen_servant
+  page: CC4 p19
+  name: Unseen Servant
+  level: 1
+  spell_lists:
+  - magic_user
+  source: carcass_crawler_4
+  range: 30'
+  duration: 6 turns +1 per level
+  description: See Carcass Crawler Issue 4, p. 19.
+- id: magic_user_pyrotechnics
+  page: CC4 p19
+  name: Pyrotechnics
+  level: 2
+  spell_lists:
+  - magic_user
+  source: carcass_crawler_4
+  range: 160'
+  duration: Special
+  description: See Carcass Crawler Issue 4, p. 19.
+  rolls:
+  - label: Blinded
+    kind: duration
+    dice: 1d4+1
+    unit: rounds
+- id: magic_user_ray_of_enfeeblement
+  page: CC4 p19
+  name: Ray of Enfeeblement
+  level: 2
+  spell_lists:
+  - magic_user
+  source: carcass_crawler_4
+  range: 30'
+  duration: 1 round per level
+  description: See Carcass Crawler Issue 4, p. 19.
+- id: magic_user_stinking_cloud
+  page: CC4 p19
+  name: Stinking Cloud
+  level: 2
+  spell_lists:
+  - magic_user
+  source: carcass_crawler_4
+  range: 30'
+  duration: 1 round per level
+  description: See Carcass Crawler Issue 4, p. 19.
+  rolls:
+  - label: Retching
+    kind: duration
+    dice: 1d4+1
+    unit: rounds
+- id: magic_user_blink
+  page: CC4 p20
+  name: Blink
+  level: 3
+  spell_lists:
+  - magic_user
+  source: carcass_crawler_4
+  range: The caster
+  duration: 1 round per level
+  description: See Carcass Crawler Issue 4, p. 20.
+- id: magic_user_slow
+  page: CC4 p20
+  name: Slow
+  level: 3
+  spell_lists:
+  - magic_user
+  source: carcass_crawler_4
+  range: 240'
+  duration: 3 turns
+  description: See Carcass Crawler Issue 4, p. 20.
+- id: magic_user_tongues
+  page: CC4 p20
+  name: Tongues
+  level: 3
+  spell_lists:
+  - magic_user
+  source: carcass_crawler_4
+  range: 60'
+  duration: 1 turn
+  description: See Carcass Crawler Issue 4, p. 20.
+  reversible: true
+  reverse_name: Babble

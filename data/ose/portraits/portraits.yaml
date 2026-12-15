@@ -1,0 +1,172 @@
+- id: changeling-male
+  races:
+  - changeling
+  label: Male
+  source: carcass_crawler_5
+- id: changeling-female
+  races:
+  - changeling
+  label: Female
+  source: carcass_crawler_5
+- id: dragonborn-male
+  races:
+  - dragonborn
+  label: Male
+  source: carcass_crawler_3
+- id: dragonborn-female
+  races:
+  - dragonborn
+  label: Female
+  source: carcass_crawler_3
+- id: drow-male
+  races:
+  - drow
+  label: Male
+- id: drow-female
+  races:
+  - drow
+  label: Female
+- id: duergar-male
+  races:
+  - duergar
+  label: Male
+- id: duergar-female
+  races:
+  - duergar
+  label: Female
+- id: dwarf-male
+  races:
+  - dwarf
+  label: Male
+- id: dwarf-female
+  races:
+  - dwarf
+  label: Female
+- id: dwarf-female-bearded
+  races:
+  - dwarf
+  label: Female, bearded
+- id: elf-male
+  races:
+  - elf
+  label: Male
+- id: elf-female
+  races:
+  - elf
+  label: Female
+- id: gargantua-male
+  races:
+  - gargantua
+  label: Male
+  source: carcass_crawler_1
+- id: gargantua-female
+  races:
+  - gargantua
+  label: Female
+  source: carcass_crawler_1
+- id: gnome-male
+  races:
+  - gnome
+  label: Male
+- id: gnome-female
+  races:
+  - gnome
+  label: Female
+- id: goblin-male
+  races:
+  - goblin
+  label: Male
+  source: carcass_crawler_1
+- id: goblin-female
+  races:
+  - goblin
+  label: Female
+  source: carcass_crawler_1
+- id: half-elf-male
+  races:
+  - half_elf
+  label: Male
+- id: half-elf-female
+  races:
+  - half_elf
+  label: Female
+- id: half-orc-male
+  races:
+  - half_orc
+  label: Male
+- id: half-orc-female
+  races:
+  - half_orc
+  label: Female
+- id: halfling-male
+  races:
+  - halfling
+  label: Male
+- id: halfling-female
+  races:
+  - halfling
+  label: Female
+- id: hephaestan-male
+  races:
+  - hephaestan
+  label: Male
+  source: carcass_crawler_1
+- id: hephaestan-female
+  races:
+  - hephaestan
+  label: Female
+  source: carcass_crawler_1
+- id: human-male
+  races:
+  - human
+  label: Male
+- id: human-female
+  races:
+  - human
+  label: Female
+- id: mutoid-male
+  races:
+  - mutoid
+  label: Male
+  source: carcass_crawler_3
+- id: mutoid-female
+  races:
+  - mutoid
+  label: Female
+  source: carcass_crawler_3
+- id: mycelian
+  races:
+  - mycelian
+  source: carcass_crawler_3
+- id: ratling
+  races:
+  - ratling
+  source: carcass_crawler_5
+- id: svirfneblin-male
+  races:
+  - svirfneblin
+  label: Male
+- id: svirfneblin-female
+  races:
+  - svirfneblin
+  label: Female
+- id: tiefling-male
+  races:
+  - tiefling
+  - tiefling_demonic_grimoire
+  label: Male
+- id: tiefling-female
+  races:
+  - tiefling
+  - tiefling_demonic_grimoire
+  label: Female
+- id: wood-elf-male
+  races:
+  - wood_elf
+  label: Male
+  source: carcass_crawler_2
+- id: wood-elf-female
+  races:
+  - wood_elf
+  label: Female
+  source: carcass_crawler_2

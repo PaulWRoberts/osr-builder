@@ -1,0 +1,116 @@
+- id: leather_armor
+  item_type: armor
+  name: Leather Armour
+  page: PB p98
+  category: armor
+  cost_gp: 20
+  weight_cn: 200
+  ac_descending: 7
+  movement_impact: leather
+  groups:
+  - leather_armour
+- id: chain_mail
+  item_type: armor
+  name: Chain Mail
+  page: PB p98
+  category: armor
+  cost_gp: 40
+  weight_cn: 400
+  ac_descending: 5
+  movement_impact: metal
+  groups:
+  - metal_armour
+- id: plate_mail
+  item_type: armor
+  name: Plate Mail
+  page: PB p98
+  category: armor
+  cost_gp: 60
+  weight_cn: 500
+  ac_descending: 3
+  movement_impact: metal
+  groups:
+  - metal_armour
+- id: shield
+  item_type: armor
+  name: Shield
+  page: PB p98
+  category: armor
+  cost_gp: 10
+  weight_cn: 100
+  ac_descending: 0
+  ac_bonus: 1
+  movement_impact: none
+  is_shield: true
+- id: padded_armor
+  page: CC3 p22
+  item_type: armor
+  name: Padded Armour
+  category: armor
+  cost_gp: 5
+  weight_cn: 100
+  ac_descending: 8
+  movement_impact: leather
+  base_armor: leather_armor
+  groups:
+  - leather_armour
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 22.
+- id: furs
+  page: CC3 p22
+  item_type: armor
+  name: Furs
+  category: armor
+  cost_gp: 10
+  weight_cn: 250
+  ac_descending: 7
+  movement_impact: leather
+  base_armor: leather_armor
+  groups:
+  - leather_armour
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 22.
+- id: studded_leather
+  page: CC3 p22
+  item_type: armor
+  name: Studded Leather
+  category: armor
+  cost_gp: 25
+  weight_cn: 300
+  ac_descending: 6
+  movement_impact: leather
+  base_armor: chain_mail
+  groups:
+  - leather_armour
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 22.
+- id: banded_mail
+  page: CC3 p22
+  item_type: armor
+  name: Banded Mail
+  category: armor
+  cost_gp: 50
+  weight_cn: 450
+  ac_descending: 4
+  movement_impact: metal
+  base_armor: plate_mail
+  groups:
+  - metal_armour
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 22.
+- id: full_plate
+  page: CC3 p22
+  item_type: armor
+  name: Full Plate
+  category: armor
+  cost_gp: 1000
+  weight_cn: 700
+  ac_descending: 2
+  untailored_ac_descending: 3
+  tailorable: true
+  movement_impact: metal
+  base_armor: plate_mail
+  groups:
+  - metal_armour
+  source: carcass_crawler_3
+  description: See Carcass Crawler Issue 3, p. 22.

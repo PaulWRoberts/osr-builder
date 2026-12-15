@@ -1,0 +1,39 @@
+# An arcane test class with premade starting books (the magician's shape,
+# DPB p72). Invented numbers; spell_books capacity 3 is set in game.yaml.
+id: fx_scribe
+name: Fixture Scribe
+prime_requisites:
+- INT
+max_level: 3
+hit_die: 1d4
+weapons_allowed:
+- fx_knife
+armor_allowed: []
+shields_allowed: false
+spell_lists:
+- fx_arcane
+research: {page: fixture}
+starting_spell_books:
+  page: fixture
+  language: fx_common
+  books:
+  - name: Fx Primer
+    spell_ids: [fx_spark, fx_ward, fx_glimmer]
+  - name: Fx Folio
+    spell_ids: [fx_hush, fx_spark, fx_ward]
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves: {death: 13, wands: 14, paralysis: 13, breath: 16, spells: 15}
+    spell_slots: {1: 1}
+  2:
+    xp_required: 2500
+    thac0: 19
+    saves: {death: 13, wands: 14, paralysis: 13, breath: 16, spells: 15}
+    spell_slots: {1: 2}
+  3:
+    xp_required: 5000
+    thac0: 19
+    saves: {death: 13, wands: 14, paralysis: 13, breath: 16, spells: 15}
+    spell_slots: {1: 2, 2: 1}

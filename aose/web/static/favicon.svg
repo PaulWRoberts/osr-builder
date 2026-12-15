@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- a red d20 like the rolling dice, lit from the upper left -->
+  <g stroke="#3c0402" stroke-width="1.4" stroke-linejoin="round">
+    <path fill="#ef5a45" d="M32 3L7 17.5 32 17z"/>
+    <path fill="#c7231a" d="M32 3l25 14.5L32 17z"/>
+    <path fill="#dc3a2b" d="M7 17.5L32 17 16 43z"/>
+    <path fill="#a8150f" d="M7 17.5L16 43 7 46.5z"/>
+    <path fill="#b81a12" d="M57 17.5L32 17l16 26z"/>
+    <path fill="#86100a" d="M57 17.5L48 43l9 3.5z"/>
+    <path fill="#94120c" d="M7 46.5L16 43l16 18z"/>
+    <path fill="#b3140f" d="M16 43h32L32 61z"/>
+    <path fill="#6e0a06" d="M48 43l9 3.5L32 61z"/>
+    <path fill="#e8402f" d="M32 17L16 43h32z"/>
+  </g>
+  <path fill="none" stroke="#2a0301" stroke-width="2.6" stroke-linejoin="round" d="M32 3l25 14.5v29L32 61 7 46.5v-29z"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="700" fill="#140504">20</text>
+</svg>

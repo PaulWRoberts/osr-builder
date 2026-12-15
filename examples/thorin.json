@@ -1,0 +1,38 @@
+{
+  "name": "Thorin",
+  "abilities": {
+    "STR": 16,
+    "INT": 10,
+    "WIS": 11,
+    "DEX": 12,
+    "CON": 14,
+    "CHA": 9
+  },
+  "race_id": "dwarf",
+  "classes": [
+    {
+      "class_id": "fighter",
+      "level": 1,
+      "xp": 0,
+      "hp_rolls": [
+        7
+      ]
+    }
+  ],
+  "alignment": "law",
+  "secondary_skills": [],
+  "weapon_proficiencies": [],
+  "weapon_specialisations": [],
+  "ruleset": {
+    "secondary_skills": false,
+    "weapon_proficiency": false,
+    "multiclassing": false,
+    "reroll_1s_2s_hp_l1": false,
+    "variable_weapon_damage": false,
+    "encumbrance": "basic",
+    "ac_system": "descending_thac0",
+    "demihumans": "race_and_class"
+  },
+  "items": [],
+  "race_method": "race_and_class"
+}

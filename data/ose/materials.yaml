@@ -1,0 +1,248 @@
+price_table:
+  bone:
+    bone: 1
+    stone: 2
+    bronze: 10
+    steel: 20
+  stone:
+    bone: 0.5
+    stone: 1
+    bronze: 5
+    steel: 10
+  bronze:
+    bone: 0.5
+    stone: 0.5
+    bronze: 1
+    steel: 5
+  steel:
+    bone: 0.5
+    stone: 0.5
+    bronze: 0.75
+    steel: 1
+materials:
+- id: bone
+  page: CC5 p16
+  name: Bone
+  source: carcass_crawler_5
+  rule: weaker_materials
+  applies_to:
+    include:
+    - any_weapon
+    - any_armour
+    exclude:
+    - leather_armour
+    - leather_armor
+    - any_shield
+    - bow
+    - club
+    - crossbow
+    - sling
+    - staff
+    - blackjack
+    - blowgun
+    - bolas
+    - garotte
+    - net
+    - whip
+  effects:
+    weapon:
+      damage_adjust: -1
+      breakage: break
+      notes:
+      - 'Bone: −1 damage (minimum 1)'
+    armor:
+      ac_adjust: -1
+  price:
+    kind: dominant_table
+- id: bronze
+  page: CC5 p16
+  name: Bronze
+  source: carcass_crawler_5
+  rule: weaker_materials
+  applies_to:
+    include:
+    - any_weapon
+    - any_armour
+    exclude:
+    - leather_armour
+    - leather_armor
+    - any_shield
+    - bow
+    - club
+    - crossbow
+    - sling
+    - staff
+    - blackjack
+    - blowgun
+    - bolas
+    - garotte
+    - net
+    - whip
+  effects:
+    weapon:
+      breakage: bend
+    armor:
+      ac_adjust: -1
+  price:
+    kind: dominant_table
+- id: stone
+  page: CC5 p16
+  name: Stone
+  source: carcass_crawler_5
+  rule: weaker_materials
+  applies_to:
+    include:
+    - any_weapon
+    exclude:
+    - leather_armour
+    - leather_armor
+    - any_shield
+    - bow
+    - club
+    - crossbow
+    - sling
+    - staff
+    - blackjack
+    - blowgun
+    - bolas
+    - garotte
+    - net
+    - whip
+  effects:
+    weapon:
+      breakage: break
+  price:
+    kind: dominant_table
+- id: adamantine
+  page: CC5 p17
+  name: Adamantine
+  source: carcass_crawler_5
+  rule: enhanced_materials
+  applies_to:
+    include:
+    - any_weapon
+    - any_armour
+    - any_shield
+    - arrow
+    - crossbow_bolt
+    exclude:
+    - leather_armour
+    - leather_armor
+    - bow
+    - club
+    - crossbow
+    - sling
+    - sling_stone
+    - staff
+    - blackjack
+    - blowgun
+    - bolas
+    - garotte
+    - net
+    - whip
+  effects:
+    weapon:
+      attack_adjust: 1
+      notes:
+      - See Carcass Crawler Issue 5, p. 17.
+    ammunition:
+      attack_adjust: 1
+      notes:
+      - See Carcass Crawler Issue 5, p. 17.
+    armor:
+      ac_adjust: 1
+    shield:
+      ac_adjust: 1
+  price:
+    kind: steel_multiplier
+    multiplier: 100
+    unit_prices:
+      arrow: 50
+      crossbow_bolt: 66
+- id: mithral
+  page: CC5 p17
+  name: Mithral
+  source: carcass_crawler_5
+  rule: enhanced_materials
+  applies_to:
+    include:
+    - any_weapon
+    - any_armour
+    - any_shield
+    - arrow
+    - crossbow_bolt
+    exclude:
+    - leather_armour
+    - leather_armor
+    - bow
+    - club
+    - crossbow
+    - sling
+    - sling_stone
+    - staff
+    - blackjack
+    - blowgun
+    - bolas
+    - garotte
+    - net
+    - whip
+  effects:
+    weapon:
+      weight_multiplier: 0.5
+    shield:
+      weight_multiplier: 0.5
+    armor:
+      weight_multiplier: 0.5
+      movement_impact: leather
+    ammunition: {}
+  price:
+    kind: steel_multiplier
+    multiplier: 50
+    unit_prices:
+      arrow: 25
+      crossbow_bolt: 33
+- id: silver
+  name: Silver
+  source: ose_core
+  bx: true
+  rule: null
+  applies_to:
+    include:
+    - dagger
+    - arrow
+  extended_by:
+    rule: enhanced_materials
+    source: carcass_crawler_5
+    applies_to:
+      include:
+      - any_weapon
+      - arrow
+      - crossbow_bolt
+      exclude:
+      - leather_armour
+      - leather_armor
+      - bow
+      - club
+      - crossbow
+      - sling
+      - sling_stone
+      - staff
+      - blackjack
+      - blowgun
+      - bolas
+      - garotte
+      - net
+      - whip
+  effects:
+    weapon:
+      notes:
+      - See Old-School Essentials.
+    ammunition:
+      notes:
+      - See Old-School Essentials.
+  price:
+    kind: steel_multiplier
+    multiplier: 10
+    unit_prices:
+      arrow: 5
+      crossbow_bolt: 6.6

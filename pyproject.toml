@@ -1,0 +1,55 @@
+[project]
+name = "aose-builder"
+version = "0.1.0"
+description = "Character builder for Advanced Old School Essentials"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+web = [
+    # Capped at the newest release the suite has passed on: FastAPI minors change
+    # behaviour (0.137 nested included routers and added OpenTelemetry, which
+    # 500'd every request on 0.165 until app.py opted out). Raise it deliberately.
+    "fastapi>=0.110,<0.166",
+    "uvicorn[standard]>=0.27",
+    "jinja2>=3.1",
+    "python-multipart",
+    "markdown>=3.5",
+    "itsdangerous>=2.0",
+    # ID-token verification only. Not firebase-admin: it resolves Application
+    # Default Credentials before validating a token, which breaks keyless
+    # deployment. See aose/web/auth/verify.py.
+    "google-auth[requests]>=2.0",
+]
+pdf = ["weasyprint>=60.0"]
+dev = ["pytest>=8.0", "httpx>=0.27", "pytest-xdist>=3.5", "fonttools[woff]>=4.40",
+       "ruff>=0.15",
+       # tools/portraits.py (building the portrait library)
+       "pillow>=10.3",  # ImageMath.lambda_eval
+       # browser tests (tests/test_browser_*.py); skip until `python -m playwright install chromium webkit`
+       "playwright>=1.40"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["aose*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+# With -n, idle workers take tests from busy ones. The default ("load") hands
+# each worker a contiguous block up front, so one worker got every browser test
+# and the run took twice as long as it needed to.
+addopts = ["--dist", "worksteal"]
+
+[tool.ruff.lint]
+# Errors only for now: syntax errors and undefined names, the class of bug that
+# breaks at runtime. The codebase predates linting, so widen this deliberately
+# (and fix what it finds) rather than all at once.
+select = ["E9", "F63", "F7", "F82"]

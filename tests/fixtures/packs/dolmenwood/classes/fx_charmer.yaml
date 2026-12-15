@@ -1,0 +1,48 @@
+id: fx_charmer
+name: Fixture Charmer
+prime_requisites:
+- CHA
+max_level: 3
+hit_die: 1d4
+weapons_allowed: all
+armor_allowed: []
+shields_allowed: false
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves: {death: 12, wands: 13, paralysis: 14, breath: 15, spells: 16}
+  2:
+    xp_required: 2000
+    thac0: 19
+    saves: {death: 12, wands: 13, paralysis: 14, breath: 15, spells: 16}
+  3:
+    xp_required: 4000
+    thac0: 19
+    saves: {death: 12, wands: 13, paralysis: 14, breath: 15, spells: 16}
+feature_choices:
+- id: fx_charms
+  name: Charms
+  text: Roll or choose charms from the shared table (one more a level).
+  roll_dice: d6
+  pick_by_level: {1: 1, 2: 2, 3: 3}
+  options_from: fx_charms
+- id: fx_greater
+  name: Greater Charms
+  text: Gained only by the Favour roll; roll or choose one when it says so.
+  pick: 0
+  roll_dice: d6
+  options:
+  - {id: fx_bloom, name: Bloom, text: A fixture greater charm.}
+  - {id: fx_gale, name: Gale, text: A fixture greater charm.}
+grant_rolls:
+- id: fx_favour
+  name: Fey Favour
+  page: FX p2
+  dice: 2d6
+  from_level: 2
+  level_bonus: {3: 1}
+  results:
+  - {max: 2, text: No charm.}
+  - {max: 7, text: One more charm., group: fx_charms}
+  - {text: One greater charm., group: fx_greater}

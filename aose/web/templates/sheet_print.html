@@ -1,0 +1,489 @@
+{#- A companion's saves as "D1 W2 P3 B4 S5": the game's letters, in its order,
+    broken after the third as the sheet always has. -#}
+{% macro save_line(saves) -%}
+{%- for g in game.saves -%}
+{{ g.short }}{{ saves[g.key] }}{% if loop.index == 3 %}{{ "
+           " }}{% elif not loop.last %} {% endif %}
+{%- endfor -%}
+{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ sheet.name }} — Character Sheet</title>
+    <style>{{ print_css }}</style>
+</head>
+<body{% if auto_print %} onload="window.print()"{% endif %}>
+
+{% if shared_view %}
+<p class="shared-note">
+    Read-only shared view — changes can only be made by the character's owner.
+</p>
+{% endif %}
+
+<header class="sheet-header">
+    <h1>{{ sheet.name }}</h1>
+    <p class="subtitle">
+        {% if not sheet.race_as_class %}{{ sheet.race_name }} &middot; {% endif %}{{ sheet.class_summary }} &middot; {{ sheet.alignment }}{% if sheet.age is not none %} &middot; Age {{ sheet.age }}{% endif %}{% if sheet.lifespan is not none %} &middot; Lifespan {{ sheet.lifespan }}{% if sheet.lifespan_reached %} (reached){% endif %}{% endif %}
+    </p>
+    {% if identity and (identity.player or identity.campaign) %}<p class="subtitle">{% if identity.player %}Player: {{ identity.player }}{% endif %}{% if identity.player and identity.campaign %} &middot; {% endif %}{% if identity.campaign %}Campaign: {{ identity.campaign }}{% endif %}</p>{% endif %}
+</header>
+
+<section class="pg" data-sheet="I">
+<h2 class="pg-title"><span>Sheet I</span> The Record</h2>
+<div class="pg-cols">
+    <section class="section">
+        <h2>Abilities</h2>
+        <table class="abilities">
+            <thead>
+                <tr><th>Ability</th><th class="num">Score</th><th class="num">Mod</th></tr>
+            </thead>
+            <tbody>
+            {% for ab in sheet.abilities %}
+                <tr>
+                    <td>{{ ab.ability }}</td>
+                    <td class="num">{{ ab.score }}</td>
+                    <td class="num">{{ "%+d"|format(ab.modifier) }}</td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section">
+        <h2>Combat</h2>
+        {% if campaign_view %}
+        <div class="stat-row">
+            <span>Current HP</span>
+            <span class="stat-big">{{ sheet.current_hp }} / {{ sheet.max_hp }}{% if sheet.is_dead %} (zero HP){% endif %}</span>
+        </div>
+        {% endif %}
+        <div class="stat-row">
+            <span>Max HP</span>
+            <span class="stat-big">{{ sheet.max_hp }}</span>
+        </div>
+        <div class="stat-row">
+            <span>Armor Class</span>
+            <span class="stat-big">
+            {% if sheet.ac_system == 'ascending' %}{{ sheet.ac_ascending }}{% else %}{{ sheet.ac_descending }}{% endif %}
+            </span>
+        </div>
+        {% if sheet.ac_has_conditional %}
+        <div class="save-notes-print">
+            {% for ln in sheet.ac_lines if ln.conditional %}
+            <div class="muted small">{{ ln.effect }} AC {{ ln.note }} ({{ ln.source }})</div>
+            {% endfor %}
+        </div>
+        {% endif %}
+        {% if 'ac_system' not in game.pinned_rules %}
+        <div class="stat-row muted small">
+            <span>(other notation)</span>
+            <span>
+            {% if sheet.ac_system == 'ascending' %}desc {{ sheet.ac_descending }}{% else %}asc {{ sheet.ac_ascending }}{% endif %}
+            </span>
+        </div>
+        {% endif %}
+        <div class="stat-row">
+        {% if sheet.ac_system == 'ascending' %}
+            <span>Attack Bonus</span>
+            <span class="stat-big">{{ "%+d"|format(sheet.attack_bonus) }}</span>
+        {% else %}
+            <span>THAC0</span>
+            <span class="stat-big">{{ sheet.thac0 }}</span>
+        {% endif %}
+        </div>
+        {% if sheet.ac_system == 'descending_matrix' and sheet.attack_matrix %}
+        <table class="attack-matrix">
+            <caption>Attack matrix: THAC0 {{ sheet.thac0 }} row</caption>
+            <thead><tr><th>AC</th>{% for c in sheet.attack_matrix %}<th class="num">{{ c.ac if c.ac >= 0 else '−' ~ (-c.ac) }}</th>{% endfor %}</tr></thead>
+            <tbody><tr><td>Roll</td>{% for c in sheet.attack_matrix %}<td class="num">{{ c.roll }}</td>{% endfor %}</tr></tbody>
+        </table>
+        {% endif %}
+        {% if sheet.attack_has_conditional %}
+        <div class="save-notes-print">
+            {% for ln in sheet.attack_lines if ln.conditional %}
+            <div class="muted small">{% if ln.bonus >= 0 %}+{{ ln.bonus }}{% else %}{{ ln.bonus }}{% endif %} to-hit {{ ln.note }} ({{ ln.source }})</div>
+            {% endfor %}
+        </div>
+        {% endif %}
+        {% if sheet.individual_initiative %}
+        <div class="stat-row">
+            <span>Initiative</span>
+            <span class="stat-big">{{ "%+d"|format(sheet.initiative_modifier) }}</span>
+        </div>
+        {% endif %}
+    </section>
+
+    <section class="section">
+        <h2>Saving Throws</h2>
+        <table>
+            <tbody>
+            {% for s in sheet.saves %}
+                <tr><td>{{ s.label }}</td><td class="num">{{ s.modified }}</td></tr>
+            {% endfor %}
+            </tbody>
+        </table>
+        {% if sheet.situational_saves %}
+        <div class="save-notes-print">
+            {% for sn in sheet.situational_saves %}
+            <div class="muted small">+{{ sn.bonus }} vs {{ sn.vs }} ({{ sn.source }})</div>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </section>
+
+    <section class="section">
+        <h2>{{ game.terms.movement }}</h2>
+        <div class="stat-row"><span>Exploration</span><span>{{ sheet.movement_base }}' / turn</span></div>
+        {% if game.movement_display == 'speed' %}
+        <div class="stat-row"><span>Encounter</span><span>Speed {{ sheet.movement_encounter }}</span></div>
+        {% else %}
+        <div class="stat-row"><span>Encounter</span><span>{{ sheet.movement_encounter }}' / round</span></div>
+        {% endif %}
+        {% if game.overland == 'travel_points' %}
+        <div class="stat-row"><span>Overland, per day</span><span>{{ sheet.movement_overland }} Travel Points</span></div>
+        {% endif %}
+        {% if sheet.carried_weight_cn is not none %}
+        <div class="stat-row muted small"><span>Carried</span><span>{{ sheet.carried_weight_cn }} cn</span></div>
+        {% endif %}
+        {% if sheet.slot_encumbrance %}{% set se = sheet.slot_encumbrance %}
+        <div class="stat-row muted small"><span>{{ game.terms.equipped }} · {{ game.terms.packed }}</span><span>{{ se.equipped }}/{{ se.equipped_bands[-1] }} · {{ se.packed }}/{{ se.packed_bands[-1] }} {{ game.terms.slots }}</span></div>
+        {% endif %}
+    </section>
+
+    <section class="section">
+        <h2>Experience</h2>
+        <div class="stat-row"><span>Total XP</span><span>{{ sheet.xp }}</span></div>
+        {% for adv in sheet.advancement %}
+        <div class="stat-row">
+            <span>{{ adv.name }} L{{ adv.current_level }}</span>
+            {% if adv.at_max %}
+            <span>max</span>
+            {% else %}
+            <span>{{ adv.current_xp }} / {{ adv.next_threshold }}</span>
+            {% endif %}
+        </div>
+        {% endfor %}
+    </section>
+</div>
+</section>
+<section class="pg" data-sheet="II">
+<h2 class="pg-title"><span>Sheet II</span> Particulars</h2>
+<div class="pg-cols">
+    <section class="section">
+        <h2>{{ game.terms.race }} Features</h2>
+        {% if sheet.race_features %}
+            {% for f in sheet.race_features %}
+            <div class="feature">
+                <div class="feature-name">{{ f.name }}</div>
+                <div class="feature-text">{{ f.text }}</div>
+            </div>
+            {% endfor %}
+        {% else %}
+            <p class="muted" style="font-size:8.5pt; margin:2pt 0;">None</p>
+        {% endif %}
+    </section>
+
+    <section class="section">
+        <h2>Class Features</h2>
+        {% if sheet.class_features %}
+            {% for f in sheet.class_features %}
+            <div class="feature">
+                <div class="feature-name">{{ f.name }}</div>
+                <div class="feature-text">{{ f.text }}</div>
+            </div>
+            {% endfor %}
+        {% else %}
+            <p class="muted" style="font-size:8.5pt; margin:2pt 0;">None</p>
+        {% endif %}
+    </section>
+    {% if sheet.innate_abilities %}
+    <section class="section">
+        <h2>Innate Abilities</h2>
+        {% for ab in sheet.innate_abilities %}
+        <p style="margin:2pt 0; font-size:9pt;">{{ ab.name }} — <span class="num">{{ ab | uses_per }}</span> <span class="muted small">({{ ab.source }})</span></p>
+        {% endfor %}
+    </section>
+    {% endif %}
+    {% if sheet.grant_roll_results %}
+    {% for name, rows in sheet.grant_roll_results | groupby("name") %}
+    <section class="section">
+        <h2>{{ name }}</h2>
+        {% for r in rows | sort(attribute="level") %}
+        <p style="margin:2pt 0; font-size:9pt;">Level {{ r.level }}: {{ r.total }} · {{ r.text }}</p>
+        {% endfor %}
+    </section>
+    {% endfor %}
+    {% endif %}
+    {% if sheet.faith %}
+    <section class="section">
+        <h2>Faith</h2>
+        <div class="feature">
+            <div class="feature-name">{{ sheet.faith.card.name }}, {{ sheet.faith.card.epithet }}</div>
+            <div class="feature-text">Strictures: {{ sheet.faith.card.strictures }}</div>
+        </div>
+        {% for m in sheet.faith.marks_earned %}
+        <div class="feature">
+            <div class="feature-name">Mark of servitude ({{ m.ordinal }}-level spells)</div>
+            <div class="feature-text">{{ m.text }}</div>
+        </div>
+        {% endfor %}
+    </section>
+    {% endif %}
+    <section class="section">
+        <h2>Languages</h2>
+        <p style="margin:2pt 0; font-size:9pt;">{{ sheet.languages | join(", ") if sheet.languages else "—" }}</p>
+    </section>
+
+    {% if sheet.skills %}
+    <section class="section">
+        <h2>Skills</h2>
+        {% for row in sheet.skills %}
+        <p style="margin:2pt 0; font-size:9pt;">{{ row.name }} {{ row.display }}{% if row.when %} ({{ row.when }}){% endif %}{% if row.lines | selectattr("conditional") | list %}&dagger;{% endif %}</p>
+        {% for ln in row.lines if ln.conditional %}
+        <div class="muted small">&dagger; {{ row.name }}: {{ ln.effect }} — {{ ln.note }} ({{ ln.source }})</div>
+        {% endfor %}
+        {% endfor %}
+    </section>
+    {% endif %}
+    {% for t in sheet.skill_tables %}
+    <section class="section">
+        <h2>{{ t.name }}</h2>
+        <table style="border-collapse:collapse;font-size:9pt;text-align:center">
+            <tr><th style="padding:0 4pt">Lvl</th>{% for c in t.cells %}<th style="padding:0 4pt" title="{{ c.name }}">{{ c.short }}</th>{% endfor %}</tr>
+            <tr><td>{{ t.level }}</td>{% for c in t.cells %}<td>{{ c.display }}</td>{% endfor %}</tr>
+        </table>
+    </section>
+    {% endfor %}
+    {% if sheet.secondary_skills %}
+    <section class="section">
+        <h2>Secondary Skill</h2>
+        <p style="margin:2pt 0; font-size:9pt;">{{ sheet.secondary_skills | join(", ") }}</p>
+    </section>
+    {% endif %}
+
+    {% if sheet.weapon_proficiency_active and sheet.proficiencies and sheet.proficiencies.weapons %}
+    <section class="section">
+        <h2>Weapon Proficiencies</h2>
+        <p style="margin:2pt 0; font-size:9pt;">{% for w in sheet.proficiencies.weapons %}{{ w.name }}{% if w.specialised %} (specialised){% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</p>
+        {% if sheet.proficiencies.penalty is not none %}<p style="margin:2pt 0; font-size:8.5pt; color:#666;">Non-proficiency penalty: &minus;{{ -sheet.proficiencies.penalty }}</p>{% endif %}
+    </section>
+    {% endif %}
+    {% if sheet.notes and not campaign_view %}
+    <section class="section">
+        <h2>Notes</h2>
+        <p style="white-space: pre-wrap;">{{ sheet.notes }}</p>
+    </section>
+    {% endif %}
+</div>
+</section>
+<section class="pg" data-sheet="III">
+<h2 class="pg-title"><span>Sheet III</span> Possessions</h2>
+<div class="pg-cols">
+    <section class="section">
+        <h2>Equipment</h2>
+        {% if sheet.inventory_groups is defined %}
+        {% set _has_items = namespace(val=false) %}
+        {% for group in sheet.inventory_groups %}
+        {% if group.equipped or group.loose or group.containers or group.ammo %}
+        {% set _has_items.val = true %}
+        <h3>{{ group.label }}</h3>
+        {% if group.equipped %}
+        <ul>
+            {% for r in group.equipped %}
+            <li><em>{{ r.name }}{% if r.count > 1 %} ×{{ r.count }}{% endif %}</em></li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+        {% if group.loose %}
+        <ul>
+            {% for r in group.loose %}
+            <li>{{ r.name }}{% if r.count > 1 %} ×{{ r.count }}{% endif %}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+        {% if group.ammo %}
+        <ul>
+            {% for a in group.ammo %}
+            <li>{{ a.name }} ×{{ a.count }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+        {% for c in group.containers %}
+        <p style="margin:2pt 0; font-size:8.5pt;"><strong>{{ c.name }}</strong> ({% if c.slot_fill %}{{ c.slot_fill.used }}{% if c.slot_fill.capacity is not none %}/{{ c.slot_fill.capacity }} {{ game.terms.slots }}{% else %} {{ game.terms.slot if c.slot_fill.used == 1 else game.terms.slots }}{% endif %}{% else %}{{ c.used_cn }}/{{ c.capacity_cn or "∞" }} cn{% endif %}){% if c.contents %}: {{ c.contents | map(attribute="name") | join(", ") }}{% endif %}</p>
+        {% if c.stowed_ammo %}
+        <ul>
+            {% for a in c.stowed_ammo %}
+            <li>{{ a.name }} ×{{ a.count }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+        {% endfor %}
+        {% endif %}
+        {% endfor %}
+        {% if not _has_items.val %}<p class="muted" style="font-size:8.5pt; margin:2pt 0;">No equipment.</p>{% endif %}
+        {% else %}
+        {% if sheet.equipped %}
+        <h3>Equipped</h3>
+        <ul>
+            {% for e in sheet.equipped %}
+            <li><strong>{{ e.slot }}:</strong> {{ e.item_name }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+        {% if sheet.inventory %}
+        <h3>Carried</h3>
+        <ul>
+            {% for item in sheet.inventory %}
+            <li>{{ item }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+        {% if not sheet.equipped and not sheet.inventory %}
+        <p class="muted" style="font-size:8.5pt; margin:2pt 0;">No equipment.</p>
+        {% endif %}
+        {% endif %}
+    </section>
+    {% if sheet.inventory_groups is defined %}
+    {% set _has_coins = namespace(val=false) %}
+    {% for group in sheet.inventory_groups %}{% if group.coins or group.treasure_gems or group.treasure_jewellery %}{% set _has_coins.val = true %}{% endif %}{% endfor %}
+    {% if _has_coins.val %}
+    <section class="section">
+        <h2>Currency &amp; Treasure</h2>
+        {% for group in sheet.inventory_groups %}
+        {% if group.coins or group.treasure_gems or group.treasure_jewellery %}
+        <h3>{{ group.label }}</h3>
+        {% if group.coins %}<p style="margin:2pt 0; font-size:8.5pt;">Coins: {% for c in group.coins %}{{ c.count }} {{ c.denom }}{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+        {% if group.treasure_gems %}<p style="margin:2pt 0; font-size:8.5pt;">Gems: {% for g in group.treasure_gems %}{{ g.count }}×{{ g.value }}gp{% if g.label %} {{ g.label }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+        {% if group.treasure_jewellery %}<p style="margin:2pt 0; font-size:8.5pt;">Jewellery: {% for j in group.treasure_jewellery %}{{ j.label or "piece" }} ({{ j.effective_value }}gp{% if j.damaged %} dmg{% endif %}){% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+        {% endif %}
+        {% endfor %}
+        <p style="margin:4pt 0; font-size:8.5pt; font-style:italic;">Total wealth: {{ sheet.total_wealth_gp }} gp</p>
+    </section>
+    {% endif %}
+    {% endif %}
+
+    {% if sheet.other_possessions %}
+    <section class="section">
+        <h2>Other Possessions</h2>
+        <ul>
+            {% for item in sheet.other_possessions %}
+            <li>{{ item }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
+
+
+
+    {% if sheet.companions %}{% set asc = sheet.ac_system == 'ascending' %}
+    <section class="section print-companions">
+        <h2>Companions &amp; Vehicles</h2>
+        {% for a in sheet.companions.animals %}
+        <p><strong>{{ a.name }}</strong> ({{ a.species }}) — {% if asc %}AC {{ a.ac_ascending }}
+           [{{ a.ac_descending }}], HP {{ a.hp_current }}/{{ a.hp_max }},
+           Attack {{ '%+d' % a.attack_bonus }},{% else %}AC {{ a.ac_descending }}
+           [{{ a.ac_ascending }}], HP {{ a.hp_current }}/{{ a.hp_max }},
+           THAC0 {{ a.thac0 }} [{{ '%+d' % a.attack_bonus }}],{% endif %}
+           Save {{ save_line(a.saves) }}.
+           {% if a.contents %}Carrying: {{ a.contents | map(attribute='name') | join(', ') }}.{% endif %}</p>
+        {% endfor %}
+        {% for v in sheet.companions.vehicles %}
+        <p><strong>{{ v.name }}</strong> ({{ v.kind }}) — {% if asc %}AC {{ v.ac_ascending }}
+           [{{ v.ac_descending }}]{% else %}AC {{ v.ac_descending }}
+           [{{ v.ac_ascending }}]{% endif %}, Hull {{ v.hull_current }}/{{ v.hull_max }},
+           Cargo {{ v.cargo_used }}/{{ v.cargo_capacity }} cn.
+           {% if v.contents %}Cargo: {{ v.contents | map(attribute='name') | join(', ') }}.{% endif %}</p>
+        {% endfor %}
+        {% if sheet.companions.retainers %}
+        <p><em>Retainers ({{ sheet.companions.retainers|length }}/{{ sheet.companions.max_retainers }}):</em></p>
+        {% for r in sheet.companions.retainers %}
+        <p><strong>{{ r.name }}</strong> {{ r.descriptor }} — {% if asc %}AC {{ r.ac_ascending }} [{{ r.ac_descending }}],
+           HP {{ r.hp_current }}/{{ r.hp_max }}, Attack {{ '%+d' % (19 - r.thac0) }}, Loyalty {{ r.loyalty }}.{% else %}AC {{ r.ac_descending }} [{{ r.ac_ascending }}],
+           HP {{ r.hp_current }}/{{ r.hp_max }}, THAC0 {{ r.thac0 }}, Loyalty {{ r.loyalty }}.{% endif %}
+           Save {{ save_line(r.saves) }}.
+           {% if r.equipped %}{{ r.equipped.values() | join(', ') }}.{% endif %}</p>
+        {% endfor %}
+        {% endif %}
+    </section>
+    {% endif %}
+
+    {% if sheet.strongholds and sheet.strongholds.cards %}
+    <section class="section">
+        <h2>Strongholds</h2>
+        <ul>
+            {% for st in sheet.strongholds.cards %}
+            <li><strong>{{ st.name }}</strong> — {{ {'plan': 'Plan', 'approved': 'Approved', 'building': 'Building', 'complete': 'Built'}[st.status] }}{% if st.progress %} (day {{ st.progress.days_done }} of {{ st.progress.days_total }}){% endif %},
+                {{ 'in a town' if st.site == 'town' else 'in the wilderness' }}; value {{ '{:,}'.format(st.estimate.value_gp) }}gp.</li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
+
+    {% if sheet.specialists and sheet.specialists.rows %}
+    <section class="section">
+        <h2>Specialists</h2>
+        <ul>
+            {% for r in sheet.specialists.rows %}
+            <li><strong>{{ r.label }}</strong>{% if r.count > 1 %} ×{{ r.count }}{% endif %}{% if r.speciality %} ({{ r.speciality }}){% endif %} — {{ r.wage_text }}{% if r.project_name %}, building {{ r.project_name }}{% endif %}.</li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
+
+    {% if sheet.magic_items %}
+    <section class="section">
+        <h2>Magic Items</h2>
+        <ul>
+            {% for mi in sheet.magic_items %}
+            <li><strong>{{ mi.name }}</strong>{% if mi.modifier_summary %} — {{ mi.modifier_summary | join(", ") }}{% endif %}</li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
+
+</div>
+</section>
+{% if sheet.spell_lists or sheet.mental_powers %}
+<section class="pg" data-sheet="IV">
+<h2 class="pg-title"><span>Sheet IV</span> Grimoire</h2>
+<div class="pg-cols">
+    {% for block in sheet.spell_lists %}
+    <section class="section">
+        <h2>{{ game.terms.caster_types.get(block.caster_type, block.caster_type | capitalize) }} spells</h2>
+        {% for lvl in block.levels %}
+        <p class="spell-lvl"><strong>{% if lvl.level == 0 %}Cantrips{% else %}{{ game.terms.spell_level[:1] | upper }}{{ game.terms.spell_level[1:] }} {{ lvl.level }}{% endif %}</strong>{% if lvl.cap %} · {{ lvl.used }} of {{ lvl.cap }} memorised{% endif %}</p>
+        <ul class="spell-list">
+            {% for row in lvl.rows %}<li>{{ row.display_name }}{% if row.ready %} ({{ row.ready }} ready){% endif %}{% if row.source_kind == "scroll" %} — scroll{% endif %}</li>{% else %}<li class="muted">none</li>{% endfor %}
+        </ul>
+        {% endfor %}
+    </section>
+    {% endfor %}
+    {% for block in sheet.mental_powers %}
+    <section class="section">
+        <h2>Mental Powers — {{ block.class_name }}</h2>
+        <ul class="spell-list">{% for pw in block.known %}<li>{{ pw.name }}</li>{% else %}<li class="muted">none known</li>{% endfor %}</ul>
+    </section>
+    {% endfor %}
+</div>
+</section>
+{% endif %}
+
+{% if campaign_view %}
+<section class="pg" data-sheet="ledger">
+<h2 class="pg-title"><span>Ledger</span> Campaign Ledger</h2>
+{% include 'campaigns/_sheet_gameplay.html' %}
+</section>
+{% endif %}
+
+<footer class="sheet-footer">
+    <h2>Ruleset</h2>
+    <span>Encumbrance: <em>{{ sheet.encumbrance_mode }}</em>{% if sheet.encumbrance_description %} &mdash; {{ sheet.encumbrance_description }}{% endif %}</span>
+    {% if sheet.enabled_optional_rules %}
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <span>Optional rules: {{ sheet.enabled_optional_rules | join(", ") }}</span>
+    {% endif %}
+</footer>
+
+</body>
+</html>

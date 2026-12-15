@@ -1,0 +1,3131 @@
+- id: avaraz_demon_lord
+  name: Avaraz (Demon Lord)
+  source: ose_demonic_grimoire
+  page: DG p17
+  description: See Old-School Essentials Demonic Grimoire, p. 17.
+  ac: -3
+  hd: 24********
+  hp: 110
+  hp_roll: '110'
+  thac0: 5
+  attacks_text: Ice javelin (2d6+2 + freezing) or freezing blast or magic
+  attacks:
+  - - name: ice javelin
+      count: 1
+      damage: 2d6+2
+      effect: freezing
+  - - name: freezing blast
+      count: 1
+  - - name: magic
+      count: 1
+  movement: 120′ (40′) / 150′ (50′) flying
+  saves:
+    death: 2
+    wands: 2
+    paralysis: 2
+    breath: 2
+    spells: 2
+  save_as: '36'
+  morale: 11
+  alignment: Chaotic
+  xp: 25250
+  number_appearing: 1 (1)
+  treasure_type: G + M
+  abilities:
+  - name: Demon lord traits
+    text: See Old-School Essentials Demonic Grimoire, p. 17.
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 17.
+  - name: Cold immunity
+    text: See Old-School Essentials Demonic Grimoire, p. 17.
+  - name: Entropic aura
+    text: See Old-School Essentials Demonic Grimoire, p. 17.
+  - name: Ice javelin
+    text: See Old-School Essentials Demonic Grimoire, p. 17.
+  - name: Freezing blast
+    text: See Old-School Essentials Demonic Grimoire, p. 17.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 17.
+  - name: Slaying
+    text: See Old-School Essentials Demonic Grimoire, p. 17.
+- id: bethgor_demon_lord
+  name: Bethgor (Demon Lord)
+  source: ose_demonic_grimoire
+  page: DG p23
+  description: See Old-School Essentials Demonic Grimoire, p. 23.
+  ac: 0
+  hd: 26*******
+  hp: 160
+  hp_roll: '160'
+  thac0: 5
+  attacks_text: 4 × chains (2d8 + pummel) or magic
+  attacks:
+  - - name: chains
+      count: 4
+      damage: 2d8
+      effect: pummel
+  - - name: magic
+      count: 1
+  movement: 90′ (30′)
+  saves:
+    death: 2
+    wands: 2
+    paralysis: 2
+    breath: 2
+    spells: 2
+  save_as: '36'
+  morale: 12
+  alignment: Chaotic
+  xp: 26500
+  number_appearing: 1 (1)
+  treasure_type: H + L + N + O
+  abilities:
+  - name: Demon lord traits
+    text: See Old-School Essentials Demonic Grimoire, p. 23.
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 23.
+  - name: Aura of blood
+    text: See Old-School Essentials Demonic Grimoire, p. 23.
+  - name: Chains
+    text: See Old-School Essentials Demonic Grimoire, p. 23.
+  - name: Pummel
+    text: See Old-School Essentials Demonic Grimoire, p. 23.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 23.
+  - name: Slaying
+    text: See Old-School Essentials Demonic Grimoire, p. 23.
+- id: drazoggoth_demon_lord
+  name: Drazoggoth (Demon Lord)
+  source: ose_demonic_grimoire
+  page: DG p29
+  description: See Old-School Essentials Demonic Grimoire, p. 29.
+  ac: -6
+  hd: 28******
+  hp: 186
+  hp_roll: '186'
+  thac0: 5
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 29.
+  attacks:
+  - - name: bloodrazor
+      count: 1
+      damage: 2d4+2
+      effect: slaying
+    - name: worldbreaker
+      count: 1
+      damage: 2d6+2
+      effect: crush
+    - name: fist
+      count: 2
+      damage: 2d6
+      effect: crush
+  - - name: blood vomit
+      count: 1
+  - - name: magic
+      count: 1
+  movement: 150′ (50′)
+  saves:
+    death: 2
+    wands: 2
+    paralysis: 2
+    breath: 2
+    spells: 2
+  save_as: '36'
+  morale: 11
+  alignment: Chaotic
+  xp: 26750
+  number_appearing: 1 (1)
+  treasure_type: See Old-School Essentials Demonic Grimoire, p. 29.
+  abilities:
+  - name: Demon lord traits
+    text: See Old-School Essentials Demonic Grimoire, p. 29.
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 29.
+  - name: Crushing fists
+    text: See Old-School Essentials Demonic Grimoire, p. 29.
+  - name: Flaming blood vomit (3 times a day)
+    text: See Old-School Essentials Demonic Grimoire, p. 29.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 29.
+  - name: Slaying
+    text: See Old-School Essentials Demonic Grimoire, p. 29.
+- id: ghursag_demon_lord
+  name: Ghursag (Demon Lord)
+  source: ose_demonic_grimoire
+  page: DG p35
+  description: See Old-School Essentials Demonic Grimoire, p. 35.
+  ac: -5
+  hd: 30******
+  hp: 200
+  hp_roll: '200'
+  thac0: 5
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 35.
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 3d8
+    - name: bite
+      count: 1
+      damage: 2d10
+      effect: severing
+  - - name: tail
+      count: 1
+      damage: 2d6
+      effect: stun
+  - - name: magic
+      count: 1
+  movement: 120′ (40′) / 240′ (80′) flying
+  saves:
+    death: 2
+    wands: 2
+    paralysis: 2
+    breath: 2
+    spells: 2
+  save_as: '36'
+  morale: 11
+  alignment: Chaotic
+  xp: 30250
+  number_appearing: 1 (1)
+  treasure_type: C + G + I
+  abilities:
+  - name: Demon lord traits
+    text: See Old-School Essentials Demonic Grimoire, p. 35.
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 35.
+  - name: Aura of terror
+    text: See Old-School Essentials Demonic Grimoire, p. 35.
+  - name: Chest mouth
+    text: See Old-School Essentials Demonic Grimoire, p. 35.
+  - name: Severing
+    text: See Old-School Essentials Demonic Grimoire, p. 35.
+  - name: Stunning tail
+    text: See Old-School Essentials Demonic Grimoire, p. 35.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 35.
+  - name: Slaying
+    text: See Old-School Essentials Demonic Grimoire, p. 35.
+- id: infernus_demon_lord
+  name: Infernus (Demon Lord)
+  source: ose_demonic_grimoire
+  page: DG p41
+  description: See Old-School Essentials Demonic Grimoire, p. 41.
+  ac: -4
+  hd: 25********
+  hp: 200
+  hp_roll: '200'
+  thac0: 5
+  attacks_text: Sceptre (2d6+2) or 3 × flame arc (3d4 + burning) or magic
+  attacks:
+  - - name: sceptre
+      count: 1
+      damage: 2d6+2
+  - - name: flame arc
+      count: 3
+      damage: 3d4
+      effect: burning
+  - - name: magic
+      count: 1
+  movement: 120′ (40′) / 240′ (80′) flying
+  saves:
+    death: 2
+    wands: 2
+    paralysis: 2
+    breath: 2
+    spells: 2
+  save_as: '36'
+  morale: 11
+  alignment: Chaotic
+  xp: 27500
+  number_appearing: 1 (1)
+  treasure_type: See Old-School Essentials Demonic Grimoire, p. 41.
+  abilities:
+  - name: Demon lord traits
+    text: See Old-School Essentials Demonic Grimoire, p. 41.
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 41.
+  - name: Fire immunity
+    text: See Old-School Essentials Demonic Grimoire, p. 41.
+  - name: Awesome presence
+    text: See Old-School Essentials Demonic Grimoire, p. 41.
+  - name: Flame arc
+    text: See Old-School Essentials Demonic Grimoire, p. 41.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 41.
+  - name: Slaying
+    text: See Old-School Essentials Demonic Grimoire, p. 41.
+- id: ooyxblix_demon_lord
+  name: Ooyxblix (Demon Lord)
+  source: ose_demonic_grimoire
+  page: DG p47
+  description: See Old-School Essentials Demonic Grimoire, p. 47.
+  ac: -2
+  hd: 21******
+  hp: 100
+  hp_roll: '100'
+  thac0: 6
+  attacks_text: Slam (4d8) or slime squirt (corrosive slime) or magic
+  attacks:
+  - - name: slam
+      count: 1
+      damage: 4d8
+  - - name: slime squirt
+      count: 1
+      effect: corrosive slime
+  - - name: magic
+      count: 1
+  movement: 30′ (10′)
+  saves:
+    death: 2
+    wands: 2
+    paralysis: 2
+    breath: 2
+    spells: 2
+  save_as: '36'
+  morale: 10
+  alignment: Chaotic
+  xp: 14500
+  number_appearing: 1 (1)
+  treasure_type: '[K × 2] + [M × 2]'
+  abilities:
+  - name: Demon lord traits
+    text: See Old-School Essentials Demonic Grimoire, p. 47.
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 47.
+  - name: Immunities
+    text: See Old-School Essentials Demonic Grimoire, p. 47.
+  - name: Regeneration
+    text: See Old-School Essentials Demonic Grimoire, p. 47.
+  - name: Return from death
+    text: See Old-School Essentials Demonic Grimoire, p. 47.
+  - name: Nauseating stench
+    text: See Old-School Essentials Demonic Grimoire, p. 47.
+  - name: Corrupting presence
+    text: See Old-School Essentials Demonic Grimoire, p. 47.
+  - name: Corrosive slime squirt (3 times a day)
+    text: See Old-School Essentials Demonic Grimoire, p. 47.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 47.
+  - name: Ooze form
+    text: See Old-School Essentials Demonic Grimoire, p. 47.
+  - name: Slaying
+    text: See Old-School Essentials Demonic Grimoire, p. 47.
+- id: phranax_demon_lord
+  name: Phranax (Demon Lord)
+  source: ose_demonic_grimoire
+  page: DG p53
+  description: See Old-School Essentials Demonic Grimoire, p. 53.
+  ac: -5
+  hd: 24*******
+  hp: 166
+  hp_roll: '166'
+  thac0: 5
+  attacks_text: Bite (2d6 + rot) or magic
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 2d6
+      effect: rot
+  - - name: magic
+      count: 1
+  movement: 60′ (20′) / 120′ (40′) flying
+  saves:
+    death: 2
+    wands: 2
+    paralysis: 2
+    breath: 2
+    spells: 2
+  save_as: '36'
+  morale: 10
+  alignment: Chaotic
+  xp: 22500
+  number_appearing: 1 (1)
+  treasure_type: E + M + 2 magic items of each category
+  abilities:
+  - name: Demon lord traits
+    text: See Old-School Essentials Demonic Grimoire, p. 53.
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 53.
+  - name: Aura of pestilence
+    text: See Old-School Essentials Demonic Grimoire, p. 53.
+  - name: Regeneration
+    text: See Old-School Essentials Demonic Grimoire, p. 53.
+  - name: Return from death
+    text: See Old-School Essentials Demonic Grimoire, p. 53.
+  - name: Rotting bite
+    text: See Old-School Essentials Demonic Grimoire, p. 53.
+  - name: Limb
+    text: See Old-School Essentials Demonic Grimoire, p. 53.
+  - name: Torso
+    text: See Old-School Essentials Demonic Grimoire, p. 53.
+  - name: Swarming armour
+    text: See Old-School Essentials Demonic Grimoire, p. 53.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 53.
+  - name: Slaying
+    text: See Old-School Essentials Demonic Grimoire, p. 53.
+- id: sillith_demon_lord
+  name: Sillith (Demon Lord)
+  source: ose_demonic_grimoire
+  page: DG p59
+  description: See Old-School Essentials Demonic Grimoire, p. 59.
+  ac: -5
+  hd: 20******
+  hp: 66
+  hp_roll: '66'
+  thac0: 6
+  attacks_text: Bite (4d4 + poison) or bow (2d6+2 + strength drain) or magic
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 4d4
+      effect: poison
+  - - name: bow
+      count: 1
+      damage: 2d6+2
+      effect: strength drain
+  - - name: magic
+      count: 1
+  movement: 120′ (40′) / 150′ (50′) in webs
+  saves:
+    death: 2
+    wands: 2
+    paralysis: 2
+    breath: 2
+    spells: 2
+  save_as: '36'
+  morale: 10
+  alignment: Chaotic
+  xp: 8900
+  number_appearing: 1 (1)
+  treasure_type: '[L × 5] + M'
+  abilities:
+  - name: Demon lord traits
+    text: See Old-School Essentials Demonic Grimoire, p. 59.
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 59.
+  - name: Aura of betrayal
+    text: See Old-School Essentials Demonic Grimoire, p. 59.
+  - name: Poisonous bite
+    text: See Old-School Essentials Demonic Grimoire, p. 59.
+  - name: Webs (3 times a day)
+    text: See Old-School Essentials Demonic Grimoire, p. 59.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 59.
+  - name: Slaying
+    text: See Old-School Essentials Demonic Grimoire, p. 59.
+- id: araxilith_greater_demon
+  name: Araxilith (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p84
+  description: See Old-School Essentials Demonic Grimoire, p. 84.
+  ac: -1
+  hd: 12*****
+  hp: 54
+  thac0: 10
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 84.
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 2d4
+      effect: crush
+    - name: bite
+      count: 1
+      damage: 1d12
+      effect: poison
+  - - name: webs
+      count: 1
+  - - name: magic
+      count: 1
+  movement: 90′ (30′) / 180′ (60′) in webs
+  saves:
+    death: 6
+    wands: 7
+    paralysis: 8
+    breath: 8
+    spells: 10
+  save_as: '12'
+  morale: 11
+  alignment: Chaotic
+  xp: 5100
+  number_appearing: 1 (1d2)
+  treasure_type: None
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 84.
+  - name: Surprise
+    text: See Old-School Essentials Demonic Grimoire, p. 84.
+  - name: Crushing blows
+    text: See Old-School Essentials Demonic Grimoire, p. 84.
+  - name: Poison
+    text: See Old-School Essentials Demonic Grimoire, p. 84.
+  - name: Webs (4 times a day)
+    text: See Old-School Essentials Demonic Grimoire, p. 84.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 84.
+- id: balor_greater_demon
+  name: Balor (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p85
+  description: See Old-School Essentials Demonic Grimoire, p. 85.
+  ac: 0
+  hd: 8+4***
+  hp: 40
+  thac0: 12
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 85.
+  attacks:
+  - - name: sword
+      count: 1
+      damage: 1d12+1
+  - - name: whip
+      count: 1
+      damage: 1d6
+      effect: immolation
+  - - name: flame arc
+      count: 1
+      damage: 1d8
+      effect: burning
+  - - name: magic
+      count: 1
+  movement: 60′ (20′) / 150′ (50′) flying
+  saves:
+    death: 8
+    wands: 9
+    paralysis: 10
+    breath: 10
+    spells: 12
+  save_as: '8'
+  morale: 10
+  alignment: Chaotic
+  xp: 2300
+  number_appearing: 1d3 (1d6)
+  treasure_type: F
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 85.
+  - name: Immolating whip
+    text: See Old-School Essentials Demonic Grimoire, p. 85.
+  - name: Flame arc
+    text: See Old-School Essentials Demonic Grimoire, p. 85.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 85.
+- id: barbed_devil_greater_demon
+  name: Barbed Devil (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p86
+  description: See Old-School Essentials Demonic Grimoire, p. 86.
+  ac: 1
+  hd: 8****
+  hp: 36
+  thac0: 12
+  attacks_text: '[2 × claw (2d4) + tail (1d10 + constriction)] or magic'
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 2d4
+    - name: tail
+      count: 1
+      damage: 1d10
+      effect: constriction
+  - - name: magic
+      count: 1
+  movement: 120′ (40′)
+  saves:
+    death: 8
+    wands: 9
+    paralysis: 10
+    breath: 10
+    spells: 12
+  save_as: '8'
+  morale: 9
+  alignment: Chaotic
+  xp: 2850
+  number_appearing: 1d2 (3d4)
+  treasure_type: None
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 86.
+  - name: Surprise
+    text: See Old-School Essentials Demonic Grimoire, p. 86.
+  - name: In melee
+    text: See Old-School Essentials Demonic Grimoire, p. 86.
+  - name: Constriction
+    text: See Old-School Essentials Demonic Grimoire, p. 86.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 86.
+- id: bearded_devil_lesser_demon
+  name: Bearded Devil (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p86
+  description: See Old-School Essentials Demonic Grimoire, p. 86.
+  ac: 2
+  hd: 4*
+  hp: 18
+  thac0: 16
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 86.
+  attacks:
+  - - name: pole arm
+      count: 1
+      damage: 1d10
+      effect: or snare
+    - name: beard
+      count: 1
+      damage: 1d8
+  - - name: claw
+      count: 2
+      damage: 1d3
+    - name: beard
+      count: 1
+      damage: 1d8
+  movement: 120′ (40′)
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '4'
+  morale: 11
+  alignment: Chaotic
+  xp: 125
+  number_appearing: 1d2 (1d6 + 2)
+  treasure_type: None
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 86.
+  - name: Snare attacks
+    text: See Old-School Essentials Demonic Grimoire, p. 86.
+  - name: Beard attack
+    text: See Old-School Essentials Demonic Grimoire, p. 86.
+- id: blagraff_lesser_demon
+  name: Blagraff (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p87
+  description: See Old-School Essentials Demonic Grimoire, p. 87.
+  ac: 2
+  hd: 2+2*
+  hp: 11
+  thac0: 17
+  attacks_text: Head blade (1d6+1) or bite (1d4 + bleeding) or magic
+  attacks:
+  - - name: head blade
+      count: 1
+      damage: 1d6+1
+  - - name: bite
+      count: 1
+      damage: 1d4
+      effect: bleeding
+  - - name: magic
+      count: 1
+  movement: 120′ (40′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 7
+  alignment: Chaotic
+  xp: 35
+  number_appearing: 1 (1d6)
+  treasure_type: O
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 87.
+  - name: Regeneration
+    text: See Old-School Essentials Demonic Grimoire, p. 87.
+  - name: Graft form
+    text: See Old-School Essentials Demonic Grimoire, p. 87.
+  - name: Bleeding bite
+    text: See Old-School Essentials Demonic Grimoire, p. 87.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 87.
+- id: bone_devil_greater_demon
+  name: Bone Devil (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p88
+  description: See Old-School Essentials Demonic Grimoire, p. 88.
+  ac: 0
+  hd: 9***
+  hp: 40
+  thac0: 12
+  attacks_text: Hook (1d10+2 + sting) or magic
+  attacks:
+  - - name: hook
+      count: 1
+      damage: 1d10+2
+      effect: sting
+  - - name: magic
+      count: 1
+  movement: 150′ (50′) / 360′ (120′) flying
+  saves:
+    death: 8
+    wands: 9
+    paralysis: 10
+    breath: 10
+    spells: 12
+  save_as: '9'
+  morale: 10
+  alignment: Chaotic
+  xp: 3000
+  number_appearing: 1d2 (2d4)
+  treasure_type: None
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 88.
+  - name: Sting
+    text: See Old-School Essentials Demonic Grimoire, p. 88.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 88.
+- id: calcabrina_greater_demon
+  name: Calcabrina (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p88
+  description: See Old-School Essentials Demonic Grimoire, p. 88.
+  ac: 0
+  hd: 9***
+  hp: 40
+  thac0: 12
+  attacks_text: Crush (4d8) or magic
+  attacks:
+  - - name: crush
+      count: 1
+      damage: 4d8
+  - - name: magic
+      count: 1
+  movement: 60′ (20′)
+  saves:
+    death: 8
+    wands: 9
+    paralysis: 10
+    breath: 10
+    spells: 12
+  save_as: '9'
+  morale: 10
+  alignment: Chaotic
+  xp: 3000
+  number_appearing: 1 (0)
+  treasure_type: None
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 88.
+  - name: Crushing wheel
+    text: See Old-School Essentials Demonic Grimoire, p. 88.
+  - name: Steam plume
+    text: See Old-School Essentials Demonic Grimoire, p. 88.
+  - name: Size adaptation
+    text: See Old-School Essentials Demonic Grimoire, p. 88.
+- id: cerebrux_lesser_demon
+  name: Cerebrux (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p89
+  description: See Old-School Essentials Demonic Grimoire, p. 89.
+  ac: 5
+  hd: 4**
+  hp: 18
+  thac0: 16
+  attacks_text: 2 × tendril (1d6 + brain probe) or mind control (see below)
+  attacks:
+  - - name: tendril
+      count: 2
+      damage: 1d6
+      effect: brain probe
+  - - name: mind control
+      count: 1
+      effect: see below
+  movement: 60′ (20′)
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '4'
+  morale: 8
+  alignment: Chaotic
+  xp: 175
+  number_appearing: 1d6 (1d6)
+  treasure_type: C
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 89.
+  - name: Brain probe
+    text: See Old-School Essentials Demonic Grimoire, p. 89.
+  - name: Severing tendrils
+    text: See Old-School Essentials Demonic Grimoire, p. 89.
+  - name: Mind control
+    text: See Old-School Essentials Demonic Grimoire, p. 89.
+- id: chain_devil_greater_demon
+  name: Chain Devil (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p89
+  description: See Old-School Essentials Demonic Grimoire, p. 89.
+  ac: 0
+  hd: 8+4***
+  hp: 40
+  thac0: 12
+  attacks_text: 2 × chain (1d8+2, 20′ reach) or magic
+  attacks:
+  - - name: chain
+      count: 2
+      damage: 1d8+2
+      effect: 20′ reach
+  - - name: magic
+      count: 1
+  movement: 90′ (30′)
+  saves:
+    death: 8
+    wands: 9
+    paralysis: 10
+    breath: 10
+    spells: 12
+  save_as: '8'
+  morale: 11
+  alignment: Chaotic
+  xp: 2300
+  number_appearing: 1d6 (1d6)
+  treasure_type: V
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 89.
+  - name: Regeneration
+    text: See Old-School Essentials Demonic Grimoire, p. 89.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 89.
+- id: cruoriton_lesser_demon
+  name: Cruoriton (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p90
+  description: See Old-School Essentials Demonic Grimoire, p. 90.
+  ac: 6
+  hd: 2+1
+  hp: 10
+  thac0: 17
+  attacks_text: Hook (1d8)
+  attacks:
+  - - name: hook
+      count: 1
+      damage: 1d8
+  movement: 120′ (40′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 10
+  alignment: Chaotic
+  xp: 25
+  number_appearing: 1d8 (1d8)
+  treasure_type: None
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 90.
+  - name: Upon death
+    text: See Old-School Essentials Demonic Grimoire, p. 90.
+- id: cryogon_lesser_demon
+  name: Cryogon (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p90
+  description: See Old-School Essentials Demonic Grimoire, p. 90.
+  ac: 2
+  hd: 4*
+  hp: 18
+  thac0: 16
+  attacks_text: 2 × stab (1d8) or cone of cold
+  attacks:
+  - - name: stab
+      count: 2
+      damage: 1d8
+  - - name: cone of cold
+      count: 1
+  movement: 90′ (30′)
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '4'
+  morale: 11
+  alignment: Chaotic
+  xp: 125
+  number_appearing: 1d3 (2d6)
+  treasure_type: None
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 90.
+  - name: Surprise
+    text: See Old-School Essentials Demonic Grimoire, p. 90.
+  - name: Cone of cold (3 times a day)
+    text: See Old-School Essentials Demonic Grimoire, p. 90.
+  - name: Disguise
+    text: See Old-School Essentials Demonic Grimoire, p. 90.
+- id: cult_leader
+  name: Cult Leader
+  source: ose_demonic_grimoire
+  page: DG p91
+  description: See Old-School Essentials Demonic Grimoire, p. 91.
+  ac: 9
+  hd: 5**
+  hp: 22
+  thac0: 17
+  attacks_text: Weapon (1d6 / weapon damage die) or spell
+  attacks:
+  - - name: weapon
+      count: 1
+      damage: 1d6
+      effect: weapon damage die
+  - - name: spell
+      count: 1
+  movement: 120′ (40′)
+  saves:
+    death: 11
+    wands: 12
+    paralysis: 11
+    breath: 14
+    spells: 12
+  save_as: Cultist 5
+  morale: 10
+  alignment: Chaotic
+  xp: 425
+  number_appearing: 1d4 (1d4)
+  treasure_type: S (N)
+  abilities:
+  - name: Spell casting
+    text: See Old-School Essentials Demonic Grimoire, p. 91.
+  - name: Magic items
+    text: See Old-School Essentials Demonic Grimoire, p. 91.
+- id: cult_member
+  name: Cult Member
+  source: ose_demonic_grimoire
+  page: DG p91
+  description: See Old-School Essentials Demonic Grimoire, p. 91.
+  ac: 9
+  hd: '1'
+  hp: 4
+  thac0: 19
+  attacks_text: Weapon (1d6 / weapon damage die)
+  attacks:
+  - - name: weapon
+      count: 1
+      damage: 1d6
+      effect: weapon damage die
+  movement: 120′ (40′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 8
+  morale_text: 8 (10 in sight of cult leader)
+  alignment: Chaotic
+  xp: 10
+  number_appearing: 2d6 (5d10)
+  treasure_type: D
+  abilities:
+  - name: Capture
+    text: See Old-School Essentials Demonic Grimoire, p. 91.
+  - name: Lair
+    text: See Old-School Essentials Demonic Grimoire, p. 91.
+- id: cult_warrior
+  name: Cult Warrior
+  source: ose_demonic_grimoire
+  page: DG p91
+  description: See Old-School Essentials Demonic Grimoire, p. 91.
+  ac: 2
+  hd: 2*
+  hp: 9
+  thac0: 18
+  attacks_text: Weapon (2d4 / weapon damage die + 1)
+  attacks:
+  - - name: weapon
+      count: 1
+      damage: 2d4
+      effect: weapon damage die + 1
+  movement: 60′ (20′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 9
+  morale_text: 9 (10 in sight of cult leader)
+  alignment: Chaotic
+  xp: 25
+  number_appearing: 1d6 (2d6)
+  treasure_type: None
+  abilities:
+  - name: Blood rage
+    text: See Old-School Essentials Demonic Grimoire, p. 91.
+- id: death_cloud
+  name: Death Cloud
+  source: ose_demonic_grimoire
+  page: DG p92
+  description: See Old-School Essentials Demonic Grimoire, p. 92.
+  ac: 4
+  hd: 4*
+  hp: 18
+  thac0: 16
+  attacks_text: 2 × grasp (1d4 + embrace)
+  attacks:
+  - - name: grasp
+      count: 2
+      damage: 1d4
+      effect: embrace
+  movement: 90′ (30′) flying
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '4'
+  morale: 10
+  alignment: Chaotic
+  xp: 125
+  number_appearing: 1 (0)
+  treasure_type: None
+  abilities:
+  - name: Undead
+    text: See Old-School Essentials Demonic Grimoire, p. 92.
+  - name: Mundane damage immunity
+    text: See Old-School Essentials Demonic Grimoire, p. 92.
+  - name: Icy embrace
+    text: See Old-School Essentials Demonic Grimoire, p. 92.
+- id: dretch_lesser_demon
+  name: Dretch (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p92
+  description: See Old-School Essentials Demonic Grimoire, p. 92.
+  ac: 4
+  hd: 4**
+  hp: 18
+  thac0: 16
+  attacks_text: '[2 × claw (1d4) + bite (1d4+1)] or magic'
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d4
+    - name: bite
+      count: 1
+      damage: 1d4+1
+  - - name: magic
+      count: 1
+  movement: 90′ (30′)
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '4'
+  morale: 7
+  alignment: Chaotic
+  xp: 175
+  number_appearing: 2d4 (5d4)
+  treasure_type: P + Q + R + S
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 92.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 92.
+- id: ebony_horror_greater_demon
+  name: Ebony Horror (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p93
+  description: See Old-School Essentials Demonic Grimoire, p. 93.
+  ac: 1
+  hd: 7+4****
+  hp: 35
+  thac0: 12
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 93.
+  attacks:
+  - - name: weapon
+      count: 1
+      damage: 1d6+2
+      effect: weapon damage die +2
+  - - name: claw
+      count: 2
+      damage: 1d4+2
+    - name: horn
+      count: 1
+      damage: 2d4
+  - - name: magic
+      count: 1
+  movement: 150′ (50′) / 60′ (20′) climbing
+  saves:
+    death: 8
+    wands: 9
+    paralysis: 10
+    breath: 10
+    spells: 12
+  save_as: '7'
+  morale: 9
+  alignment: Chaotic
+  xp: 2050
+  number_appearing: 1d3 (1d6)
+  treasure_type: C
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 93.
+  - name: Surprise
+    text: See Old-School Essentials Demonic Grimoire, p. 93.
+  - name: Climbing
+    text: See Old-School Essentials Demonic Grimoire, p. 93.
+  - name: Damage reduction
+    text: See Old-School Essentials Demonic Grimoire, p. 93.
+  - name: Back-stab
+    text: See Old-School Essentials Demonic Grimoire, p. 93.
+  - name: Enfeebling gaze
+    text: See Old-School Essentials Demonic Grimoire, p. 93.
+  - name: Averting eyes
+    text: See Old-School Essentials Demonic Grimoire, p. 93.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 93.
+- id: echo_slime
+  name: Echo Slime
+  source: ose_demonic_grimoire
+  page: DG p94
+  description: See Old-School Essentials Demonic Grimoire, p. 94.
+  ac: 8
+  hd: 3*
+  hp: 13
+  thac0: 17
+  attacks_text: Touch (1d8 + dominate)
+  attacks:
+  - - name: touch
+      count: 1
+      damage: 1d8
+      effect: dominate
+  movement: 10′ (3′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '3'
+  morale: 12
+  alignment: Chaotic
+  xp: 50
+  number_appearing: 1 (1)
+  treasure_type: C (if encountered in a host creature)
+  abilities:
+  - name: Immunity
+    text: See Old-School Essentials Demonic Grimoire, p. 94.
+  - name: Dominate
+    text: See Old-School Essentials Demonic Grimoire, p. 94.
+- id: erinyes_greater_demon
+  name: Erinyes (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p94
+  description: See Old-School Essentials Demonic Grimoire, p. 94.
+  ac: 3
+  hd: 6+2****
+  hp: 29
+  thac0: 13
+  attacks_text: Dagger (2d4 + venom) or rope (entanglement, 50′ reach) or magic
+  attacks:
+  - - name: dagger
+      count: 1
+      damage: 2d4
+      effect: venom
+  - - name: rope
+      count: 1
+      effect: entanglement + 50′ reach
+  - - name: magic
+      count: 1
+  movement: 120′ (40′) / 210′ (70′) flying
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '6'
+  morale: 9
+  alignment: Chaotic
+  xp: 1550
+  number_appearing: 1d3 (4d4)
+  treasure_type: M
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 94.
+  - name: Venom
+    text: See Old-School Essentials Demonic Grimoire, p. 94.
+  - name: Entangling rope
+    text: See Old-School Essentials Demonic Grimoire, p. 94.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 94.
+- id: fleshwarper_lesser_demon
+  name: Fleshwarper (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p95
+  description: See Old-School Essentials Demonic Grimoire, p. 95.
+  ac: 3
+  hd: 5+1*
+  hp: 23
+  thac0: 14
+  attacks_text: 2 × claw (1d8+1 + mutation)
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d8+1
+      effect: mutation
+  movement: 90′ (30′)
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '5'
+  morale: 8
+  alignment: Chaotic
+  xp: 400
+  number_appearing: 1d4 (3d4)
+  treasure_type: '[R × 10] + [S × 5] (J + L)'
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 95.
+  - name: Regeneration
+    text: See Old-School Essentials Demonic Grimoire, p. 95.
+  - name: Mutation
+    text: See Old-School Essentials Demonic Grimoire, p. 95.
+- id: formless_one_greater_demon
+  name: Formless One (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p95
+  description: See Old-School Essentials Demonic Grimoire, p. 95.
+  ac: 3
+  hd: 10***
+  hp: 45
+  thac0: 11
+  attacks_text: 2 × grasp (2d6 + dissolve) or magic
+  attacks:
+  - - name: grasp
+      count: 2
+      damage: 2d6
+      effect: dissolve
+  - - name: magic
+      count: 1
+  movement: 90′ (30′)
+  saves:
+    death: 6
+    wands: 7
+    paralysis: 8
+    breath: 8
+    spells: 10
+  save_as: '10'
+  morale: 12
+  alignment: Chaotic
+  xp: 3000
+  number_appearing: 1 (1d3)
+  treasure_type: None
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 95.
+  - name: Immunities
+    text: See Old-School Essentials Demonic Grimoire, p. 95.
+  - name: Surprise
+    text: See Old-School Essentials Demonic Grimoire, p. 95.
+  - name: Dissolve
+    text: See Old-School Essentials Demonic Grimoire, p. 95.
+  - name: Seep
+    text: See Old-School Essentials Demonic Grimoire, p. 95.
+  - name: Summon aid (optional—see p83)
+    text: See Old-School Essentials Demonic Grimoire, p. 95.
+- id: frozen_archivist_greater_demon
+  name: Frozen Archivist (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p96
+  description: See Old-School Essentials Demonic Grimoire, p. 96.
+  ac: 0
+  hd: 8***
+  hp: 36
+  thac0: 12
+  attacks_text: 2 × claw (1d6 + memory theft) or magic
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d6
+      effect: memory theft
+  - - name: magic
+      count: 1
+  movement: 120′ (40′)
+  saves:
+    death: 8
+    wands: 9
+    paralysis: 10
+    breath: 10
+    spells: 12
+  save_as: '8'
+  morale: 8
+  alignment: Chaotic
+  xp: 2300
+  number_appearing: 1d4 (1d4)
+  treasure_type: Special (see below)
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 96.
+  - name: Memory theft
+    text: See Old-School Essentials Demonic Grimoire, p. 96.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 96.
+  - name: Treasure
+    text: See Old-School Essentials Demonic Grimoire, p. 96.
+- id: gargula_lesser_demon
+  name: Gargula (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p96
+  description: See Old-School Essentials Demonic Grimoire, p. 96.
+  ac: 1
+  hd: 4*
+  hp: 18
+  thac0: 16
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 96.
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d6
+    - name: bite
+      count: 1
+      damage: 1d8
+  - - name: weapon
+      count: 1
+      damage: 1d6
+      effect: weapon damage die
+  - - name: scream
+      count: 1
+  movement: 120′ (40′) / 180′ (60′) flying
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '4'
+  morale: 8
+  alignment: Chaotic
+  xp: 125
+  number_appearing: 1d4 (3d4)
+  treasure_type: P + Q + R + S
+  abilities:
+  - name: Dive attack
+    text: See Old-School Essentials Demonic Grimoire, p. 96.
+  - name: Swoop
+    text: See Old-School Essentials Demonic Grimoire, p. 96.
+  - name: Deafening scream (once a day)
+    text: See Old-School Essentials Demonic Grimoire, p. 96.
+- id: glabrezu_greater_demon
+  name: Glabrezu (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p97
+  description: See Old-School Essentials Demonic Grimoire, p. 97.
+  ac: -2
+  hd: 10***
+  hp: 45
+  thac0: 11
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 97.
+  attacks:
+  - - name: pincer
+      count: 2
+      damage: 2d6
+      effect: grab
+    - name: claw
+      count: 2
+      damage: 1d3
+    - name: bite
+      count: 1
+      damage: 1d4+1
+  - - name: magic
+      count: 1
+  movement: 90′ (30′)
+  saves:
+    death: 6
+    wands: 7
+    paralysis: 8
+    breath: 8
+    spells: 10
+  save_as: '10'
+  morale: 9
+  alignment: Chaotic
+  xp: 3000
+  number_appearing: 1d3 (1d6)
+  treasure_type: D
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 97.
+  - name: Grab
+    text: See Old-School Essentials Demonic Grimoire, p. 97.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 97.
+- id: gnathorex_greater_demon
+  name: Gnathorex (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p97
+  description: See Old-School Essentials Demonic Grimoire, p. 97.
+  ac: -1
+  hd: 11****
+  hp: 49
+  thac0: 11
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 97.
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 2d6
+      effect: sting
+  - - name: acid spit
+      count: 1
+      damage: 4d6
+  - - name: maddening drone
+      count: 1
+  - - name: magic
+      count: 1
+  movement: 90′ (30′) / 240′ (80′) flying
+  saves:
+    death: 6
+    wands: 7
+    paralysis: 8
+    breath: 8
+    spells: 10
+  save_as: '11'
+  morale: 10
+  alignment: Chaotic
+  xp: 4300
+  number_appearing: 1 (1d4)
+  treasure_type: L + M
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 97.
+  - name: Surprise
+    text: See Old-School Essentials Demonic Grimoire, p. 97.
+  - name: Acid spit
+    text: See Old-School Essentials Demonic Grimoire, p. 97.
+  - name: Sting
+    text: See Old-School Essentials Demonic Grimoire, p. 97.
+  - name: Maddening drone (once a day)
+    text: See Old-School Essentials Demonic Grimoire, p. 97.
+  - name: Summon aid (optional—see p83)
+    text: See Old-School Essentials Demonic Grimoire, p. 97.
+- id: gremlin_lesser_demon
+  name: Gremlin (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p98
+  description: See Old-School Essentials Demonic Grimoire, p. 98.
+  ac: 2
+  hd: 1*
+  hp: 4
+  thac0: 19
+  attacks_text: '[2 × claw (1d2) + bite (1d4)] or magic'
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d2
+    - name: bite
+      count: 1
+      damage: 1d4
+  - - name: magic
+      count: 1
+  movement: 90′ (30′) / 120′ (40′) climbing
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 7
+  alignment: Chaotic
+  xp: 13
+  number_appearing: 1 (1d6)
+  treasure_type: O
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 98.
+  - name: Mimicry
+    text: See Old-School Essentials Demonic Grimoire, p. 98.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 98.
+- id: hezrou_greater_demon
+  name: Hezrou (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p98
+  description: See Old-School Essentials Demonic Grimoire, p. 98.
+  ac: 0
+  hd: 9***
+  hp: 40
+  thac0: 12
+  attacks_text: '[2 × claw (1d3) + bite (4d4)] or magic'
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d3
+    - name: bite
+      count: 1
+      damage: 4d4
+  - - name: magic
+      count: 1
+  movement: 60′ (20′) / 120′ (40′) swimming
+  saves:
+    death: 8
+    wands: 9
+    paralysis: 10
+    breath: 10
+    spells: 12
+  save_as: '9'
+  morale: 8
+  alignment: Chaotic
+  xp: 3000
+  number_appearing: 1d3 (1d6)
+  treasure_type: C
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 98.
+  - name: Nauseating stench
+    text: See Old-School Essentials Demonic Grimoire, p. 98.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 98.
+- id: hguran_greater_demon
+  name: Hguran (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p99
+  description: See Old-School Essentials Demonic Grimoire, p. 99.
+  ac: 3
+  hd: 6+4**
+  hp: 31
+  thac0: 13
+  attacks_text: '[2 × claw (1d6) + bite (2d6)] or magic'
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d6
+    - name: bite
+      count: 1
+      damage: 2d6
+  - - name: magic
+      count: 1
+  movement: 90′ (30′) / 150′ (50′) climbing
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '6'
+  morale: 9
+  alignment: Chaotic
+  xp: 950
+  number_appearing: 1d3 (1d6)
+  treasure_type: C
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 99.
+  - name: Surprise
+    text: See Old-School Essentials Demonic Grimoire, p. 99.
+  - name: Leaping
+    text: See Old-School Essentials Demonic Grimoire, p. 99.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 99.
+- id: horned_devil_lesser_demon
+  name: Horned Devil (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p99
+  description: See Old-School Essentials Demonic Grimoire, p. 99.
+  ac: -3
+  hd: 5+4**
+  hp: 26
+  thac0: 14
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 99.
+  attacks:
+  - - name: tail
+      count: 1
+      damage: 1d3
+      effect: bleeding
+    - name: fork
+      count: 1
+      damage: 2d6
+    - name: horns
+      count: 1
+      damage: 2d4
+  - - name: flame arc
+      count: 1
+      damage: 1d4
+      effect: burning
+  - - name: magic
+      count: 1
+  movement: 90′ (30′) / 180′ (60′) flying
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '5'
+  morale: 8
+  alignment: Chaotic
+  xp: 575
+  number_appearing: 1d2 (1d4+1)
+  treasure_type: I
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 99.
+  - name: Fire immunity
+    text: See Old-School Essentials Demonic Grimoire, p. 99.
+  - name: Bleeding
+    text: See Old-School Essentials Demonic Grimoire, p. 99.
+  - name: Flame arc
+    text: See Old-School Essentials Demonic Grimoire, p. 99.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 99.
+- id: ice_devil_greater_demon
+  name: Ice Devil (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p100
+  description: See Old-School Essentials Demonic Grimoire, p. 100.
+  ac: -2
+  hd: 11****
+  hp: 49
+  thac0: 11
+  attacks_text: '[Spear (2d6 + cold) + mandibles (2d4) + tail (3d4)] or magic'
+  attacks:
+  - - name: spear
+      count: 1
+      damage: 2d6
+      effect: cold
+    - name: mandibles
+      count: 1
+      damage: 2d4
+    - name: tail
+      count: 1
+      damage: 3d4
+  - - name: magic
+      count: 1
+  movement: 60′ (20′) / 360′ (120′) flying
+  saves:
+    death: 6
+    wands: 7
+    paralysis: 8
+    breath: 8
+    spells: 10
+  save_as: '11'
+  morale: 10
+  alignment: Chaotic
+  xp: 4300
+  number_appearing: 1 (1d4)
+  treasure_type: L + M
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 100.
+  - name: Surprise
+    text: See Old-School Essentials Demonic Grimoire, p. 100.
+  - name: Regeneration
+    text: See Old-School Essentials Demonic Grimoire, p. 100.
+  - name: Cold spear
+    text: See Old-School Essentials Demonic Grimoire, p. 100.
+  - name: Fear aura
+    text: See Old-School Essentials Demonic Grimoire, p. 100.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 100.
+- id: imp_lesser_demon
+  name: Imp (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p100
+  description: See Old-School Essentials Demonic Grimoire, p. 100.
+  ac: 2
+  hd: 1**
+  hp: 4
+  thac0: 19
+  attacks_text: Tail sting (1d4 + poison) or magic
+  attacks:
+  - - name: tail sting
+      count: 1
+      damage: 1d4
+      effect: poison
+  - - name: magic
+      count: 1
+  movement: 90′ (30′) / 180′ (60′) flying
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 7
+  alignment: Chaotic
+  xp: 16
+  number_appearing: 1 (1d6)
+  treasure_type: O
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 100.
+  - name: Regeneration
+    text: See Old-School Essentials Demonic Grimoire, p. 100.
+  - name: Poison
+    text: See Old-School Essentials Demonic Grimoire, p. 100.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 100.
+- id: incubus_greater_demon
+  name: Incubus (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p101
+  description: See Old-School Essentials Demonic Grimoire, p. 101.
+  ac: 2
+  hd: 6****
+  hp: 27
+  thac0: 14
+  attacks_text: 2 × claw (1d3) or magic
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d3
+  - - name: magic
+      count: 1
+  movement: 120′ (40′) / 180′ (60′) flying
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '6'
+  morale: 8
+  alignment: Chaotic
+  xp: 1175
+  number_appearing: 1 (1)
+  treasure_type: I + L
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 101.
+  - name: Kiss
+    text: See Old-School Essentials Demonic Grimoire, p. 101.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 101.
+- id: iron_martyr_lesser_demon
+  name: Iron Martyr (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p102
+  description: See Old-School Essentials Demonic Grimoire, p. 102.
+  ac: 5
+  hd: 5*
+  hp: 22
+  thac0: 15
+  attacks_text: Touch (1d8) or dark revelation
+  attacks:
+  - - name: touch
+      count: 1
+      damage: 1d8
+  - - name: dark revelation
+      count: 1
+  movement: 90′ (30′) flying
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '5'
+  morale: 12
+  alignment: Chaotic
+  xp: 300
+  number_appearing: 1d3 (1d3)
+  treasure_type: None
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 102.
+  - name: Telepathy
+    text: See Old-School Essentials Demonic Grimoire, p. 102.
+  - name: Ecstatic suffering
+    text: See Old-School Essentials Demonic Grimoire, p. 102.
+  - name: Dark revelation (three times a day)
+    text: See Old-School Essentials Demonic Grimoire, p. 102.
+- id: lemure_lesser_demon
+  name: Lemure (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p102
+  description: See Old-School Essentials Demonic Grimoire, p. 102.
+  ac: 7
+  hd: '3'
+  hp: 13
+  thac0: 17
+  attacks_text: 2 × claw (1d4)
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d4
+  movement: 60′ (20′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 11
+  alignment: Chaotic
+  xp: 35
+  number_appearing: 1d10 (3d10)
+  treasure_type: None
+  abilities:
+  - name: Immunities
+    text: See Old-School Essentials Demonic Grimoire, p. 102.
+  - name: Regeneration
+    text: See Old-School Essentials Demonic Grimoire, p. 102.
+  - name: Return from death
+    text: See Old-School Essentials Demonic Grimoire, p. 102.
+  - name: Holy water
+    text: See Old-School Essentials Demonic Grimoire, p. 102.
+  - name: Aggressive
+    text: See Old-School Essentials Demonic Grimoire, p. 102.
+- id: levox_greater_demon
+  name: Levox (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p103
+  description: See Old-School Essentials Demonic Grimoire, p. 103.
+  ac: 0
+  hd: 20****
+  hp: 90
+  thac0: 6
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 103.
+  attacks:
+  - - name: fist
+      count: 1
+      damage: 5d6
+      effect: crush
+    - name: stamp
+      count: 1
+      damage: 5d8
+  - - name: thrown boulder
+      count: 1
+      damage: 3d6
+  - - name: magic
+      count: 1
+  movement: 150′ (50′)
+  saves:
+    death: 2
+    wands: 2
+    paralysis: 2
+    breath: 2
+    spells: 4
+  save_as: '20'
+  morale: 12
+  alignment: Chaotic
+  xp: 6600
+  number_appearing: 1 (1)
+  treasure_type: B + C
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 103.
+  - name: Regeneration
+    text: See Old-School Essentials Demonic Grimoire, p. 103.
+  - name: Crushing blows
+    text: See Old-School Essentials Demonic Grimoire, p. 103.
+  - name: Stamping attacks
+    text: See Old-School Essentials Demonic Grimoire, p. 103.
+  - name: Boulder throwing
+    text: See Old-School Essentials Demonic Grimoire, p. 103.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 103.
+- id: magnagore_greater_demon
+  name: Magnagore (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p104
+  description: See Old-School Essentials Demonic Grimoire, p. 104.
+  ac: -1
+  hd: 15***
+  hp: 67
+  thac0: 9
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 104.
+  attacks:
+  - - name: pole arm
+      count: 1
+      damage: 4d6
+  - - name: tusks
+      count: 2
+      damage: 2d6
+  - - name: trample
+      count: 1
+      damage: 5d8
+  - - name: magic
+      count: 1
+  movement: 180′ (60′)
+  saves:
+    death: 4
+    wands: 5
+    paralysis: 6
+    breath: 5
+    spells: 8
+  save_as: '15'
+  morale: 10
+  alignment: Chaotic
+  xp: 4200
+  number_appearing: 1d2 (1d4)
+  treasure_type: E
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 104.
+  - name: Charge
+    text: See Old-School Essentials Demonic Grimoire, p. 104.
+  - name: Trample
+    text: See Old-School Essentials Demonic Grimoire, p. 104.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 104.
+- id: manes_lesser_demon
+  name: Manes (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p104
+  description: See Old-School Essentials Demonic Grimoire, p. 104.
+  ac: 7
+  hd: '1'
+  hp: 4
+  thac0: 19
+  attacks_text: 2 × claw (1d2) + bite (1d4)
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d2
+    - name: bite
+      count: 1
+      damage: 1d4
+  movement: 30′ (10′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 10
+  alignment: Chaotic
+  xp: 10
+  number_appearing: 4d4 (4d6)
+  treasure_type: None
+  abilities:
+  - name: Mindless
+    text: See Old-School Essentials Demonic Grimoire, p. 104.
+  - name: Hateful
+    text: See Old-School Essentials Demonic Grimoire, p. 104.
+  - name: If killed
+    text: See Old-School Essentials Demonic Grimoire, p. 104.
+- id: marilith_greater_demon
+  name: Marilith (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p105
+  description: See Old-School Essentials Demonic Grimoire, p. 105.
+  ac: 0
+  hd: 7+4****
+  hp: 35
+  thac0: 12
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 105.
+  attacks:
+  - - name: tail
+      count: 1
+      damage: 2d4
+      effect: constriction
+    - name: weapon
+      count: 6
+      damage: 1d6
+      effect: weapon damage die
+  - - name: magic
+      count: 1
+  movement: 120′ (40′)
+  saves:
+    death: 8
+    wands: 9
+    paralysis: 10
+    breath: 10
+    spells: 12
+  save_as: '7'
+  morale: 10
+  alignment: Chaotic
+  xp: 2050
+  number_appearing: 1d3 (1d6)
+  treasure_type: G
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 105.
+  - name: Constriction
+    text: See Old-School Essentials Demonic Grimoire, p. 105.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 105.
+- id: mephit_lesser_demon
+  name: Mephit (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p105
+  description: See Old-School Essentials Demonic Grimoire, p. 105.
+  ac: 6
+  hd: 2**
+  hp: 9
+  thac0: 18
+  attacks_text: 2 × claw (1d3) or breath or magic
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d3
+  - - name: breath
+      count: 1
+  - - name: magic
+      count: 1
+  movement: 90′ (30′) / 120′ (40′) flying
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 7
+  alignment: Chaotic
+  xp: 30
+  number_appearing: 1 (1d10)
+  treasure_type: O
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 105.
+  - name: Carrion stench
+    text: See Old-School Essentials Demonic Grimoire, p. 105.
+  - name: Breath weapon (once a day)
+    text: See Old-School Essentials Demonic Grimoire, p. 105.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 105.
+- id: mosquivex_greater_demon
+  name: Mosquivex (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p106
+  description: See Old-School Essentials Demonic Grimoire, p. 106.
+  ac: 3
+  hd: 7****
+  hp: 31
+  thac0: 13
+  attacks_text: 2 × claw (2d4) or magic
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 2d4
+  - - name: magic
+      count: 1
+  movement: 60′ (20′) / 180′ (60′) flying
+  saves:
+    death: 8
+    wands: 9
+    paralysis: 10
+    breath: 10
+    spells: 12
+  save_as: '7'
+  morale: 8
+  alignment: Chaotic
+  xp: 2050
+  number_appearing: 1d6 (1d6)
+  treasure_type: B
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 106.
+  - name: Blood drain
+    text: See Old-School Essentials Demonic Grimoire, p. 106.
+  - name: Detach
+    text: See Old-School Essentials Demonic Grimoire, p. 106.
+  - name: Droning
+    text: See Old-School Essentials Demonic Grimoire, p. 106.
+  - name: Cling
+    text: See Old-School Essentials Demonic Grimoire, p. 106.
+- id: mould_demon_greater_demon
+  name: Mould Demon (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p106
+  description: See Old-School Essentials Demonic Grimoire, p. 106.
+  ac: 4
+  hd: 12****
+  hp: 54
+  thac0: 10
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 106.
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 3d6
+      effect: mould growth
+    - name: bite
+      count: 1
+      damage: 4d6
+      effect: swallow
+  - - name: spore breath
+      count: 1
+  - - name: magic
+      count: 1
+  movement: 120′ (40′)
+  saves:
+    death: 6
+    wands: 7
+    paralysis: 8
+    breath: 8
+    spells: 10
+  save_as: '12'
+  morale: 9
+  alignment: Chaotic
+  xp: 4300
+  number_appearing: 1 (1)
+  treasure_type: None
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 106.
+  - name: Mould growth
+    text: See Old-School Essentials Demonic Grimoire, p. 106.
+  - name: Swallow whole
+    text: See Old-School Essentials Demonic Grimoire, p. 106.
+  - name: Spore breath (once a day)
+    text: See Old-School Essentials Demonic Grimoire, p. 106.
+  - name: Cling
+    text: See Old-School Essentials Demonic Grimoire, p. 106.
+- id: nalfeshnee_greater_demon
+  name: Nalfeshnee (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p107
+  description: See Old-School Essentials Demonic Grimoire, p. 107.
+  ac: 2
+  hd: 11***
+  hp: 49
+  thac0: 11
+  attacks_text: '[2 × claw (1d4) + bite (2d4 + frenzy)] or magic'
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d4
+    - name: bite
+      count: 1
+      damage: 2d4
+      effect: frenzy
+  - - name: magic
+      count: 1
+  movement: 90′ (30′) / 120′ (40′) flying
+  saves:
+    death: 6
+    wands: 7
+    paralysis: 8
+    breath: 8
+    spells: 10
+  save_as: '11'
+  morale: 10
+  alignment: Chaotic
+  xp: 3500
+  number_appearing: 1d3 (1d6)
+  treasure_type: E
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 107.
+  - name: Feeding frenzy
+    text: See Old-School Essentials Demonic Grimoire, p. 107.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 107.
+- id: ooze_demon_greater_demon
+  name: Ooze Demon (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p108
+  description: See Old-School Essentials Demonic Grimoire, p. 108.
+  ac: 2
+  hd: 7+1****
+  hp: 32
+  thac0: 12
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 108.
+  attacks:
+  - - name: appendage
+      count: 4
+      damage: 1d6
+      effect: absorption + 10′ reach
+  - - name: slime squirt
+      count: 1
+      effect: corrosive slime
+  - - name: magic
+      count: 1
+  movement: 90′ (30′)
+  saves:
+    death: 8
+    wands: 9
+    paralysis: 10
+    breath: 10
+    spells: 12
+  save_as: '7'
+  morale: 12
+  alignment: Chaotic
+  xp: 2050
+  number_appearing: 1 (1)
+  treasure_type: V
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 108.
+  - name: Regeneration
+    text: See Old-School Essentials Demonic Grimoire, p. 108.
+  - name: Absorption
+    text: See Old-School Essentials Demonic Grimoire, p. 108.
+  - name: Corrosive slime squirt (3 times a day)
+    text: See Old-School Essentials Demonic Grimoire, p. 108.
+  - name: Seep
+    text: See Old-School Essentials Demonic Grimoire, p. 108.
+- id: pit_fiend_greater_demon
+  name: Pit Fiend (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p109
+  description: See Old-School Essentials Demonic Grimoire, p. 109.
+  ac: -2
+  hd: 13*****
+  hp: 58
+  thac0: 10
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 109.
+  attacks:
+  - - name: hook
+      count: 1
+      damage: 1d4+4
+    - name: club
+      count: 1
+      damage: 1d6+6
+    - name: tail
+      count: 1
+      damage: 2d4
+      effect: constriction
+  - - name: flame arc
+      count: 1
+      damage: 2d4
+      effect: burning
+  - - name: magic
+      count: 1
+  movement: 60′ (20′) / 150′ (50′) flying
+  saves:
+    death: 4
+    wands: 5
+    paralysis: 6
+    breath: 5
+    spells: 8
+  save_as: '13'
+  morale: 11
+  alignment: Chaotic
+  xp: 6100
+  number_appearing: 1 (1d3)
+  treasure_type: M + P
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 109.
+  - name: Fire immunity
+    text: See Old-School Essentials Demonic Grimoire, p. 109.
+  - name: Regeneration
+    text: See Old-School Essentials Demonic Grimoire, p. 109.
+  - name: Constriction
+    text: See Old-School Essentials Demonic Grimoire, p. 109.
+  - name: Flame arc
+    text: See Old-School Essentials Demonic Grimoire, p. 109.
+  - name: Fear aura
+    text: See Old-School Essentials Demonic Grimoire, p. 109.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 109.
+- id: quasit_lesser_demon
+  name: Quasit (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p110
+  description: See Old-School Essentials Demonic Grimoire, p. 110.
+  ac: 2
+  hd: 2+2*
+  hp: 11
+  thac0: 17
+  attacks_text: '[2 × claw (1d2 + poison) + bite (1d4)] or magic'
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d2
+      effect: poison
+    - name: bite
+      count: 1
+      damage: 1d4
+  - - name: magic
+      count: 1
+  movement: 150′ (50′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 7
+  alignment: Chaotic
+  xp: 35
+  number_appearing: 1 (1d6)
+  treasure_type: Q × 3
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 110.
+  - name: Regeneration
+    text: See Old-School Essentials Demonic Grimoire, p. 110.
+  - name: Poison
+    text: See Old-School Essentials Demonic Grimoire, p. 110.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 110.
+- id: shadow_demon_greater_demon
+  name: Shadow Demon (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p110
+  description: See Old-School Essentials Demonic Grimoire, p. 110.
+  ac: -1
+  hd: 7+3***
+  hp: 34
+  thac0: 12
+  attacks_text: '[2 × claw (1d6) + bite (1d8)] or magic'
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d6
+    - name: bite
+      count: 1
+      damage: 1d8
+  - - name: magic
+      count: 1
+  movement: 180′ (60′) flying
+  saves:
+    death: 8
+    wands: 9
+    paralysis: 10
+    breath: 10
+    spells: 12
+  save_as: '7'
+  morale: 8
+  alignment: Chaotic
+  xp: 1650
+  number_appearing: 1 (1)
+  treasure_type: None
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 110.
+  - name: Surprise
+    text: See Old-School Essentials Demonic Grimoire, p. 110.
+  - name: Light sensitivity
+    text: See Old-School Essentials Demonic Grimoire, p. 110.
+  - name: Light vulnerability
+    text: See Old-School Essentials Demonic Grimoire, p. 110.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 110.
+  - name: Shadow form
+    text: See Old-School Essentials Demonic Grimoire, p. 110.
+- id: soul_larva
+  name: Soul Larva
+  source: ose_demonic_grimoire
+  page: DG p111
+  description: See Old-School Essentials Demonic Grimoire, p. 111.
+  ac: 7
+  hd: '1'
+  hp: 4
+  thac0: 19
+  attacks_text: Bite (1d4+1)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 1d4+1
+  movement: 60′ (20′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 5
+  alignment: Chaotic
+  xp: 10
+  number_appearing: 1d4 × 10 (4d6 × 10)
+  treasure_type: None
+- id: spider_demon_lesser_demon
+  name: Spider Demon (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p111
+  description: See Old-School Essentials Demonic Grimoire, p. 111.
+  ac: 3
+  hd: 5**
+  hp: 22
+  thac0: 15
+  attacks_text: Bite (2d6 + poison) or magic
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 2d6
+      effect: poison
+  - - name: magic
+      count: 1
+  movement: 150′ (50′)
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '5'
+  morale: 9
+  alignment: Chaotic
+  xp: 425
+  number_appearing: 1 (1d4)
+  treasure_type: L
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 111.
+  - name: Poison
+    text: See Old-School Essentials Demonic Grimoire, p. 111.
+  - name: Webs (twice a day)
+    text: See Old-School Essentials Demonic Grimoire, p. 111.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 111.
+- id: squib_lesser_demon
+  name: Squib (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p112
+  description: See Old-School Essentials Demonic Grimoire, p. 112.
+  ac: 7
+  hd: 1+1*
+  hp: 5
+  thac0: 18
+  attacks_text: Slam (1d4 + acid) or magic
+  attacks:
+  - - name: slam
+      count: 1
+      damage: 1d4
+      effect: acid
+  - - name: magic
+      count: 1
+  movement: 90′ (30′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 12
+  alignment: Chaotic
+  xp: 19
+  number_appearing: 1d3 (1d6)
+  treasure_type: None
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 112.
+  - name: Regeneration
+    text: See Old-School Essentials Demonic Grimoire, p. 112.
+  - name: Acid
+    text: See Old-School Essentials Demonic Grimoire, p. 112.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 112.
+  - name: Seep
+    text: See Old-School Essentials Demonic Grimoire, p. 112.
+- id: tiefling
+  name: Tiefling
+  source: ose_demonic_grimoire
+  page: DG p112
+  description: See Old-School Essentials Demonic Grimoire, p. 112.
+  ac: 6
+  hd: 1*
+  hp: 4
+  thac0: 19
+  attacks_text: Weapon (1d6 / weapon damage die)
+  attacks:
+  - - name: weapon
+      count: 1
+      damage: 1d6
+      effect: weapon damage die
+  movement: 90′ (30′)
+  saves:
+    death: 11
+    wands: 12
+    paralysis: 12
+    breath: 15
+    spells: 14
+  save_as: Tiefling 1
+  morale: 7
+  alignment: Any
+  xp: 13
+  number_appearing: 1d4 (2d10)
+  treasure_type: B
+  abilities:
+  - name: Holy water vulnerability
+    text: See Old-School Essentials Demonic Grimoire, p. 112.
+  - name: Beguiling tongue
+    text: See Old-School Essentials Demonic Grimoire, p. 112.
+  - name: Demonic gifts
+    text: See Old-School Essentials Demonic Grimoire, p. 112.
+  - name: Leader
+    text: See Old-School Essentials Demonic Grimoire, p. 112.
+- id: tzaroi_lesser_demon
+  name: Tzaroi (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p113
+  description: See Old-School Essentials Demonic Grimoire, p. 113.
+  ac: 3
+  hd: 2*
+  hp: 9
+  thac0: 18
+  attacks_text: 2 × claw (1d3) or breath or magic
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d3
+  - - name: breath
+      count: 1
+  - - name: magic
+      count: 1
+  movement: 90′ (30′) / 120′ (40′) flying
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '2'
+  morale: 7
+  alignment: Chaotic
+  xp: 25
+  number_appearing: 1 (1d10)
+  treasure_type: O
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 113.
+  - name: Immunities
+    text: See Old-School Essentials Demonic Grimoire, p. 113.
+  - name: Surprise
+    text: See Old-School Essentials Demonic Grimoire, p. 113.
+  - name: Breath weapon (twice a day)
+    text: See Old-School Essentials Demonic Grimoire, p. 113.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 113.
+- id: vraxagon_lesser_demon
+  name: Vraxagon (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p113
+  description: See Old-School Essentials Demonic Grimoire, p. 113.
+  ac: 4
+  hd: 3+3**
+  hp: 16
+  thac0: 16
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 113.
+  attacks:
+  - - name: fork
+      count: 1
+      damage: 1d8
+    - name: talon
+      count: 2
+      effect: when flying
+      damage: 1d4
+  - - name: spine
+      count: 4
+      damage: 1d4
+      effect: burning
+  - - name: magic
+      count: 1
+  movement: 60′ (20′) / 180′ (60′) flying
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '3'
+  morale: 7
+  alignment: Chaotic
+  xp: 100
+  number_appearing: 1d4+1 (4d6)
+  treasure_type: None
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 113.
+  - name: Fire immunity
+    text: See Old-School Essentials Demonic Grimoire, p. 113.
+  - name: Talon attacks
+    text: See Old-School Essentials Demonic Grimoire, p. 113.
+  - name: Burning spines
+    text: See Old-School Essentials Demonic Grimoire, p. 113.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 113.
+- id: vrock_greater_demon
+  name: Vrock (Greater Demon)
+  source: ose_demonic_grimoire
+  page: DG p114
+  description: See Old-School Essentials Demonic Grimoire, p. 114.
+  ac: 2
+  hd: 8**
+  hp: 36
+  thac0: 12
+  attacks_text: See Old-School Essentials Demonic Grimoire, p. 114.
+  attacks:
+  - - name: claw
+      count: 2
+      damage: 1d4
+    - name: talon
+      count: 2
+      damage: 1d8
+    - name: beak
+      count: 1
+      damage: 1d6
+  - - name: magic
+      count: 1
+  movement: 120′ (40′) / 180′ (60′) flying
+  saves:
+    death: 8
+    wands: 9
+    paralysis: 10
+    breath: 10
+    spells: 12
+  save_as: '8'
+  morale: 9
+  alignment: Chaotic
+  xp: 1750
+  number_appearing: 1d3 (1d6)
+  treasure_type: B
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 114.
+  - name: Swoop
+    text: See Old-School Essentials Demonic Grimoire, p. 114.
+- id: vulprak_lesser_demon
+  name: Vulprak (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p114
+  description: See Old-School Essentials Demonic Grimoire, p. 114.
+  ac: 4
+  hd: 4*
+  hp: 18
+  thac0: 16
+  attacks_text: Bite (2d4) or tongue (1d4 + paralysis)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 2d4
+  - - name: tongue
+      count: 1
+      damage: 1d4
+      effect: paralysis
+  movement: 150′ (50′)
+  saves:
+    death: 10
+    wands: 11
+    paralysis: 12
+    breath: 13
+    spells: 14
+  save_as: '4'
+  morale: 8
+  alignment: Chaotic
+  xp: 125
+  number_appearing: 1d4 (1d8)
+  treasure_type: V
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 114.
+  - name: Keen hearing and smell
+    text: See Old-School Essentials Demonic Grimoire, p. 114.
+  - name: Barbed tongue
+    text: See Old-School Essentials Demonic Grimoire, p. 114.
+  - name: Tracking
+    text: See Old-School Essentials Demonic Grimoire, p. 114.
+- id: watcher_lesser_demon
+  name: Watcher (Lesser Demon)
+  source: ose_demonic_grimoire
+  page: DG p115
+  description: See Old-School Essentials Demonic Grimoire, p. 115.
+  ac: 7
+  hd: 1+1*
+  hp: 5
+  thac0: 18
+  attacks_text: Claw (1d4) or gaze or magic
+  attacks:
+  - - name: claw
+      count: 1
+      damage: 1d4
+  - - name: gaze
+      count: 1
+  - - name: magic
+      count: 1
+  movement: 120′ (40′)
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 12
+  alignment: Chaotic
+  xp: 19
+  number_appearing: 1d3 (1d6)
+  treasure_type: R
+  abilities:
+  - name: Magic resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 115.
+  - name: Surprise
+    text: See Old-School Essentials Demonic Grimoire, p. 115.
+  - name: Regeneration
+    text: See Old-School Essentials Demonic Grimoire, p. 115.
+  - name: Telepathy
+    text: See Old-School Essentials Demonic Grimoire, p. 115.
+  - name: Gaze (once a day)
+    text: See Old-School Essentials Demonic Grimoire, p. 115.
+  - name: Magic powers
+    text: See Old-School Essentials Demonic Grimoire, p. 115.
+- id: wrath_jelly
+  name: Wrath Jelly
+  source: ose_demonic_grimoire
+  page: DG p115
+  description: See Old-School Essentials Demonic Grimoire, p. 115.
+  ac: 6
+  hd: 7**
+  hp: 31
+  thac0: 13
+  attacks_text: Touch (2d6 + engulf) or splatter or explode
+  attacks:
+  - - name: touch
+      count: 1
+      damage: 2d6
+      effect: engulf
+  - - name: splatter
+      count: 1
+  - - name: explode
+      count: 1
+  movement: 30′ (10′)
+  saves:
+    death: 8
+    wands: 9
+    paralysis: 10
+    breath: 10
+    spells: 12
+  save_as: '7'
+  morale: 12
+  alignment: Chaotic
+  xp: 1250
+  number_appearing: 1 (0)
+  treasure_type: None
+  abilities:
+  - name: Immunity
+    text: See Old-School Essentials Demonic Grimoire, p. 115.
+  - name: Engulf
+    text: See Old-School Essentials Demonic Grimoire, p. 115.
+  - name: Splatter
+    text: See Old-School Essentials Demonic Grimoire, p. 115.
+  - name: Explode
+    text: See Old-School Essentials Demonic Grimoire, p. 115.
+- id: cat_domestic
+  name: Cat, Domestic
+  source: ose_demonic_grimoire
+  page: DG p168
+  description: See Old-School Essentials Demonic Grimoire, p. 168.
+  ac: 6
+  hd: ½
+  hp: 2
+  thac0: 20
+  attacks_text: Claw rake (1d2)
+  attacks:
+  - - name: claw rake
+      count: 1
+      damage: 1d2
+  movement: 150′ (50′)
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 6
+  alignment: Neutral
+  xp: 5
+  number_appearing: 0 (1d4)
+  treasure_type: None
+- id: eagle
+  name: Eagle
+  source: ose_demonic_grimoire
+  page: DG p168
+  description: See Old-School Essentials Demonic Grimoire, p. 168.
+  ac: 6
+  hd: 1+1
+  hp: 5
+  thac0: 18
+  attacks_text: 2 × talon (1d2) + beak (1d2)
+  attacks:
+  - - name: talon
+      count: 2
+      damage: 1d2
+    - name: beak
+      count: 1
+      damage: 1d2
+  movement: 10′ (3′) / 300′ (100′) flying
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 7
+  alignment: Neutral
+  xp: 15
+  number_appearing: 0 (1d2)
+  treasure_type: None
+  abilities:
+  - name: Swoop
+    text: See Old-School Essentials Demonic Grimoire, p. 168.
+- id: eel
+  name: Eel
+  source: ose_demonic_grimoire
+  page: DG p168
+  description: See Old-School Essentials Demonic Grimoire, p. 168.
+  ac: 7
+  hd: ½
+  hp: 2
+  thac0: 20
+  attacks_text: Bite (1)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: '1'
+  movement: 90′ (30′)
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 6
+  alignment: Neutral
+  xp: 5
+  number_appearing: 0 (1d6)
+  treasure_type: None
+- id: frog
+  name: Frog
+  source: ose_demonic_grimoire
+  page: DG p168
+  description: See Old-School Essentials Demonic Grimoire, p. 168.
+  ac: 6
+  hd: <1
+  hp: 1
+  thac0: 20
+  attacks_text: None
+  attacks: []
+  movement: 30′ (10′) / 60′ (20′) swimming
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 4
+  alignment: Neutral
+  xp: 5
+  number_appearing: 0 (1d2)
+  treasure_type: None
+  hd_text: ¼
+  hp_roll: '1'
+- id: hare
+  name: Hare
+  source: ose_demonic_grimoire
+  page: DG p168
+  description: See Old-School Essentials Demonic Grimoire, p. 168.
+  ac: 7
+  hd: ½
+  hp: 2
+  thac0: 20
+  attacks_text: None
+  attacks: []
+  movement: 150′ (50′)
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 5
+  alignment: Neutral
+  xp: 5
+  number_appearing: 0 (2d4)
+  treasure_type: None
+- id: lizard
+  name: Lizard
+  source: ose_demonic_grimoire
+  page: DG p168
+  description: See Old-School Essentials Demonic Grimoire, p. 168.
+  ac: 5
+  hd: <1
+  hp: 1
+  thac0: 20
+  attacks_text: None
+  attacks: []
+  movement: 120′ (40′)
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 4
+  alignment: Neutral
+  xp: 5
+  number_appearing: 0 (2d4)
+  treasure_type: None
+  abilities:
+  - name: Cling
+    text: See Old-School Essentials Demonic Grimoire, p. 168.
+  hd_text: ¼
+  hp_roll: '1'
+- id: mantis
+  name: Mantis
+  source: ose_demonic_grimoire
+  page: DG p168
+  description: See Old-School Essentials Demonic Grimoire, p. 168.
+  ac: 7
+  hd: <1
+  hp: 1
+  thac0: 20
+  attacks_text: None
+  attacks: []
+  movement: 60′ (20′)
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 5
+  alignment: Neutral
+  xp: 5
+  number_appearing: 0 (1d3)
+  treasure_type: None
+  hd_text: ¼
+  hp_roll: '1'
+- id: monkey
+  name: Monkey
+  source: ose_demonic_grimoire
+  page: DG p168
+  description: See Old-School Essentials Demonic Grimoire, p. 168.
+  ac: 6
+  hd: ½
+  hp: 2
+  thac0: 20
+  attacks_text: Bite (1d2)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: 1d2
+  movement: 90′ (30′) / 120′ (40′) climbing
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 5
+  alignment: Neutral
+  xp: 5
+  number_appearing: 0 (3d6)
+  treasure_type: None
+- id: newt
+  name: Newt
+  source: ose_demonic_grimoire
+  page: DG p168
+  description: See Old-School Essentials Demonic Grimoire, p. 168.
+  ac: 7
+  hd: <1
+  hp: 1
+  thac0: 20
+  attacks_text: None
+  attacks: []
+  movement: 30′ (10′) / 60′ (20′) swimming
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 5
+  alignment: Neutral
+  xp: 5
+  number_appearing: 0 (1d6)
+  treasure_type: None
+  hd_text: ¼
+  hp_roll: '1'
+- id: owl
+  name: Owl
+  source: ose_demonic_grimoire
+  page: DG p169
+  description: See Old-School Essentials Demonic Grimoire, p. 169.
+  ac: 5
+  hd: '1'
+  hp: 4
+  thac0: 19
+  attacks_text: 2 × talon (1d2) + beak (1)
+  attacks:
+  - - name: talon
+      count: 2
+      damage: 1d2
+    - name: beak
+      count: 1
+      damage: '1'
+  movement: 10′ (3′) / 270′ (90′) flying
+  saves:
+    death: 12
+    wands: 13
+    paralysis: 14
+    breath: 15
+    spells: 16
+  save_as: '1'
+  morale: 7
+  alignment: Neutral
+  xp: 10
+  number_appearing: 0 (1d2)
+  treasure_type: None
+  abilities:
+  - name: Swoop
+    text: See Old-School Essentials Demonic Grimoire, p. 169.
+- id: penguin
+  name: Penguin
+  source: ose_demonic_grimoire
+  page: DG p169
+  description: See Old-School Essentials Demonic Grimoire, p. 169.
+  ac: 9
+  hd: ½
+  hp: 2
+  thac0: 20
+  attacks_text: None
+  attacks: []
+  movement: 30′ (10′) / 120′ (40′) swimming
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 4
+  alignment: Neutral
+  xp: 5
+  number_appearing: 0 (3d6)
+  treasure_type: None
+  abilities:
+  - name: Cold resistance
+    text: See Old-School Essentials Demonic Grimoire, p. 169.
+- id: raven
+  name: Raven
+  source: ose_demonic_grimoire
+  page: DG p169
+  description: See Old-School Essentials Demonic Grimoire, p. 169.
+  ac: 7
+  hd: <1
+  hp: 1
+  thac0: 20
+  attacks_text: Beak (1)
+  attacks:
+  - - name: beak
+      count: 1
+      damage: '1'
+  movement: 10′ (3′) / 360′ (120′) flying
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 5
+  alignment: Neutral
+  xp: 5
+  number_appearing: 0 (3d8)
+  treasure_type: None
+  hd_text: ¼
+  hp_roll: '1'
+- id: spider
+  name: Spider
+  source: ose_demonic_grimoire
+  page: DG p169
+  description: See Old-School Essentials Demonic Grimoire, p. 169.
+  ac: 7
+  hd: <1
+  hp: 1
+  thac0: 20
+  attacks_text: Bite (poison)
+  attacks:
+  - - name: bite
+      count: 1
+      effect: poison
+  movement: 60′ (20′)
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 5
+  alignment: Neutral
+  xp: 5
+  number_appearing: 0 (1d3)
+  treasure_type: None
+  abilities:
+  - name: Poison
+    text: See Old-School Essentials Demonic Grimoire, p. 169.
+  - name: Cling
+    text: See Old-School Essentials Demonic Grimoire, p. 169.
+  hd_text: ¼
+  hp_roll: '1'
+- id: toad
+  name: Toad
+  source: ose_demonic_grimoire
+  page: DG p169
+  description: See Old-School Essentials Demonic Grimoire, p. 169.
+  ac: 7
+  hd: <1
+  hp: 1
+  thac0: 20
+  attacks_text: None
+  attacks: []
+  movement: 30′ (10′)
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 4
+  alignment: Neutral
+  xp: 5
+  number_appearing: 0 (1d2)
+  treasure_type: None
+  hd_text: ¼
+  hp_roll: '1'
+- id: weasel
+  name: Weasel
+  source: ose_demonic_grimoire
+  page: DG p169
+  description: See Old-School Essentials Demonic Grimoire, p. 169.
+  ac: 6
+  hd: <1
+  hp: 1
+  thac0: 20
+  attacks_text: Bite (1)
+  attacks:
+  - - name: bite
+      count: 1
+      damage: '1'
+  movement: 120′ (40′)
+  saves:
+    death: 14
+    wands: 15
+    paralysis: 16
+    breath: 17
+    spells: 18
+  save_as: NH
+  morale: 8
+  alignment: Neutral
+  xp: 5
+  number_appearing: 0 (1d2)
+  treasure_type: None
+  hd_text: ¼
+  hp_roll: '1'

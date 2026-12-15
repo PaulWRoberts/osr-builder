@@ -1,0 +1,70 @@
+/* ============================================================
+   The Sheaf — tokens and fonts.
+   Loads after components.css. The component token names
+   (--sheet, --stamp, --display…) are set here to the sheaf palette.
+   Reference: docs/redesign/glowup/c5-scrolls.html
+   ============================================================ */
+
+@font-face { font-family:'Uncial Antiqua'; font-style:normal; font-weight:400; font-display:swap;
+  src:url('/static/fonts/uncial-antiqua-400.woff2') format('woff2'); }
+@font-face { font-family:'IM Fell English'; font-style:normal; font-weight:400; font-display:swap;
+  src:url('/static/fonts/im-fell-english-400.woff2') format('woff2'); }
+@font-face { font-family:'IM Fell English'; font-style:italic; font-weight:400; font-display:swap;
+  src:url('/static/fonts/im-fell-english-400italic.woff2') format('woff2'); }
+@font-face { font-family:'IM Fell English SC'; font-style:normal; font-weight:400; font-display:swap;
+  src:url('/static/fonts/im-fell-english-sc-400.woff2') format('woff2'); }
+@font-face { font-family:'Alegreya'; font-style:normal; font-weight:400 900; font-display:swap;
+  src:url('/static/fonts/alegreya-variable.woff2') format('woff2-variations'),
+      url('/static/fonts/alegreya-variable.woff2') format('woff2'); }
+@font-face { font-family:'Alegreya Sans SC'; font-style:normal; font-weight:500; font-display:swap;
+  src:url('/static/fonts/alegreya-sans-sc-500.woff2') format('woff2'); }
+@font-face { font-family:'Alegreya Sans SC'; font-style:normal; font-weight:700; font-display:swap;
+  src:url('/static/fonts/alegreya-sans-sc-700.woff2') format('woff2'); }
+@font-face { font-family:'Alegreya Sans SC'; font-style:normal; font-weight:800; font-display:swap;
+  src:url('/static/fonts/alegreya-sans-sc-800.woff2') format('woff2'); }
+
+/* IM Fell has only old-style figures ("11" reads as "II") and no ′ or −. Pages still set
+   numbers in the body face, so those code points come from Alegreya under the IM Fell
+   name; declared after the IM Fell faces, so they win for these code points. */
+@font-face { font-family:'IM Fell English'; font-style:normal; font-weight:400; font-display:swap;
+  src:url('/static/fonts/alegreya-variable.woff2') format('woff2');
+  unicode-range:U+0030-0039, U+2032, U+2212; }
+@font-face { font-family:'IM Fell English'; font-style:italic; font-weight:400; font-display:swap;
+  src:url('/static/fonts/alegreya-variable.woff2') format('woff2');
+  unicode-range:U+0030-0039, U+2032, U+2212; }
+/* IM Fell SC sets every action label (gem buttons, wizard buttons): "Level up → 11"
+   needs lining figures too. */
+@font-face { font-family:'IM Fell English SC'; font-style:normal; font-weight:400; font-display:swap;
+  src:url('/static/fonts/alegreya-variable.woff2') format('woff2');
+  unicode-range:U+0030-0039, U+2032, U+2212; }
+
+:root{
+  /* ink & paper */
+  --ink:#1b1009; --ink-2:#3f2a18; --mute:#5e4428; --rule:#2a1a0e;
+  --paper:#ecdcb2; --paper-hi:#f6ebcc; --paper-lo:#d6bd86;
+  --stain:rgba(120,72,20,.16); --burn:rgba(70,35,8,.55);
+  --rubric:#a3160d; --rubric-dk:#6e0c06;
+
+  /* faces */
+  --unc:'Uncial Antiqua',serif;
+  --body:'IM Fell English',Georgia,serif;
+  --sc:'IM Fell English SC',Georgia,serif;
+  --num:'Alegreya',Georgia,serif;
+  --cap:'Alegreya Sans SC',sans-serif;
+
+  /* assets */
+  --banner:url('/static/img/banderole.svg');
+  --arrow:url('/static/img/ink-arrow.svg');
+  --knot:url('/static/img/ink-knot.svg');
+
+  /* component token names, set to the sheaf palette (used by components.css) */
+  --sheet:var(--paper-hi);
+  --box:#f8efd4;
+  --box-sunk:#e3d0a0;
+  --gray:var(--mute);
+  --faint:#8a7354;
+  --hair:#b89d6c;
+  --stamp:var(--rubric);
+  --stamp-dk:var(--rubric-dk);
+  --display:var(--cap);
+}

@@ -1,0 +1,248 @@
+id: tiefling
+page: CC3 p14
+name: Tiefling (Carcass Crawler)
+source: carcass_crawler_3
+prime_requisites:
+- CHA
+- DEX
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - CHA: 13
+  - DEX: 13
+- bonus_pct: 10
+  any_of:
+  - CHA: 16
+    DEX: 16
+ability_requirements:
+  INT: 9
+max_level: 10
+hit_die: 1d6
+name_level: 9
+hp_after_name_level: 2
+weapons_allowed: all
+armor_allowed:
+- leather
+- chainmail
+shields_allowed: true
+race_locked: tiefling
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 14
+  2:
+    xp_required: 2500
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 14
+  3:
+    xp_required: 5000
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 14
+  4:
+    xp_required: 10000
+    thac0: 19
+    saves:
+      death: 11
+      wands: 12
+      paralysis: 12
+      breath: 15
+      spells: 14
+  5:
+    xp_required: 20000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 12
+  6:
+    xp_required: 30000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 12
+  7:
+    xp_required: 60000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 12
+  8:
+    xp_required: 120000
+    thac0: 17
+    saves:
+      death: 9
+      wands: 10
+      paralysis: 10
+      breath: 13
+      spells: 12
+  9:
+    xp_required: 240000
+    thac0: 14
+    saves:
+      death: 7
+      wands: 8
+      paralysis: 8
+      breath: 11
+      spells: 10
+  10:
+    xp_required: 360000
+    thac0: 14
+    saves:
+      death: 7
+      wands: 8
+      paralysis: 8
+      breath: 11
+      spells: 10
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Carcass Crawler Issue 3, p. 14.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Carcass Crawler Issue 3, p. 14.
+  gained_at_level: 1
+- id: holy_water_vulnerability
+  name: Holy Water Vulnerability
+  text: See Carcass Crawler Issue 3, p. 14.
+  gained_at_level: 1
+- id: infravision
+  name: Infravision
+  text: See Carcass Crawler Issue 3, p. 14.
+  gained_at_level: 1
+  mechanical:
+    infravision_feet: 60
+- id: tiefling_skills
+  name: Tiefling Skills
+  text: See Carcass Crawler Issue 3, p. 14.
+  gained_at_level: 1
+- id: after_reaching_9th_level
+  name: After Reaching 9th Level
+  text: See Carcass Crawler Issue 3, p. 14.
+  gained_at_level: 9
+  stronghold: {}
+feature_choices:
+- id: fiendish_gifts
+  name: Fiendish Gifts
+  text: See Carcass Crawler Issue 3, p. 14.
+  pick: 2
+  roll_dice: d10
+  options:
+  - id: darkness
+    name: Darkness
+    text: See Carcass Crawler Issue 3, p. 14.
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_light
+  - id: detect_invisible
+    name: Detect Invisible
+    text: See Carcass Crawler Issue 3, p. 14.
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_detect_invisible
+  - id: detect_magic
+    name: Detect Magic
+    text: See Carcass Crawler Issue 3, p. 14.
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_detect_magic
+  - id: magic_missile
+    name: Magic Missile
+    text: See Carcass Crawler Issue 3, p. 14.
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_magic_missile
+  - id: mirror_image
+    name: Mirror Image
+    text: See Carcass Crawler Issue 3, p. 14.
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_mirror_image
+  - id: ventriloquism
+    name: Ventriloquism
+    text: See Carcass Crawler Issue 3, p. 14.
+    daily_uses:
+      per_day: 1
+    spell_id: magic_user_ventriloquism
+  - id: cold_resistance
+    name: Cold Resistance
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: fire_resistance
+    name: Fire Resistance
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: save_paralysis
+    name: Resist Paralysis
+    text: See Carcass Crawler Issue 3, p. 14.
+    granted_modifiers:
+    - target: save:paralysis
+      op: add
+      value: 2
+  - id: save_poison
+    name: Resist Poison
+    text: See Carcass Crawler Issue 3, p. 14.
+    granted_modifiers:
+    - target: save:death
+      op: add
+      value: 2
+      condition: poison
+- id: fiendish_appearance
+  name: Fiendish Appearance
+  text: See Carcass Crawler Issue 3, p. 14.
+  pick: 2
+  roll_dice: d10
+  cosmetic: true
+  options:
+  - id: digits
+    name: Unusual Digits
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: dark_eyes
+    name: Dark Eyes
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: fangs
+    name: Fangs
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: furred
+    name: Furred or Feathered
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: forked_tongue
+    name: Forked Tongue
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: hooves
+    name: Hooves
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: tail
+    name: Tail
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: scaly_skin
+    name: Scaly Skin
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: tinted_skin
+    name: Tinted Skin
+    text: See Carcass Crawler Issue 3, p. 14.
+  - id: horns
+    name: Horns
+    text: See Carcass Crawler Issue 3, p. 14.

@@ -1,0 +1,189 @@
+id: half_orc
+name: Half-Orc
+page: PB p84
+source: ose_core
+prime_requisites:
+- DEX
+- STR
+xp_bonus_tiers:
+- bonus_pct: 5
+  any_of:
+  - DEX: 13
+    STR: 13
+- bonus_pct: 10
+  any_of:
+  - DEX: 16
+    STR: 16
+max_level: 8
+hit_die: 1d6
+advanced_hit_die: 1d8
+name_level: 8
+hp_after_name_level: 1
+weapons_allowed: all
+armor_allowed:
+- leather
+- chainmail
+shields_allowed: true
+race_locked: half_orc
+progression:
+  1:
+    xp_required: 0
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  2:
+    xp_required: 1800
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  3:
+    xp_required: 3600
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  4:
+    xp_required: 7000
+    thac0: 19
+    saves:
+      death: 13
+      wands: 14
+      paralysis: 13
+      breath: 16
+      spells: 15
+  5:
+    xp_required: 14000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  6:
+    xp_required: 28000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  7:
+    xp_required: 60000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+  8:
+    xp_required: 120000
+    thac0: 17
+    saves:
+      death: 12
+      wands: 13
+      paralysis: 11
+      breath: 14
+      spells: 13
+skill_table:
+  name: Half-Orc Skills
+  feature: thieving_skills
+  skills:
+  - id: hide_in_shadows
+    name: Hide in shadows
+    short: HS
+    roll: percent
+  - id: move_silently
+    name: Move silently
+    short: MS
+    roll: percent
+  - id: pick_pockets
+    name: Pick pockets
+    short: PP
+    roll: percent
+  levels:
+    1:
+      hide_in_shadows: 10
+      move_silently: 20
+      pick_pockets: 20
+    2:
+      hide_in_shadows: 15
+      move_silently: 25
+      pick_pockets: 25
+    3:
+      hide_in_shadows: 20
+      move_silently: 30
+      pick_pockets: 30
+    4:
+      hide_in_shadows: 25
+      move_silently: 35
+      pick_pockets: 35
+    5:
+      hide_in_shadows: 30
+      move_silently: 40
+      pick_pockets: 40
+    6:
+      hide_in_shadows: 36
+      move_silently: 45
+      pick_pockets: 45
+    7:
+      hide_in_shadows: 45
+      move_silently: 55
+      pick_pockets: 55
+    8:
+      hide_in_shadows: 55
+      move_silently: 65
+      pick_pockets: 65
+features:
+- id: prime_requisites
+  name: Prime requisites
+  text: See Old-School Essentials Player's Book (2026 edition), p. 84.
+  gained_at_level: 1
+- id: back_stab
+  name: Back-stab
+  text: See Old-School Essentials Player's Book (2026 edition), p. 84.
+  rule_text:
+    increasing_backstab_damage: See Old-School Essentials Player's Book (2026 edition), p. 84.
+  gained_at_level: 1
+- id: combat
+  name: Combat
+  text: See Old-School Essentials Player's Book (2026 edition), p. 84.
+  gained_at_level: 1
+- id: infravision
+  name: Infravision
+  text: See Old-School Essentials Player's Book (2026 edition), p. 84.
+  gained_at_level: 1
+- id: retainers
+  name: Retainers
+  text: See Old-School Essentials Player's Book (2026 edition), p. 84.
+  mechanical:
+    retainer_loyalty_modifier:
+      value: -1
+      except_same_race: true
+  gained_at_level: 1
+- id: thieving_skills
+  name: Thieving Skills
+  text: See Old-School Essentials Player's Book (2026 edition), p. 84.
+  gained_at_level: 1
+- id: after_reaching_8th_level
+  name: After Reaching 8th Level
+  text: See Old-School Essentials Player's Book (2026 edition), p. 84.
+  gained_at_level: 8
+  stronghold: {}
+- id: rolling_skill_checks
+  name: Rolling Skill Checks
+  text: See Old-School Essentials Player's Book (2026 edition), p. 84.
+  gained_at_level: 1

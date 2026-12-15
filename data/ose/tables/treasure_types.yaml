@@ -1,0 +1,451 @@
+source: ose_core
+page: RB p154
+gems: ose_gem_value
+jewellery: 3d6x100
+types:
+- letter: A
+  lair: true
+  average_gp: 18000
+  page: RB p154
+  rows:
+  - what: cp
+    chance: 25
+    amount: 1d6x1000
+  - what: sp
+    chance: 30
+    amount: 1d6x1000
+  - what: ep
+    chance: 20
+    amount: 1d4x1000
+  - what: gp
+    chance: 35
+    amount: 2d6x1000
+  - what: pp
+    chance: 25
+    amount: 1d2x1000
+  - what: gems
+    chance: 50
+    amount: 6d6
+  - what: jewellery
+    chance: 50
+    amount: 6d6
+  - what: magic
+    chance: 30
+    text: 3 magic items
+    rolls:
+    - table: ose_magic_item_type
+      count: 3
+  individual: false
+- letter: B
+  lair: true
+  average_gp: 2000
+  page: RB p154
+  rows:
+  - what: cp
+    chance: 50
+    amount: 1d8x1000
+  - what: sp
+    chance: 25
+    amount: 1d6x1000
+  - what: ep
+    chance: 25
+    amount: 1d4x1000
+  - what: gp
+    chance: 25
+    amount: 1d3x1000
+  - what: gems
+    chance: 25
+    amount: 1d6
+  - what: jewellery
+    chance: 25
+    amount: 1d6
+  - what: magic
+    chance: 10
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 154.
+    rolls:
+    - table: ose_magic_sword_armour_weapon
+      count: 1
+  individual: false
+- letter: C
+  lair: true
+  average_gp: 1000
+  page: RB p154
+  rows:
+  - what: cp
+    chance: 20
+    amount: 1d12x1000
+  - what: sp
+    chance: 30
+    amount: 1d4x1000
+  - what: ep
+    chance: 10
+    amount: 1d4x1000
+  - what: gems
+    chance: 25
+    amount: 1d4
+  - what: jewellery
+    chance: 25
+    amount: 1d4
+  - what: magic
+    chance: 10
+    text: 2 magic items
+    rolls:
+    - table: ose_magic_item_type
+      count: 2
+  individual: false
+- letter: D
+  lair: true
+  average_gp: 3900
+  page: RB p154
+  rows:
+  - what: cp
+    chance: 10
+    amount: 1d8x1000
+  - what: sp
+    chance: 15
+    amount: 1d12x1000
+  - what: gp
+    chance: 60
+    amount: 1d6x1000
+  - what: gems
+    chance: 30
+    amount: 1d8
+  - what: jewellery
+    chance: 30
+    amount: 1d8
+  - what: magic
+    chance: 15
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 154.
+    rolls:
+    - table: ose_magic_item_type
+      count: 2
+    - table: ose_magic_potion
+      count: 1
+  individual: false
+- letter: E
+  lair: true
+  average_gp: 2300
+  page: RB p154
+  rows:
+  - what: cp
+    chance: 5
+    amount: 1d10x1000
+  - what: sp
+    chance: 30
+    amount: 1d12x1000
+  - what: ep
+    chance: 25
+    amount: 1d4x1000
+  - what: gp
+    chance: 25
+    amount: 1d8x1000
+  - what: gems
+    chance: 10
+    amount: 1d10
+  - what: jewellery
+    chance: 10
+    amount: 1d10
+  - what: magic
+    chance: 25
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 154.
+    rolls:
+    - table: ose_magic_item_type
+      count: 3
+    - table: ose_magic_scroll
+      count: 1
+  individual: false
+- letter: F
+  lair: true
+  average_gp: 7700
+  page: RB p154
+  rows:
+  - what: sp
+    chance: 10
+    amount: 2d10x1000
+  - what: ep
+    chance: 20
+    amount: 1d8x1000
+  - what: gp
+    chance: 45
+    amount: 1d12x1000
+  - what: pp
+    chance: 30
+    amount: 1d3x1000
+  - what: gems
+    chance: 20
+    amount: 2d12
+  - what: jewellery
+    chance: 10
+    amount: 1d12
+  - what: magic
+    chance: 30
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 154.
+    rolls:
+    - table: ose_magic_item_type_no_weapons
+      count: 3
+    - table: ose_magic_potion
+      count: 1
+    - table: ose_magic_scroll
+      count: 1
+  individual: false
+- letter: G
+  lair: true
+  average_gp: 23000
+  page: RB p155
+  rows:
+  - what: gp
+    chance: 50
+    amount: 1d4x10000
+  - what: pp
+    chance: 50
+    amount: 1d6x1000
+  - what: gems
+    chance: 25
+    amount: 3d6
+  - what: jewellery
+    chance: 25
+    amount: 1d10
+  - what: magic
+    chance: 35
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 155.
+    rolls:
+    - table: ose_magic_item_type
+      count: 4
+    - table: ose_magic_scroll
+      count: 1
+  individual: false
+- letter: H
+  lair: true
+  average_gp: 60000
+  page: RB p155
+  rows:
+  - what: cp
+    chance: 25
+    amount: 3d8x1000
+  - what: sp
+    chance: 50
+    amount: 1d100x1000
+  - what: ep
+    chance: 50
+    amount: 1d4x10000
+  - what: gp
+    chance: 50
+    amount: 1d6x10000
+  - what: pp
+    chance: 25
+    amount: 5d4x1000
+  - what: gems
+    chance: 50
+    amount: 1d100
+  - what: jewellery
+    chance: 50
+    amount: 1d4x10
+  - what: magic
+    chance: 15
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 155.
+    rolls:
+    - table: ose_magic_item_type
+      count: 4
+    - table: ose_magic_potion
+      count: 1
+    - table: ose_magic_scroll
+      count: 1
+  individual: false
+- letter: I
+  lair: true
+  average_gp: 11000
+  page: RB p155
+  rows:
+  - what: pp
+    chance: 30
+    amount: 1d8x1000
+  - what: gems
+    chance: 50
+    amount: 2d6
+  - what: jewellery
+    chance: 50
+    amount: 2d6
+  - what: magic
+    chance: 15
+    text: 1 magic item
+    rolls:
+    - table: ose_magic_item_type
+      count: 1
+  individual: false
+- letter: J
+  lair: true
+  average_gp: 25
+  page: RB p155
+  rows:
+  - what: cp
+    chance: 25
+    amount: 1d4x1000
+  - what: sp
+    chance: 10
+    amount: 1d3x1000
+  individual: false
+- letter: K
+  lair: true
+  average_gp: 180
+  page: RB p155
+  rows:
+  - what: sp
+    chance: 30
+    amount: 1d6x1000
+  - what: ep
+    chance: 10
+    amount: 1d2x1000
+  individual: false
+- letter: L
+  lair: true
+  average_gp: 240
+  page: RB p155
+  rows:
+  - what: gems
+    chance: 50
+    amount: 1d4
+  individual: false
+- letter: M
+  lair: true
+  average_gp: 50000
+  page: RB p155
+  rows:
+  - what: gp
+    chance: 40
+    amount: 2d4x1000
+  - what: pp
+    chance: 50
+    amount: 5d6x1000
+  - what: gems
+    chance: 55
+    amount: 5d4
+  - what: jewellery
+    chance: 45
+    amount: 2d6
+  individual: false
+- letter: N
+  lair: true
+  average_gp: 0
+  page: RB p155
+  rows:
+  - what: magic
+    chance: 40
+    text: 2d4 potions
+    rolls:
+    - table: ose_magic_potion
+      count: 2d4
+  individual: false
+- letter: O
+  lair: true
+  average_gp: 0
+  page: RB p155
+  rows:
+  - what: magic
+    chance: 50
+    text: 1d4 scrolls
+    rolls:
+    - table: ose_magic_scroll
+      count: 1d4
+  individual: false
+- letter: P
+  lair: false
+  average_gp: 0.1
+  page: RB p155
+  rows:
+  - what: cp
+    chance: 100
+    amount: 3d8
+  individual: true
+- letter: Q
+  lair: false
+  average_gp: 1
+  page: RB p155
+  rows:
+  - what: sp
+    chance: 100
+    amount: 3d6
+  individual: true
+- letter: R
+  lair: false
+  average_gp: 3
+  page: RB p155
+  rows:
+  - what: ep
+    chance: 100
+    amount: 2d6
+  individual: true
+- letter: S
+  lair: false
+  average_gp: 5
+  page: RB p155
+  rows:
+  - what: gp
+    chance: 100
+    amount: 2d4
+  individual: true
+- letter: T
+  lair: false
+  average_gp: 17
+  page: RB p155
+  rows:
+  - what: pp
+    chance: 100
+    amount: 1d6
+  individual: true
+- letter: U
+  lair: false
+  average_gp: 160
+  page: RB p155
+  rows:
+  - what: cp
+    chance: 10
+    amount: 1d100
+  - what: sp
+    chance: 10
+    amount: 1d100
+  - what: gp
+    chance: 5
+    amount: 1d100
+  - what: gems
+    chance: 5
+    amount: 1d4
+  - what: jewellery
+    chance: 5
+    amount: 1d4
+  - what: magic
+    chance: 2
+    text: 1 magic item
+    rolls:
+    - table: ose_magic_item_type
+      count: 1
+  individual: false
+- letter: V
+  lair: false
+  average_gp: 330
+  page: RB p155
+  rows:
+  - what: sp
+    chance: 10
+    amount: 1d100
+  - what: ep
+    chance: 5
+    amount: 1d100
+  - what: gp
+    chance: 10
+    amount: 1d100
+  - what: pp
+    chance: 5
+    amount: 1d100
+  - what: gems
+    chance: 10
+    amount: 1d4
+  - what: jewellery
+    chance: 10
+    amount: 1d4
+  - what: magic
+    chance: 5
+    text: 1 magic item
+    rolls:
+    - table: ose_magic_item_type
+      count: 1
+  individual: false

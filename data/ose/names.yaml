@@ -1,0 +1,369 @@
+default:
+  start:
+  - Al
+  - Bran
+  - Cor
+  - Ed
+  - Gar
+  - Hal
+  - Ive
+  - Jas
+  - Ker
+  - Lor
+  - Mar
+  - Ned
+  - Os
+  - Per
+  - Ros
+  - Sim
+  - Tor
+  - Wal
+  - Ad
+  - Bet
+  - Cat
+  - El
+  - Gwen
+  - Mae
+  - Nel
+  - Rhi
+  - Syl
+  - Tam
+  end:
+  - an
+  - ard
+  - en
+  - ric
+  - win
+  - mond
+  - ot
+  - ey
+  - as
+  - ian
+  - ella
+  - a
+  - wyn
+  - ine
+  - ys
+  - ette
+  family_start:
+  - Ash
+  - Black
+  - Brook
+  - Cole
+  - Fair
+  - Green
+  - Hart
+  - Hill
+  - Mill
+  - Oak
+  - Red
+  - Stone
+  - Thorn
+  - West
+  - White
+  - Wood
+  family_end:
+  - ford
+  - wood
+  - well
+  - by
+  - ton
+  - field
+  - gate
+  - ham
+  - ley
+  - more
+  - wick
+  - worth
+human:
+  like: default
+dwarf:
+  start:
+  - Bal
+  - Bor
+  - Dur
+  - Dwal
+  - Gim
+  - Grun
+  - Kaz
+  - Mor
+  - Nor
+  - Thal
+  - Thor
+  - Brun
+  - Dag
+  - Hild
+  - Ing
+  - Ket
+  end:
+  - in
+  - ar
+  - ek
+  - im
+  - ur
+  - rik
+  - gar
+  - li
+  - a
+  - dis
+  - ra
+  - nir
+  family_start:
+  - Iron
+  - Stone
+  - Deep
+  - Gold
+  - Hammer
+  - Anvil
+  - Copper
+  - Granite
+  - Coal
+  - Flint
+  family_end:
+  - beard
+  - fist
+  - delve
+  - brow
+  - hand
+  - forge
+  - vein
+  - helm
+  - shield
+duergar:
+  like: dwarf
+svirfneblin:
+  like: gnome
+elf:
+  start:
+  - Ael
+  - Cael
+  - Ela
+  - Fae
+  - Gal
+  - Ith
+  - Lae
+  - Lir
+  - Mel
+  - Nai
+  - Rae
+  - Sil
+  - Tha
+  - Var
+  - Ili
+  - Ser
+  end:
+  - andor
+  - ion
+  - iel
+  - ith
+  - wen
+  - wyn
+  - ara
+  - aris
+  - enor
+  - eth
+  - ia
+  - orn
+  - ael
+  - indë
+  family_start:
+  - Moon
+  - Star
+  - Silver
+  - Leaf
+  - Dawn
+  - Mist
+  - Wind
+  - Night
+  - Bright
+  - Willow
+  family_end:
+  - whisper
+  - song
+  - bough
+  - shade
+  - glade
+  - river
+  - brook
+  - petal
+  - wing
+wood_elf:
+  like: elf
+drow:
+  like: elf
+half_elf:
+  like: elf
+halfling:
+  start:
+  - Bil
+  - Bun
+  - Cob
+  - Dod
+  - Fos
+  - Ham
+  - Lot
+  - Mer
+  - Nib
+  - Pip
+  - Rob
+  - Tob
+  - Dai
+  - Lil
+  - Mol
+  - Pan
+  end:
+  - bo
+  - ry
+  - ble
+  - do
+  - kin
+  - lo
+  - by
+  - sy
+  - wise
+  - y
+  - ie
+  - ly
+  family_start:
+  - Bram
+  - Good
+  - Honey
+  - Under
+  - Tea
+  - Burr
+  - Green
+  - Tall
+  - Hill
+  - Fair
+  family_end:
+  - bottom
+  - barrel
+  - hill
+  - foot
+  - bank
+  - burrow
+  - kettle
+  - leaf
+  - meadow
+gnome:
+  start:
+  - Bim
+  - Dim
+  - Fen
+  - Gim
+  - Jeb
+  - Nim
+  - Orr
+  - Pock
+  - Quil
+  - Tink
+  - Wiz
+  - Zook
+  - Bree
+  - Ella
+  - Nyx
+  - Pell
+  end:
+  - ble
+  - wick
+  - nock
+  - bin
+  - fizz
+  - kin
+  - pip
+  - ra
+  - sy
+  - wen
+  - le
+  - o
+  family_start:
+  - Cog
+  - Gem
+  - Glitter
+  - Spark
+  - Tinker
+  - Whistle
+  - Copper
+  - Puzzle
+  - Button
+  - Bright
+  family_end:
+  - spinner
+  - gear
+  - nose
+  - pocket
+  - cap
+  - bell
+  - wit
+  - dust
+  - button
+half_orc:
+  start:
+  - Gor
+  - Kra
+  - Mog
+  - Ruk
+  - Shag
+  - Thok
+  - Urz
+  - Vak
+  - Grul
+  - Dur
+  - Bra
+  - Zog
+  - Ush
+  - Kesh
+  end:
+  - ash
+  - nak
+  - dul
+  - gar
+  - uk
+  - ra
+  - ok
+  - eth
+  - ma
+  - gul
+  - ka
+goblin:
+  start:
+  - Snik
+  - Grib
+  - Nag
+  - Skab
+  - Rit
+  - Zit
+  - Gob
+  - Mik
+  - Krek
+  - Pug
+  end:
+  - ik
+  - nob
+  - sy
+  - gut
+  - le
+  - wart
+  - ak
+  - it
+ratling:
+  start:
+  - Skri
+  - Nib
+  - Whis
+  - Tik
+  - Squee
+  - Rus
+  - Fen
+  - Pip
+  - Scur
+  - Mot
+  end:
+  - ek
+  - ka
+  - ble
+  - ker
+  - it
+  - sy
+  - tle
+  - rik

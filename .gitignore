@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editable installs
+*.pth
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Project-specific: saved characters and in-progress drafts are user data
+# (anchored to root so they don't shadow the aose/characters/ package)
+/characters/
+/drafts/
+/settings.json
+
+# Claude Code local settings (shared: launch.json preview configs and project skills)
+.claude/*
+!.claude/launch.json
+!.claude/skills/
+
+# Content-import pipeline scratch: copyrighted source PDFs, page renders and
+# phase-1 markdown. Only the manifest, prompts, cribs and data/ are committed.
+import/pdfs/
+import/.tmp/
+import/markdown/
+
+# hosted-auth (never commit invitee data / per-user data / service-account keys)
+whitelist.txt
+users/
+*service-account*.json
+
+# Deployment secrets and live state
+.env
+/deploy/data/
+/aose.sqlite3*
+/.test-runs/
+/.devstate/
+/.pytest-hosted-*/
+
+# Svelte front end: dependencies and build output (npm --prefix frontend run build)
+frontend/node_modules/
+frontend/dist-ssr/
+/aose/web/static/app/
+
+# Import pipeline scratch renders and extracts
+import/.tmp/
+
+# Source PNGs for the portrait library (tools/portraits.py builds data/<game>/portraits/)
+/import/portraits/

@@ -1,0 +1,1667 @@
+- id: ose_magic_item_type
+  name: Magic Item Type
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p158
+  die: 1d100
+  entries:
+  - roll: 1-10
+    text: Armour or shield
+    table: ose_magic_armour
+  - roll: 11-15
+    text: Miscellaneous item
+    table: ose_misc_magic_table
+  - roll: 16-35
+    text: Potion
+    table: ose_magic_potion
+  - roll: 36-40
+    text: Ring
+    table: ose_magic_ring
+  - roll: 41-45
+    text: Rod, staff, or wand
+    table: ose_magic_rod_staff_wand
+  - roll: 46-75
+    text: Scroll or map
+    table: ose_magic_scroll
+  - roll: 76-95
+    text: Sword
+    table: ose_magic_sword
+  - roll: 96-100
+    text: Weapon
+    table: ose_magic_weapon
+- id: ose_magic_item_type_no_weapons
+  name: Magic Item Type (not weapons)
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p158
+  die: 1d75
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 158.
+  entries:
+  - roll: 1-10
+    text: Armour or shield
+    table: ose_magic_armour
+  - roll: 11-15
+    text: Miscellaneous item
+    table: ose_misc_magic_table
+  - roll: 16-35
+    text: Potion
+    table: ose_magic_potion
+  - roll: 36-40
+    text: Ring
+    table: ose_magic_ring
+  - roll: 41-45
+    text: Rod, staff, or wand
+    table: ose_magic_rod_staff_wand
+  - roll: 46-75
+    text: Scroll or map
+    table: ose_magic_scroll
+- id: ose_magic_sword_armour_weapon
+  name: Magic Sword, Armour or Weapon
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p158
+  die: 1d35
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 158.
+  entries:
+  - roll: 1-10
+    text: Armour or shield
+    table: ose_magic_armour
+  - roll: 11-30
+    text: Sword
+    table: ose_magic_sword
+  - roll: 31-35
+    text: Weapon
+    table: ose_magic_weapon
+- id: ose_magic_armour
+  name: Magic Armour and Shields
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p160
+  die: 1d100
+  entries:
+  - roll: 1-15
+    text: Armour +1
+  - roll: 16-25
+    text: Armour +1, Shield +1
+  - roll: 26-27
+    text: Armour +1, Shield +2
+  - roll: 28
+    text: Armour +1, Shield +3
+  - roll: 29-33
+    text: Armour +2
+  - roll: 34-36
+    text: Armour +2, Shield +1
+  - roll: 37-41
+    text: Armour +2, Shield +2
+  - roll: 42
+    text: Armour +2, Shield +3
+  - roll: 43-45
+    text: Armour +3
+  - roll: 46
+    text: Armour +3, Shield +1
+  - roll: 47
+    text: Armour +3, Shield +2
+  - roll: 48
+    text: Armour +3, Shield +3
+  - roll: 49-51
+    text: Cursed Armour –1
+  - roll: 52-53
+    text: Cursed Armour –2
+  - roll: 54
+    text: Cursed Armour –2, Shield +1
+  - roll: 55-56
+    text: Cursed Armour, AC 9 [10]
+  - roll: 57-62
+    text: Cursed Shield –2
+  - roll: 63-65
+    text: Cursed Shield, AC 9 [10]
+  - roll: 66-85
+    text: Shield +1
+  - roll: 86-95
+    text: Shield +2
+  - roll: 96-100
+    text: Shield +3
+- id: ose_magic_armour_type
+  name: Magic Armour Type
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p160
+  die: 1d8
+  entries:
+  - roll: 1-2
+    text: Leather
+  - roll: 3-6
+    text: Chain mail
+  - roll: 7-8
+    text: Plate mail
+- id: ose_magic_armour_size
+  name: Magic Armour Size (Optional Rule)
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p160
+  die: 1d20
+  entries:
+  - roll: 1-13
+    text: Human (including half-elves and half-orcs)
+  - roll: 14-17
+    text: Elf (including drow)
+  - roll: 18-19
+    text: Dwarf (including duergars)
+  - roll: 20
+    text: Halfling or gnome (including svirfneblins)
+- id: ose_misc_magic_table
+  name: 'Miscellaneous Magic Items: Table'
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p162
+  die: 1d4
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 162.
+  entries:
+  - roll: 1
+    text: Miscellaneous Magic Items I
+    table: ose_misc_magic_i
+  - roll: 2
+    text: Miscellaneous Magic Items II
+    table: ose_misc_magic_ii
+  - roll: 3
+    text: Miscellaneous Magic Items III
+    table: ose_misc_magic_iii
+  - roll: 4
+    text: Miscellaneous Magic Items IV
+    table: ose_misc_magic_iv
+- id: ose_misc_magic_i
+  name: Miscellaneous Magic Items I
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p162
+  die: 1d100
+  entries:
+  - roll: 1-2
+    text: Alchemist's Beaker
+  - roll: 3
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 162.
+  - roll: 4-6
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 162.
+  - roll: 7-8
+    text: Apparatus of the Crab
+  - roll: 9-11
+    text: Arrow of Location
+  - roll: 12
+    text: Bag of Devouring
+  - roll: 13-17
+    text: Bag of Holding
+  - roll: 18
+    text: Bag of Transformation
+  - roll: 19
+    text: Book of Foul Corruption
+  - roll: 20
+    text: Book of Sorcerous Prowess
+  - roll: 21
+    text: Book of Sublime Holiness
+  - roll: 22-26
+    text: Boots of Levitation
+  - roll: 27
+    text: Boots of Revelry
+  - roll: 28-31
+    text: Boots of Speed
+  - roll: 32-35
+    text: Boots of Travelling and Leaping
+  - roll: 36-50
+    text: Bracers of Armour
+  - roll: 51-52
+    text: Bracers of Vulnerability
+  - roll: 53-59
+    text: Brooch of Shielding
+  - roll: 60-64
+    text: Broom of Flying
+  - roll: 65-70
+    text: Candle of Invocation
+  - roll: 71-72
+    text: Chime of Opening
+  - roll: 73
+    text: Chime of Ravening
+  - roll: 74-85
+    text: Cloak of Defence
+  - roll: 86-95
+    text: Cloak of Flight
+  - roll: 96-97
+    text: Cloak of Poison
+  - roll: 98-100
+    text: Cloak of the Manta Ray
+- id: ose_misc_magic_ii
+  name: Miscellaneous Magic Items II
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p162
+  die: 1d100
+  entries:
+  - roll: 1-5
+    text: Crystal Ball
+  - roll: 6-7
+    text: Crystal Ball with Clairaudience
+  - roll: 8
+    text: Crystal Ball with ESP
+  - roll: 9
+    text: Crystal Ball of Malign Influence
+  - roll: 10-11
+    text: Cube of Force
+  - roll: 12-13
+    text: Cube of Resistance to Cold
+  - roll: 14-16
+    text: Decanter of Endless Water
+  - roll: 17-20
+    text: Deck of Many Things
+  - roll: 21-24
+    text: Displacer Cloak
+  - roll: 25-26
+    text: Drums of Panic
+  - roll: 27
+    text: Drums of Thunder
+  - roll: 28-33
+    text: Dust of Appearance
+  - roll: 34-39
+    text: Dust of Disappearance
+  - roll: 40
+    text: Dust of Sneezing and Choking
+  - roll: 41
+    text: Efreeti Bottle
+  - roll: 42-43
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 162.
+  - roll: 44-45
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 162.
+  - roll: 46-47
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 162.
+  - roll: 48-49
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 162.
+  - roll: 50-59
+    text: Elven Cloak and Boots
+  - roll: 60
+    text: Eyes of Charming
+  - roll: 61-62
+    text: Eyes of Minuscule Sight
+  - roll: 63
+    text: Eyes of Petrification
+  - roll: 64-65
+    text: Eyes of the Eagle
+  - roll: 66-80
+    text: Feather Token
+    table: ose_feather_token_type
+  - roll: 81-95
+    text: Figurine of Wondrous Power
+    table: ose_figurine_type
+  - roll: 96-97
+    text: Flying Carpet
+  - roll: 98
+    text: Folding Boat
+  - roll: 99-100
+    text: Gauntlets of Ogre Power
+- id: ose_misc_magic_iii
+  name: Miscellaneous Magic Items III
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p163
+  die: 1d100
+  entries:
+  - roll: 1
+    text: Gem of Brightness
+  - roll: 2
+    text: Gem of Monster Attraction
+  - roll: 3
+    text: Gem of Pristine Faceting
+  - roll: 4
+    text: Gem of Seeing
+  - roll: 5
+    text: Girdle of Giant Strength
+  - roll: 6-7
+    text: Gloves of Dexterity
+  - roll: 8-10
+    text: Gloves of Swimming & Climbing
+  - roll: 11-12
+    text: Helm of Alignment Changing
+  - roll: 13-17
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 163.
+  - roll: 18-19
+    text: Helm of Telepathy
+  - roll: 20
+    text: Helm of Teleportation
+  - roll: 21
+    text: Horn of Blasting
+  - roll: 22
+    text: Horn of Cave-Ins
+  - roll: 23-24
+    text: Horn of Frothing
+  - roll: 25-28
+    text: Horn of the Tritons
+  - roll: 29-35
+    text: Horn of Valhalla
+    table: ose_horn_of_valhalla_type
+  - roll: 36-37
+    text: Horseshoes of a Zephyr
+  - roll: 38-40
+    text: Horseshoes of Speed
+  - roll: 41-45
+    text: Incense of Heightened Casting
+  - roll: 46
+    text: Incense of Reckless Casting
+  - roll: 47-48
+    text: Instant Fortress
+  - roll: 49
+    text: Ioun Stones
+    table: ose_ioun_stone_type
+  - roll: 50-51
+    text: Iron Flask
+  - roll: 52-53
+    text: Jug of Endless Liquids
+  - roll: 54
+    text: Libram of Arcane Power
+  - roll: 55-56
+    text: Loadstone
+  - roll: 57-58
+    text: Luckstone
+  - roll: 59
+    text: Lute of Construction
+  - roll: 60-61
+    text: Marvellous Pigments
+  - roll: 62-64
+    text: Medallion of ESP 30′
+  - roll: 65-66
+    text: Medallion of ESP 90′
+  - roll: 67-68
+    text: Medallion of Mental Projection
+  - roll: 69
+    text: Mirror of Life Trapping
+  - roll: 70
+    text: Mirror of Replication
+  - roll: 71
+    text: Mirror of Scrying
+  - roll: 72-74
+    text: Necklace of Adaptation
+  - roll: 75-78
+    text: Necklace of Fireballs
+    table: ose_necklace_of_fireballs_type
+  - roll: 79-80
+    text: Necklace of Strangulation
+  - roll: 81-84
+    text: Net of Aquatic Snaring
+  - roll: 85-87
+    text: Net of Snaring
+  - roll: 88-90
+    text: Oil of Insubstantiality
+  - roll: 91-93
+    text: Oil of Slipperiness
+  - roll: 94-95
+    text: Pearl of Power
+    table: ose_pearl_of_power_level
+  - roll: 96-97
+    text: Pearl of Wisdom
+  - roll: 98-100
+    text: Periapt of Decay
+- id: ose_misc_magic_iv
+  name: Miscellaneous Magic Items IV
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p163
+  die: 1d100
+  entries:
+  - roll: 1-2
+    text: Periapt of Health
+  - roll: 3-9
+    text: Periapt of Proof Against Poison
+    table: ose_periapt_proof_poison_bonus
+  - roll: 10-13
+    text: Periapt of Wound Closure
+  - roll: 14-15
+    text: Phylactery of Betrayal
+  - roll: 16-21
+    text: Phylactery of Devotion
+  - roll: 22-25
+    text: Phylactery of Longevity
+  - roll: 26-33
+    text: Pipes of the Sewers
+  - roll: 34
+    text: Portable Hole
+  - roll: 35-36
+    text: Purse of Plentiful Coin
+  - roll: 37-44
+    text: Restorative Ointment
+  - roll: 45-51
+    text: Robe of Camouflage
+  - roll: 52
+    text: Robe of Eyes
+  - roll: 53
+    text: Robe of Feebleness
+  - roll: 54
+    text: Robe of Scintillating Colours
+  - roll: 55
+    text: Robe of the Archmagi
+  - roll: 56-63
+    text: Robe of Useful Items
+    table: ose_robe_of_useful_items_item
+  - roll: 64-69
+    text: Rope of Climbing
+  - roll: 70-73
+    text: Rope of Entanglement
+  - roll: 74-75
+    text: Rope of Strangulation
+  - roll: 76
+    text: Rug of Suffocation
+  - roll: 77
+    text: Saw of Felling
+  - roll: 78-79
+    text: Scarab of Chaos
+    table: ose_scarab_of_chaos_behaviour
+  - roll: 80
+    text: Scarab of Doom
+  - roll: 81-86
+    text: Scarab of Protection
+  - roll: 87-89
+    text: Scarab of Rage
+  - roll: 90
+    text: Spade of Mighty Digging
+  - roll: 91
+    text: Sphere of Annihilation
+  - roll: 92
+    text: Talisman of the Sphere
+  - roll: 93-94
+    text: Void Tome
+  - roll: 95-97
+    text: Water of Purification
+  - roll: 98-100
+    text: Well of Many Worlds
+- id: ose_magic_potion
+  name: Magic Potions
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p202
+  die: 1d100
+  entries:
+  - roll: 1-3
+    text: Clairaudience
+  - roll: 4-7
+    text: Clairvoyance
+  - roll: 8-10
+    text: Control Animal
+  - roll: 11-13
+    text: Control Dragon
+  - roll: 14-16
+    text: Control Giant
+  - roll: 17-19
+    text: Control Human
+  - roll: 20-22
+    text: Control Plant
+  - roll: 23-25
+    text: Control Undead
+  - roll: 26-32
+    text: Delusion
+  - roll: 33-35
+    text: Diminution
+  - roll: 36-39
+    text: ESP
+  - roll: 40-43
+    text: Fire Resistance
+  - roll: 44-47
+    text: Flying
+  - roll: 48-51
+    text: Gaseous Form
+  - roll: 52-55
+    text: Giant Strength
+  - roll: 56-59
+    text: Growth
+  - roll: 60-63
+    text: Healing
+  - roll: 64-68
+    text: Heroism
+  - roll: 69-72
+    text: Invisibility
+  - roll: 73-76
+    text: Invulnerability
+  - roll: 77-80
+    text: Levitation
+  - roll: 81-84
+    text: Longevity
+  - roll: 85-86
+    text: Poison
+  - roll: 87-89
+    text: Polymorph Self
+  - roll: 90-97
+    text: Speed
+  - roll: 98-100
+    text: Treasure Finding
+- id: ose_magic_ring
+  name: Magic Rings
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p206
+  die: 1d100
+  entries:
+  - roll: 1-5
+    text: Control Animals
+  - roll: 6-10
+    text: Control Humans
+  - roll: 11-16
+    text: Control Plants
+  - roll: 17-26
+    text: Delusion
+  - roll: 27-29
+    text: Djinni Summoning
+  - roll: 30-39
+    text: Fire Resistance
+  - roll: 40-50
+    text: Invisibility
+  - roll: 51-55
+    text: Protection +1, 5′ radius
+  - roll: 56-70
+    text: Protection +1
+  - roll: 71-72
+    text: Regeneration
+  - roll: 73-74
+    text: Spell Storing
+  - roll: 75-80
+    text: Spell Turning
+  - roll: 81-82
+    text: Telekinesis
+  - roll: 83-88
+    text: Water Walking
+  - roll: 89-94
+    text: Weakness
+  - roll: 95-96
+    text: Wishes, 1–2
+  - roll: 97
+    text: Wishes, 1–3
+  - roll: 98
+    text: Wishes, 2–4
+  - roll: 99-100
+    text: X-Ray Vision
+- id: ose_magic_rod_staff_wand
+  name: Magic Rods, Staves, and Wands
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p210
+  die: 1d100
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 210.
+  entries:
+  - roll: 1-2
+    text: Immovable Rod
+  - roll: 3-5
+    text: Rod of Absorption ‡
+  - roll: 6-11
+    text: Rod of Cancellation
+  - roll: 12
+    text: Rod of Captivation
+  - roll: 13-14
+    text: Rod of Lordly Might
+  - roll: 15
+    text: Rod of Parrying
+  - roll: 16
+    text: Rod of Resurrection †
+  - roll: 17
+    text: Rod of Striking
+  - roll: 18
+    text: Staff of Commanding ‡
+  - roll: 19-20
+    text: Staff of Dispelling ‡
+  - roll: 21-26
+    text: Staff of Healing †
+  - roll: 27
+    text: Staff of Power *
+  - roll: 28-30
+    text: Staff of Snakes †
+  - roll: 31-33
+    text: Staff of Striking ‡
+  - roll: 34-36
+    text: Staff of Swarming Insects †
+  - roll: 37-38
+    text: Staff of the Healer †
+  - roll: 39-40
+    text: Staff of Withering †
+  - roll: 41
+    text: Staff of Wizardry *
+  - roll: 42-44
+    text: Staff of the Woodlands †
+  - roll: 45-47
+    text: Wand of Cold *
+  - roll: 48-51
+    text: Wand of Enemy Detection *
+  - roll: 52-54
+    text: Wand of Fear *
+  - roll: 55-57
+    text: Wand of Fire Balls *
+  - roll: 58-61
+    text: Wand of Illusion *
+  - roll: 62-64
+    text: Wand of Lightning Bolts *
+  - roll: 65-69
+    text: Wand of Magic Detection *
+  - roll: 70-74
+    text: Wand of Magic Missiles *
+  - roll: 75-79
+    text: Wand of Metal Detection *
+  - roll: 80-84
+    text: Wand of Negation *
+  - roll: 85-87
+    text: Wand of Paralysation *
+  - roll: 88-90
+    text: Wand of Polymorph *
+  - roll: 91-94
+    text: Wand of Radiance *
+  - roll: 95-97
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 210.
+  - roll: 98
+    text: Wand of Summoning *
+  - roll: 99-100
+    text: Wand of Trap Detection *
+- id: ose_magic_scroll
+  name: Magic Scrolls and Maps
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p220
+  die: 1d100
+  entries:
+  - roll: 1-15
+    text: 1 Spell
+  - roll: 16-25
+    text: 2 Spells
+  - roll: 26-31
+    text: 3 Spells
+  - roll: 32-34
+    text: 5 Spells
+  - roll: 35
+    text: 7 Spells
+  - roll: 36-40
+    text: Cursed Scroll
+  - roll: 41-50
+    text: Protection from Elementals
+  - roll: 51-60
+    text: Protection from Lycanthropes
+  - roll: 61-65
+    text: Protection from Magic
+  - roll: 66-75
+    text: Protection from Undead
+  - roll: 76-78
+    text: 'Treasure Map: I'
+  - roll: 79-80
+    text: 'Treasure Map: II'
+  - roll: 81-82
+    text: 'Treasure Map: III'
+  - roll: 83
+    text: 'Treasure Map: IV'
+  - roll: 84
+    text: 'Treasure Map: V'
+  - roll: 85
+    text: 'Treasure Map: VI'
+  - roll: 86
+    text: 'Treasure Map: VII'
+  - roll: 87-90
+    text: 'Treasure Map: VIII'
+  - roll: 91-95
+    text: 'Treasure Map: IX'
+  - roll: 96
+    text: 'Treasure Map: X'
+  - roll: 97-98
+    text: 'Treasure Map: XI'
+  - roll: 99-100
+    text: 'Treasure Map: XII'
+- id: ose_scroll_spell_level_arcane
+  name: 'Random Scroll Spell Level: Arcane'
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p222
+  die: 1d100
+  entries:
+  - roll: 1-25
+    text: 1st
+  - roll: 26-50
+    text: 2nd
+  - roll: 51-70
+    text: 3rd
+  - roll: 71-85
+    text: 4th
+  - roll: 86-95
+    text: 5th
+  - roll: 96-100
+    text: 6th
+- id: ose_scroll_spell_level_divine
+  name: 'Random Scroll Spell Level: Divine'
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p222
+  die: 1d100
+  entries:
+  - roll: 1-25
+    text: 1st
+  - roll: 26-50
+    text: 2nd
+  - roll: 51-70
+    text: 3rd
+  - roll: 71-85
+    text: 4th
+  - roll: 86-95
+    text: 5th
+  - roll: 96-100
+    text: 5th
+- id: ose_magic_sword
+  name: Magic Swords
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p224
+  die: 1d100
+  entries:
+  - roll: 1-3
+    text: Short Sword +2, Quickness
+  - roll: 4-6
+    text: Sword –1, Berserker (Cursed)
+  - roll: 7-9
+    text: Sword –1, Cursed
+  - roll: 10-12
+    text: Sword –2, Cursed
+  - roll: 13-28
+    text: Sword +1
+  - roll: 29-31
+    text: Sword +1, +2 vs Lycanthropes
+  - roll: 32-34
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+  - roll: 35-37
+    text: Sword +1, +3 vs Dragons
+  - roll: 38-40
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+  - roll: 41-43
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+  - roll: 44-46
+    text: Sword +1, +3 vs Reptiles
+  - roll: 47-49
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 224.
+  - roll: 50-52
+    text: Sword +1, +3 vs Undead
+  - roll: 53-55
+    text: Sword +1, Dragon Slayer
+  - roll: 56
+    text: Sword +1, Energy Drain
+  - roll: 57-59
+    text: Sword +1, Flaming
+  - roll: 60-61
+    text: Sword +1, Frost Brand
+  - roll: 62-64
+    text: Sword +1, Giant Slayer
+  - roll: 65-69
+    text: Sword +1, Light
+  - roll: 70-71
+    text: Sword +1, Locate Objects
+  - roll: 72
+    text: Sword +1, Luck Blade
+  - roll: 73
+    text: Sword +1, Sharpness
+  - roll: 74-78
+    text: Sword +1, Sun Blade
+  - roll: 79
+    text: Sword +1, Wishes
+  - roll: 80
+    text: Sword +1, Wounding
+  - roll: 81-85
+    text: Sword +2
+  - roll: 86-87
+    text: Sword +2, Charm Person
+  - roll: 88
+    text: Sword +2, Dancing
+  - roll: 89
+    text: Sword +2, Nine Lives Stealer
+  - roll: 90-94
+    text: Sword +2, Venger
+  - roll: 95
+    text: Sword +2, Vorpal
+  - roll: 96-98
+    text: Sword +3
+  - roll: 99
+    text: Sword +3, Defender
+  - roll: 100
+    text: Sword +3, Holy Avenger
+- id: ose_magic_sword_type
+  name: Magic Sword Type
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p224
+  die: 1d6
+  entries:
+  - roll: 1-2
+    text: Short sword
+  - roll: 3-5
+    text: Normal sword
+  - roll: 6
+    text: Two-handed sword
+- id: ose_magic_weapon
+  name: Magic Weapons
+  kind: treasure
+  group: Magic items
+  source: ose_core
+  page: RB p236
+  die: 1d100
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+  entries:
+  - roll: 1
+    text: Arrow +1, Slaying
+  - roll: 2-10
+    text: Arrows +1 (2d6 arrows)
+  - roll: 11-12
+    text: Arrows +1 (3d10 arrows)
+  - roll: 13-15
+    text: Arrows +2 (1d6 arrows)
+  - roll: 16-19
+    text: Axe +1 *
+  - roll: 20-21
+    text: Axe +2 *
+  - roll: 22-24
+    text: Bow +1 **
+  - roll: 25
+    text: Crossbow +1, Distance
+  - roll: 26
+    text: Crossbow +1, Speed
+  - roll: 27
+    text: Crossbow +2, Accuracy
+  - roll: 28-29
+    text: Crossbow Bolts +1 (2d6 bolts)
+  - roll: 30-31
+    text: Crossbow Bolts +1 (3d10 bolts)
+  - roll: 32-36
+    text: Crossbow Bolts +2 (1d6 bolts)
+  - roll: 37-39
+    text: Dagger +1
+  - roll: 40
+    text: Dagger +1, Buckle
+  - roll: 41
+    text: Dagger +1, Throwing
+  - roll: 42
+    text: Dagger +1, Venomous
+  - roll: 43-45
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+  - roll: 46
+    text: Dagger +2, Biter
+  - roll: 47-49
+    text: Javelin of Lightning (1d4+1 javelins)
+  - roll: 50-53
+    text: Javelin of Seeking (2d4 javelins)
+  - roll: 54
+    text: Lance +1
+  - roll: 55-58
+    text: Mace +1
+  - roll: 59
+    text: Mace +1, Disrupting
+  - roll: 60-62
+    text: Mace +2
+  - roll: 63
+    text: Mace +3
+  - roll: 64
+    text: Pole Arm +1
+  - roll: 65-69
+    text: Sling +1
+  - roll: 70
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 236.
+  - roll: 71-72
+    text: Spear –1, Treacherous (Cursed)
+  - roll: 73-76
+    text: Spear +1
+  - roll: 77-78
+    text: Spear +2
+  - roll: 79
+    text: Spear +3
+  - roll: 80-81
+    text: Staff +1, Growing
+  - roll: 82-83
+    text: Trident –2, Drowning (Cursed)
+  - roll: 84-88
+    text: Trident +1, Fish Command
+  - roll: 89-90
+    text: Trident +1, Surrender
+  - roll: 91-93
+    text: Trident +2, Predator Detection
+  - roll: 94-96
+    text: War Hammer +1
+  - roll: 97-98
+    text: War Hammer +2
+  - roll: 99
+    text: War Hammer +3, Dwarven Thrower
+  - roll: 100
+    text: War Hammer +3, Thunderbolts
+- id: ose_bx_magic_item_type_b
+  name: B/X Magic Item Type (Beginner, 1st-3rd level)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p253
+  die: 1d100
+  entries:
+  - roll: 1-10
+    text: Armour or Shield
+    table: ose_bx_magic_armour_b
+  - roll: 11-15
+    text: Miscellaneous Item
+    table: ose_bx_misc_magic_b
+  - roll: 16-40
+    text: Potion
+    table: ose_bx_magic_potion_b
+  - roll: 41-45
+    text: Ring
+    table: ose_bx_magic_ring_b
+  - roll: 46-50
+    text: Rod / Staff / Wand
+    table: ose_bx_magic_rod_staff_wand_b
+  - roll: 51-70
+    text: Scroll or Map
+    table: ose_bx_magic_scroll_b
+  - roll: 71-90
+    text: Sword
+    table: ose_bx_magic_sword_b
+  - roll: 91-100
+    text: Weapon
+    table: ose_bx_magic_weapon_b
+- id: ose_bx_magic_item_type_x
+  name: B/X Magic Item Type (Expert, 4th level+)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p253
+  die: 1d100
+  entries:
+  - roll: 1-10
+    text: Armour or Shield
+    table: ose_bx_magic_armour_x
+  - roll: 11-15
+    text: Miscellaneous Item
+    table: ose_bx_misc_magic_x
+  - roll: 16-35
+    text: Potion
+    table: ose_bx_magic_potion_x
+  - roll: 36-40
+    text: Ring
+    table: ose_bx_magic_ring_x
+  - roll: 41-45
+    text: Rod / Staff / Wand
+    table: ose_bx_magic_rod_staff_wand_x
+  - roll: 46-75
+    text: Scroll or Map
+    table: ose_bx_magic_scroll_x
+  - roll: 76-95
+    text: Sword
+    table: ose_bx_magic_sword_x
+  - roll: 96-100
+    text: Weapon
+    table: ose_bx_magic_weapon_x
+- id: ose_bx_magic_armour_b
+  name: B/X Magic Armour and Shields (Beginner, 1st-3rd level)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p253
+  die: 1d4
+  entries:
+  - roll: 1
+    text: Armour +1
+  - roll: 2
+    text: Armour +1, Shield +1
+  - roll: 3
+    text: Cursed Armour, AC 9 [10]
+  - roll: 4
+    text: Shield +1
+- id: ose_bx_magic_armour_x
+  name: B/X Magic Armour and Shields (Expert, 4th level+)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p253
+  die: 1d100
+  entries:
+  - roll: 1-15
+    text: Armour +1
+  - roll: 16-25
+    text: Armour +1, Shield +1
+  - roll: 26-27
+    text: Armour +1, Shield +2
+  - roll: 28
+    text: Armour +1, Shield +3
+  - roll: 29-33
+    text: Armour +2
+  - roll: 34-36
+    text: Armour +2, Shield +1
+  - roll: 37-41
+    text: Armour +2, Shield +2
+  - roll: 42
+    text: Armour +2, Shield +3
+  - roll: 43-45
+    text: Armour +3
+  - roll: 46
+    text: Armour +3, Shield +1
+  - roll: 47
+    text: Armour +3, Shield +2
+  - roll: 48
+    text: Armour +3, Shield +3
+  - roll: 49-51
+    text: Cursed Armour –1
+  - roll: 52-53
+    text: Cursed Armour –2
+  - roll: 54
+    text: Cursed Armour –2, Shield +1
+  - roll: 55-56
+    text: Cursed Armour, AC 9 [10]
+  - roll: 57-62
+    text: Cursed Shield –2
+  - roll: 63-65
+    text: Cursed Shield, AC 9 [10]
+  - roll: 66-85
+    text: Shield +1
+  - roll: 86-95
+    text: Shield +2
+  - roll: 96-100
+    text: Shield +3
+- id: ose_bx_misc_magic_b
+  name: B/X Miscellaneous Magic Items (Beginner, 1st-3rd level)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p253
+  die: 1d10
+  entries:
+  - roll: 1
+    text: Bag of Devouring
+  - roll: 2
+    text: Bag of Holding
+  - roll: 3
+    text: Broom of Flying
+  - roll: 4
+    text: Crystal Ball
+  - roll: 5
+    text: Elven Cloak and Boots
+  - roll: 6
+    text: Gauntlets of Ogre Power
+  - roll: 7
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 253.
+  - roll: 8
+    text: Helm of Telepathy
+  - roll: 9
+    text: Medallion of ESP 30′
+  - roll: 10
+    text: Rope of Climbing
+- id: ose_bx_misc_magic_x
+  name: B/X Miscellaneous Magic Items (Expert, 4th level+)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p253
+  die: 1d100
+  entries:
+  - roll: 1-3
+    text: Amulet of Prot. vs Scrying
+  - roll: 4-5
+    text: Bag of Devouring
+  - roll: 6-11
+    text: Bag of Holding
+  - roll: 12-16
+    text: Boots of Levitation
+  - roll: 17-21
+    text: Boots of Speed
+  - roll: 22-26
+    text: Boots of Tr. and Leaping
+  - roll: 27-31
+    text: Broom of Flying
+  - roll: 32-35
+    text: Crystal Ball
+  - roll: 36-37
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 253.
+  - roll: 38
+    text: Crystal Ball with ESP
+  - roll: 39-40
+    text: Displacer Cloak
+  - roll: 41
+    text: Drums of Panic
+  - roll: 42
+    text: Efreeti Bottle
+  - roll: 43
+    text: 'Elemental Device: Air'
+  - roll: 44
+    text: 'Elemental Device: Earth'
+  - roll: 45
+    text: 'Elemental Device: Fire'
+  - roll: 46
+    text: 'Elemental Device: Water'
+  - roll: 47-56
+    text: Elven Cloak and Boots
+  - roll: 57
+    text: Flying Carpet
+  - roll: 58-64
+    text: Gauntlets of Ogre Power
+  - roll: 65-66
+    text: Girdle of Giant Strength
+  - roll: 67-77
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 253.
+  - roll: 78-82
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 253.
+  - roll: 83
+    text: Helm of Telepathy
+  - roll: 84
+    text: Helm of Teleportation
+  - roll: 85
+    text: Horn of Blasting
+  - roll: 86-90
+    text: Medallion of ESP 30′
+  - roll: 91-93
+    text: Medallion of ESP 90′
+  - roll: 94
+    text: Mirror of Life Trapping
+  - roll: 95-97
+    text: Rope of Climbing
+  - roll: 98-100
+    text: Scarab of Protection
+- id: ose_bx_magic_potion_b
+  name: B/X Magic Potions (Beginner, 1st-3rd level)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p254
+  die: 1d8
+  entries:
+  - roll: 1
+    text: Diminution
+  - roll: 2
+    text: ESP
+  - roll: 3
+    text: Gaseous Form
+  - roll: 4
+    text: Growth
+  - roll: 5
+    text: Healing
+  - roll: 6
+    text: Invisibility
+  - roll: 7
+    text: Levitation
+  - roll: 8
+    text: Poison
+- id: ose_bx_magic_potion_x
+  name: B/X Magic Potions (Expert, 4th level+)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p254
+  die: 1d100
+  entries:
+  - roll: 1-3
+    text: Clairaudience
+  - roll: 4-7
+    text: Clairvoyance
+  - roll: 8-10
+    text: Control Animal
+  - roll: 11-13
+    text: Control Dragon
+  - roll: 14-16
+    text: Control Giant
+  - roll: 17-19
+    text: Control Human
+  - roll: 20-22
+    text: Control Plant
+  - roll: 23-25
+    text: Control Undead
+  - roll: 26-32
+    text: Delusion
+  - roll: 33-35
+    text: Diminution
+  - roll: 36-39
+    text: ESP
+  - roll: 40-43
+    text: Fire Resistance
+  - roll: 44-47
+    text: Flying
+  - roll: 48-51
+    text: Gaseous Form
+  - roll: 52-55
+    text: Giant Strength
+  - roll: 56-59
+    text: Growth
+  - roll: 60-63
+    text: Healing
+  - roll: 64-68
+    text: Heroism
+  - roll: 69-72
+    text: Invisibility
+  - roll: 73-76
+    text: Invulnerability
+  - roll: 77-80
+    text: Levitation
+  - roll: 81-84
+    text: Longevity
+  - roll: 85-86
+    text: Poison
+  - roll: 87-89
+    text: Polymorph Self
+  - roll: 90-97
+    text: Speed
+  - roll: 98-100
+    text: Treasure Finding
+- id: ose_bx_magic_ring_b
+  name: B/X Magic Rings (Beginner, 1st-3rd level)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p254
+  die: 1d6
+  entries:
+  - roll: 1
+    text: Control Animals
+  - roll: 2
+    text: Fire Resistance
+  - roll: 3
+    text: Invisibility
+  - roll: 4
+    text: Protection +1
+  - roll: 5
+    text: Water Walking
+  - roll: 6
+    text: Weakness
+- id: ose_bx_magic_ring_x
+  name: B/X Magic Rings (Expert, 4th level+)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p254
+  die: 1d100
+  entries:
+  - roll: 1-5
+    text: Control Animals
+  - roll: 6-10
+    text: Control Humans
+  - roll: 11-16
+    text: Control Plants
+  - roll: 17-26
+    text: Delusion
+  - roll: 27-29
+    text: Djinni Summoning
+  - roll: 30-39
+    text: Fire Resistance
+  - roll: 40-50
+    text: Invisibility
+  - roll: 51-55
+    text: Protect. +1, 5’ radius
+  - roll: 56-70
+    text: Protection +1
+  - roll: 71-72
+    text: Regeneration
+  - roll: 73-74
+    text: Spell Storing
+  - roll: 75-80
+    text: Spell Turning
+  - roll: 81-82
+    text: Telekinesis
+  - roll: 83-88
+    text: Water Walking
+  - roll: 89-94
+    text: Weakness
+  - roll: 95-96
+    text: Wishes, 1–2
+  - roll: 97
+    text: Wishes, 1–3
+  - roll: 98
+    text: Wishes, 2–4
+  - roll: 99-100
+    text: X-Ray Vision
+- id: ose_bx_scroll_spell_level_arcane_b
+  name: 'B/X Random Scroll Spell Level: Arcane (Beginner)'
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p254
+  die: 1d6
+  entries:
+  - roll: 1-3
+    text: 1st
+  - roll: 4-5
+    text: 2nd
+  - roll: 6
+    text: 3rd
+- id: ose_bx_scroll_spell_level_arcane_x
+  name: 'B/X Random Scroll Spell Level: Arcane (Expert)'
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p254
+  die: 1d100
+  entries:
+  - roll: 1-25
+    text: 1st
+  - roll: 26-50
+    text: 2nd
+  - roll: 51-70
+    text: 3rd
+  - roll: 71-85
+    text: 4th
+  - roll: 86-95
+    text: 5th
+  - roll: 96-100
+    text: 6th
+- id: ose_bx_scroll_spell_level_divine_b
+  name: 'B/X Random Scroll Spell Level: Divine (Beginner)'
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p254
+  die: 1d6
+  entries:
+  - roll: 1-3
+    text: 1st
+  - roll: 4-5
+    text: 2nd
+  - roll: 6
+    text: 3rd
+- id: ose_bx_scroll_spell_level_divine_x
+  name: 'B/X Random Scroll Spell Level: Divine (Expert)'
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p254
+  die: 1d100
+  entries:
+  - roll: 1-25
+    text: 1st
+  - roll: 26-50
+    text: 2nd
+  - roll: 51-70
+    text: 3rd
+  - roll: 71-85
+    text: 4th
+  - roll: 86-95
+    text: 5th
+  - roll: 96-100
+    text: 5th
+- id: ose_bx_magic_rod_staff_wand_b
+  name: B/X Magic Rods, Staves, and Wands (Beginner, 1st-3rd level)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p254
+  die: 1d6
+  entries:
+  - roll: 1
+    text: Rod of Cancellation
+  - roll: 2
+    text: Staff of Healing
+  - roll: 3
+    text: Staff of Snakes
+  - roll: 4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 254.
+  - roll: 5
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 254.
+  - roll: 6
+    text: Wand of Paralysation
+- id: ose_bx_magic_rod_staff_wand_x
+  name: B/X Magic Rods, Staves, and Wands (Expert, 4th level+)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p254
+  die: 1d100
+  entries:
+  - roll: 1-8
+    text: Rod of Cancellation
+  - roll: 9-11
+    text: Staff of Commanding
+  - roll: 12-21
+    text: Staff of Healing
+  - roll: 22-23
+    text: Staff of Power
+  - roll: 24-28
+    text: Staff of Snakes
+  - roll: 29-31
+    text: Staff of Striking
+  - roll: 32-34
+    text: Staff of Withering
+  - roll: 35
+    text: Staff of Wizardry
+  - roll: 36-40
+    text: Wand of Cold
+  - roll: 41-45
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 254.
+  - roll: 46-50
+    text: Wand of Fear
+  - roll: 51-55
+    text: Wand of Fire Balls
+  - roll: 56-60
+    text: Wand of Illusion
+  - roll: 61-65
+    text: Wand of Lightning Bolts
+  - roll: 66-70
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 254.
+  - roll: 71-75
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 254.
+  - roll: 76-80
+    text: Wand of Negation
+  - roll: 81-85
+    text: Wand of Paralysation
+  - roll: 86-90
+    text: Wand of Polymorph
+  - roll: 91-95
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 254.
+  - roll: 96-100
+    text: Wand of Trap Detection
+- id: ose_bx_magic_scroll_b
+  name: B/X Magic Scrolls and Maps (Beginner, 1st-3rd level)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p255
+  die: 1d8
+  entries:
+  - roll: 1
+    text: 1 Spell
+  - roll: 2
+    text: 2 Spells
+  - roll: 3
+    text: 3 Spells
+  - roll: 4
+    text: Cursed Scroll
+  - roll: 5
+    text: Prot. from Lycanthropes
+  - roll: 6
+    text: Prot. from Undead
+  - roll: 7
+    text: 'Treasure Map: I'
+  - roll: 8
+    text: 'Treasure Map: VIII'
+- id: ose_bx_magic_scroll_x
+  name: B/X Magic Scrolls and Maps (Expert, 4th level+)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p255
+  die: 1d100
+  entries:
+  - roll: 1-15
+    text: 1 Spell
+  - roll: 16-25
+    text: 2 Spells
+  - roll: 26-31
+    text: 3 Spells
+  - roll: 32-34
+    text: 5 Spells
+  - roll: 35
+    text: 7 Spells
+  - roll: 36-40
+    text: Cursed Scroll
+  - roll: 41-50
+    text: Prot. from Elementals
+  - roll: 51-60
+    text: Prot. from Lycanthropes
+  - roll: 61-65
+    text: Prot. from Magic
+  - roll: 66-75
+    text: Prot. from Undead
+  - roll: 76-78
+    text: 'Treasure Map: I'
+  - roll: 79-80
+    text: 'Treasure Map: II'
+  - roll: 81-82
+    text: 'Treasure Map: III'
+  - roll: 83
+    text: 'Treasure Map: IV'
+  - roll: 84
+    text: 'Treasure Map: V'
+  - roll: 85
+    text: 'Treasure Map: VI'
+  - roll: 86
+    text: 'Treasure Map: VII'
+  - roll: 87-90
+    text: 'Treasure Map: VIII'
+  - roll: 91-95
+    text: 'Treasure Map: IX'
+  - roll: 96
+    text: 'Treasure Map: X'
+  - roll: 97-98
+    text: 'Treasure Map: XI'
+  - roll: 99-100
+    text: 'Treasure Map: XII'
+- id: ose_bx_magic_sword_b
+  name: B/X Magic Swords (Beginner, 1st-3rd level)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p255
+  die: 1d8
+  entries:
+  - roll: 1
+    text: Sword –1, Cursed
+  - roll: 2
+    text: Sword +1
+  - roll: 3
+    text: Sword +1, +2 vs Lycanthropes
+  - roll: 4
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 255.
+  - roll: 5
+    text: Sword +1, +3 vs Dragons
+  - roll: 6
+    text: Sword +1, +3 vs Undead
+  - roll: 7
+    text: Sword +1, Light
+  - roll: 8
+    text: Sword +2
+- id: ose_bx_magic_sword_x
+  name: B/X Magic Swords (Expert, 4th level+)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p255
+  die: 1d100
+  entries:
+  - roll: 1-2
+    text: Sword –1, Cursed
+  - roll: 3-4
+    text: Sword –2, Cursed
+  - roll: 5-44
+    text: Sword +1
+  - roll: 45-50
+    text: Sword +1, +2 vs Lycanthropes
+  - roll: 51-56
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 255.
+  - roll: 57-61
+    text: Sword +1, +3 vs Dragons
+  - roll: 62-66
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 255.
+  - roll: 67-71
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 255.
+  - roll: 72-76
+    text: Sword +1, +3 vs Undead
+  - roll: 77
+    text: Sword +1, Energy Drain
+  - roll: 78-81
+    text: Sword +1, Flaming
+  - roll: 82-89
+    text: Sword +1, Light
+  - roll: 90-92
+    text: Sword +1, Locate Objects
+  - roll: 93
+    text: Sword +1, Wishes
+  - roll: 94-96
+    text: Sword +2
+  - roll: 97-98
+    text: Sword +2, Charm Person
+  - roll: 99-100
+    text: Sword +3
+- id: ose_bx_magic_weapon_b
+  name: B/X Magic Weapons (Beginner, 1st-3rd level)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p255
+  die: 1d4
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 255.
+  entries:
+  - roll: 1
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 255.
+  - roll: 2
+    text: Axe +1
+  - roll: 3
+    text: Dagger +1
+  - roll: 4
+    text: Mace +1
+- id: ose_bx_magic_weapon_x
+  name: B/X Magic Weapons (Expert, 4th level+)
+  kind: treasure
+  group: Magic items (B/X)
+  source: ose_core
+  page: RB p255
+  die: 1d100
+  note: See Old-School Essentials Referee's Book (2026 edition), p. 255.
+  entries:
+  - roll: 1-2
+    text: Arrows +1 (3d10)
+  - roll: 3-12
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 255.
+  - roll: 13-18
+    text: Arrows +2 (1d6)
+  - roll: 19-27
+    text: Axe +1
+  - roll: 28-30
+    text: Axe +2
+  - roll: 31-33
+    text: Bow +1
+  - roll: 34-43
+    text: Crossbow Bolts +1 (2d6)
+  - roll: 44-45
+    text: Crossbow Bolts +1 (3d10)
+  - roll: 46-52
+    text: Crossbow Bolts +2 (1d6)
+  - roll: 53-55
+    text: Dagger +1
+  - roll: 56
+    text: See Old-School Essentials Referee's Book (2026 edition), p. 255.
+  - roll: 57-64
+    text: Mace +1
+  - roll: 65-67
+    text: Mace +2
+  - roll: 68
+    text: Mace +3
+  - roll: 69-74
+    text: Sling +1
+  - roll: 75-82
+    text: Spear +1
+  - roll: 83-86
+    text: Spear +2
+  - roll: 87
+    text: Spear +3
+  - roll: 88-94
+    text: War Hammer +1
+  - roll: 95-99
+    text: War Hammer +2
+  - roll: 100
+    text: War Hammer +3, Dwarven Thrower

@@ -1,0 +1,520 @@
+- id: cloak_flayed_skin
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Cloak of Flayed Skin
+  page: DG p150
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 150.
+  charge_dice: 2d10
+- id: cloak_shadows
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Cloak of Shadows
+  page: DG p150
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 150.
+  max_charges: 1
+- id: crown_domination
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Crown of Domination
+  page: DG p150
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 150.
+- id: crown_pain
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Crown of Pain
+  page: DG p151
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 151.
+- id: cubic_gate
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Cubic Gate
+  page: DG p151
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 151.
+- id: curse_doll
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Curse Doll
+  page: DG p151
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 151.
+- id: demon_hand
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Demon Hand
+  page: DG p151
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 151.
+  max_charges: 1
+- id: eye_arcane_sight
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Eye of Arcane Sight
+  page: DG p152
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 152.
+- id: fuliginous_candle
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Fuliginous Candle
+  page: DG p152
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 152.
+- id: gauntlets_unholy_strength
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Gauntlets of Unholy Strength
+  page: DG p152
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 152.
+  modifiers:
+  - target: thac0
+    op: set_max
+    value: 11
+    source: Gauntlets of Unholy Strength (activated)
+- id: lyre_sickness
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Lyre of Sickness
+  page: DG p152
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 152.
+- id: mask_were_beast
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Mask of the Were-Beast
+  page: DG p153
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 153.
+  modifiers:
+  - target: attack
+    op: add
+    value: 2
+    condition: melee
+    source: Mask of the Were-Beast
+  - target: damage
+    op: add
+    value: 2
+    condition: melee
+    source: Mask of the Were-Beast
+- id: necklace_demons
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Necklace of Demons
+  page: DG p153
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 153.
+- id: torc_demonic_speech
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Torc of Demonic Speech
+  page: DG p153
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 153.
+- id: veil_dissolution
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Veil of Dissolution
+  page: DG p153
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 153.
+- id: demon_talisman_lesser
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Demon Talisman, Lesser
+  page: DG p152
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  max_charges: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 152.
+- id: demon_talisman_greater
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Demon Talisman, Greater
+  page: DG p152
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  max_charges: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 152.
+- id: demon_talisman_demon_lord
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Demon Talisman, Demon Lord
+  page: DG p152
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  tiny: true
+  magic: true
+  equippable: true
+  max_charges: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 152.
+- id: demonic_ichor_lesser
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Demonic Ichor, Lesser
+  page: DG p154
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 154.
+- id: demonic_ichor_greater
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Demonic Ichor, Greater
+  page: DG p154
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 154.
+- id: potion_beguilement
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Potion of Beguilement
+  page: DG p154
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 154.
+- id: potion_crystal_stasis
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Potion of Crystal Stasis
+  page: DG p155
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 155.
+- id: potion_gelatinous_form
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Potion of Gelatinous Form
+  page: DG p155
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 155.
+- id: potion_invisibility_demons
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Potion of Invisibility to Demons
+  page: DG p155
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 155.
+- id: potion_rage
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Potion of Rage
+  page: DG p155
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 155.
+- id: potion_spiders_bite
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Potion of Spider’s Bite
+  page: DG p155
+  category: magic_potions
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 155.
+- id: ring_controlling_demons
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Ring of Controlling Demons
+  page: DG p156
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 156.
+- id: ring_corrosion
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Ring of Corrosion
+  page: DG p156
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  max_charges: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 156.
+- id: ring_hells
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Ring of the Hells
+  page: DG p156
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 156.
+- id: ring_hell_walking
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Ring of Hell-Walking
+  page: DG p157
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 157.
+- id: ring_shape_stealing
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Ring of Shape-Stealing
+  page: DG p157
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 157.
+- id: ring_venom
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Ring of Venom
+  page: DG p157
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  max_charges: 1
+  description: See Old-School Essentials Demonic Grimoire, p. 157.
+- id: ring_soul_trapping_empty
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Ring of Soul Trapping (Empty)
+  page: DG p157
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 157.
+- id: ring_soul_trapping_occupied
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Ring of Soul Trapping (Occupied)
+  page: DG p157
+  category: magic_rings
+  cost_gp: 0
+  magic: true
+  equippable: true
+  description: See Old-School Essentials Demonic Grimoire, p. 157.
+- id: rod_biting_blade
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Rod of the Biting Blade
+  page: DG p158
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 1d10
+  description: See Old-School Essentials Demonic Grimoire, p. 158.
+- id: rod_chains
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Rod of Chains
+  page: DG p158
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 1d10
+  description: See Old-School Essentials Demonic Grimoire, p. 158.
+- id: staff_demonic_power
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Staff of Demonic Power
+  page: DG p158
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  slots: 2
+  magic: true
+  equippable: false
+  charge_dice: 3d10
+  description: See Old-School Essentials Demonic Grimoire, p. 158.
+- id: staff_hellfire
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Staff of Hellfire
+  page: DG p158
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  slots: 2
+  magic: true
+  equippable: false
+  charge_dice: 3d10
+  description: See Old-School Essentials Demonic Grimoire, p. 158.
+- id: staff_rot
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Staff of Rot
+  page: DG p159
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  slots: 2
+  magic: true
+  equippable: false
+  charge_dice: 3d10
+  description: See Old-School Essentials Demonic Grimoire, p. 159.
+- id: wand_fleshwarping
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Wand of Fleshwarping
+  page: DG p159
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Demonic Grimoire, p. 159.
+- id: wand_slime
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Wand of Slime
+  page: DG p159
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Demonic Grimoire, p. 159.
+- id: wand_torment
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Wand of Torment
+  page: DG p159
+  category: magic_rods_staves_wands
+  cost_gp: 0
+  magic: true
+  equippable: false
+  charge_dice: 2d10
+  description: See Old-School Essentials Demonic Grimoire, p. 159.
+- id: demonomicon
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Demonomicon
+  page: DG p160
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 160.
+- id: grimoire_demonology
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Grimoire of Demonology
+  page: DG p160
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 160.
+- id: hellish_grimoire
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Hellish Grimoire
+  page: DG p161
+  category: miscellaneous_magic_items
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 161.
+- id: scroll_protection_demons
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Scroll of Protection from Demons
+  page: DG p161
+  category: scrolls
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 161.
+- id: scroll_torment_lesser
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Scroll of Torment, Lesser
+  page: DG p161
+  category: scrolls
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 161.
+- id: scroll_torment_greater
+  source: ose_demonic_grimoire
+  item_type: magic
+  name: Scroll of Torment, Greater
+  page: DG p161
+  category: scrolls
+  cost_gp: 0
+  magic: true
+  equippable: false
+  description: See Old-School Essentials Demonic Grimoire, p. 161.
