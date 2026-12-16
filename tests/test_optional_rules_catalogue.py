@@ -229,10 +229,12 @@ def test_settings_page_never_shows_unbuilt_rules(client):   # replaces the pendi
     for name in ("XP for magic items", "Morale", "Parrying"):
         assert name not in text
     assert "†" not in text
-    # The only B/X on the page is the core content choice and the "B/X rules
-    # only" switch, never a rule's tag.
-    assert text.count("B/X") == (text.count("B/X content only") + text.count("Basic/Expert")
-                                 + text.count("B/X rules only") + text.count("B/X play"))
+    # The only B/X on the page is the core content choice and the "B/X
+    # Options Only" switch, never a rule's tag.
+    for phrase in ("B/X content", "Basic/Expert", "B/X Options Only", "B/X play",
+                   "B/X magic items"):
+        text = text.replace(phrase, "")
+    assert "B/X" not in text
 
 
 def test_settings_page_shows_grouped_core_rules(client):
@@ -309,14 +311,41 @@ def test_form_bx_rules_only_turns_off_every_non_bx_rule():
     whose options are B/X."""
     form = [("weapon_proficiency", "on"), ("no_alignment_languages", "on"),
             ("high_level_play", "on"), ("subduing", "on"), ("encumbrance", "detailed")]
-    rs = parse_form(FormData([*form, ("bx_rules_only", "on")]))
+    rs = parse_form(FormData([*form, ("bx_rules_only", "on"), ("core_content", "all"),
+                              ("demihumans", "both"), ("ac_system", "ascending")]))
     assert rs.bx_rules_only
     assert not rs.weapon_proficiency and not rs.no_alignment_languages
     assert rs.high_level_play and rs.subduing and rs.encumbrance == "detailed"
+    # "B/X Options Only": B/X content and the one B/X option of each
+    # choose-one group (demihuman classes, the attack matrix).
+    assert rs.core_content == "bx" and rs.demihumans == "demihuman_classes"
+    assert rs.ac_system == "descending_matrix"
     none = parse_form(FormData([("encumbrance", "none"), ("bx_rules_only", "on")]))
     assert none.encumbrance == "none"
     off = parse_form(FormData(form))
     assert not off.bx_rules_only and off.weapon_proficiency and off.no_alignment_languages
+    assert off.core_content == "all"
+
+
+def test_form_bx_experience_leaves_rules_from_another_book():
+    """A core rule with a `source` (the STR option of Slots, Carcass Crawler 2)
+    is not filtered by "B/X Options Only", like a supplement rule."""
+    rs = parse_form(FormData([("encumbrance", "slots"), ("slot_str_modifier", "on"),
+                              ("bx_rules_only", "on")]))
+    assert rs.encumbrance == "slots" and rs.slot_str_modifier
+
+
+def test_payload_marks_rows_and_options_from_another_book(client):
+    payload = client.get("/settings?new=1", headers={"X-AOSE-SPA": "1"}).json()["data"]
+    adventuring = next(g for g in payload["core_groups"] if g["id"] == "adventuring")
+    rows = {r["id"]: r for r in adventuring["rules"]}
+    assert {o["id"]: o["source"] for o in rows["encumbrance"]["options"]} == {
+        "none": None, "basic": None, "detailed": None, "slots": "carcass_crawler_2"}
+    assert rows["slot_str_modifier"]["source"] == "carcass_crawler_2"
+    demihumans = next(g for g in payload["core_groups"] if g["id"] == "demihumans")
+    assert [o["id"] for o in demihumans["options"] if o["bx"]] == ["demihuman_classes"]
+    armour = next(g for g in payload["core_groups"] if g["id"] == "armour_class")
+    assert [o["id"] for o in armour["options"] if o["bx"]] == ["descending_matrix"]
 
 
 def test_payload_rows_carry_the_bx_flag(client):
@@ -332,7 +361,7 @@ def test_payload_rows_carry_the_bx_flag(client):
     assert {i for i, flag in bx.items() if flag} == {
         "reroll_1s_2s_hp_l1", "high_level_play", "encumbrance", "individual_initiative",
         "subduing", "variable_weapon_damage"}
-    assert payload["rule_names"]["bx_rules_only"] == "B/X rules only"
+    assert payload["rule_names"]["bx_rules_only"] == "B/X Options Only"
 
 
 # ── Sheet labels ────────────────────────────────────────────────────────────

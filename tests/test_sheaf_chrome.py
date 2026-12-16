@@ -197,7 +197,10 @@ def test_plaque_fits_the_narrowest_phones():
     css = _css().replace(" ", "").replace("\n", "")
     narrow = "".join(css.split("@media(max-width:380px)")[1:])
     assert re.search(r"\.brass\{[^}]*font-size", narrow)
-    assert re.search(r"\.plaquenav>a\{[^}]*text-overflow:ellipsis", narrow)
+    # on phones the ☰ menu never shrinks and a long title ellipsizes instead
+    phone = css.split("@media(max-width:480px)")[1].split("@media")[0]
+    assert re.search(r"\.plaquenav\{[^}]*flex:none", phone)
+    assert re.search(r"\.brass\{[^}]*text-overflow:ellipsis", phone)
 
 
 def test_menu_list_floats_even_though_it_is_parchment():

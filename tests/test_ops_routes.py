@@ -77,3 +77,21 @@ def test_x_robots_tag_on_gated_redirect(tmp_path):
 def test_x_robots_tag_on_robots_txt(tmp_path):
     resp = _auth_client(tmp_path).get("/robots.txt")
     assert resp.headers["x-robots-tag"] == NOINDEX
+
+
+def test_browser_safety_headers_on_login_and_redirects(tmp_path):
+    client = _auth_client(tmp_path)
+    for resp in (client.get("/login"), client.get("/", follow_redirects=False),
+                 client.get("/robots.txt")):
+        assert resp.headers["x-content-type-options"] == "nosniff"
+        assert resp.headers["x-frame-options"] == "SAMEORIGIN"
+        assert resp.headers["referrer-policy"] == "strict-origin-when-cross-origin"
+
+
+def test_hsts_only_over_https_and_only_for_this_host(tmp_path):
+    client = _auth_client(tmp_path)
+    assert "strict-transport-security" not in client.get("/login").headers
+    secure = TestClient(client.app, base_url="https://testserver")
+    hsts = secure.get("/login").headers["strict-transport-security"]
+    assert hsts == "max-age=31536000"
+    assert "includesubdomains" not in hsts.lower()

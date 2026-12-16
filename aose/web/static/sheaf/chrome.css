@@ -102,9 +102,17 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
   .credits{font-size:11px;padding:0 14px}
 }
 
+/* narrow phones (iPhone Pro is 402px): the ☰ menu marks the current section, so its link
+   leaves the plaque; the nav never shrinks and a long title ellipsizes rather than
+   pushing ☰ past the edge of the screen */
+@media (max-width:480px){
+  .plaque nav > a{display:none}
+  .plaque nav{flex:none}
+  .brass{min-width:0;overflow:hidden;text-overflow:ellipsis}
+}
+
 @media (max-width:380px){
   .brass{font-size:11px;padding:4px 12px}
-  .plaque nav > a{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 }
 
 @media print{

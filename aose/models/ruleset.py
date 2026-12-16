@@ -151,9 +151,11 @@ class RuleSet(OmitWhen):
     # CC2 p29: the melee STR modifier is added to each packed band (slot encumbrance only)
     slot_str_modifier: bool = False
 
-    # "B/X rules only" (the core shelf's switch): not a rule but a filter on
-    # the rule form. While on, only optional rules the book marks B/X are
-    # offered, and every other core rule is off (parse_ruleset_from_form).
+    # "B/X Options Only" (the core shelf's switch): not a rule but a filter on
+    # the rule form. While on, the core content is B/X, a choose-one group
+    # takes a B/X option where it has one, only optional rules the book marks
+    # B/X are offered, and every other core rule is off
+    # (parse_ruleset_from_form).
     bx_rules_only: bool = False
 
     # Core content: everything in the core books, or only what was in the 1981

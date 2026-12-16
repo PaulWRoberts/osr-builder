@@ -63,6 +63,9 @@ async def login_form(request: Request):
             "emulator_host": cfg.emulator_host,
             "dev_login": cfg.dev_login,
             "product": _public_product(request),
+            # Anyone with a Google account gets in here: AOSE_PUBLIC_OPEN is
+            # on and this host is not full-only (full grants alone).
+            "open_signup": cfg.public_open and not getattr(request.state, "full_only", False),
         },
     )
 

@@ -137,11 +137,15 @@ def source_names(data) -> dict[str, str]:
 
 
 def _option_payload(opt: ChoiceOption) -> dict:
-    return {"id": opt.id, "name": opt.name, "page": opt.page, "description": opt.description}
+    """One choose-one option for the form; ``bx``: the book marks it for B/X
+    play (what "B/X Options Only" keeps), ``source``: the non-core book whose
+    shelf offers it."""
+    return {"id": opt.id, "name": opt.name, "page": opt.page, "description": opt.description,
+            "bx": opt.tag == "bx", "source": opt.source}
 
 
 def bx_rules_offered(data) -> bool:
-    """Whether the rule form offers "B/X rules only" for ``data``'s pack: it
+    """Whether the rule form offers "B/X Options Only" for ``data``'s pack: it
     marks some built rule B/X and does not pin the switch."""
     return ("bx_rules_only" not in data.game.pinned_rules
             and data.optional_rules.marks_bx())
@@ -149,7 +153,8 @@ def bx_rules_offered(data) -> bool:
 
 def _row_payload(row) -> dict:
     """One built catalogue row for the form: names, page refs and descriptions,
-    plus ``bx`` (offered while "B/X rules only" is on). The tag itself is never
+    plus ``bx`` (offered while "B/X Options Only" is on) and ``source`` (a
+    non-core book whose shelf offers the rule). The tag itself is never
     shown."""
     if isinstance(row, NestedChoice):
         return {"kind": "choice", "id": row.id, "name": row.name, "page": row.page,
@@ -157,7 +162,7 @@ def _row_payload(row) -> dict:
                 "options": [_option_payload(o) for o in row.options]}
     return {"kind": "rule", "id": row.id, "name": row.name, "page": row.page,
             "setting": row.setting, "description": row.description, "bx": is_bx(row),
-            "requires": row.requires,
+            "source": row.source, "requires": row.requires,
             "children": [_row_payload(c) for c in row.children]}
 
 
@@ -306,7 +311,7 @@ def _ruleset_view_context(request, ruleset):
     if data.has_bx_content:
         rule_names["core_content"] = "Core content"
     if bx_rules_offered(data):
-        rule_names["bx_rules_only"] = "B/X rules only"
+        rule_names["bx_rules_only"] = "B/X Options Only"
     choice_names = {field: {o.id: o.name for o in options}
                     for field, _name, options in catalogue.choices()}
     for node in own_nodes:
@@ -356,10 +361,13 @@ def parse_ruleset_from_form(form, data) -> RuleSet:
     is not a rule (it is a campaign restriction), so a ``strict_mode`` field is
     ignored. ``core_content`` is a radio (absent keeps "all");
     ``content_sources`` lists every non-core book of ``data`` whose ``source_<id>``
-    checkbox was ticked. With the ``bx_rules_only`` checkbox ticked (a pack
-    that offers it, :func:`bx_rules_offered`), every core rule the book does
-    not mark B/X is off (and a nested choice without B/X options keeps its
-    default). The books and the catalogue are ``data``'s (a ``GameData``), and
+    checkbox was ticked. With the ``bx_rules_only`` checkbox ("B/X
+    experience") ticked (a pack that offers it, :func:`bx_rules_offered`), the
+    core content is B/X only (a pack with B/X content), a choose-one group
+    with B/X options takes one of them (the first, if another was posted),
+    every core rule the book does not mark B/X is off but a rule from another
+    book (``source``), and a nested choice without B/X options keeps its
+    default. The books and the catalogue are ``data``'s (a ``GameData``), and
     the result carries its game with the pack's pinned rules applied. A
     choose-one value the pack lists as ``unoffered`` (a forged form) is
     refused with a 400."""
@@ -377,6 +385,11 @@ def parse_ruleset_from_form(form, data) -> RuleSet:
             raise HTTPException(400, unoffered_message(data, [f"{field}={chosen}"]))
         if chosen in {o.id for o in options}:
             values[field] = chosen
+    if bx_only:
+        for group in catalogue.built_groups():
+            bx_ids = [o.id for o in group.options if o.tag == "bx"]
+            if group.kind == "choose_one" and bx_ids and values.get(group.setting) not in bx_ids:
+                values[group.setting] = bx_ids[0]
     # Every pinned value is what gets stored, so ``requires`` is judged on it.
     # A pack never offers a pinned field, so pins are seeded here rather than
     # met in the loop above.
@@ -389,7 +402,8 @@ def parse_ruleset_from_form(form, data) -> RuleSet:
         for row in rows:
             if isinstance(row, NestedChoice):
                 continue
-            on = (parent_on and row.setting in form and (is_bx(row) or not bx_only)
+            on = (parent_on and row.setting in form
+                  and (is_bx(row) or not bx_only or row.source is not None)
                   and all(current(f) in allowed for f, allowed in row.requires.items()))
             values[row.setting] = on
             walk(row.children, on)
@@ -411,6 +425,8 @@ def parse_ruleset_from_form(form, data) -> RuleSet:
     core_content = form.get("core_content")
     if core_content in CORE_CONTENT_LABELS:
         values["core_content"] = core_content
+    if bx_only and data.has_bx_content:
+        values["core_content"] = "bx"
     source_ids = [s.id for s in data.sources.values() if not s.core]
     content_sources = [sid for sid in source_ids if f"source_{sid}" in form]
     return apply_pins(RuleSet(**{**bools, **values}, game=data.game.id,

@@ -30,11 +30,14 @@ class _Strict(BaseModel):
 
 
 class ChoiceOption(_Strict):
-    """One value of a choose-one rule (a ``Literal`` value of its field)."""
+    """One value of a choose-one rule (a ``Literal`` value of its field).
+    ``source``: a non-core book the option comes from; the rule form offers it
+    on that book's shelf instead of the core one (Slots, Carcass Crawler 2)."""
     id: str
     name: str
     page: str | None = None
     tag: RuleTag | None = None
+    source: str | None = None
     description: str = ""
 
 
@@ -53,6 +56,9 @@ class CatalogueRule(_Strict):
     page: str | None = None
     tag: RuleTag | None = None
     setting: str | None = None
+    # A non-core book the rule comes from: the rule form offers it on that
+    # book's shelf, and "B/X Options Only" does not filter it (as a supplement rule).
+    source: str | None = None
     description: str = ""
     # Choose-one field -> values it must hold for this rule to be available.
     requires: dict[str, list[str]] = Field(default_factory=dict)
@@ -358,7 +364,8 @@ def validate_catalogue(catalogue: RuleCatalogue, supplement_fields=None,
     values of the field's ``Literal``, no field is bound twice, and every rule
     field (bool or choose-one, bar :data:`NON_RULE_FIELDS`) is either bound or
     pinned by the game pack, never both. ``pinned`` keys must be fields and
-    ``RuleSet(**pinned)`` must validate. A supplement tree counts as bound only
+    ``RuleSet(**pinned)`` must validate. A rule's or option's ``source`` must
+    be a source of the pack. A supplement tree counts as bound only
     when its source id is in ``sources`` (required, so no call passes with
     "every source" by default). ``covered_by``
     / ``requires`` / presets name real rules and values. A choose-one value
@@ -414,6 +421,11 @@ def validate_catalogue(catalogue: RuleCatalogue, supplement_fields=None,
             if row.id in ids:
                 raise ValueError(f"duplicate optional rule id {row.id!r}")
             ids[row.id] = row
+            for owner, src in [(row.id, getattr(row, "source", None)),
+                               *((f"{row.id}.{o.id}", o.source)
+                                 for o in getattr(row, "options", []))]:
+                if src is not None and src not in sources:
+                    raise ValueError(f"{owner!r} names unknown source {src!r}")
             if row.setting is not None:
                 if not parent_built:
                     raise ValueError(
@@ -467,7 +479,7 @@ def validate_catalogue(catalogue: RuleCatalogue, supplement_fields=None,
         if field in seen:
             raise ValueError(f"RuleSet field {field!r} is both bound and pinned")
     RuleSet(**pinned)   # pydantic raises ValueError on a bad pinned value
-    # A form filter is bound to no row; the form offers it. "B/X rules only"
+    # A form filter is bound to no row; the form offers it. "B/X Options Only"
     # is offered when the pack marks some built rule B/X, and pinned otherwise.
     offered_filters = set(FILTER_FIELDS) if catalogue.marks_bx() else set()
     for field in offered_filters & set(pinned):
