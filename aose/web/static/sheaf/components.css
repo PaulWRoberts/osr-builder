@@ -550,6 +550,11 @@ input:focus-visible, select:focus-visible, textarea:focus-visible{
   letter-spacing:0; text-transform:none; color:rgba(247,245,237,.82); margin-left:auto; }
 .source-panel[open] .source-panel-summary::after,
 .source-panel:not([open]) .source-panel-summary::after{ order:3; }
+/* a switch in a shelf's header (the core shelf's "B/X Options Only") */
+.shelf-switch{ display:inline-flex; align-items:center; gap:7px; margin-left:14px; align-self:center;
+  cursor:pointer; font:inherit; letter-spacing:inherit; text-transform:inherit; color:#f7f5ed; }
+.source-panel-summary .shelf-switch input[type=checkbox]{ margin:0; width:15px; height:15px;
+  accent-color:var(--ink); background:var(--box); border-color:#f7f5ed; }
 .shelf-empty{ margin:0; padding:14px 18px; font-style:italic; color:var(--gray); }
 .book{ padding:12px 18px 6px; border-top:1px dashed var(--hair); }
 .book:first-of-type{ border-top:none; }
@@ -558,6 +563,11 @@ input:focus-visible, select:focus-visible, textarea:focus-visible{
 .book-rules-label{ margin:6px 0 0; font-family:var(--cap); font-size:11px; letter-spacing:.08em;
   color:var(--gray); }
 .book .rule-desc{ overflow-wrap:anywhere; }
+/* two columns of groups (core shelf) or books (a multi-book shelf) where the
+   shelf is wide enough; each group or book stays whole in its column */
+.shelf-cols{ columns:2 26rem; column-gap:0; column-rule:1px dashed var(--hair); }
+.shelf-cols > *{ break-inside:avoid; }
+.source-panel .shelf-cols > .rule-group, .shelf-cols > .book{ border-top:none; border-bottom:1px dashed var(--hair); }
 .strict-standalone{ border:2px solid var(--ink); background:var(--box); padding:16px 18px 12px; margin:0 0 18px; }
 .strict-standalone legend{
   font-family:var(--display); font-weight:600; font-size:11px;

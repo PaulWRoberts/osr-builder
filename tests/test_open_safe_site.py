@@ -135,3 +135,35 @@ def test_an_account_cannot_run_more_campaigns_than_the_cap(monkeypatch, tmp_path
     with pytest.raises(CampaignError) as refused:
         service.create("uid-sam", "Second")
     assert refused.value.status == 403
+
+
+# --- the sign-in page's wording ---------------------------------------------
+
+INVITE_ONLY = "invite-only"
+OPEN_WORDING = "Sign in with any Google account"
+
+
+def test_sign_in_page_says_anyone_can_join_when_sign_up_is_open(tmp_path):
+    page = TestClient(_open_app(tmp_path)).get("/login").text
+    assert OPEN_WORDING in page and INVITE_ONLY not in page
+
+
+def test_sign_in_page_stays_invite_only_without_open_sign_up(tmp_path):
+    page = TestClient(_open_app(tmp_path, public_open=False)).get("/login").text
+    assert INVITE_ONLY in page and OPEN_WORDING not in page
+
+
+def test_full_only_site_stays_invite_only_beside_an_open_public_site(tmp_path):
+    """Open accounts are refused on a full-only host, so its page mustn't
+    invite them."""
+    (tmp_path / "whitelist.txt").write_text("", encoding="utf-8")
+    config = dataclasses.replace(_config(tmp_path), public_tier=True, public_open=True)
+    app = create_app(games=Games.load(DATA_ROOT, available=["ose", "dolmenwood"]),
+                     auth_config=config, auth_verifier=FakeVerifier(STRANGER),
+                     examples_dir=PROJECT_ROOT / "examples",
+                     sites={"builder.test": "ose", "ose.test": "ose"},
+                     public_sites={"builder.test"})
+    full = TestClient(app, base_url="http://ose.test").get("/login").text
+    public = TestClient(app, base_url="http://builder.test").get("/login").text
+    assert INVITE_ONLY in full and OPEN_WORDING not in full
+    assert OPEN_WORDING in public and INVITE_ONLY not in public

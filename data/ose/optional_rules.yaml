@@ -11,6 +11,7 @@ groups:
   - id: descending_matrix
     name: Descending AC and attack matrix
     page: PB p13
+    tag: bx
     description: See Old-School Essentials Player's Book (2026 edition), p. 13.
   - id: descending_thac0
     name: Descending AC and THAC0
@@ -214,10 +215,12 @@ groups:
     - id: slots
       name: Slots
       page: CC2 p28
+      source: carcass_crawler_2
       description: See Carcass Crawler Issue 2, p. 28.
   - id: slot_str_modifier
     name: STR modifier to packed items
     page: CC2 p29
+    source: carcass_crawler_2
     setting: slot_str_modifier
     requires:
       encumbrance:

@@ -75,11 +75,12 @@ def test_builtin_preset_sets_content_and_clears_books(live, browser):  # noqa: F
     book.check()
     talents.check()
     page.click("button[data-preset=pure_bx]")
-    assert page.locator("input[name=core_content][value=bx]").is_checked()
+    bx_content = page.locator("input[name=core_content]")
+    assert bx_content.is_checked()
     assert not talents.is_checked()
     assert not book.is_checked()
     page.click("button[data-preset=adnd_hybrid]")
-    assert page.locator("input[name=core_content][value=all]").is_checked()
+    assert not bx_content.is_checked()
     assert page.locator("input[name=ac_system][value=descending_matrix]").is_checked()
     context.close()
 
@@ -127,9 +128,10 @@ def test_a_preset_with_the_str_option_off_turns_it_off(live, browser):  # noqa: 
     assert not str_option.is_checked()
 
 
-def test_bx_rules_only_hides_and_clears_other_rules(live, browser):  # noqa: F811
-    """The core shelf's "B/X rules only" switch hides every optional rule the
-    book does not mark B/X, switches it off, and is saved with the rules."""
+def test_bx_experience_hides_and_clears_other_rules(live, browser):  # noqa: F811
+    """The core shelf header's "B/X Options Only" switch takes B/X content,
+    demihuman classes and the attack matrix (their controls go), hides every optional rule the book
+    does not mark B/X, switches it off, and is saved with the rules."""
     from aose.campaigns.service import CampaignService
     app, _ = live
     service = CampaignService(app.state.database, app.state.games)
@@ -139,14 +141,19 @@ def test_bx_rules_only_hides_and_clears_other_rules(live, browser):  # noqa: F81
     skills = page.get_by_role("checkbox", name="Secondary skills")
     high = page.get_by_role("checkbox", name="High-level play")
     assert skills.is_checked() and high.is_checked()
-    page.get_by_role("checkbox", name="B/X rules only").check()
+    page.locator("input[name=bx_rules_only]").check()
     assert skills.count() == 0
     assert page.locator("[data-group=class_capabilities]").count() == 0
+    assert page.locator("input[name=core_content]").count() == 0
+    assert page.locator("[data-group=demihumans]").count() == 0
+    assert page.locator("[data-group=armour_class]").count() == 0
+    # The switch sits in the shelf's header: ticking it leaves the shelf open.
+    assert page.locator("[data-shelf=core]").get_attribute("open") is not None
     assert high.is_checked()
-    # Encumbrance keeps its "None" option, so it can still be left off.
-    for value in ("none", "basic", "detailed"):
-        assert page.locator(f"input[name=encumbrance][value={value}]").is_visible()
-    page.locator("input[name=encumbrance][value=none]").check()
+    # Encumbrance keeps Basic and Detailed; none ticked is no encumbrance.
+    detailed = page.locator("input[name=encumbrance][value=detailed]")
+    assert detailed.is_checked() and page.locator("input[name=encumbrance][value=basic]").is_visible()
+    detailed.uncheck()
     # Supplement rules are not filtered: firearms' own sub-rules stay offered.
     page.get_by_role("checkbox", name="Black powder firearms").check()
     assert page.get_by_role("checkbox", name="Clerics may use firearms").is_visible()
@@ -157,7 +164,44 @@ def test_bx_rules_only_hides_and_clears_other_rules(live, browser):  # noqa: F81
         page.get_by_role("button", name="Save campaign rules").click()
     rules = service.creation_rules(cid, "uid-bob")["ruleset"]
     assert rules.bx_rules_only and rules.high_level_play and rules.subduing
+    assert rules.core_content == "bx" and rules.demihumans == "demihuman_classes"
+    assert rules.ac_system == "descending_matrix"
     assert not rules.secondary_skills and not rules.weapon_proficiency
     assert not rules.advanced_hit_dice and rules.encumbrance == "none"
     assert rules.black_powder_firearms
+    context.close()
+
+
+def test_encumbrance_is_at_most_one_checkbox_with_slots_on_issue_2(live, browser):  # noqa: F811
+    """Encumbrance is ticked at most one way: Basic and Detailed on the core
+    shelf, Slots (and its STR option) on Carcass Crawler Issue 2's; none
+    ticked saves "none"."""
+    from aose.campaigns.service import CampaignService
+    app, _ = live
+    service = CampaignService(app.state.database, app.state.games)
+    cid = create_campaign_as(service, "uid-bob", "Slot Crawl", "Bob")["id"]
+    context, page = _rules_page(live, browser, cid)
+    core = page.locator("[data-shelf=core]")
+    issue2 = page.locator("[data-source=carcass_crawler_2]")
+    assert core.locator("input[name=encumbrance][value=slots]").count() == 0
+    assert core.locator("input[name=slot_str_modifier]").count() == 0
+    basic = core.locator("input[name=encumbrance][value=basic]")
+    slots = issue2.locator("input[name=encumbrance][value=slots]")
+    basic.check()
+    slots.check()
+    assert not basic.is_checked()
+    issue2.locator("input[name=slot_str_modifier]").check()
+
+    def save():
+        with page.expect_response(lambda r: r.request.method == "POST"
+                                  and r.url.endswith(f"/campaigns/{cid}/rules")):
+            page.get_by_role("button", name="Save campaign rules").click()
+        return service.creation_rules(cid, "uid-bob")["ruleset"]
+    rules = save()
+    assert rules.encumbrance == "slots" and rules.slot_str_modifier
+    page.goto(page.url)
+    slots = page.locator("[data-source=carcass_crawler_2] input[name=encumbrance][value=slots]")
+    slots.uncheck()
+    rules = save()
+    assert rules.encumbrance == "none" and not rules.slot_str_modifier
     context.close()

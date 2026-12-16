@@ -2815,16 +2815,28 @@ described under "Wizard flow" above.
   pinned otherwise (Dolmenwood and the fixture pack pin it off). Option ids match the
   field's `Literal`, and `covered_by` names a built rule (a book rule the app
   folds into another; none today). `parse_ruleset_from_form` enforces
-  `children`/`requires` server-side. "B/X rules only" (`RuleSet.bx_rules_only`,
-  a checkbox atop the core shelf, saved with the ruleset) is a filter, not a
-  rule: while it is on, the form hides core pick-any rows that are not B/X
-  (`is_bx`: tagged `bx`, or a nested choice with a `bx` option; each payload
-  row carries `bx`) and groups left empty, switches them off, and the parser
-  forces them off. The payload carries `core_content_options`
-  and `core_groups` for the core shelf and `shelves` (`shelves_payload`: per
-  group, each book's `source_<id>` field, an "adds" line and its rules) for the
-  rest; `RulesetFields.svelte` renders them as collapsible shelves whose summary
-  lines say what is on. Sheet rule names come from the catalogue.
+  `children`/`requires` server-side. "B/X Options Only" (`RuleSet.bx_rules_only`,
+  a checkbox in the core shelf's header, saved with the ruleset) is a filter,
+  not a rule: while it is on, the core content is B/X (the "B/X content only"
+  box and its Content group are hidden), a choose-one group with options
+  tagged `bx` keeps only those (hidden when that leaves one: Demihuman
+  Characters takes demihuman classes, Armour Class the attack matrix), and the form hides core pick-any rows that are not
+  B/X (`is_bx`: tagged `bx`, or a nested choice with a `bx` option; each
+  payload row and option carries `bx`) and groups left empty, switches them
+  off, and the parser forces all of it. A core rule or option may name the
+  non-core book it comes from (`source`, validated against the pack's
+  sources; the sanitizer drops it from a public view): the form offers it on
+  that book's shelf rather than the core one, and "B/X Options Only" leaves it
+  alone like a supplement rule (Slots and its STR option, on Carcass Crawler
+  Issue 2's shelf). A nested choice with a `none` option (Encumbrance) is
+  offered as at most one ticked checkbox (`name=<field> value=<option>`); with
+  none ticked a hidden field posts `none`. The payload carries
+  `core_content_options` and `core_groups` for the core shelf and `shelves`
+  (`shelves_payload`: per group, each book's `source_<id>` field, an "adds"
+  line and its rules) for the rest; `RulesetFields.svelte` renders them as
+  collapsible shelves whose summary lines say what is on, laying the core
+  shelf's groups and a multi-book shelf's books in two columns where it is
+  wide (`.shelf-cols`). Sheet rule names come from the catalogue.
 - **Rules presets & the new-character flow** — built-in presets
   (`aose/engine/presets.py`, ids `beginner`, `pure_bx`, `adnd_hybrid`) are
   computed from the catalogue's `presets:` defs by tag and named rules, plus
@@ -3099,7 +3111,10 @@ described under "Wizard flow" above.
   both shells (`spa._STYLESHEETS`, `base.html`). `tokens.css` re-points the old zine
   tokens (`--sheet`, `--stamp`, `--display`, …) to sheaf values, so pages not yet
   redesigned still read as parchment; stage 7 drops the aliases with the zine CSS.
-  Both shells render the brass `.plaque` (phone ☰ `details.menu`), a `.page-lay`
+  Both shells render the brass `.plaque` (phone ☰ `details.menu`; up to 900px the
+  plaque shows only the current section's link beside ☰, and up to 480px not even
+  that, with the nav `flex:none` and the title ellipsizing, so ☰ always stays on
+  screen), a `.page-lay`
   holding a backing `.page-paper` parchment layer behind an unstyled `main.page`
   (never put filter/clip-path/z-index on main or its wrapper — overlays are fixed
   inside it), and the `.credits` footer. Deterministic helpers (`seedFrom`,
@@ -4386,7 +4401,12 @@ a direct push runs it.
 - **`aose/web/ops_routes.py`** — `/healthz` and `/robots.txt`, both listed in
   `_PUBLIC_PREFIXES` so they answer without a session.
 - **`aose/web/security_headers.py`** — `SecurityHeadersMiddleware` stamps
-  `X-Robots-Tag: noindex, nofollow, noarchive, nosnippet` on every response.
+  `X-Robots-Tag: noindex, nofollow, noarchive, nosnippet` on every response,
+  plus `X-Content-Type-Options: nosniff`, `X-Frame-Options: SAMEORIGIN` (the
+  campaign pages frame our own sheets) and
+  `Referrer-Policy: strict-origin-when-cross-origin`. Over HTTPS it adds
+  `Strict-Transport-Security: max-age=31536000`, without `includeSubDomains`,
+  because other services share the parent domain.
   Registered last in `create_app`, so it is outermost and also covers auth
   redirects and `/static`. Kept in the app rather than the proxy so the
   guarantee travels to any host.

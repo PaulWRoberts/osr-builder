@@ -14,6 +14,7 @@ tests/test_browser_dolmenwood_campaign.py
 tests/test_browser_dolmenwood_fairy_magic.py
 tests/test_browser_dolmenwood_kit.py
 tests/test_browser_dolmenwood_magic.py
+tests/test_browser_dolmenwood_phone_plaque.py
 tests/test_browser_dolmenwood_retainer_offers.py
 tests/test_browser_dolmenwood_retainers.py
 tests/test_browser_dolmenwood_rules.py
